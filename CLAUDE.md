@@ -51,6 +51,78 @@ What actually produces a wrong score is missing evidence. Every error so far:
 Not one of those would have been caught by better weights. So the method is:
 answer the questions, then place the result between the anchors it sits nearest.
 
+### The three Discovery inputs, with boundaries
+
+Judge these three, then place the result on the ladder below. The boundaries
+are here so that two people scoring the same place land in the same band.
+
+#### Access 0–5 = Journey + Entry
+
+Earned Arrival, in two parts, because reaching the place and reaching the
+*water* are different problems. Anacapa is an easy hour's boat ride and then a
+ladder off a dock into the sea; Katholiko is a two-kilometre walk down a ravine
+and then an entry off bare stone. Boat and guide-led both still count as earned.
+
+**Journey 0–3 — getting to the place**
+
+| | |
+|---|---|
+| 0 | Drive up and park within sight of the water |
+| 1 | A boat under an hour, a walk under an hour, or a rough track |
+| 2 | A boat of 2 h or more, a serious hike, or a hard 4WD track |
+| 3 | Permission or a permit, a multi-leg journey, or periodic closure |
+
+**Entry 0–2 — getting from dry land into the water**
+
+| | |
+|---|---|
+| 0 | Walk in off sand |
+| 1 | Shingle, a rock shelf, a ladder, a short scramble, or tide-dependent |
+| 2 | A climb down, a swim through a gap, or a cave mouth needing the right water |
+
+If you **cannot** get in at all, that is not an Access 2 — it fails the Water
+column outright and the place is cut. Difficulty is earned; impossibility is
+disqualifying.
+
+Worked: Katholiko 2+2=4 · Wayag 3+1=4 · Tumbatu 3+0=3 · Seitan Limania 1+1=2 ·
+Anacapa 1+1=2 · Misali 1+0=1 · Balos 1+0=1 · Elafonissi 0+0=0 · Santa Monica 0.
+
+#### Crowd 0–6 — how many people are actually there
+
+The column's whole definition, so spend the research effort here. Use whichever
+of the two scales you can find evidence for; they are calibrated to agree.
+
+| | People present on a busy day | Or, published visitors per year |
+|---|---|---|
+| 0 | Nobody but locals and fishermen | No tourism, or no count exists |
+| 1 | 1–10 others | Under 5,000 |
+| 2 | 10–50 | 5,000 – 25,000 |
+| 3 | 50–200 | 25,000 – 100,000 |
+| 4 | 200–1,000 | 100,000 – 500,000 |
+| 5 | 1,000–5,000 | 500,000 – 2 million |
+| 6 | Over 5,000 | Over 2 million |
+
+Both scales were checked against the two places with hard figures: Sombori's
+**7,234 in 2021** lands in band 2, and Santa Cruz Island's **65,000 a year at
+Scorpion** lands in band 3 on the annual scale and band 3–4 on the daily one,
+with ferry capacity of roughly 150 a sailing as the cross-check.
+
+Where no count exists, derive the ceiling from capacity: boat seats × sailings
+per day, campground pitches, permit caps, car park size. A place can only hold
+as many people as can physically get to it.
+
+#### Build 0–4 — what is constructed on it or at its edge
+
+| | |
+|---|---|
+| 0 | Nothing |
+| 1 | A track, a car park, a village, a ranger post |
+| 2 | Fee booth, toilets, campground, café, scheduled ferry |
+| 3 | A hotel or several, restaurants, shops |
+| 4 | A resort occupying the place, or a town on it |
+
+Check the year on whatever tells you this. It is the question Bawe failed.
+
 ### Before scoring Discovery, answer these
 
 1. **How many people are actually there?** This is the column's whole
