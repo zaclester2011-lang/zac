@@ -1,5 +1,35 @@
 # CLAUDE.md
 
+## The DNA — what everything else is for
+
+Turquoise or emerald water, deep enough to swim in and reachable enough to get
+into — not blue, not green, not clear-but-grey, and never something you can
+only look at from above. It has to feel undiscovered while you are standing in
+it: nothing built in the frame, no hotel, no road, no car park, and few enough
+people on the days you are actually going that it still feels like you found
+it. Nobody is brilliant, a handful is fine, and the fewer the better. It has to
+be earned — a secluded road, a descent, a gorge, a boat you run yourself — and
+ten minutes down a cliff earns it as completely as two hours does, because what
+counts is what the arrival asks of you and never how long it takes. There has
+to be something to do when you get there rather than something to look at. And
+underneath all of it, the part no number has ever reached and probably never
+will: **the feeling of being alone in a massive beautiful world that you found
+and earned.**
+
+Every clause is load-bearing. *Not clear-but-grey* is why Restonica, Krka,
+Plitvice and the Soča were cut. *Never something you can only look at* is why
+Kelimutu went at Water 1. *Nothing built in the frame* is the Access band.
+*The days you are actually going* is why Crowd is scored on the trip's dates.
+*Ten minutes earns it as completely as two hours* is Seitan Limania.
+
+**Country filters, decided before any water body is scored:** Jewish-friendly,
+the FCDO advisory, the season, and whether you can get there. These rule a
+destination in or out. They say nothing about a water body and never enter its
+score.
+
+**Trip shape: as many as we can.** Fit in every water body the days allow.
+Rest days are what flights and ferries force on you, not a target.
+
 ## Standing instruction from Zac
 
 **Tell him when he is wrong. Always, and permanently.** Not softened, not left
