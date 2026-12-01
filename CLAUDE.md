@@ -87,29 +87,44 @@ disqualifying.
 Worked: Katholiko 2+2=4 · Wayag 3+1=4 · Tumbatu 3+0=3 · Seitan Limania 1+1=2 ·
 Anacapa 1+1=2 · Misali 1+0=1 · Balos 1+0=1 · Elafonissi 0+0=0 · Santa Monica 0.
 
-#### Crowd 0–6 — how many people are actually there
+#### Crowd 0–6 — people there on the day you would go
 
-The column's whole definition, so spend the research effort here. Use whichever
-of the two scales you can find evidence for; they are calibrated to agree.
+**Per day, always.** An annual figure hides the season, and what you get is the
+day you are standing there. Sixty-five thousand a year is twenty people in
+February and four hundred in August; those are different places.
 
-| | People present on a busy day | Or, published visitors per year |
-|---|---|---|
-| 0 | Nobody but locals and fishermen | No tourism, or no count exists |
-| 1 | 1–10 others | Under 5,000 |
-| 2 | 10–50 | 5,000 – 25,000 |
-| 3 | 50–200 | 25,000 – 100,000 |
-| 4 | 200–1,000 | 100,000 – 500,000 |
-| 5 | 1,000–5,000 | 500,000 – 2 million |
-| 6 | Over 5,000 | Over 2 million |
+| | People present |
+|---|---|
+| 0 | Nobody but locals and fishermen |
+| 1 | 1–10 others |
+| 2 | 10–50 |
+| 3 | 50–200 |
+| 4 | 200–1,000 |
+| 5 | 1,000–5,000 |
+| 6 | Over 5,000 |
 
-Both scales were checked against the two places with hard figures: Sombori's
-**7,234 in 2021** lands in band 2, and Santa Cruz Island's **65,000 a year at
-Scorpion** lands in band 3 on the annual scale and band 3–4 on the daily one,
-with ferry capacity of roughly 150 a sailing as the cross-check.
+The column's whole definition, so spend the research effort here.
 
-Where no count exists, derive the ceiling from capacity: boat seats × sailings
-per day, campground pitches, permit caps, car park size. A place can only hold
-as many people as can physically get to it.
+**Turning an annual count into a day.** Divide by 365 for the average day, then
+roughly double or treble it for a seasonal place's peak — and then **cap it by
+capacity**, which is the more reliable number of the two. A place can only hold
+as many people as can physically get to it, so count boat seats × sailings per
+day, campground pitches, permit caps, car park spaces.
+
+The two places with hard figures, worked through:
+
+- **Santa Cruz Island.** 65,000 a year at Scorpion ÷ 365 = 178 on an average
+  day; call it 350 at the summer peak. Capacity checks it: roughly 150 per
+  sailing, one or two sailings, plus 31 campsites. So 200–300 on a busy day —
+  **band 4**, and band 2–3 out of season.
+- **Sombori.** 7,234 in 2021 ÷ 365 = about 20 a day across a whole island
+  group — **band 2**.
+
+**Score the day you would actually go.** You can usually choose, so a weekday
+out of season is the fair reading where the trip allows it. When peak and
+off-peak differ by a band or more, say so: that is planning information, and it
+is why the Zanzibar itinerary deliberately put the guide-led days on the
+weekends and kept the self-directed ones for quiet weekdays.
 
 #### Build 0–4 — what is constructed on it or at its edge
 
