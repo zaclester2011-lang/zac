@@ -87,26 +87,29 @@ disqualifying.
 Worked: Katholiko 2+2=4 · Wayag 3+1=4 · Tumbatu 3+0=3 · Seitan Limania 1+1=2 ·
 Anacapa 1+1=2 · Misali 1+0=1 · Balos 1+0=1 · Elafonissi 0+0=0 · Santa Monica 0.
 
-#### Crowd 0–6 — people there on the day you would go
+#### Crowd 0–4 — people per day in the holiday month
 
-**Per day, always.** An annual figure hides the season, and what you get is the
-day you are standing there. Sixty-five thousand a year is twenty people in
-February and four hundred in August; those are different places.
+**Per day, and always at the peak.** Count the holiday month, not the average
+and not a quiet weekday: that is when you would travel, and an annual figure
+hides it completely. Sixty-five thousand a year is twenty people in February
+and three hundred in August, and August is the number that counts.
 
-| | People present |
+| | People per day in the holiday month |
 |---|---|
 | 0 | Nobody but locals and fishermen |
-| 1 | 1–10 others |
-| 2 | 10–50 |
-| 3 | 50–200 |
-| 4 | 200–1,000 |
-| 5 | 1,000–5,000 |
-| 6 | Over 5,000 |
+| 1 | 1–100 |
+| 2 | 100–250 |
+| 3 | 250–500 |
+| 4 | Over 500 |
 
 The column's whole definition, so spend the research effort here.
 
-**Turning an annual count into a day.** Divide by 365 for the average day, then
-roughly double or treble it for a seasonal place's peak — and then **cap it by
+Band 1 is deliberately wide. A hundred people spread along a beach is not a
+crowd, so Wayag at a handful a day and Misali at a few dozen both sit in it —
+Access and Build do the separating between them, not Crowd.
+
+**Turning an annual count into a peak day.** Divide by 365 for the average, then
+roughly double or treble for the holiday month — and then **cap it by
 capacity**, which is the more reliable number of the two. A place can only hold
 as many people as can physically get to it, so count boat seats × sailings per
 day, campground pitches, permit caps, car park spaces.
@@ -114,17 +117,15 @@ day, campground pitches, permit caps, car park spaces.
 The two places with hard figures, worked through:
 
 - **Santa Cruz Island.** 65,000 a year at Scorpion ÷ 365 = 178 on an average
-  day; call it 350 at the summer peak. Capacity checks it: roughly 150 per
-  sailing, one or two sailings, plus 31 campsites. So 200–300 on a busy day —
-  **band 4**, and band 2–3 out of season.
+  day, so call it 350 in August. Capacity checks it: roughly 150 per sailing,
+  one or two sailings, plus 31 campsites, giving 200–330. **Band 3.**
 - **Sombori.** 7,234 in 2021 ÷ 365 = about 20 a day across a whole island
-  group — **band 2**.
+  group, and nothing suggests a sharp season. **Band 1.**
 
-**Score the day you would actually go.** You can usually choose, so a weekday
-out of season is the fair reading where the trip allows it. When peak and
-off-peak differ by a band or more, say so: that is planning information, and it
-is why the Zanzibar itinerary deliberately put the guide-led days on the
-weekends and kept the self-directed ones for quiet weekdays.
+Where peak and off-peak differ a lot, say so even though the peak is what you
+score. That is planning information, and it is why the Zanzibar itinerary put
+the guide-led days on the weekends and kept the self-directed ones for quiet
+weekdays.
 
 #### Build 0–4 — what is constructed on it or at its edge
 
