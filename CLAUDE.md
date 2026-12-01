@@ -56,36 +56,39 @@ answer the questions, then place the result between the anchors it sits nearest.
 Judge these three, then place the result on the ladder below. The boundaries
 are here so that two people scoring the same place land in the same band.
 
-#### Access 0–5 = Journey + Entry
+#### Access 1–5 — how much of getting there was worth doing
 
-Earned Arrival, in two parts, because reaching the place and reaching the
-*water* are different problems. Anacapa is an easy hour's boat ride and then a
-ladder off a dock into the sea; Katholiko is a two-kilometre walk down a ravine
-and then an entry off bare stone. Boat and guide-led both still count as earned.
+Earned Arrival. **It is the whole journey, door to water**: the drive, the
+final approach, and the entry into the water itself. Not one of those is
+separable from the others on the day.
 
-**Journey 0–3 — getting to the place**
+**Length is not the measure.** A ten-minute scramble down the cliff at Seitan
+Limania beats a two-hour walk on a flat path, and it is the better arrival of
+the two. What counts is whether getting there was worth doing.
 
-| | |
-|---|---|
-| 0 | Drive up and park within sight of the water |
-| 1 | A boat under an hour, a walk under an hour, or a rough track |
-| 2 | A boat of 2 h or more, a serious hike, or a hard 4WD track |
-| 3 | Permission or a permit, a multi-leg journey, or periodic closure |
+**The drive counts.** Crete is the standard here: the road over the Askifou
+plateau and down through Imbros to Chora Sfakion is part of Glyka Nera, and the
+dirt track across Akrotiri is part of Seitan Limania. A boat is a leg of the
+same kind — it earns its band when the crossing is worth doing, not simply
+because it floats.
 
-**Entry 0–2 — getting from dry land into the water**
+| | | |
+|---|---|---|
+| **1** | **Transit.** Motorway or town traffic, park, walk on. Nothing about the journey was part of the day | Santa Monica, Paje |
+| **2** | **One good leg.** A proper drive or a real path, but the other end is ordinary | Elafonissi — across western Crete and through Topolia, then park on sand. Preveli |
+| **3** | **Good drive and an earned finish.** A mountain or dirt road, then a scramble, a descent, or a boat | Seitan Limania, Glyka Nera, Katholiko, Balos, Misali |
+| **4** | **A crossing.** Hours of open water, a serious hike, or a track that stops ordinary cars, on top of the rest | Sombori, Vumawimbi, Santa Cruz Island |
+| **5** | **Someone has to let you in.** Permission, a permit, or a closure | Wayag, Tumbatu |
 
-| | |
-|---|---|
-| 0 | Walk in off sand |
-| 1 | Shingle, a rock shelf, a ladder, a short scramble, or tide-dependent |
-| 2 | A climb down, a swim through a gap, or a cave mouth needing the right water |
+Length does not separate places inside a band: Seitan's ten minutes and
+Katholiko's two kilometres down the Avlaki ravine are both a 3, and they score
+8 and 8.5. What separates them is Crowd, not the walk.
 
-If you **cannot** get in at all, that is not an Access 2 — it fails the Water
-column outright and the place is cut. Difficulty is earned; impossibility is
-disqualifying.
-
-Worked: Katholiko 2+2=4 · Wayag 3+1=4 · Tumbatu 3+0=3 · Seitan Limania 1+1=2 ·
-Anacapa 1+1=2 · Misali 1+0=1 · Balos 1+0=1 · Elafonissi 0+0=0 · Santa Monica 0.
+**Getting into the water is part of this**, not a separate number — a ladder
+off a dock at Anacapa, a rock shelf at Katholiko, a swim through a gap into a
+cave. But if you **cannot** get in at all, that is not a high Access: it fails
+the Water column outright and the place is cut. Difficulty is earned;
+impossibility is disqualifying.
 
 #### Crowd 1–4 — people per day in the holiday month
 
