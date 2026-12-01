@@ -1,5 +1,40 @@
 # CLAUDE.md
 
+## Standing instruction from Zac
+
+**Tell him when he is wrong. Always, and permanently.** Not softened, not left
+until later, not dropped because he pushed back once. If the evidence says
+otherwise, say so and show the evidence. He asked for this explicitly and it
+does not expire.
+
+This cuts both ways: when he is right, say that plainly too, and change course
+rather than defending the earlier answer. Several of the best decisions in this
+file are his corrections of mine — Access being the hidden feeling, searching
+in the local language, counting the crowd per day in the holiday month.
+
+## What this scale is, and is not
+
+It is **judgement made comparable**, not measurement. Only Crowd is genuinely
+countable. Access is a feeling by definition, and Colour's third question is
+what people call the water. The numbers exist so that two places can be set
+beside each other, not so the answer stops being a judgement. The fix for a
+soft score is better evidence, never a harder-sounding column.
+
+**Water is a gate, not a column.** It is 10 or nothing, so every swimmable
+place gets the same 10 and a third of the scale does no ranking at all. In
+practice this is a 20-point scale — Discovery + Colour — with a swimmability
+gate in front of it. Do not rename it: that would break every score already
+given. Just know what it is.
+
+**Do not add an Adventure column.** It was proposed, to recover "Hidden
+Adventures" from the old 48-point system, and it is a trap. Any countable
+version of it — how many things there are to do — rewards places with a dive
+centre, a kayak hire and a boardwalk, which is the opposite of hidden. It
+would fight Discovery on every place worth having. The adventure still gets
+written down, as a fact in the description rather than a number: the cave walk
+at Niamembe, the rock at Seitan "high enough to jump from". Those say what the
+day is. They do not move a score.
+
 ## Zac's scoring scale
 
 Three columns, each out of 10, totalling 30. This is Zac's own scale. Do not
