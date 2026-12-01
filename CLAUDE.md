@@ -166,19 +166,27 @@ at Anacapa. But if you **cannot** get in at all, that is not a high Access: it
 fails the Water column outright and the place is cut. Difficulty is earned;
 impossibility is disqualifying.
 
-#### Crowd 1–4 — people per day in the holiday month
+#### Crowd 1–4 — people per day on the dates being planned
 
-**Per day, and always at the peak.** Count the holiday month, not the average
-and not a quiet weekday: that is when you would travel, and an annual figure
-hides it completely. Sixty-five thousand a year is twenty people in February
-and three hundred in August, and August is the number that counts.
+**Per day, on the actual days of the trip.** Not the annual average, which
+hides the season entirely, and not the peak either unless the trip is at the
+peak. Sixty-five thousand a year is twenty people in February and three
+hundred in August; score whichever one the dates land on.
 
-| | People per day in the holiday month |
+| | People per day on those dates |
 |---|---|
 | 1 | 1–100 |
 | 2 | 100–250 |
 | 3 | 250–500 |
 | 4 | Over 500 |
+
+This is what makes going out of season a real planning lever rather than a
+footnote, and it is already how the Crete week was built. Seitan Limania is
+recorded there as **"Restored from 24: the downgrade was crowding alone, which
+does not apply in late October."** A place can be two bands quieter in the
+shoulder season, and the score should show it.
+
+Where no dates are fixed yet, score the peak and say so.
 
 The column's whole definition, so spend the research effort here.
 
