@@ -87,7 +87,7 @@ disqualifying.
 Worked: Katholiko 2+2=4 · Wayag 3+1=4 · Tumbatu 3+0=3 · Seitan Limania 1+1=2 ·
 Anacapa 1+1=2 · Misali 1+0=1 · Balos 1+0=1 · Elafonissi 0+0=0 · Santa Monica 0.
 
-#### Crowd 0–4 — people per day in the holiday month
+#### Crowd 1–4 — people per day in the holiday month
 
 **Per day, and always at the peak.** Count the holiday month, not the average
 and not a quiet weekday: that is when you would travel, and an annual figure
@@ -96,7 +96,6 @@ and three hundred in August, and August is the number that counts.
 
 | | People per day in the holiday month |
 |---|---|
-| 0 | Nobody but locals and fishermen |
 | 1 | 1–100 |
 | 2 | 100–250 |
 | 3 | 250–500 |
@@ -104,9 +103,11 @@ and three hundred in August, and August is the number that counts.
 
 The column's whole definition, so spend the research effort here.
 
-Band 1 is deliberately wide. A hundred people spread along a beach is not a
-crowd, so Wayag at a handful a day and Misali at a few dozen both sit in it —
-Access and Build do the separating between them, not Crowd.
+Band 1 is deliberately wide and it is the floor — there is no zero. A hundred
+people spread along a beach is not a crowd, and nowhere can be proved to have
+nobody, so Tumbatu with almost no one admitted, Wayag at a handful a day and
+Misali at a few dozen all sit in band 1 together. **Access and Build do the
+separating at the top of the ladder, not Crowd.**
 
 **Turning an annual count into a peak day.** Divide by 365 for the average, then
 roughly double or treble for the holiday month — and then **cap it by
