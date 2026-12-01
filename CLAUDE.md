@@ -178,13 +178,20 @@ umbrella rows are in view the whole time you are in the water. And why Seitan
 is higher despite being ten minutes from the car: down in the cleft there is
 rock on both sides and nothing else.
 
+**A road and a car park are not the problem. Somebody selling the place is.**
+Vumawimbi has a rough track to it and scores 9; Balos has a car park and
+scores 6. The infrastructure is comparable and the gap is entirely how many
+people. So count what is being *sold* in the frame — hotels, restaurants,
+shops, sun loungers — and treat a road or a car park as neutral when it is
+quiet.
+
 | | | |
 |---|---|---|
-| **1** | Buildings, a town, hotels or a resort in view from the water | Santa Monica, Paje, Mnemba, Bawe |
-| **2** | Car park and other people in view; open horizon | Elafonissi, Balos, Santa Cruz Island |
-| **3** | Enclosed and out of sight of the road, though people know it is there | Glyka Nera, Preveli |
-| **4** | Nothing built in view, and no road reaches it | Seitan Limania, Katholiko, Misali, Vumawimbi |
-| **5** | Nothing in view, enclosed, boat required, or permission needed | Wayag, Tumbatu, Sombori |
+| **1** | A town, hotels, restaurants or a resort in view. Somebody sells this place | Santa Monica, Paje, Mnemba, Bawe |
+| **2** | A car park and a crowd, or loungers for hire. Open horizon | Elafonissi, Balos, Santa Cruz Island |
+| **3** | A road or car park reaches it, but nothing is sold and few people come | Glyka Nera, Preveli |
+| **4** | Nothing built in view from the water | Seitan Limania, Katholiko, Misali, Vumawimbi |
+| **5** | Nothing in view, and a boat or permission is required | Wayag, Tumbatu, Sombori |
 
 It tracks the scored anchors closely, which is the sign it is measuring the
 right thing: band 5 → 9–10, band 4 → 8.5–9, band 3 → 7–7.5, band 2 → 6,
