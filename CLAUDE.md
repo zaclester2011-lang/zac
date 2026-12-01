@@ -29,7 +29,54 @@ Two failure modes, both already paid for:
   uninhabited. Those pages predate the 70-villa resort that opened there in 2024.
   It is 22.
 
-### Discovery /10 — how likely you are to have it to yourself
+### Discovery /10 — the judgement formula
+
+**Use this one when scoring a place.** The pipeline formula below is for bulk
+indexing only, and it is wrong in a way that matters: it counts mapped
+*commercial* features, so protected land reads as empty. Santa Cruz Island
+scored 9.5 while 65,000 people a year come ashore at Scorpion Anchorage, because
+a national park has no shops. Silverwood Lake scored 8.5 while being a
+fee-gated state recreation area with a marina.
+
+```
+Discovery = 10 − Crowd − 0.7 × Build          clamped 1–10, rounded to 0.5
+```
+
+**Crowd 0–6 — people actually there, at the place's busiest realistic time.**
+This is the whole definition of the column, so it carries the most weight. Take
+it from first-hand reports, visitor counts, campground capacity, boat schedules
+— not from how built-up it looks.
+
+| | |
+|---|---|
+| 0 | Only locals. No tourists reported by anyone |
+| 1 | A handful of others, or a few boats |
+| 2 | A few dozen at peak |
+| 3 | Around a hundred at peak; quiet off-season |
+| 4 | Several hundred at peak |
+| 5 | Over a thousand on a normal day |
+| 6 | Mass tourism; busy every day of the year |
+
+**Build 0–4 — what is constructed on it or at its edge.**
+
+| | |
+|---|---|
+| 0 | Nothing |
+| 1 | A track, a car park, a village, a ranger post |
+| 2 | Fee booth, toilets, campground, café, scheduled ferry |
+| 3 | A hotel or several, restaurants, shops |
+| 4 | A resort occupying the place, or a town on it |
+
+**Fame is a flag, not a term.** It is deliberately not subtracted: Wayag is the
+signature image of Raja Ampat and still nearly empty, because eight hours of
+open sea throttles it. But if a place is famous and you have given it Crowd 0–1,
+go back and check the crowd evidence — fame usually converts, and if it has not
+yet, say why.
+
+Fit against the 17 scored anchors: mean error 0.35, worst 1.0, over a 2–10
+range. (The pipeline formula's 0.31 is over eight anchors spanning only 6–8.5.)
+
+### Discovery /10 — the pipeline formula (bulk indexing only)
 
 Read off how much else is mapped around the place (Overture Maps feature counts
 within 500 m and 2 km).
@@ -52,7 +99,55 @@ Seitan 8, Kourtaliotiko 8, Aradena 8, Glyka Nera 7.5, Preveli 7, Elafonissi 6):
 mean error 0.31, worst 0.5. Eight anchors and three coefficients is a thin fit —
 treat it as a draft of a rating, not a measurement, until more places are walked.
 
-### Colour /10 — what the water actually looks like
+### Colour /10 — the judgement formula
+
+**Use this one when scoring a place.** The pipeline formula below reads one
+photograph on one day, which is how Carpinteria scored a perfect 10 off a hedge
+and Lake Arrowhead scored 8 off a postcard.
+
+```
+Colour = 4 + Substrate + Clarity + Turquoise   clamped 1–10, rounded to 0.5
+```
+
+Four is the floor because even flat grey water is water. Each term is 0–2 in
+half steps, so the range runs 4–10.
+
+**Substrate 0–2 — what the light bounces off.** This is the physics: turquoise
+is sunlight returning off a pale bottom through shallow water.
+
+| | |
+|---|---|
+| 0 | Mud, dark rock, weed, algae, seaweed farming |
+| 1 | Darker or mixed sand, shingle, kelp |
+| 2 | White sand or pale limestone, shallow enough to show it |
+
+**Clarity 0–2.**
+
+| | |
+|---|---|
+| 0 | Turbid; plankton-rich, or algal blooms reported |
+| 1 | Reasonably clear, a few metres |
+| 2 | Exceptional — 15 m+ visibility, or repeatedly called crystal clear |
+
+**Turquoise 0–2 — what independent sources actually call it.** Discount
+operator and affiliate copy; they all say turquoise.
+
+| | |
+|---|---|
+| 0 | Called blue, green or grey. Nobody says turquoise |
+| 1 | One source does, or only in particular lagoons |
+| 2 | Several independent sources agree, consistently |
+
+**Where the measurement fits.** Run it as evidence for Clarity and Turquoise,
+never as the answer. Take the **median of at least five photographs**, reject
+any frame under a third water or that trips the foliage guard, and report the
+spread. At Wayag nine photographs ran 6.0 to 10.0, and the two 10s were both
+HDR-processed by the same photographer — a single frame would have been a coin
+flip. Say so when the measurement and the research disagree.
+
+Fit against the 17 scored anchors: mean error 0.26, worst 1.0.
+
+### Colour /10 — the pipeline formula (bulk indexing only)
 
 Measured off the place's photograph: median hue and saturation of the blue-green
 pixels in the lower frame. Not an opinion.
