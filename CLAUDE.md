@@ -73,6 +73,54 @@ answer the questions, then place the result between the anchors it sits nearest.
    "undiscovered" and "turquoise". Weight a dated first-hand account above all
    of them.
 
+### Always search in the language of the place
+
+English-language results for anywhere worth scoring are written to sell a trip.
+Local-language results are written for people who live there, so they report
+the crowds, the fees, the closures and the arguments instead of selling them —
+and they report them **first**, often years before the travel blogs catch up.
+This is the single highest-yield habit in the whole method. Do it before
+concluding anything.
+
+Two scores changed the first time it was tried:
+
+- **Wayag.** English sources said closed in June 2025 for conservation and
+  reopened that December. Indonesian sources say the regency closed it amid a
+  row over **nickel mining**, and the most recent dated source says it has been
+  shut to all visitors since late July 2025 under a **blockade by the Kawei
+  indigenous community**, with no reopening date. A land-rights dispute is not
+  a conservation closure, and it is not something to plan around.
+- **Sombori.** English gave only operator copy saying "almost nobody comes
+  here". The Morowali tourism department recorded **7,234 visitors in 2021** —
+  about twenty a day, which is the hard number the English web did not have.
+
+What to search for, using Indonesian as the worked example:
+
+| Ask for | Indonesian |
+|---|---|
+| visitor numbers | `jumlah pengunjung`, `jumlah wisatawan`, `kunjungan` |
+| closures | `ditutup`, `tutup`, `penutupan` |
+| fees | `retribusi`, `tarif`, `tiket masuk` |
+| busy or quiet | `ramai`, `padat`, `sepi` |
+| the official source | `Dinas Pariwisata` (the regional tourism department) |
+
+The equivalent for each destination group:
+
+| | |
+|---|---|
+| Indonesia — Raja Ampat, Sulawesi, Bali, Flores, Komodo | Indonesian |
+| Zanzibar, Pemba, Tanzania | Swahili |
+| Crete and the rest of Greece | Greek |
+| Sardinia, the Dolomites | Italian |
+| Corsica, Réunion, Seychelles | French |
+| Azores, Madeira, Algarve | Portuguese |
+| Baja California, the Canaries | Spanish |
+| Iceland · Lofoten · Bernese Oberland | Icelandic · Norwegian · German |
+| Palawan · Phuket · Soča Valley | Filipino · Thai · Slovenian |
+
+Cook Islands, Fiordland, Kauai and the Maldives are the exceptions where
+English, or English plus a language you will not get far in, is all there is.
+
 ### The Discovery ladder
 
 Place the new place against these. They are the scale.
