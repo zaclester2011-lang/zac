@@ -103,9 +103,19 @@ a good view on the way. A factor that is the same for the whole set cannot
 rank anything in it. Only the last part counts — leaving the vehicle, and what
 you find when you get there.
 
-**Length is not the measure either.** Seitan's descent takes ten minutes and is
-one of the best arrivals on the list. Two hours on a flat path to somewhere you
-could see the whole way is worth less.
+**Length is not a variable at all.** Not a weak one — not one. Seitan's steep
+ten-minute descent was as good as Katholiko's hour-long ravine walk, and both
+sit in the same band. What counts is what the arrival *entails*: steep,
+committing, hands on rock, a boat you run yourself. Two hours on a flat path
+to somewhere visible the whole way is worth less than ten minutes down a cliff.
+
+**Within a band, Crowd separates — never distance.** It holds across all six
+Crete anchors: Katholiko 8.5 over Seitan 8 because almost nobody walks the
+ravine while Seitan is photographed constantly; Glyka Nera 7.5 over Preveli 7
+because Preveli takes boat trips from Plakias and Agia Galini. And where the
+crowds match, the scores tie: Balos is a kilometre of descent from its car
+park, Elafonissi is a hundred metres onto sand, and both are 6, because both
+are mobbed. Distance predicted the opposite and was wrong.
 
 **Do not score the feeling. Score the five facts that cause it.** "Does it feel
 hidden" gives two people two answers; these give them the same one, and every
