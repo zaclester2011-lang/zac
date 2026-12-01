@@ -180,6 +180,7 @@ looked at. The terrain was fine. It concealed nothing.
 | **7.5–8** | The same, shorter or less committing |
 | **7** | A real walk, but you could see where you were going before you set off |
 | **6** | Car park on a beach |
+| **5** | Car park on a beach, with tavernas and a coach park. Elafonissi |
 | **2–4** | A town, a resort, a developed strip |
 
 Crowd still orders within a level, and the dates still decide the crowd.
@@ -207,8 +208,9 @@ Crete anchors: Katholiko 8.5 over Seitan 8 because almost nobody walks the
 ravine while Seitan is photographed constantly; Glyka Nera 7.5 over Preveli 7
 because Preveli takes boat trips from Plakias and Agia Galini. And where the
 crowds match, the scores tie: Balos is a kilometre of descent from its car
-park, Elafonissi is a hundred metres onto sand, and both are 6, because both
-are mobbed. Distance predicted the opposite and was wrong.
+park and Elafonissi is a short walk onto sand, and they sit at 6 and 5 —
+within half a band of each other despite a kilometre of difference, because
+both are mobbed. Distance predicted the opposite and was wrong.
 
 **Do not score the feeling. Score the five facts that cause it.** "Does it feel
 hidden" gives two people two answers; these give them the same one, and every
@@ -243,7 +245,7 @@ quiet.
 | **5** | Nothing in view, and a boat or permission is required | Wayag, Tumbatu, Sombori |
 
 It tracks the scored anchors closely, which is the sign it is measuring the
-right thing: band 5 → 9–10, band 4 → 8.5–9, band 3 → 7–7.5, band 2 → 6,
+right thing: band 5 → 9–10, band 4 → 8.5–9, band 3 → 7–7.5, band 2 → 5–6,
 band 1 → 2–4.
 
 **Getting into the water is part of the feeling**, not a separate number — a
@@ -500,6 +502,10 @@ swimmable place scored the same 10, so a third of the scale did no ranking.
 
 **Discovery /10 + Colour /10 = 20.** The bar is **15**.
 
+**Five of the six Crete anchors clear it, not all six.** Zac dropped Elafonissi
+to Discovery 5 after going, putting it at 14. The bar does not follow it down —
+15 is where it stays, and Elafonissi is the first anchor to sit under it.
+
 Converting old scores: anything scored under the /30 with Water 10 just loses
 ten. Crete goes Seitan Limania 16.5, Katholiko 16, Balos 15.5, Glyka Nera
 15.5, Elafonissi 15, Preveli 15 — same order, same gaps, bar still cleared by
@@ -530,7 +536,7 @@ dropped. Treat it as a flag that forces a reason, not an automatic cut.
 | Katholiko | 8.5 | 7.5 | 16 |
 | Balos | 6 | 9.5 | 15.5 |
 | Glyka Nera | 7.5 | 8 | 15.5 |
-| Elafonissi | 6 | 9 | 15 |
+| Elafonissi | **5** | 9 | **14** |
 | Preveli | 7 | 8 | 15 |
 
 **Do not move these.** They live in `SCORED` in `site/app.js`. Changing the
