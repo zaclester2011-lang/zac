@@ -29,76 +29,72 @@ Two failure modes, both already paid for:
   uninhabited. Those pages predate the 70-villa resort that opened there in 2024.
   It is 22.
 
-### Discovery /10 — the judgement formula
+## Scoring a place: find the evidence, then slot it into the ladder
 
-**Use this one when scoring a place.** The pipeline formula below is for bulk
-indexing only, and it is wrong in a way that matters: it counts mapped
-*commercial* features, so protected land reads as empty. Santa Cruz Island
-scored 9.5 while 65,000 people a year come ashore at Scorpion Anchorage, because
-a national park has no shops. Silverwood Lake scored 8.5 while being a
-fee-gated state recreation area with a marina.
+**There is no arithmetic here, on purpose.** An arithmetic version was tried and
+thrown away: it had three judged inputs and fitted coefficients, so every number
+it produced was a judgement wearing a decimal point. Reading Wayag's ranger post
+as "built", or its liveaboards as "a few boats", swung it between 7.5 and 9.0,
+and those readings were all defensible. The arithmetic added no accuracy, only
+the appearance of it.
 
-```
-Discovery = 8.75 + 0.45×Access − 0.85×Crowd − 0.6×Build
-                                              clamped 1–10, rounded to 0.5
-```
+What actually produces a wrong score is missing evidence. Every error so far:
 
-Three things, and the journey is one of them — this is Earned Arrival from the
-original DNA criteria. Getting there is part of whether a place feels found.
+| | What went wrong |
+|---|---|
+| Santa Cruz Island 27 → 23 | Never looked up visitor numbers. There are 65,000 a year at one anchorage |
+| Bawe 27 → 22 | The source predated the 70-villa resort |
+| Vundwe 27 → 20 | Inferred from the island group's reputation, never checked |
+| Carpinteria 10 → none | One photograph, and it was of a hedge |
+| Wayag, no score at all | Ran the pipeline instead of reading about the place |
 
-**Access 0–3 — what it takes to stand there.** Boat and guide-led count; they
-are still earned.
+Not one of those would have been caught by better weights. So the method is:
+answer the questions, then place the result between the anchors it sits nearest.
+
+### Before scoring Discovery, answer these
+
+1. **How many people are actually there?** This is the column's whole
+   definition, so spend the effort here. Look for published visitor counts, park
+   management plans, campground capacity, ferry seats × sailings, permit caps.
+   Then for first-hand reports *with dates* — "we saw nobody" against "it was
+   packed". Separate peak from off-peak. **If you find nothing, say the score is
+   unproven rather than inventing one.**
+2. **What is built on it or at its edge, as of this year?** A resort, a hotel,
+   a fee booth, a car park, a campground. Check the date on whatever says
+   otherwise. This is the question Bawe failed.
+3. **What does it take to get there?** Legs, hours, permits, closures. Boat and
+   guide-led still count as earned.
+4. **Is it famous?** If it is, and you have found no crowds, you have not looked
+   hard enough — go back to question 1 and find out why the fame has not
+   converted. Sometimes there is a real answer: Wayag is the signature image of
+   Raja Ampat and still nearly empty, because eight hours of open sea throttles
+   it.
+5. **Who is telling you?** Operators, affiliates and tourism boards all say
+   "undiscovered" and "turquoise". Weight a dated first-hand account above all
+   of them.
+
+### The Discovery ladder
+
+Place the new place against these. They are the scale.
 
 | | |
 |---|---|
-| 0 | Drive up and park |
-| 1 | A short boat under an hour, a walk under an hour, or a rough track |
-| 2 | A long boat of 2 h or more, a serious hike, or a hard 4WD track |
-| 3 | Permission or a permit, a multi-leg journey, or periodic closure |
-
-Access is **not** a stand-in for Crowd, and the two come apart more often than
-you would think. Deep Creek Hot Springs is a two-and-a-half-mile hike down a
-steep trail and is still full of people who hiked in to party: Access 2,
-Crowd 4. Elafonissi is Access 0 and Crowd 3. Score them independently.
-
-**Crowd 0–6 — people actually there, at the place's busiest realistic time.**
-This is the whole definition of the column, so it carries the most weight. Take
-it from first-hand reports, visitor counts, campground capacity, boat schedules
-— not from how built-up it looks.
-
-| | |
-|---|---|
-| 0 | Only locals. No tourists reported by anyone |
-| 1 | A handful of others, or a few boats |
-| 2 | A few dozen at peak |
-| 3 | Around a hundred at peak; quiet off-season |
-| 4 | Several hundred at peak |
-| 5 | Over a thousand on a normal day |
-| 6 | Mass tourism; busy every day of the year |
-
-**Build 0–4 — what is constructed on it or at its edge.**
-
-| | |
-|---|---|
-| 0 | Nothing |
-| 1 | A track, a car park, a village, a ranger post |
-| 2 | Fee booth, toilets, campground, café, scheduled ferry |
-| 3 | A hotel or several, restaurants, shops |
-| 4 | A resort occupying the place, or a town on it |
-
-**Fame is a flag, not a term.** It is deliberately not subtracted: Wayag is the
-signature image of Raja Ampat and still nearly empty, because eight hours of
-open sea throttles it. But if a place is famous and you have given it Crowd 0–1,
-go back and check the crowd evidence — fame usually converts, and if it has not
-yet, say why.
-
-Fit against the 17 scored anchors: **mean error 0.21, worst 0.5**, over a 2–10
-range. (The pipeline formula's 0.31 is over eight anchors spanning only 6–8.5.)
-The coefficients are fitted, not chosen — rounding them to halves and quarters
-costs accuracy and doubles the worst case, so leave them as they are.
-
-Dropping Access and reweighting the other two gives 0.35 and a worst case of
-1.0, so the journey earns its place in the formula as well as in the idea.
+| **10** | **Tumbatu** — closed to almost all visitors; entry needs the village elders' blessing, sought in advance |
+| **9** | **Wayag** — 4–8 h of open sea, permits, periodic closure; "almost no tourists" |
+| **9** | **Vumawimbi** — nothing built on it, but local families and school groups at weekends |
+| **9** | **Sombori** — no accommodation, shop or fee on the islands; two boat legs from a regional airport |
+| **8.5** | **Misali** — uninhabited and protected, but the standard Pemba day trip at $40–120 |
+| **8.5** | **Katholiko** — 2 km down a ravine past a cliff monastery |
+| **8** | **Seitan Limania** — dirt track and a scramble; famous, photographed, still small |
+| **7.5** | **Glyka Nera** — 30 minutes along a coast path, or a boat |
+| **7** | **Preveli** — steps down to a river mouth; a few dozen people |
+| **6** | **Balos** — car park above, umbrella rows below, a tour industry within 2 km |
+| **6** | **Elafonissi** — drive and park; on every tour itinerary in western Crete |
+| **6** | **Santa Cruz Island** — 65,000 arrivals a year at Scorpion; campground booked 6 months out |
+| **4** | **Bawe** — a 70-villa resort with butler service occupies the island |
+| **4** | **Mnemba** — you cannot land, and the boats queue |
+| **2** | **Paje** — the most developed strip on the east coast |
+| **2** | **Santa Monica** — 13,575 mapped features within 2 km |
 
 ### Discovery /10 — the pipeline formula (bulk indexing only)
 
@@ -123,53 +119,42 @@ Seitan 8, Kourtaliotiko 8, Aradena 8, Glyka Nera 7.5, Preveli 7, Elafonissi 6):
 mean error 0.31, worst 0.5. Eight anchors and three coefficients is a thin fit —
 treat it as a draft of a rating, not a measurement, until more places are walked.
 
-### Colour /10 — the judgement formula
+### Before scoring Colour, answer these
 
-**Use this one when scoring a place.** The pipeline formula below reads one
-photograph on one day, which is how Carpinteria scored a perfect 10 off a hedge
-and Lake Arrowhead scored 8 off a postcard.
+Three questions, in order of how much they tell you. The first is physics: water
+is turquoise when sunlight returns off a pale bottom through a shallow, clear
+column. Everything else follows from that.
 
-```
-Colour = 4 + Substrate + Clarity + Turquoise   clamped 1–10, rounded to 0.5
-```
+1. **What is the bottom, and how deep?** White sand or pale limestone in the
+   shallows is what makes turquoise. Dark rock, mud, weed, kelp or seaweed
+   farming kills it, and deep water goes navy whatever the bottom.
+2. **How clear is it?** Look for a visibility figure in metres. Check for
+   plankton, algal blooms or river sediment — Mafia's whale sharks score 4 on
+   colour precisely because plankton-rich water is grey-green by definition.
+3. **What do independent sources call it?** Turquoise, emerald, blue, green,
+   grey. **Discount operators and affiliates — all of them say turquoise.** Two
+   unconnected first-hand accounts agreeing is worth more than ten listings.
 
-Four is the floor because even flat grey water is water. Each term is 0–2 in
-half steps, so the range runs 4–10.
+**Where the pixel measurement fits.** As evidence for questions 2 and 3, never
+as the answer. Take the **median of at least five photographs**, reject any
+frame under a third water or tripping the foliage guard, and report the spread.
+Wayag's nine ran 6.0 to 10.0 and both 10s were HDR by one photographer, so a
+single frame would have been a coin flip. Say so whenever the measurement and
+the reading disagree, and prefer the reading.
 
-**Substrate 0–2 — what the light bounces off.** This is the physics: turquoise
-is sunlight returning off a pale bottom through shallow water.
-
-| | |
-|---|---|
-| 0 | Mud, dark rock, weed, algae, seaweed farming |
-| 1 | Darker or mixed sand, shingle, kelp |
-| 2 | White sand or pale limestone, shallow enough to show it |
-
-**Clarity 0–2.**
-
-| | |
-|---|---|
-| 0 | Turbid; plankton-rich, or algal blooms reported |
-| 1 | Reasonably clear, a few metres |
-| 2 | Exceptional — 15 m+ visibility, or repeatedly called crystal clear |
-
-**Turquoise 0–2 — what independent sources actually call it.** Discount
-operator and affiliate copy; they all say turquoise.
+### The Colour ladder
 
 | | |
 |---|---|
-| 0 | Called blue, green or grey. Nobody says turquoise |
-| 1 | One source does, or only in particular lagoons |
-| 2 | Several independent sources agree, consistently |
-
-**Where the measurement fits.** Run it as evidence for Clarity and Turquoise,
-never as the answer. Take the **median of at least five photographs**, reject
-any frame under a third water or that trips the foliage guard, and report the
-spread. At Wayag nine photographs ran 6.0 to 10.0, and the two 10s were both
-HDR-processed by the same photographer — a single frame would have been a coin
-flip. Say so when the measurement and the research disagree.
-
-Fit against the 17 scored anchors: mean error 0.26, worst 1.0.
+| **10** | **Misali** — 30 m+ visibility over white sand. **Kuza Cave** — spring-fed turquoise under an open roof |
+| **9.5** | **Balos** — pink shell sand in a shallow lagoon; the highest colour in Crete |
+| **9** | **Wayag**, **Sombori**, **Vumawimbi**, **Elafonissi** — several independent sources say turquoise, consistently |
+| **8.5** | **Seitan Limania** — deep, clear, in a limestone cleft |
+| **8** | **Preveli** — river mouth over sand, clear but not turquoise. **Tumbatu** |
+| **7** | **Santa Cruz Island** — clear blue-green over kelp and dark rock; nobody calls it turquoise |
+| **5.5** | **Silverwood** — a Southern California reservoir on a good day |
+| **5** | **Uzi** — mangrove and seaweed farming |
+| **4** | **Lake Elsinore**, **Mafia whale sharks** — flat, turbid or plankton-rich. The floor: it is still water |
 
 ### Colour /10 — the pipeline formula (bulk indexing only)
 
