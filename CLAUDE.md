@@ -30,6 +30,29 @@ score.
 **Trip shape: as many as we can.** Fit in every water body the days allow.
 Rest days are what flights and ferries force on you, not a target.
 
+## Judgement sits on top of the bands
+
+The bands set the number. **Judgement moves it, and must say so** — an
+adjustment nobody can see is a number nobody can check. State what you moved
+and why, every time.
+
+What legitimately moves a score:
+
+- **Where it is heading, not only where it is.** A place being marketed as
+  "the next Raja Ampat" is about to get busier, so discount it now. A resort
+  permitted but unbuilt, as at Vumawimbi, is a standing risk. A hard permit
+  cap — Sipadan at 176 a day — means it *cannot* get worse, which is worth
+  something.
+- **Who is going.** Three of them: Zac, James, Jacob, four and a bit years
+  between the boys. Something the youngest cannot do, or the oldest will not,
+  is worth less than its number says.
+- **What it costs.** Cost never enters a score, but it removes regions. The
+  four Mafia water bodies scored 24–28 and came off the Zanzibar itinerary for
+  £1,500–2,000 and two extra flights.
+- **How solid the evidence is.** A 27 resting on one operator's page is not a
+  27 resting on three independent dated sources. Niamembe was carried into the
+  itinerary at 27 with that flagged in writing. Do the same.
+
 ## Standing instruction from Zac
 
 **Tell him when he is wrong. Always, and permanently.** Not softened, not left
