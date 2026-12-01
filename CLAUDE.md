@@ -39,8 +39,27 @@ a national park has no shops. Silverwood Lake scored 8.5 while being a
 fee-gated state recreation area with a marina.
 
 ```
-Discovery = 10 − Crowd − 0.7 × Build          clamped 1–10, rounded to 0.5
+Discovery = 8.75 + 0.45×Access − 0.85×Crowd − 0.6×Build
+                                              clamped 1–10, rounded to 0.5
 ```
+
+Three things, and the journey is one of them — this is Earned Arrival from the
+original DNA criteria. Getting there is part of whether a place feels found.
+
+**Access 0–3 — what it takes to stand there.** Boat and guide-led count; they
+are still earned.
+
+| | |
+|---|---|
+| 0 | Drive up and park |
+| 1 | A short boat under an hour, a walk under an hour, or a rough track |
+| 2 | A long boat of 2 h or more, a serious hike, or a hard 4WD track |
+| 3 | Permission or a permit, a multi-leg journey, or periodic closure |
+
+Access is **not** a stand-in for Crowd, and the two come apart more often than
+you would think. Deep Creek Hot Springs is a two-and-a-half-mile hike down a
+steep trail and is still full of people who hiked in to party: Access 2,
+Crowd 4. Elafonissi is Access 0 and Crowd 3. Score them independently.
 
 **Crowd 0–6 — people actually there, at the place's busiest realistic time.**
 This is the whole definition of the column, so it carries the most weight. Take
@@ -73,8 +92,13 @@ open sea throttles it. But if a place is famous and you have given it Crowd 0–
 go back and check the crowd evidence — fame usually converts, and if it has not
 yet, say why.
 
-Fit against the 17 scored anchors: mean error 0.35, worst 1.0, over a 2–10
+Fit against the 17 scored anchors: **mean error 0.21, worst 0.5**, over a 2–10
 range. (The pipeline formula's 0.31 is over eight anchors spanning only 6–8.5.)
+The coefficients are fitted, not chosen — rounding them to halves and quarters
+costs accuracy and doubles the worst case, so leave them as they are.
+
+Dropping Access and reweighting the other two gives 0.35 and a worst case of
+1.0, so the journey earns its place in the formula as well as in the idea.
 
 ### Discovery /10 — the pipeline formula (bulk indexing only)
 
