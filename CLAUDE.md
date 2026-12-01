@@ -135,6 +135,32 @@ answer the questions, then place the result between the anchors it sits nearest.
 Judge these three, then place the result on the ladder below. The boundaries
 are here so that two people scoring the same place land in the same band.
 
+### What Discovery actually is — Zac's own words
+
+**How fun it will be for us.** Led by the terrain. A hike through the Amazon
+would be insane; a car park on a beach would be shit. That is the full range.
+
+Katholiko, Seitan Limania and Glyka Nera sit at 7.5–8.5 rather than higher
+**because of the terrain** — a ravine, a cliff descent and a coast path are
+very good and they are not the Amazon. Preveli sits just behind them, and the
+reason is concealment: **you can see Preveli's palm gorge and river mouth from
+the road above before you start down the steps.** Katholiko hides in the
+Avlaki ravine until you are in it, Seitan's cleft does not exist until you
+reach the rim, Glyka Nera's path ends somewhere no road reaches. Preveli is
+the only one of the four where you walk down into something you had already
+looked at. The terrain was fine. It concealed nothing.
+
+| | |
+|---|---|
+| **10** | Terrain that would be worth the trip on its own. A hike through the Amazon |
+| **8.5–9** | A gorge, a ravine, a cliff descent, a coast path to somewhere with no road — and it conceals the place until you arrive |
+| **7.5–8** | The same, shorter or less committing |
+| **7** | A real walk, but you could see where you were going before you set off |
+| **6** | Car park on a beach |
+| **2–4** | A town, a resort, a developed strip |
+
+Crowd still orders within a level, and the dates still decide the crowd.
+
 #### Access 1–5 — the hidden feeling
 
 **Does it feel undiscovered while you are standing in the water?** That is the
