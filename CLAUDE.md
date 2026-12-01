@@ -26,6 +26,20 @@ practice this is a 20-point scale — Discovery + Colour — with a swimmability
 gate in front of it. Do not rename it: that would break every score already
 given. Just know what it is.
 
+**Discovery stays one column.** Splitting it back into Hidden Feeling and
+Earned Arrival, the way the old 48-point system had it, was put to Zac with
+the evidence and he chose to keep it as one. Do not reopen it.
+
+Two things that decision knowingly accepts. A place that is hard to reach and
+still crowded — Deep Creek Hot Springs, two and a half miles down a steep
+trail and full of people who hiked in to party — scores a middling 5 with no
+way to see from the number which half failed. And Elafonissi's 6 stays
+unexplained: split into Hidden 2 and Earned 1 it computes to 1.9, four points
+below what Zac gave it standing there. Something in his judgement is carrying
+that place which no input in this file asks about, and the best candidate is
+the one he named himself — how big and how beautiful the world around the
+water is. It is not scored. It is real.
+
 **Do not add an Adventure column.** It was proposed, to recover "Hidden
 Adventures" from the old 48-point system, and it is a trap. Any countable
 version of it — how many things there are to do — rewards places with a dive
