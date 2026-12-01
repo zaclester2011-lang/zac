@@ -56,38 +56,37 @@ answer the questions, then place the result between the anchors it sits nearest.
 Judge these three, then place the result on the ladder below. The boundaries
 are here so that two people scoring the same place land in the same band.
 
-#### Access 1–5 — how much of getting there was worth doing
+#### Access 1–5 — the hidden feeling
 
-Earned Arrival. **It is the whole journey, door to water**: the drive, the
-final approach, and the entry into the water itself. Not one of those is
-separable from the others on the day.
+**Does it feel undiscovered while you are standing in the water?** That is the
+whole question, and it is what Zac means by "that hidden feeling". This is
+Hidden Feeling from the original DNA criteria, and Access is its name here.
 
-**Length is not the measure.** A ten-minute scramble down the cliff at Seitan
-Limania beats a two-hour walk on a flat path, and it is the better arrival of
-the two. What counts is whether getting there was worth doing.
+The journey matters only because a good approach **hides the place until you
+arrive** — the dirt track across Akrotiri and the rim above Seitan Limania, the
+road over the Askifou plateau and down through Imbros to Chora Sfakion, the
+walk down the Avlaki ravine. But the test is at the place, not on the way.
 
-**The drive counts.** Crete is the standard here: the road over the Askifou
-plateau and down through Imbros to Chora Sfakion is part of Glyka Nera, and the
-dirt track across Akrotiri is part of Seitan Limania. A boat is a leg of the
-same kind — it earns its band when the crossing is worth doing, not simply
-because it floats.
+**Length is not the measure.** Seitan's descent takes ten minutes and is one of
+the best arrivals on the whole list. Two hours on a flat path to somewhere you
+could see the entire way is worth less.
 
 | | | |
 |---|---|---|
-| **1** | **Transit.** Motorway or town traffic, park, walk on. Nothing about the journey was part of the day | Santa Monica, Paje |
-| **2** | **One good leg.** A proper drive or a real path, but the other end is ordinary | Elafonissi — across western Crete and through Topolia, then park on sand. Preveli |
-| **3** | **Good drive and an earned finish.** A mountain or dirt road, then a scramble, a descent, or a boat | Seitan Limania, Glyka Nera, Katholiko, Balos, Misali |
-| **4** | **A crossing.** Hours of open water, a serious hike, or a track that stops ordinary cars, on top of the rest | Sombori, Vumawimbi, Santa Cruz Island |
-| **5** | **Someone has to let you in.** Permission, a permit, or a closure | Wayag, Tumbatu |
+| **1** | **No hidden feeling.** A road, a town, hotels or a resort in view from the water | Santa Monica, Paje, Mnemba, Bawe |
+| **2** | **Open and in plain sight.** You can see the car park, the other people, where you came from | Elafonissi, Balos, Santa Cruz Island |
+| **3** | **Set apart.** Out of sight of the road and enclosed, though people know it is there | Glyka Nera, Preveli |
+| **4** | **Hidden until you arrive.** The way in conceals it, no road reaches it, nothing built in view | Seitan Limania, Katholiko, Misali, Vumawimbi |
+| **5** | **Almost nobody has stood here.** Permission, or a journey most people never make | Wayag, Tumbatu, Sombori |
 
-Length does not separate places inside a band: Seitan's ten minutes and
-Katholiko's two kilometres down the Avlaki ravine are both a 3, and they score
-8 and 8.5. What separates them is Crowd, not the walk.
+It tracks the scored anchors closely, which is the sign it is measuring the
+right thing: band 5 → 9–10, band 4 → 8.5–9, band 3 → 7–7.5, band 2 → 6,
+band 1 → 2–4.
 
-**Getting into the water is part of this**, not a separate number — a ladder
-off a dock at Anacapa, a rock shelf at Katholiko, a swim through a gap into a
-cave. But if you **cannot** get in at all, that is not a high Access: it fails
-the Water column outright and the place is cut. Difficulty is earned;
+**Getting into the water is part of the feeling**, not a separate number — a
+rock shelf at Katholiko, a swim through a gap into a cave, a ladder off a dock
+at Anacapa. But if you **cannot** get in at all, that is not a high Access: it
+fails the Water column outright and the place is cut. Difficulty is earned;
 impossibility is disqualifying.
 
 #### Crowd 1–4 — people per day in the holiday month
