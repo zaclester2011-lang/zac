@@ -97,22 +97,40 @@ are here so that two people scoring the same place land in the same band.
 whole question, and it is what Zac means by "that hidden feeling". This is
 Hidden Feeling from the original DNA criteria, and Access is its name here.
 
-The journey matters only because a good approach **hides the place until you
-arrive** — the dirt track across Akrotiri and the rim above Seitan Limania, the
-road over the Askifou plateau and down through Imbros to Chora Sfakion, the
-walk down the Avlaki ravine. But the test is at the place, not on the way.
+**The drive does not count.** It was in here and it has been taken out, for
+the reason that settles it: every place worth scoring has a secluded road and
+a good view on the way. A factor that is the same for the whole set cannot
+rank anything in it. Only the last part counts — leaving the vehicle, and what
+you find when you get there.
 
-**Length is not the measure.** Seitan's descent takes ten minutes and is one of
-the best arrivals on the whole list. Two hours on a flat path to somewhere you
-could see the entire way is worth less.
+**Length is not the measure either.** Seitan's descent takes ten minutes and is
+one of the best arrivals on the list. Two hours on a flat path to somewhere you
+could see the whole way is worth less.
+
+**Do not score the feeling. Score the five facts that cause it.** "Does it feel
+hidden" gives two people two answers; these give them the same one, and every
+one is checkable from a map, satellite imagery or a photograph.
+
+1. **From the water, can you see any building, road or car park?** How many?
+2. **Is the view enclosed** — cliff, karst, forest — or open horizon?
+3. **How far is the nearest vehicle from the water**, in metres?
+4. **Can a coach get there?**
+5. **Is a boat required?**
+
+Question 1 does most of the work, and questions 1 and 2 are answerable from a
+photograph — the same frames used for Colour. That is why Balos is only a 2
+despite the dirt track and the descent: the car park on the cliff and the
+umbrella rows are in view the whole time you are in the water. And why Seitan
+is higher despite being ten minutes from the car: down in the cleft there is
+rock on both sides and nothing else.
 
 | | | |
 |---|---|---|
-| **1** | **No hidden feeling.** A road, a town, hotels or a resort in view from the water | Santa Monica, Paje, Mnemba, Bawe |
-| **2** | **Open and in plain sight.** You can see the car park, the other people, where you came from | Elafonissi, Balos, Santa Cruz Island |
-| **3** | **Set apart.** Out of sight of the road and enclosed, though people know it is there | Glyka Nera, Preveli |
-| **4** | **Hidden until you arrive.** The way in conceals it, no road reaches it, nothing built in view | Seitan Limania, Katholiko, Misali, Vumawimbi |
-| **5** | **Almost nobody has stood here.** Permission, or a journey most people never make | Wayag, Tumbatu, Sombori |
+| **1** | Buildings, a town, hotels or a resort in view from the water | Santa Monica, Paje, Mnemba, Bawe |
+| **2** | Car park and other people in view; open horizon | Elafonissi, Balos, Santa Cruz Island |
+| **3** | Enclosed and out of sight of the road, though people know it is there | Glyka Nera, Preveli |
+| **4** | Nothing built in view, and no road reaches it | Seitan Limania, Katholiko, Misali, Vumawimbi |
+| **5** | Nothing in view, enclosed, boat required, or permission needed | Wayag, Tumbatu, Sombori |
 
 It tracks the scored anchors closely, which is the sign it is measuring the
 right thing: band 5 → 9–10, band 4 → 8.5–9, band 3 → 7–7.5, band 2 → 6,
