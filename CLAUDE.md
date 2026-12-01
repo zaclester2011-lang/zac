@@ -1,0 +1,583 @@
+# CLAUDE.md
+
+## The DNA — what everything else is for
+
+Turquoise or emerald water, deep enough to swim in and reachable enough to get
+into — not blue, not green, not clear-but-grey, and never something you can
+only look at from above. It has to feel undiscovered while you are standing in
+it: nothing built in the frame, no hotel, no road, no car park, and few enough
+people on the days you are actually going that it still feels like you found
+it. Nobody is brilliant, a handful is fine, and the fewer the better. It has to
+be earned — a secluded road, a descent, a gorge, a boat you run yourself — and
+ten minutes down a cliff earns it as completely as two hours does, because what
+counts is what the arrival asks of you and never how long it takes. There has
+to be something to do when you get there rather than something to look at. And
+underneath all of it, the part no number has ever reached and probably never
+will: **the feeling of being alone in a massive beautiful world that you found
+and earned.**
+
+Every clause is load-bearing. *Not clear-but-grey* is why Restonica, Krka,
+Plitvice and the Soča were cut. *Never something you can only look at* is why
+Kelimutu went at Water 1. *Nothing built in the frame* is the Access band.
+*The days you are actually going* is why Crowd is scored on the trip's dates.
+*Ten minutes earns it as completely as two hours* is Seitan Limania.
+
+**Country filters, decided before any water body is scored:** Jewish-friendly,
+the FCDO advisory, the season, and whether you can get there. These rule a
+destination in or out. They say nothing about a water body and never enter its
+score.
+
+**Trip shape: as many as we can.** Fit in every water body the days allow.
+Rest days are what flights and ferries force on you, not a target.
+
+## Judgement sits on top of the bands
+
+The bands set the number. **Judgement moves it, and must say so** — an
+adjustment nobody can see is a number nobody can check. State what you moved
+and why, every time.
+
+What legitimately moves a score:
+
+- **Where it is heading, not only where it is.** A place being marketed as
+  "the next Raja Ampat" is about to get busier, so discount it now. A resort
+  permitted but unbuilt, as at Vumawimbi, is a standing risk. A hard permit
+  cap — Sipadan at 176 a day — means it *cannot* get worse, which is worth
+  something.
+- **Who is going.** Three of them: Zac, James, Jacob, four and a bit years
+  between the boys. Something the youngest cannot do, or the oldest will not,
+  is worth less than its number says.
+- **What it costs.** Cost never enters a score, but it removes regions. The
+  four Mafia water bodies scored 24–28 and came off the Zanzibar itinerary for
+  £1,500–2,000 and two extra flights.
+- **How solid the evidence is.** A 27 resting on one operator's page is not a
+  27 resting on three independent dated sources. Niamembe was carried into the
+  itinerary at 27 with that flagged in writing. Do the same.
+
+## Standing instruction from Zac
+
+**Tell him when he is wrong. Always, and permanently.** Not softened, not left
+until later, not dropped because he pushed back once. If the evidence says
+otherwise, say so and show the evidence. He asked for this explicitly and it
+does not expire.
+
+This cuts both ways: when he is right, say that plainly too, and change course
+rather than defending the earlier answer. Several of the best decisions in this
+file are his corrections of mine — Access being the hidden feeling, searching
+in the local language, counting the crowd per day in the holiday month.
+
+## What this scale is, and is not
+
+It is **judgement made comparable**, not measurement. Only Crowd is genuinely
+countable. Access is a feeling by definition, and Colour's third question is
+what people call the water. The numbers exist so that two places can be set
+beside each other, not so the answer stops being a judgement. The fix for a
+soft score is better evidence, never a harder-sounding column.
+
+**Water is a gate, not a column.** It is 10 or nothing, so every swimmable
+place gets the same 10 and a third of the scale does no ranking at all. In
+practice this is a 20-point scale — Discovery + Colour — with a swimmability
+gate in front of it. Do not rename it: that would break every score already
+given. Just know what it is.
+
+**Discovery stays one column.** Splitting it back into Hidden Feeling and
+Earned Arrival, the way the old 48-point system had it, was put to Zac with
+the evidence and he chose to keep it as one. Do not reopen it.
+
+Two things that decision knowingly accepts. A place that is hard to reach and
+still crowded — Deep Creek Hot Springs, two and a half miles down a steep
+trail and full of people who hiked in to party — scores a middling 5 with no
+way to see from the number which half failed. And Elafonissi's 6 stays
+unexplained: split into Hidden 2 and Earned 1 it computes to 1.9, four points
+below what Zac gave it standing there. Something in his judgement is carrying
+that place which no input in this file asks about, and the best candidate is
+the one he named himself — how big and how beautiful the world around the
+water is. It is not scored. It is real.
+
+**Do not add an Adventure column.** It was proposed, to recover "Hidden
+Adventures" from the old 48-point system, and it is a trap. Any countable
+version of it — how many things there are to do — rewards places with a dive
+centre, a kayak hire and a boardwalk, which is the opposite of hidden. It
+would fight Discovery on every place worth having. The adventure still gets
+written down, as a fact in the description rather than a number: the cave walk
+at Niamembe, the rock at Seitan "high enough to jump from". Those say what the
+day is. They do not move a score.
+
+## Zac's scoring scale
+
+Three columns, each out of 10, totalling 30. This is Zac's own scale. Do not
+redefine it, rename the columns, or silently change what they measure.
+
+### How to score a place — read this first
+
+**Research it and judge it.** Look the place up against several independent
+sources, check the date on every one of them, then set the three numbers against
+the anchors below. That is how Crete, Zanzibar, Sardinia, Baja and Indonesia
+were all scored, and it is what Zac means when he asks for a place to be scored.
+
+The automated pipeline (`rate.py`, `score_la.py`, `score_place.py`) exists to
+put a number on 20,332 places at once. **It is not the method for a single place
+somebody asked about.** Running it instead of doing the research produces a worse
+answer slowly: it saw nothing at Wayag because Overture maps nothing there and
+Commons has its four geotagged photographs pinned 100 km away.
+
+Use a measurement as evidence inside the judgement, never as a substitute for it,
+and say so when the two disagree.
+
+Two failure modes, both already paid for:
+
+- **Inferring instead of checking.** Vundwe was given 27 because it is a Menai
+  Bay island. Researched, it is 20 — coral rag and mangrove, no swimmable water.
+- **Trusting an undated source.** Bawe sat at 27 on pages describing it as
+  uninhabited. Those pages predate the 70-villa resort that opened there in 2024.
+  It is 22.
+
+## Scoring a place: find the evidence, then slot it into the ladder
+
+**There is no arithmetic here, on purpose.** An arithmetic version was tried and
+thrown away: it had three judged inputs and fitted coefficients, so every number
+it produced was a judgement wearing a decimal point. Reading Wayag's ranger post
+as "built", or its liveaboards as "a few boats", swung it between 7.5 and 9.0,
+and those readings were all defensible. The arithmetic added no accuracy, only
+the appearance of it.
+
+What actually produces a wrong score is missing evidence. Every error so far:
+
+| | What went wrong |
+|---|---|
+| Santa Cruz Island 27 → 23 | Never looked up visitor numbers. There are 65,000 a year at one anchorage |
+| Bawe 27 → 22 | The source predated the 70-villa resort |
+| Vundwe 27 → 20 | Inferred from the island group's reputation, never checked |
+| Carpinteria 10 → none | One photograph, and it was of a hedge |
+| Wayag, no score at all | Ran the pipeline instead of reading about the place |
+
+Not one of those would have been caught by better weights. So the method is:
+answer the questions, then place the result between the anchors it sits nearest.
+
+### The three Discovery inputs, with boundaries
+
+Judge these three, then place the result on the ladder below. The boundaries
+are here so that two people scoring the same place land in the same band.
+
+### What Discovery actually is — Zac's own words
+
+**How fun it will be for us.** Led by the terrain. A hike through the Amazon
+would be insane; a car park on a beach would be shit. That is the full range.
+
+Katholiko, Seitan Limania and Glyka Nera sit at 7.5–8.5 rather than higher
+**because of the terrain** — a ravine, a cliff descent and a coast path are
+very good and they are not the Amazon. Preveli sits just behind them, and the
+reason is concealment: **you can see Preveli's palm gorge and river mouth from
+the road above before you start down the steps.** Katholiko hides in the
+Avlaki ravine until you are in it, Seitan's cleft does not exist until you
+reach the rim, Glyka Nera's path ends somewhere no road reaches. Preveli is
+the only one of the four where you walk down into something you had already
+looked at. The terrain was fine. It concealed nothing.
+
+| | |
+|---|---|
+| **10** | Terrain that would be worth the trip on its own. A hike through the Amazon |
+| **8.5–9** | A gorge, a ravine, a cliff descent, a coast path to somewhere with no road — and it conceals the place until you arrive |
+| **7.5–8** | The same, shorter or less committing |
+| **7** | A real walk, but you could see where you were going before you set off |
+| **6** | Car park on a beach |
+| **5** | Car park on a beach, with tavernas and a coach park. Elafonissi |
+| **2–4** | A town, a resort, a developed strip |
+
+Crowd still orders within a level, and the dates still decide the crowd.
+
+#### Access 1–5 — the hidden feeling
+
+**Does it feel undiscovered while you are standing in the water?** That is the
+whole question, and it is what Zac means by "that hidden feeling". This is
+Hidden Feeling from the original DNA criteria, and Access is its name here.
+
+**The drive does not count.** It was in here and it has been taken out, for
+the reason that settles it: every place worth scoring has a secluded road and
+a good view on the way. A factor that is the same for the whole set cannot
+rank anything in it. Only the last part counts — leaving the vehicle, and what
+you find when you get there.
+
+**Length is not a variable at all.** Not a weak one — not one. Seitan's steep
+ten-minute descent was as good as Katholiko's hour-long ravine walk, and both
+sit in the same band. What counts is what the arrival *entails*: steep,
+committing, hands on rock, a boat you run yourself. Two hours on a flat path
+to somewhere visible the whole way is worth less than ten minutes down a cliff.
+
+**Within a band, Crowd separates — never distance.** It holds across all six
+Crete anchors: Katholiko 8.5 over Seitan 8 because almost nobody walks the
+ravine while Seitan is photographed constantly; Glyka Nera 7.5 over Preveli 7
+because Preveli takes boat trips from Plakias and Agia Galini. And where the
+crowds match, the scores tie: Balos is a kilometre of descent from its car
+park and Elafonissi is a short walk onto sand, and they sit at 6 and 5 —
+within half a band of each other despite a kilometre of difference, because
+both are mobbed. Distance predicted the opposite and was wrong.
+
+**Do not score the feeling. Score the five facts that cause it.** "Does it feel
+hidden" gives two people two answers; these give them the same one, and every
+one is checkable from a map, satellite imagery or a photograph.
+
+1. **From the water, can you see any building, road or car park?** How many?
+2. **Is the view enclosed** — cliff, karst, forest — or open horizon?
+3. **How far is the nearest vehicle from the water**, in metres?
+4. **Can a coach get there?**
+5. **Is a boat required?**
+
+Question 1 does most of the work, and questions 1 and 2 are answerable from a
+photograph — the same frames used for Colour. That is why Balos is only a 2
+despite the dirt track and the descent: the car park on the cliff and the
+umbrella rows are in view the whole time you are in the water. And why Seitan
+is higher despite being ten minutes from the car: down in the cleft there is
+rock on both sides and nothing else.
+
+**A road and a car park are not the problem. Somebody selling the place is.**
+Vumawimbi has a rough track to it and scores 9; Balos has a car park and
+scores 6. The infrastructure is comparable and the gap is entirely how many
+people. So count what is being *sold* in the frame — hotels, restaurants,
+shops, sun loungers — and treat a road or a car park as neutral when it is
+quiet.
+
+| | | |
+|---|---|---|
+| **1** | A town, hotels, restaurants or a resort in view. Somebody sells this place | Santa Monica, Paje, Mnemba, Bawe |
+| **2** | A car park and a crowd, or loungers for hire. Open horizon | Elafonissi, Balos, Santa Cruz Island |
+| **3** | A road or car park reaches it, but nothing is sold and few people come | Glyka Nera, Preveli |
+| **4** | Nothing built in view from the water | Seitan Limania, Katholiko, Misali, Vumawimbi |
+| **5** | Nothing in view, and a boat or permission is required | Wayag, Tumbatu, Sombori |
+
+It tracks the scored anchors closely, which is the sign it is measuring the
+right thing: band 5 → 9–10, band 4 → 8.5–9, band 3 → 7–7.5, band 2 → 5–6,
+band 1 → 2–4.
+
+**Getting into the water is part of the feeling**, not a separate number — a
+rock shelf at Katholiko, a swim through a gap into a cave, a ladder off a dock
+at Anacapa. But if you **cannot** get in at all, that is not a high Access: it
+fails the Water column outright and the place is cut. Difficulty is earned;
+impossibility is disqualifying.
+
+#### Crowd 1–4 — people per day on the dates being planned
+
+**Per day, on the actual days of the trip.** Not the annual average, which
+hides the season entirely, and not the peak either unless the trip is at the
+peak. Sixty-five thousand a year is twenty people in February and three
+hundred in August; score whichever one the dates land on.
+
+| | People per day on those dates |
+|---|---|
+| 1 | 1–100 |
+| 2 | 100–250 |
+| 3 | 250–500 |
+| 4 | Over 500 |
+
+This is what makes going out of season a real planning lever rather than a
+footnote, and it is already how the Crete week was built. Seitan Limania is
+recorded there as **"Restored from 24: the downgrade was crowding alone, which
+does not apply in late October."** A place can be two bands quieter in the
+shoulder season, and the score should show it.
+
+Where no dates are fixed yet, score the peak and say so.
+
+The column's whole definition, so spend the research effort here.
+
+Band 1 is deliberately wide and it is the floor — there is no zero. A hundred
+people spread along a beach is not a crowd, and nowhere can be proved to have
+nobody, so Tumbatu with almost no one admitted, Wayag at a handful a day and
+Misali at a few dozen all sit in band 1 together. **Access and Build do the
+separating at the top of the ladder, not Crowd.**
+
+**Turning an annual count into a peak day.** Divide by 365 for the average, then
+roughly double or treble for the holiday month — and then **cap it by
+capacity**, which is the more reliable number of the two. A place can only hold
+as many people as can physically get to it, so count boat seats × sailings per
+day, campground pitches, permit caps, car park spaces.
+
+The two places with hard figures, worked through:
+
+- **Santa Cruz Island.** 65,000 a year at Scorpion ÷ 365 = 178 on an average
+  day, so call it 350 in August. Capacity checks it: roughly 150 per sailing,
+  one or two sailings, plus 31 campsites, giving 200–330. **Band 3.**
+- **Sombori.** 7,234 in 2021 ÷ 365 = about 20 a day across a whole island
+  group, and nothing suggests a sharp season. **Band 1.**
+
+Where peak and off-peak differ a lot, say so even though the peak is what you
+score. That is planning information, and it is why the Zanzibar itinerary put
+the guide-led days on the weekends and kept the self-directed ones for quiet
+weekdays.
+
+#### Build 0–4 — what is constructed on it or at its edge
+
+| | |
+|---|---|
+| 0 | Nothing |
+| 1 | A track, a car park, a village, a ranger post |
+| 2 | Fee booth, toilets, campground, café, scheduled ferry |
+| 3 | A hotel or several, restaurants, shops |
+| 4 | A resort occupying the place, or a town on it |
+
+Check the year on whatever tells you this. It is the question Bawe failed.
+
+### Before scoring Discovery, answer these
+
+1. **How many people are actually there?** This is the column's whole
+   definition, so spend the effort here. Look for published visitor counts, park
+   management plans, campground capacity, ferry seats × sailings, permit caps.
+   Then for first-hand reports *with dates* — "we saw nobody" against "it was
+   packed". Separate peak from off-peak. **If you find nothing, say the score is
+   unproven rather than inventing one.**
+2. **What is built on it or at its edge, as of this year?** A resort, a hotel,
+   a fee booth, a car park, a campground. Check the date on whatever says
+   otherwise. This is the question Bawe failed.
+3. **What does it take to get there?** Legs, hours, permits, closures. Boat and
+   guide-led still count as earned.
+4. **Is it famous?** If it is, and you have found no crowds, you have not looked
+   hard enough — go back to question 1 and find out why the fame has not
+   converted. Sometimes there is a real answer: Wayag is the signature image of
+   Raja Ampat and still nearly empty, because eight hours of open sea throttles
+   it.
+5. **Who is telling you?** Operators, affiliates and tourism boards all say
+   "undiscovered" and "turquoise". Weight a dated first-hand account above all
+   of them.
+
+### Always search in the language of the place
+
+English-language results for anywhere worth scoring are written to sell a trip.
+Local-language results are written for people who live there, so they report
+the crowds, the fees, the closures and the arguments instead of selling them —
+and they report them **first**, often years before the travel blogs catch up.
+This is the single highest-yield habit in the whole method. Do it before
+concluding anything.
+
+Two scores changed the first time it was tried:
+
+- **Wayag.** English sources said closed in June 2025 for conservation and
+  reopened that December. Indonesian sources say the regency closed it amid a
+  row over **nickel mining**, and the most recent dated source says it has been
+  shut to all visitors since late July 2025 under a **blockade by the Kawei
+  indigenous community**, with no reopening date. A land-rights dispute is not
+  a conservation closure, and it is not something to plan around.
+- **Sombori.** English gave only operator copy saying "almost nobody comes
+  here". The Morowali tourism department recorded **7,234 visitors in 2021** —
+  about twenty a day, which is the hard number the English web did not have.
+
+What to search for, using Indonesian as the worked example:
+
+| Ask for | Indonesian |
+|---|---|
+| visitor numbers | `jumlah pengunjung`, `jumlah wisatawan`, `kunjungan` |
+| closures | `ditutup`, `tutup`, `penutupan` |
+| fees | `retribusi`, `tarif`, `tiket masuk` |
+| busy or quiet | `ramai`, `padat`, `sepi` |
+| the official source | `Dinas Pariwisata` (the regional tourism department) |
+
+The equivalent for each destination group:
+
+| | |
+|---|---|
+| Indonesia — Raja Ampat, Sulawesi, Bali, Flores, Komodo | Indonesian |
+| Zanzibar, Pemba, Tanzania | Swahili |
+| Crete and the rest of Greece | Greek |
+| Sardinia, the Dolomites | Italian |
+| Corsica, Réunion, Seychelles | French |
+| Azores, Madeira, Algarve | Portuguese |
+| Baja California, the Canaries | Spanish |
+| Iceland · Lofoten · Bernese Oberland | Icelandic · Norwegian · German |
+| Palawan · Phuket · Soča Valley | Filipino · Thai · Slovenian |
+
+Cook Islands, Fiordland, Kauai and the Maldives are the exceptions where
+English, or English plus a language you will not get far in, is all there is.
+
+### The Discovery ladder
+
+Place the new place against these. They are the scale.
+
+| | |
+|---|---|
+| **10** | **Tumbatu** — closed to almost all visitors; entry needs the village elders' blessing, sought in advance |
+| **9** | **Wayag** — 4–8 h of open sea, permits, periodic closure; "almost no tourists" |
+| **9** | **Vumawimbi** — nothing built on it, but local families and school groups at weekends |
+| **9** | **Sombori** — no accommodation, shop or fee on the islands; two boat legs from a regional airport |
+| **8.5** | **Misali** — uninhabited and protected, but the standard Pemba day trip at $40–120 |
+| **8.5** | **Katholiko** — 2 km down a ravine past a cliff monastery |
+| **8** | **Seitan Limania** — dirt track and a scramble; famous, photographed, still small |
+| **7.5** | **Glyka Nera** — 30 minutes along a coast path, or a boat |
+| **7** | **Preveli** — steps down to a river mouth; a few dozen people |
+| **6** | **Balos** — car park above, umbrella rows below, a tour industry within 2 km |
+| **6** | **Elafonissi** — drive and park; on every tour itinerary in western Crete |
+| **6** | **Santa Cruz Island** — 65,000 arrivals a year at Scorpion; campground booked 6 months out |
+| **4** | **Bawe** — a 70-villa resort with butler service occupies the island |
+| **4** | **Mnemba** — you cannot land, and the boats queue |
+| **2** | **Paje** — the most developed strip on the east coast |
+| **2** | **Santa Monica** — 13,575 mapped features within 2 km |
+
+### Discovery /10 — the pipeline formula (bulk indexing only)
+
+Read off how much else is mapped around the place (Overture Maps feature counts
+within 500 m and 2 km).
+
+```
+s = 10 − 1.0·log10(1 + n500) − 1.2·log10(1 + n2km)
+    − 0.25 if the place has a website      (somebody is selling it)
+    − 0.25 if the place has a phone number
+clamped to 1–10, rounded to the nearest 0.5
+```
+
+`tools/rate.py:discovery()`. The 2 km count is deliberately weighted above the
+500 m one.
+
+It measures **remoteness, not crowds**. Balos has little built beside it but a
+whole tour industry within 2 km, which is why it fits at 6 rather than 8.
+
+Fitted against eight places measured standing in them (Balos 6, Katholiko 8.5,
+Seitan 8, Kourtaliotiko 8, Aradena 8, Glyka Nera 7.5, Preveli 7, Elafonissi 6):
+mean error 0.31, worst 0.5. Eight anchors and three coefficients is a thin fit —
+treat it as a draft of a rating, not a measurement, until more places are walked.
+
+### Before scoring Colour, answer these
+
+Three questions, in order of how much they tell you. The first is physics: water
+is turquoise when sunlight returns off a pale bottom through a shallow, clear
+column. Everything else follows from that.
+
+1. **What is the bottom, and how deep?** White sand or pale limestone in the
+   shallows is what makes turquoise. Dark rock, mud, weed, kelp or seaweed
+   farming kills it, and deep water goes navy whatever the bottom.
+2. **How clear is it?** Look for a visibility figure in metres. Check for
+   plankton, algal blooms or river sediment — Mafia's whale sharks score 4 on
+   colour precisely because plankton-rich water is grey-green by definition.
+3. **What do independent sources call it?** Turquoise, emerald, blue, green,
+   grey. **Discount operators and affiliates — all of them say turquoise.** Two
+   unconnected first-hand accounts agreeing is worth more than ten listings.
+
+**Where the pixel measurement fits.** As evidence for questions 2 and 3, never
+as the answer. Take the **median of at least five photographs**, reject any
+frame under a third water or tripping the foliage guard, and report the spread.
+Wayag's nine ran 6.0 to 10.0 and both 10s were HDR by one photographer, so a
+single frame would have been a coin flip. Say so whenever the measurement and
+the reading disagree, and prefer the reading.
+
+### The Colour ladder
+
+| | |
+|---|---|
+| **10** | **Misali** — 30 m+ visibility over white sand. **Kuza Cave** — spring-fed turquoise under an open roof |
+| **9.5** | **Balos** — pink shell sand in a shallow lagoon; the highest colour in Crete |
+| **9** | **Wayag**, **Sombori**, **Vumawimbi**, **Elafonissi** — several independent sources say turquoise, consistently |
+| **8.5** | **Seitan Limania** — deep, clear, in a limestone cleft |
+| **8** | **Preveli** — river mouth over sand, clear but not turquoise. **Tumbatu** |
+| **7** | **Santa Cruz Island** — clear blue-green over kelp and dark rock; nobody calls it turquoise |
+| **5.5** | **Silverwood** — a Southern California reservoir on a good day |
+| **5** | **Uzi** — mangrove and seaweed farming |
+| **4** | **Lake Elsinore**, **Mafia whale sharks** — flat, turbid or plankton-rich. The floor: it is still water |
+
+### Colour /10 — the pipeline formula (bulk indexing only)
+
+Measured off the place's photograph: median hue and saturation of the blue-green
+pixels in the lower frame. Not an opinion.
+
+```
+s = 4.5 + 7.0·sat
+    + 1.0  if 168 ≤ hue ≤ 195     (the turquoise band)
+    + 0.3  if 195 < hue ≤ 205     (blue, not turquoise)
+    − 0.5  if hue > 215           (flat navy)
+clamped to 1–10, rounded to the nearest 0.5
+None if water is under 18% of the frame
+```
+
+`tools/rate.py:colour()`. Anchored on Zac's own ratings of measured photographs
+(Balos 9.5, Seitan 8.5, Preveli 8): mean error 0.50.
+
+Left unrated rather than guessed when the frame cannot answer — a photograph of
+a taverna cannot tell you what the sea looks like.
+
+### Water is the filter, not a column
+
+**Is there enough water to swim in?** No, and the place does not appear at
+all — not scored low, not listed. Sea and lake both count; a reservoir
+qualifies. Viewpoints and waterfalls you cannot get into are out, which is
+why Kelimutu went.
+
+It was a column until it was removed, and removing it cost nothing: every
+swimmable place scored the same 10, so a third of the scale did no ranking.
+
+### The scale is 20
+
+**Discovery /10 + Colour /10 = 20.** The bar is **15**.
+
+**Five of the six Crete anchors clear it, not all six.** Zac dropped Elafonissi
+to Discovery 5 after going, putting it at 14. The bar does not follow it down —
+15 is where it stays, and Elafonissi is the first anchor to sit under it.
+
+Converting old scores: anything scored under the /30 with Water 10 just loses
+ten. Crete goes Seitan Limania 16.5, Katholiko 16, Balos 15.5, Glyka Nera
+15.5, Elafonissi 15, Preveli 15 — same order, same gaps, bar still cleared by
+all six.
+
+**The Zanzibar scores do not convert that way and must be re-read.** Water was
+scored there as a gradient, not as a gate: Kuza Cave 7, Mtende 7, Murogo 8,
+Ras Kigomasha 8, Niamembe 9, Nyange 9, Michamvi Kae 9. Subtracting ten would
+invert them — Kuza Cave would become 20/20 and outrank Misali at 19/20, when
+today Misali leads 29 to 27. Re-read those twelve against the gate before
+using any of them beside a new score.
+
+### Weak-link rule
+
+Anything scoring below 7 in a single column is cut, whatever its total. Used on
+the Zanzibar itinerary: Mnemba Atoll totalled 24 and was cut on Discovery 4.
+
+**It has never been applied strictly and should not start now.** Balos and
+Elafonissi both sit at Discovery 6 and are both anchors; Nakupenda sits at 6
+and stayed on the Zanzibar itinerary, cut to thirty minutes rather than
+dropped. Treat it as a flag that forces a reason, not an automatic cut.
+
+### The anchors — Crete, rated by hand
+
+| Place | Discovery | Colour | /20 |
+|---|---|---|---|
+| Seitan Limania | 8 | 8.5 | 16.5 |
+| Katholiko | 8.5 | 7.5 | 16 |
+| Balos | 6 | 9.5 | 15.5 |
+| Glyka Nera | 7.5 | 8 | 15.5 |
+| Elafonissi | **5** | 9 | **14** |
+| Preveli | 7 | 8 | 15 |
+
+**Do not move these.** They live in `SCORED` in `site/app.js`. Changing the
+shared scoring functions shifts them and breaks comparability with everything
+measured since.
+
+### Known holes — read before trusting a number
+
+1. **Colour only works on water.** Of 20,332 indexed places only 884 have a
+   measured colour, and every one is a beach, lake or reef. Gorges, caves and
+   peaks get a Discovery number and nothing else. The scale cannot rank them.
+
+2. **Foliage reads as turquoise.** The hue window in `measure_water.water_colour()`
+   admits sunlit grass — Carpinteria once scored a perfect 10 off a hedge.
+   Guarded in `tools/score_la.py` only (`is_foliage()`: hue < 178 and sat > 0.55,
+   with `MIN_SHARE` raised to 0.33), **not fixed at source**, because changing the
+   shared function would move the Crete anchors above.
+
+3. **Discovery is a density measure**, so "crowded places score badly" is true by
+   construction. Do not present it as a finding.
+
+4. **A photograph is not proof of place.** Proximity never establishes identity
+   and a name alone never establishes place. A picture is kept only if taken
+   within the radius *and* its filename carries a distinctive word from the
+   place's own name. Even so, misfires survive: a village office scored 18, a
+   painted spiny lobster stood in for a Maldives beach.
+
+## Where things are
+
+| | |
+|---|---|
+| `data/index.db` | 20,332 adventures, 44 destinations, 43.3M geotagged Commons rows |
+| `tools/rate.py` | `discovery()` and `colour()` — the scale itself |
+| `tools/score_la.py` | Scores an arbitrary region; `--skip-overture` reuses stored density |
+| `site/app.js` | `SCORED` holds the six hand-rated Crete anchors |
+| `site/la_scores.json` | 36 places within 2.5 h of Los Angeles, 17 with a measured colour |
+| `expeditions/` | Hand-built itineraries, scored on the same scale |
+
+## Pictures
+
+All photographs come from Wikimedia Commons and are freely licensed. Most are
+CC BY-SA or CC BY and **require the photographer to be credited**; a small number
+are CC0 or public domain and require nothing. Do not source copyrighted images
+from elsewhere.
