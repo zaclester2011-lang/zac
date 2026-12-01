@@ -463,35 +463,52 @@ None if water is under 18% of the frame
 Left unrated rather than guessed when the frame cannot answer — a photograph of
 a taverna cannot tell you what the sea looks like.
 
-### Water /10 — is there enough of it to swim in
+### Water is the filter, not a column
 
-**10 if there is enough water to swim in. Nothing if there isn't.**
+**Is there enough water to swim in?** No, and the place does not appear at
+all — not scored low, not listed. Sea and lake both count; a reservoir
+qualifies. Viewpoints and waterfalls you cannot get into are out, which is
+why Kelimutu went.
 
-Sea and lake both count: a reservoir scores 10. This is not stored in the
-database; it is applied at scoring time from an explicit list (`SWIMMABLE` in
-`tools/score_la.py`).
+It was a column until it was removed, and removing it cost nothing: every
+swimmable place scored the same 10, so a third of the scale did no ranking.
 
-### The bar is 25
+### The scale is 20
 
-All six places Zac rated by hand in Crete clear 25, which is where the bar comes
-from. Because Water is 10 whenever it applies, the bar is in practice
-**Discovery + Colour ≥ 15**.
+**Discovery /10 + Colour /10 = 20.** The bar is **15**.
+
+Converting old scores: anything scored under the /30 with Water 10 just loses
+ten. Crete goes Seitan Limania 16.5, Katholiko 16, Balos 15.5, Glyka Nera
+15.5, Elafonissi 15, Preveli 15 — same order, same gaps, bar still cleared by
+all six.
+
+**The Zanzibar scores do not convert that way and must be re-read.** Water was
+scored there as a gradient, not as a gate: Kuza Cave 7, Mtende 7, Murogo 8,
+Ras Kigomasha 8, Niamembe 9, Nyange 9, Michamvi Kae 9. Subtracting ten would
+invert them — Kuza Cave would become 20/20 and outrank Misali at 19/20, when
+today Misali leads 29 to 27. Re-read those twelve against the gate before
+using any of them beside a new score.
 
 ### Weak-link rule
 
 Anything scoring below 7 in a single column is cut, whatever its total. Used on
 the Zanzibar itinerary: Mnemba Atoll totalled 24 and was cut on Discovery 4.
 
+**It has never been applied strictly and should not start now.** Balos and
+Elafonissi both sit at Discovery 6 and are both anchors; Nakupenda sits at 6
+and stayed on the Zanzibar itinerary, cut to thirty minutes rather than
+dropped. Treat it as a flag that forces a reason, not an automatic cut.
+
 ### The anchors — Crete, rated by hand
 
-| Place | Disc | Colour | Water | /30 |
-|---|---|---|---|---|
-| Seitan Limania | 8 | 8.5 | 10 | 26.5 |
-| Katholiko | 8.5 | 7.5 | 10 | 26 |
-| Balos | 6 | 9.5 | 10 | 25.5 |
-| Glyka Nera | 7.5 | 8 | 10 | 25.5 |
-| Elafonissi | 6 | 9 | 10 | 25 |
-| Preveli | 7 | 8 | 10 | 25 |
+| Place | Discovery | Colour | /20 |
+|---|---|---|---|
+| Seitan Limania | 8 | 8.5 | 16.5 |
+| Katholiko | 8.5 | 7.5 | 16 |
+| Balos | 6 | 9.5 | 15.5 |
+| Glyka Nera | 7.5 | 8 | 15.5 |
+| Elafonissi | 6 | 9 | 15 |
+| Preveli | 7 | 8 | 15 |
 
 **Do not move these.** They live in `SCORED` in `site/app.js`. Changing the
 shared scoring functions shifts them and breaks comparability with everything
