@@ -153,6 +153,39 @@ What actually produces a wrong score is missing evidence. Every error so far:
 Not one of those would have been caught by better weights. So the method is:
 answer the questions, then place the result between the anchors it sits nearest.
 
+### The one out-of-sample test, and it passed
+
+Crete was scored from research before the trip, then rated by Zac standing in
+it. That is the only real validation anything here has.
+
+**The pre-trip style: mean error 2.4, and two places wrongly cut.**
+
+| | Pre-trip | Zac rated | Error |
+|---|---|---|---|
+| Glyka Nera | 25 | 25.5 | −0.5 |
+| Seitan Limania | 25 | 26.5 | −1.5 |
+| Balos | 22 | 25.5 | **−3.5** |
+| Preveli | 21 | 25 | **−4.0** |
+
+It also cut **Elafonissi** on *"Water 6 — look, do not swim"* (he swam) and
+**Kourtaliotiko** on *"spring-fed, dark, cold"* (he rated Discovery 8).
+
+**The current style lands Balos and Preveli exactly** — "car park above,
+umbrella rows below" is the Discovery 6 band by definition and pink shell sand
+in a shallow lagoon is Colour 9.5; "steps from a car park, visible from the
+road above" is the 7 band and a river mouth over sand is Colour 8. All four
+numbers match what he gave. And neither Elafonissi nor Kourtaliotiko is cut,
+because single undated sentences no longer cut anything.
+
+*(Elafonissi's own band 5 does not count as evidence — that rung was written
+after he set the number.)*
+
+**All four pre-trip errors were the same error**, and all four ran the same
+way: too harsh, on one undated sentence. The insurance-voiding track at Balos,
+crowds at Preveli, one depth claim at Elafonissi, three adjectives at
+Kourtaliotiko. That is why the evidence rules above exist, and they are the
+part that improved — not the columns.
+
 ### The three Discovery inputs, with boundaries
 
 Judge these three, then place the result on the ladder below. The boundaries
