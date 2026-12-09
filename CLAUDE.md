@@ -154,7 +154,7 @@ What actually produces a wrong score is missing evidence. Every error so far:
 Not one of those would have been caught by better weights. So the method is:
 answer the questions, then place the result between the anchors it sits nearest.
 
-### The one out-of-sample test, and it passed
+### Crete — the first test, and what it does not prove
 
 Crete was scored from research before the trip, then rated by Zac standing in
 it. That is the only real validation anything here has.
@@ -196,6 +196,91 @@ after he set the number.)*
 too harsh, on one undated sentence. Crowds at Preveli, one depth claim at
 Elafonissi, three adjectives at Kourtaliotiko. That is why the evidence rules above exist, and they are the
 part that improved — not the columns.
+
+### The Sorrento tests — the first genuinely blind ones, December 2026
+
+Crete does not really test the current style, because the current bands were
+written from those six places. Baia di Ieranto and Bagni della Regina Giovanna
+do: Zac went in **August 2025**, said nothing about his ratings, and both
+numbers were committed in writing before he gave his.
+
+| | Zac | Current | Pre-Crete | Current err | Pre-Crete err |
+|---|---|---|---|---|---|
+| **Baia di Ieranto** | **25** | 26 | 22 | **+1.0** | −3.0 |
+| **Bagni Regina Giovanna** | **24** | 24.5 | 21.5 | **+0.5** | −2.5 |
+| | | | **mean** | **0.75** | **2.75** |
+
+**The pre-Crete style is now 0 for 6 and wrong in one direction every time.**
+Seitan 25/26.5 · Glyka Nera 25/25.5 · Preveli 23/25 · Ieranto 22/25 · Regina
+Giovanna 21.5/24, plus Elafonissi and Kourtaliotiko deleted and Katholiko
+never found. Six under-estimates from six attempts is not noise. It is
+systematic harshness, and it is what cost the two deletions.
+
+### Colour runs +1.0. Known, measured, and deliberately not corrected
+
+Read the columns rather than the totals and the whole error is in one place:
+
+| | Discovery | | Colour | |
+|---|---|---|---|---|
+| | scored | Zac | scored | Zac |
+| Baia di Ieranto | 7.5 | **7.5** | 8.5 | **7.5** |
+| Bagni Regina Giovanna | 6.5 | **7** | 8 | **7** |
+
+**Discovery is sound** — exact once, half a point *harsh* once. **Colour was
++1.0 both times**, from two different methods: Ieranto off a five-frame
+Commons median, Regina Giovanna reasoned from a description with no photograph
+measured at all. Same error, so it is not a photographic artefact. It is a
+reading habit.
+
+Three causes, all pushing the same way:
+
+1. **Commons samples best light.** Tourist photographs are midday, clear sky,
+   often HDR. A median of them is a ceiling, not a reading.
+2. **The colour formula's top anchor is Balos 9.5 — a place Zac never
+   visited.** A desk score off a pixel measurement, pinning the high end of
+   the whole scale. **Drop it from the anchor set.** Refit on Seitan, Preveli,
+   Ieranto 7.5 and Regina Giovanna 7.
+3. **Seitan's 8.5 was observed under cloud**, at 16:00 on 26 October with
+   sunset at 17:35. Its true good-light value is higher, so the rung it
+   anchors sits low relative to anything measured off a sunny photograph.
+
+**The decision, made by Zac and correct: do not correct it.** Rewriting 137
+numbers to chase a bias would break comparability with the anchors, which this
+file forbids elsewhere, and docking places on a statistical adjustment rather
+than evidence about that place is the Elafonissi error in a new coat. The bias
+appears uniform, so **the ranking is unaffected** — and ranking is what the
+scale is for.
+
+**The bar stays at 15.** The real narrowing is not the bar: Indonesia went 360
+→ 137 on scores and 137 → 41 → ~10 on season, access and cost. Takabonerate
+was the highest-scoring place in the country and was cut on fifteen hours of
+travel, not on its number.
+
+What the bias is actually for, and the only part to remember:
+
+> **Where two places sit level, the one with a hard figure from the place
+> itself beats the one scored off an adjective.** Sombori's "30 m visibility"
+> outranks another cove's "turquoise". A tiebreaker, not a correction.
+
+And note that visibility is not colour. Lake Matano has a measured Secchi
+depth of 23 m and still scores Colour 7.5, because it is 590 m deep and deep
+water reads navy whatever the clarity.
+
+### Record the conditions of every rating
+
+Both Crete anchors were rated in late-October afternoon light and one of them
+under cloud, and none of that was written down until December 2026. It should
+have been, because it changes what the number means.
+
+**From now on, every rating standing in the water records the date, the hour,
+the cloud, and how long before sunset.** Colour is scored as **the place in
+good light**, not as the hour you happened to be there — because the hour is a
+planning variable and the month is not. That is the deliberate opposite of
+Crowd, which is scored on the dates being planned.
+
+The itinerary then carries the instruction instead: *Ieranto before
+mid-afternoon.* Zac's two photographs an hour apart make the case — turquoise
+in the first, nothing in the second.
 
 ### The three Discovery inputs, with boundaries
 
