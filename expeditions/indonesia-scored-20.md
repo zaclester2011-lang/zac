@@ -592,3 +592,97 @@ And **Pantai Banyu Tiba is Banyu Tibo**, already cut in the /30 file because
 *"Java's south coast faces the open Indian Ocean with no outer chain to break
 the swell."* Java scoring 2 of 5 was not an accident — it is the most
 developed island and the scale reports it.
+
+---
+
+# QUAD BIKING, BALI — Zac's entry
+
+**Discovery 9 · Water 8.5**, as rated by Zac, December 2026.
+
+**Recorded as he gave it, with one structural note that does not change the
+numbers.** Water on the current scale is a **gate** — 10 or the place does not
+appear — so an 8.5 is a reading on the **old /30 gradient**, where Water ran
+from 1 to 10. It cannot sit in the /20 table beside Sombori without a Colour,
+and a Colour needs a named body of water.
+
+**What it does mean, read against the gate:** 8.5 says there is real water and
+it is not a full swim. Under the current rules that is an **itinerary day**,
+not a catalogue entry — the same place the Baunei coast swim occupies in the
+Sardinia plan, and the cave walk at Niamembe in Zanzibar. CLAUDE.md is
+explicit that this is where adventures live:
+
+> *"The adventure still gets written down, as a fact in the description rather
+> than a number… Those say what the day is. They do not move a score."*
+
+**Discovery 9 is well earned on the terrain**: Ubud-area quad routes run
+through jungle, rice terraces, mud and river crossings, and several finish at
+a waterfall or a cave. That is the 8.5–9 band — *"a gorge, a ravine, a cliff
+descent… and it conceals the place until you arrive."*
+
+**To put it in the /20 table, name the water it ends at** and it gets scored
+with the quad bike as the access — which would score high, because a vehicle
+you drive yourself is exactly what the DNA means by earned.
+
+**Season: April–October.** Bali's dry season. The mud routes are at their
+worst — meaning best — at the shoulders, April–May and September–October.
+
+---
+
+# EVERY SEASON, BY REGION
+
+The mechanism, applied consistently to all 192:
+
+> **Southeast trades, May–September.** Exposed south- and east-facing coasts
+> are out. **Northwest monsoon, November–March.** North- and west-facing
+> coasts are out. **April and October are the transitions and the calmest
+> months of the year.** And separately: **peak dry is July–September**, so
+> every waterfall is at minimum flow then and best November–March.
+
+| Region | Window | August? | Why |
+|---|---|---|---|
+| **Togean & Tomini Bay** | **Jul–Aug peak** | ✅ | Tomini Bay is enclosed. 25–30 m visibility at the peak |
+| **SE Sulawesi** — Labengki, Sombori, Laguna Tobelo, Five Lagoons, Gua Allo | **May–Oct** | ✅ | Sheltered bays behind the mainland |
+| **Buton & Muna** — Maobu, Napabale, Lohia, Lakadao, Labobo | **Apr–Nov** | ✅ | Sheltered western sides |
+| **Banggai** — Paisu Pok, Pulo Dua, Bokan, Labobo & Bangkurung | **Apr–Oct** | ✅ | |
+| **N Sulawesi** — Bunaken, Siladen, Pulau Bangka, Lihaga | **Mar–Oct** | ✅ | |
+| **Sangihe & Talaud** — Tinakareng, Mendaku, Matei, Tampan Amma, Kadadima, Nguralawo, Marore, Miangas | **Mar–Oct** | ✅ | The /30 file already ticks Marore and Miangas ✓✓ for August |
+| **S Sulawesi** — Kapoposang, Cangke, Panambungan, Salukang Kallang | **Apr–Oct** | ✅ | |
+| **W Sulawesi** — Karampuang, Tamasapi, Pusentasi, Tanjung Karang | **May–Oct** | ✅ | **Faces west into the Makassar Strait — the trades do not reach it** |
+| **Wakatobi inner** — Hoga, Tomia, Kontamale, Hendaopa | **Apr–Nov** | ✅ | |
+| **Wakatobi outer** — Anano, Moromaho | **Apr–May, Oct–Nov** | ❌ | 8 hrs of open Banda Sea in 20–30 kt trades |
+| **Takabonerate** | **Apr–May, Oct–Nov** | ❌ | And 15 hrs of travel each way regardless |
+| **Komodo & Flores** — Padar, Namong, Riung, Gua Rangko, Batu Cincin, Koka | **Apr–Nov** | ✅ | |
+| **Sumba, Rote, Savu, Timor, Alor, Lembata** — Waimarang, Matayangu, Lapopu, Weekuri, Telaga Nirwana, Mulut Seribu, Tolanamon, Lingal, Ternate, Rae Mea, Kepo, Tiga Warna, Watu Bella, Ndana, Batek, Napae | **Apr–Nov dry** | ✅ | |
+| **Timor-Leste** — Jaco, Atauro, Atecru | **May–Nov** | ✅ | **August is peak** |
+| **Lombok & Sumbawa** — Tanjung Bloam, Lambu, Lepu, Gili Layar, Gili Asahan, Satonda, Kertasari, Segara Anak | **Apr–Nov** | ✅ | |
+| **Bali & the Nusas** — Menjangan, Suwehan, **quad biking** | **Apr–Oct** | ✅ | |
+| **Kei** — Ngurtafur, Bair, Ngur Mun Vatwahan, Daftel, Wahan, Ohoidertawun, Goa Hawang | **Apr–Oct** | ✅ | Ngur Mun Vatwahan is recorded **"calm in August"** |
+| **Berau & Maratua** — Labuan Cermin, Kakaban, Sangalaki, Haji Buang, Goa Haji Mangku | **Mar–Oct** | ✅ | **August is peak turtle nesting at Sangalaki** |
+| **Kalimantan islands** — Karimata, Temajo, Beras Basah | **Mar–Oct** | ✅ | |
+| **N Papua** — Padaido, Telaga Samares, Cenderawasih, Wafsarak, Pantai Harlem | **Jun–Sep** | ✅ | Padaido's seas are **calmest Jun–Sep** |
+| **Arfak highlands** — Anggi Gida, Anggi Giji | **Jun–Sep** | ✅ | Dry season for the boulder road. ⚠️ 1,800 m, cold |
+| **Aceh sheltered** — Rubiah, Sumur Tiga, Pulau Bunta | **Mar–Oct** | ✅ | |
+| **Pulau Banyak & Telo** — Palambak, Tailana, Bangkaru, Banyak, Telo | **Mar–Oct** | ✅ | **Inner islands shelter each other** |
+| **Anambas & Natuna** — Anambas, Durai, Temawan, Natuna | **May–Sep** | ✅ | The /30 file: **"the SW monsoon is its good season"** |
+| **Belitung** — Lengkuas, Pulau Pasir | **Apr–Oct** | ✅ | |
+| **Simeulue, Mentawai, Nias, Enggano** — Pasir Tinggi, Mincau, Pulau Pisang, Pantai Komang | **Apr–May, Oct–Nov** | ❌ | **West-facing Indian Ocean. August is peak swell** and the busiest surf month |
+| **Mursala & Sumatra west coast** | **Apr–May, Oct–Nov** | ❌ | Indian Ocean swell |
+| **Rondo** | **Apr–May, Oct–Nov** | ❌ | Northernmost point — exposed on all sides, strong through-currents |
+| **Raja Ampat & Misool** — Wayag⛔, Ayau, Misool, Karawapop, Balbulol, Lenmakana, Keramat, Lenkafal, Yeben, Kabui, Friwen Wall, Kali Biru | **Oct–Apr, best Nov–Mar** | ❌ | Clear-sky season. **Wayag additionally blockaded since Jul 2025** |
+| **Banda & Maluku** — Nailaka, Hatta, Ai, Run, Widi, Guraici, Dodola, Liwo, Kokoya | **Oct–Apr** | ❌ | **Widi's crossings are dangerous May–Sep** |
+| **Seram** — Ninifala, Tebing Makariki | **Oct–Apr** | ❌ | |
+| **Papua south** — Kiti Kiti, Triton Bay, Teluk Toran, Sebakor, Venu, Namatota, Kolam Sisir, Karawawi | **Oct–Apr** | ❌ | Kaimana and Fakfak run Oct–Apr |
+| **ALL WATERFALLS** — Mataru, Lodovavo, Oehala, Weekacura, Tumburano, Kandawu-Ndawuna, Hoko, Sarang Walet, Kedebodu, Cunca Rami, Lubuk Bulan, Jeruk Manis, Siluman, Lubuk Hitam, Limbong, Inih, Riam Bedawan, Haratai, Mata Jitu, Bonemnaisio, Tumpak Sewu, Saluopa | **Nov–Mar for flow** | ❌ | **Peak dry is Jul–Sep.** One exception: **Air Terjun Namu** — *"airnya tetap mengalir meski kemarau panjang"* |
+
+## THE COUNT, BY TRIP
+
+| Trip | Window | Roughly |
+|---|---|---|
+| **① Sulawesi & Nusa Tenggara** | **August** | **~115** |
+| **② Raja Ampat, Banda, Papuan south** | **Oct–Apr** | **~35** |
+| **③ The waterfalls** | **Nov–Mar** | **~22** |
+| **④ The shoulder** — Takabonerate, Anano, Moromaho, Rondo, Enggano, Simeulue, Mursala | **Apr–May, Oct–Nov** | **~10** |
+
+**August is the biggest trip by a distance**, and it holds four of the ten
+18s. **October is the cleverest month** — it opens Raja Ampat's clear-sky
+season *and* the shoulder places, and it is a UK half-term.
