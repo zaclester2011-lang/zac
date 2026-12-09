@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **184** |
+| **At 15+** | **192** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **184** |
+| **At 15+** | **192** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -533,3 +533,62 @@ geology was scored and the crowd was missed.
 A travel page describes **Kodingareng Keke** as clear, with well-preserved
 coral. **It stays at 11.5.** A peer-reviewed study calls inshore Spermonde
 turbid, and the rule holds: a dated study beats a listicle.
+
+---
+
+# THIRD PASS — marine lakes, Papuan highlands, Aceh, Java
+
+## Marine lakes — a seam, not a list
+
+Purba et al. (2018) record **"puluhan" — dozens — of anchialine lakes in the
+Misool islands alone.** Only five are named in any reachable source.
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Danau Keramat** *(Misool)* | 9 | 8 | **17** | Oct–Apr |
+| **Danau Lenkafal** *(Misool)* | 8.5 | 8 | **16.5** | Oct–Apr |
+
+⚠️ **Standing risk on Lenmakana (17):** its stingless jellyfish have
+**disappeared several times as water temperatures rose.** Record it with the
+score, the way Vumawimbi's permitted-but-unbuilt resort is recorded.
+
+**The known Indonesian marine lakes now stand at:** Kakaban · Haji Buang
+*(Maratua)* · Mariona *(Togean)* · Ubur-Ubur Lohia *(Muna)* · Lenmakana ·
+Karawapop · Keramat · Lenkafal · Balbullol *(all Misool)*. **Dozens more in
+Misool are unnamed in anything reachable from a desk.**
+
+## Papuan highlands
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Danau Anggi Gida** *(Arfak)* | 9 | 8 | **17** | Shoreline **dark blue to turquoise**. 4–5 hrs and 110 km from Manokwari, the last stretch **a dirt road over large boulders and across fast rivers**. ⚠️ **1,800 m, air 8–20 °C — it will be cold** |
+| **Danau Anggi Giji** *(Arfak)* | 9 | 6.5 | **15.5** | Darker — forest reflection and plankton |
+
+Cut: **Paniai** 14.5 *(boat hire, fishing trips)* · **Sentani** 12 *(9,360 ha,
+50 km from Jayapura)*.
+
+## Aceh
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Palambak** *(Pulau Banyak)* | 8 | 8.5 | **16.5** | Aug — the Banyaks are dry Mar–Oct and shelter each other |
+| **Tailana** *(Pulau Banyak)* | 8 | 8.5 | **16.5** | Aug |
+| **Pantai Pasir Tinggi** *(Simeulue)* | 7.5 | 8.5 | **16** | ⚠️ **West-facing Indian Ocean. August is peak swell** — the mechanism that cut Mentawai |
+| **Pantai Mincau** *(Simeulue)* | 7 | 8 | **15** | ⚠️ Same |
+
+**Bangkaru's 17.5 is confirmed and strengthened:** a turtle conservation zone
+with **strictly controlled access** — Access band 5, *"nothing in view, and a
+boat or permission is required."*
+
+**Pulau Banyak also holds "several lagoons and unexplored marine parks"** — a
+second seam, alongside Misool's.
+
+## Java returns nothing
+
+Every candidate came in below the bar: **Curug Cikaso** 13.5 · **Leuwi Hejo**
+13.5 *(near Jakarta)* · **Sumber Nyonya** 14.5 · **Tancak Kembar** 14.5.
+
+And **Pantai Banyu Tiba is Banyu Tibo**, already cut in the /30 file because
+*"Java's south coast faces the open Indian Ocean with no outer chain to break
+the swell."* Java scoring 2 of 5 was not an accident — it is the most
+developed island and the scale reports it.
