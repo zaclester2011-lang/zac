@@ -149,6 +149,7 @@ What actually produces a wrong score is missing evidence. Every error so far:
 | Vundwe 27 → 20 | Inferred from the island group's reputation, never checked |
 | Carpinteria 10 → none | One photograph, and it was of a hedge |
 | Wayag, no score at all | Ran the pipeline instead of reading about the place |
+| **Balos, months as a hand-rated anchor** | **Presented as "Zac rated 25.5". He never went — the track voided the insurance. A desk score wearing a visit** |
 
 Not one of those would have been caught by better weights. So the method is:
 answer the questions, then place the result between the anchors it sits nearest.
@@ -158,32 +159,42 @@ answer the questions, then place the result between the anchors it sits nearest.
 Crete was scored from research before the trip, then rated by Zac standing in
 it. That is the only real validation anything here has.
 
-**The pre-trip style: mean error 2.4, and two places wrongly cut.**
+**The pre-trip style: mean error 2.0 across three places, and two wrongly cut.**
 
 | | Pre-trip | Zac rated | Error |
 |---|---|---|---|
 | Glyka Nera | 25 | 25.5 | −0.5 |
 | Seitan Limania | 25 | 26.5 | −1.5 |
-| Balos | 22 | 25.5 | **−3.5** |
 | Preveli | 21 | 25 | **−4.0** |
+
+**Balos is not in this table and must never be put back.** It was carried here
+for months as "Zac rated 25.5". He never went: `crete-week.md` lists it under
+**⛔ 24+ BUT BLOCKED**, one of two places lost to the insurance exclusion on
+the track. Its numbers are a desk score and a pixel measurement — the
+description in `SCORED` even says "the highest colour *measured* in Crete".
+Caught by Zac, December 2026. **The test is three places, not four.**
 
 It also cut **Elafonissi** on *"Water 6 — look, do not swim"* (he swam) and
 **Kourtaliotiko** on *"spring-fed, dark, cold"* (he rated Discovery 8).
 
-**The current style lands Balos and Preveli exactly** — "car park above,
-umbrella rows below" is the Discovery 6 band by definition and pink shell sand
-in a shallow lagoon is Colour 9.5; "steps from a car park, visible from the
-road above" is the 7 band and a river mouth over sand is Colour 8. All four
-numbers match what he gave. And neither Elafonissi nor Kourtaliotiko is cut,
-because single undated sentences no longer cut anything.
+**The current style lands Preveli exactly** — "steps from a car park, visible
+from the road above" is the 7 band and a river mouth over sand is Colour 8.
+That is **one** place corrected, not two: the Balos match used to be claimed
+here and it was never a match, because there was nothing to match against.
+And neither Elafonissi nor Kourtaliotiko is cut, because single undated
+sentences no longer cut anything.
+
+**Be honest about how thin this is.** Three compared places, one corrected,
+two rescued from a wrong cut — and the bands were written *after* Zac gave
+those ratings, so part of the fit is hindsight rather than prediction. Next
+time, write the prediction down before standing in the water.
 
 *(Elafonissi's own band 5 does not count as evidence — that rung was written
 after he set the number.)*
 
-**All four pre-trip errors were the same error**, and all four ran the same
-way: too harsh, on one undated sentence. The insurance-voiding track at Balos,
-crowds at Preveli, one depth claim at Elafonissi, three adjectives at
-Kourtaliotiko. That is why the evidence rules above exist, and they are the
+**Every pre-trip error was the same error**, and they all ran the same way:
+too harsh, on one undated sentence. Crowds at Preveli, one depth claim at
+Elafonissi, three adjectives at Kourtaliotiko. That is why the evidence rules above exist, and they are the
 part that improved — not the columns.
 
 ### The three Discovery inputs, with boundaries
@@ -236,14 +247,16 @@ sit in the same band. What counts is what the arrival *entails*: steep,
 committing, hands on rock, a boat you run yourself. Two hours on a flat path
 to somewhere visible the whole way is worth less than ten minutes down a cliff.
 
-**Within a band, Crowd separates — never distance.** It holds across all six
-Crete anchors: Katholiko 8.5 over Seitan 8 because almost nobody walks the
-ravine while Seitan is photographed constantly; Glyka Nera 7.5 over Preveli 7
-because Preveli takes boat trips from Plakias and Agia Galini. And where the
-crowds match, the scores tie: Balos is a kilometre of descent from its car
-park and Elafonissi is a short walk onto sand, and they sit at 6 and 5 —
-within half a band of each other despite a kilometre of difference, because
-both are mobbed. Distance predicted the opposite and was wrong.
+**Within a band, Crowd separates — never distance.** It holds across the five
+rated Crete anchors: Katholiko 8.5 over Seitan 8 because almost nobody walks
+the ravine while Seitan is photographed constantly; Glyka Nera 7.5 over
+Preveli 7 because Preveli takes boat trips from Plakias and Agia Galini. And
+where the crowds match, the scores tie: Balos is a kilometre of descent from
+its car park and Elafonissi is a short walk onto sand, and they sit at 6 and
+5 — within half a band of each other despite a kilometre of difference,
+because both are mobbed. Distance predicted the opposite and was wrong.
+*(Balos's 6 is a desk score, so that last pair illustrates the rule rather
+than evidencing it. The two pairs before it are the ones carrying weight.)*
 
 **Do not score the feeling. Score the five facts that cause it.** "Does it feel
 hidden" gives two people two answers; these give them the same one, and every
@@ -563,14 +576,14 @@ dropped. Treat it as a flag that forces a reason, not an automatic cut.
 
 ### The anchors — Crete, rated by hand
 
-| Place | Discovery | Colour | /20 |
-|---|---|---|---|
-| Seitan Limania | 8 | 8.5 | 16.5 |
-| Katholiko | 8.5 | 7.5 | 16 |
-| Balos | 6 | 9.5 | 15.5 |
-| Glyka Nera | 7.5 | 8 | 15.5 |
-| Elafonissi | **5** | 9 | **14** |
-| Preveli | 7 | 8 | 15 |
+| Place | Discovery | Colour | /20 | |
+|---|---|---|---|---|
+| Seitan Limania | 8 | 8.5 | 16.5 | rated standing in it |
+| Katholiko | 8.5 | 7.5 | 16 | rated standing in it |
+| Glyka Nera | 7.5 | 8 | 15.5 | rated standing in it |
+| Preveli | 7 | 8 | 15 | rated standing in it |
+| Elafonissi | **5** | 9 | **14** | rated standing in it |
+| *Balos* | *6* | *9.5* | *15.5* | **❌ never visited — desk score only** |
 
 **Do not move these.** They live in `SCORED` in `site/app.js`. Changing the
 shared scoring functions shifts them and breaks comparability with everything
