@@ -603,10 +603,17 @@ measured since.
 |---|---|
 | `data/index.db` | 20,332 adventures, 44 destinations, 43.3M geotagged Commons rows |
 | `tools/rate.py` | `discovery()` and `colour()` — the scale itself |
-| `tools/score_la.py` | Scores an arbitrary region; `--skip-overture` reuses stored density |
+| `tools/score_la.py` | Scores an arbitrary region. **Kept for its shared machinery** — `measure()`, `km()`, the subject filters and the foliage guard — which `score_place.py` imports. The name is historical; it is not about Los Angeles |
 | `site/app.js` | `SCORED` holds the six hand-rated Crete anchors |
-| `site/la_scores.json` | 36 places within 2.5 h of Los Angeles, 17 with a measured colour |
 | `expeditions/` | Hand-built itineraries, scored on the same scale |
+
+**Los Angeles was dropped in December 2026.** Thirty-six places scored within
+2.5 hours of the city and not one cleared the bar, so `site/la_scores.json` is
+gone. The focus is Indonesia. Four Californian places stay in this file as
+**anchors, not as destinations** — Santa Monica holds the bottom of the
+Discovery ladder at 2, Lake Elsinore the Colour floor at 4, Silverwood 5.5 and
+Santa Cruz Island 6 and 7. Remove those and nothing anchors the low end of
+either scale. Carpinteria stays in the error log for the same reason.
 
 ## Pictures
 
