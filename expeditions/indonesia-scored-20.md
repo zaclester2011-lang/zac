@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **196** |
+| **At 15+** | **201** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **196** |
+| **At 15+** | **201** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -752,3 +752,66 @@ been.
 Three of the five named Misool lakes score 16.5–17.5. The one named Buton cave
 with a described pool scores 16.5. **If those hit rates hold, these three
 seams are worth more than several of the provinces already swept.**
+
+---
+
+# FIFTH PASS — the national awards, Morotai, Riau
+
+## The Anugerah Pesona Indonesia test — the method validated, then warned
+
+The **API awards** run a national public vote for *Surga Tersembunyi
+Terpopuler* — most popular hidden paradise. The **2020 top three**:
+
+| | | This catalogue |
+|---|---|---|
+| 1 | **Batu Tilam** *(Kampar, Riau)* | Not found until now |
+| 2 | **Mulut Seribu** *(Rote Ndao)* | **Found in the six-island sweep. Scored 16** |
+| 3 | **Toran Beach** *(Fakfak)* | **Found in the national sweep. Scored 17** |
+
+**Two of Indonesia's three official hidden paradises were found independently
+by sweeping in Indonesian, and scored before the award was known about.**
+
+⚠️ **But the award is a crowd signal, not an endorsement, and it cuts against
+those two scores.** CLAUDE.md: *"A place being marketed as 'the next Raja
+Ampat' is about to get busier, so discount it now."* A place that wins a
+national vote run across YouTube, Twitter and a phone app has been broadcast
+to the whole country.
+
+**Mulut Seribu (16) and Teluk Toran (17) both need crowd evidence before
+either number is trusted.** Neither has a visitor figure.
+
+**API 2019** top three: **Tansaran Bidin** *(Bener Meriah)* · **Pulau
+Mursala** *(already in at 15.5)* · **Gulamo** *(Kampar)*.
+**API 2016** nominees included **Pulau Anambas** *(in, 17.5)*, **Pulau
+Karampuang** *(in, 15.5)* and **Pulau Maratua** *(in, 14.5)* — three more
+already caught.
+
+## Added
+
+| | D | C | /20 | Season | |
+|---|---|---|---|---|---|
+| **Pulau Tabailenge** *(Morotai)* | 8.5 | 8.5 | **17** | Oct–Apr | Uninhabited, *"air jernih kebiruan"*, **walkable round in 15–20 minutes** |
+| **Tanjung Gorango** *(Morotai)* | 8 | 8 | **16** | Oct–Apr | Three hours by car from Daruba |
+| **Batu Tilam** *(Kampar Kiri Hulu, Riau)* | 8.5 | 7.5 | **16** | **Nov–Mar** | **27 waterfalls, only 3 open to visitors.** Caves and cliffs. Rp35,000/day. ⚠️ API 2020 winner — crowd discount applies |
+| **Tansaran Bidin** *(Bener Meriah)* | 8 | 7 | **15** | **Nov–Mar** | Hilly crossing to reach it; water *"sangat dingin dan segar"*. ⚠️ API 2019 winner |
+| **Batu Dinding** *(Riau)* | 7.5 | 7.5 | **15** | **Nov–Mar** | *"Air jernih dengan warna kehijauan"* |
+
+Cut: **Pantai Rorasa** 14.5 *(WWII wreck diving)* · **Pantai Kupakupa** 14.5
+*(beside Tobelo)* · **Telaga Biru Tobelo** 13 — **locals have had to clear
+rubbish out of it**.
+
+Confirmed: **Pulau Kokoya** 16.5 — 30 min by speedboat from Daruba, with a
+chance of dugong. **Dodola** 16 — two islands that join at low tide.
+
+## Unresolved from the awards
+
+**Gulamo** *(Kampar)* — a headline only: *"Surga Alam dan Tebing Menawan."*
+**Pulau Pahawang** *(Lampung)* and **Pulau Berhala** — API 2016 nominees, no
+usable results in three attempts.
+
+## What the award list is actually good for
+
+Not as a source of places — it found two the sweep already had, and only one
+genuinely new. **It is good as a crowd check.** Any place on it has been
+nationally broadcast, and on this scale that is a reason to look harder at
+the Crowd band, not a reason to score it higher.
