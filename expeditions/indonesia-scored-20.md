@@ -338,3 +338,127 @@ Indonesian source contradicting an English-language adjective:
 Three too generous, one too harsh. The habit that caught all four is the one
 in CLAUDE.md: **search in the language of the place, before concluding
 anything.**
+
+---
+
+# THE SEASONS — four Indonesian trips, not one
+
+Keeping all 170 and recording when each works turns one blocked catalogue
+into four separate trips. The mechanism is the monsoon, and it is the same
+one the /30 file identified:
+
+> **The governing rule.** The **southeast trades** blow 20–30 knots from about
+> **May to September** — the *musim timur*. The **northwest monsoon** runs
+> about **November to March** — the *musim barat*. **April and October are the
+> transitions and the calmest months of the year.** Indonesia rewards the
+> sheltered and punishes the exposed, and which coasts count as sheltered
+> **flips** between the two.
+
+A second, separate filter applies only to fresh water:
+
+> **BMKG puts peak dry season at July–September.** Every waterfall in this
+> catalogue is at minimum flow in August. Waterfalls fed by **large rivers**
+> hold up; those fed by **small springs or irrigation** do not. Mata Jitu was
+> cut for exactly this.
+
+---
+
+## ① THE AUGUST TRIP — sheltered seas, east of the trades
+
+**Verified.** These are the 90 from the /30 file, every one carrying a ✓✓ or ✓
+because that file only ever admitted places in season in August.
+
+| Region | Why August works |
+|---|---|
+| **Sulawesi** — Sombori · Five Lagoons · Gua Allo · Labengki · **Laguna Tobelo** · Togean · Hoga · Paisu Pok · Bunaken side | **Tomini Bay is enclosed — July–August is the Togeans' peak**, 25–30 m visibility. Labengki and Sombori sit in sheltered bays |
+| **Nusa Tenggara** — Waimarang · Matayangu · Lapopu · Weekuri · Telaga Nirwana · Rote · Ndana · Alor · Selat Pantar | Dry season April–November |
+| **Kei** — Ngurtafur · Bair · Ngur Mun Vatwahan · Daftel · Wahan | Ngur Mun Vatwahan is recorded as **"calm in August"** |
+| **Timor-Leste** — Jaco · Atauro · Atecru | **Dry season May–November. August is peak** |
+| **Berau, Kalimantan** — Labuan Cermin · Kakaban · Sangalaki · Goa Haji Mangku | **August is peak turtle nesting at Sangalaki** |
+| **Sheltered west coasts** — Pusentasi *(Donggala)* · Tanjung Karang | Donggala **faces west into the Makassar Strait**, so the trades do not reach it |
+| **Self-sheltering archipelagos** — Telo · Banyak · Bangkaru · Rubiah | Inner islands shelter each other; dry March–October |
+
+**One waterfall survives August on the record:** **Air Terjun Namu**
+*(Konawe Selatan)* — *"airnya tetap mengalir meski kemarau panjang."*
+
+---
+
+## ② THE OCTOBER–APRIL TRIP — Raja Ampat, Banda, and the Papuan south
+
+**Everything here is shut or compromised in August and excellent in the
+northern winter.** This is the strongest single trip in the catalogue and it
+cannot be done in a UK summer holiday.
+
+| | /20 | |
+|---|---|---|
+| **Wayag** | 18 | ⛔ **Also blockaded by the Kawei community since July 2025** — a land dispute, not a season |
+| **Ayau** | 18 | Far-north atolls |
+| **Widi** *(Maluku)* | 18 | **Crossings dangerous May–September** |
+| **Misool · Karawapop · Balbulol** | 17.5 | Southern Raja Ampat karst |
+| **Hatta** *(Banda)* | 17.5 | |
+| **Kiti Kiti** *(Papua south)* | 17.5 | A waterfall straight into the sea |
+| **Teluk Toran** *(Fakfak)* | 17 | **Kaimana and Fakfak are October–April** |
+| **Pulau Venu** *(Kaimana)* | 17 | Wildlife sanctuary, Decree 783/2014 |
+| **Lenmakana · Ai** | 17 | |
+| **Teluk Sebakor** *(Fakfak)* · **Namatota** *(Kaimana)* | 16.5 | |
+| **Run · Guraici · Triton Bay** | 16.5 | |
+| **Kolam Sisir · Air Terjun Karawawi** *(Kaimana)* | 16 | |
+| **Kabui · Dodola · Yeben · Friwen Wall** | 15.5–16.5 | |
+| **Kali Biru** | 16 | **Cut on light, not sea** — the blue is a midday-sun effect and northern Raja Ampat's clear-sky season is **October–April, best November–March** |
+
+---
+
+## ③ THE NOVEMBER–MARCH TRIP — the waterfalls, at flow
+
+Twenty waterfalls sit in this catalogue and **August is the worst month for
+every one of them.** In the wet season they are a trip of their own.
+
+**Sumatra** — Lubuk Bulan *(a crescent pool under a 50 m fall)* · Jeruk Manis ·
+Siluman · Lubuk Hitam · Limbong
+**Kalimantan** — **Riam Bedawan** *(seven tiers, deliberately hard access)* ·
+Inih · Haratai
+**Nusa Tenggara & Flores** — Mataru *(Alor)* · Lodovavo *(Lembata, 50 m)* ·
+Oehala *(Timor, seven tiers and a pool at each)* · Weekacura *(Sumba)* ·
+Kedebodu · Cunca Rami
+**Sulawesi & Papua** — Tumburano *(Wawonii)* · Kandawu-Ndawuna · Wafsarak
+*(Biak)* · Hoko *(Kei)* · **Sarang Walet** *(Lombok — hidden behind a cave)*
+**Unproven colour** — Bonemnaisio *(TTU)*
+
+*(Mata Jitu 16 belongs here too — four tiers and seven pools, cut from August
+precisely because the flow weakens in the dry.)*
+
+---
+
+## ④ THE SHOULDER WINDOWS — April–May and October–November
+
+The transitions are the calmest months of the year, and a few places are only
+reachable then.
+
+| | /20 | Window |
+|---|---|---|
+| **Takabonerate** | **17.5** | **April–May and October–November.** The third-largest atoll on earth, cut from August on 15 hours of travel each way rather than on season |
+| **Pulau Anano** | 17.5 | Cut from August on **eight hours of open Banda Sea in 20–30 knot trades**. Fine in April or October |
+| **Moromaho** *(Wakatobi outer)* | 17.5 | Wakatobi runs roughly April–November |
+| **Rondo** | 17 | Indonesia's northernmost point — exposed on all sides, needs a calm window |
+| **Pulau Pisang · Pantai Komang** *(Enggano)* | 16.5 | Furthest out in the Sumatran chain with **nothing seaward of it** |
+| **Mursala** | 15.5 | Sumatra's west coast — Indian Ocean swell |
+
+---
+
+## WHAT THIS MEANS FOR PLANNING
+
+**August 2027 is the Sulawesi–Nusa Tenggara trip**, and that is not a
+compromise: it holds Sombori, the Five Lagoons, Gua Allo and Laguna Tobelo,
+four of the best entries in the whole catalogue, plus the Togeans at their
+annual peak.
+
+**Raja Ampat, Banda and the Papuan south are a different holiday**, in the
+northern winter, and it is arguably the stronger one — three 18s and eight
+more at 17 or above.
+
+**The waterfalls are a third trip** and should never be planned for a UK
+summer.
+
+**And two of the top five places in the country need a shoulder month** —
+Takabonerate and Anano — which is an argument for an October half-term rather
+than an August fortnight.
