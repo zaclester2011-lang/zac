@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **170** |
+| **At 15+** | **184** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **170** |
+| **At 15+** | **184** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -462,3 +462,74 @@ summer.
 **And two of the top five places in the country need a shoulder month** —
 Takabonerate and Anano — which is an argument for an October half-term rather
 than an August fortnight.
+
+---
+
+# SECOND NATIONAL PASS — December 2026
+
+A further sweep of Sangihe–Talaud, South and West Sulawesi, the Papuan lakes
+and Indonesia's uninhabited outer islands. **Fourteen more at 15+**, one new
+18, and a fifth correction to a score made earlier in the same session.
+
+## A tenth place at 18
+
+**Pulau Nailaka** *(Banda, Maluku)* — **D 9 · C 9 · 18.** Uninhabited, water
+*"begitu jernih dan tidak terkontaminasi oleh polutan"*, and visitors are told
+to **bring their own tent and supplies**. No shop, no accommodation, nothing on
+it. Sombori's profile in the Banda Sea. **October–April**, with the rest of
+Banda.
+
+## Sangihe & Talaud — August-viable
+
+The file already ticks Marore and Miangas ✓✓ for August, so this whole group
+sits in the August trip.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Tinakareng** *(Sangihe)* | 8.5 | 8.5 | **17** | Boat from Tahuna's Petta. Water *"sejernih kaca"* |
+| **Pulau Mendaku** *(Sangihe)* | 8 | 8.5 | **16.5** | |
+| **Air Terjun Matei** *(Sangihe)* | 8.5 | 7.5 | **16** | 30 m, untouched forest, **forms a lake 5–7 m deep** |
+| **Pantai Tampan Amma** *(Karakelong, Talaud)* | 8 | 8 | **16** | *"Tersembunyi di balik bukit"* |
+| **Air Terjun Kadadima** *(Manganitu Selatan)* | 8 | 7.5 | **15.5** | Three falls; the lake at Nahepese is swum |
+| **Air Terjun Nguralawo** *(Tamako)* | 8 | 7.5 | **15.5** | Two falls sharing one river channel |
+
+## Lakes
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Telaga Samares** *(Biak)* | 7.5 | 9 | **16.5** | **"Danau paling biru di Indonesia."** Less known than Labuan Cermin. August — Biak's seas are calmest Jun–Sep |
+| **Danau Haji Buang** *(Berau)* | 8.5 | 8 | **16.5** | Karst marine lake, stingless jellyfish. **Mongabay calls its biodiversity unexplored.** August |
+| **Danau Biru Kolaka** | 7 | 8.5 | **15.5** | Cliff-ringed, snorkelling. August |
+
+## Uninhabited outer islands
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Bunta** *(Aceh Besar)* | 8.5 | 8.5 | **17** | Uninhabited, pristine, **one hour by sea** from the nearest port |
+| **Pulau Harapan** *(Jeneponto)* | 8 | 8.5 | **16.5** | *"Pulau perawan"*, still rarely visited |
+| **Pulau Mandiki** *(Cemara Besar)* | 7.5 | 7.5 | **15** | Karimunjawa group — **documented bleaching applies** |
+
+## South & West Sulawesi
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Karampuang** *(Mamuju)* | 7.5 | 8 | **15.5** | |
+| **Air Terjun Tamasapi** *(Mamuju)* | 7.5 | 7.5 | **15** | 30 min on an up-and-down footpath from the village |
+
+Cut: **Air Terjun Parangloe** *(Gowa)* 14.5 · **Puncak Bio** *(Sangihe)* — a
+peak, no water · **Danau Biru Kijang** *(Riau)* — **swimming is forbidden**,
+so it fails the gate · **Danau Biru Semin** *(Gunungkidul)* — a flooded
+quarry.
+
+## Correction five
+
+**Pulau Meko** *(Flores Timur)* 15.5 → **14.5**. A sandbar visible only at low
+tide, which is why it scored — but *"setiap akhir pekan atau pada musim libur
+dikunjungi banyak wisatawan."* **Busy every weekend and every holiday.** The
+geology was scored and the crowd was missed.
+
+## A conflict resolved
+
+A travel page describes **Kodingareng Keke** as clear, with well-preserved
+coral. **It stays at 11.5.** A peer-reviewed study calls inshore Spermonde
+turbid, and the rule holds: a dated study beats a listicle.
