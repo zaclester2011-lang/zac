@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **168** |
+| **At 15+** | **170** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -248,3 +248,93 @@ roadside crater lake, a resort beach or a dolphin boat trip.
 **And the sweep caught two of my own scores**, which is the part worth
 keeping: Napae is in a town centre, and Maimol Bai Usman is fifteen minutes
 from Kalabahi. Neither survived contact with an Indonesian source.
+
+---
+
+## CLOSING OUT THE STRAGGLERS — December 2026
+
+Nineteen places had been found but not scored. Resolved:
+
+### Added at 15+
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Kolam Sisir** *(Kampung Masri, Kaimana)* | 7.5 | 8.5 | **16** | A pool walled by high cliffs on both sides, calm and clear. 20–30 min from town |
+| **Air Terjun Karawawi** *(Kaimana)* | 8.5 | 7.5 | **16** | **145 m.** Reached by following a river up over steep rock |
+| **Gua Kristal** *(Bolok, Kupang)* | 7 | 8.5 | **15.5** | A cave whose water is clear enough to be the reason people go. 20 km from Kupang |
+
+### Cut on the water gate
+
+**Lie Mabala / Gua Mabala** *(Desa Eimau, Sabu Tengah)* — the sources describe
+the cave walls and the light through its openings and **no water in it at
+all**. Fails the gate, like Kelimutu.
+
+### Cut on conservation
+
+**Danau Undun** *(Tapuafu)*, **Danau Peto**, **Danau Ledulu**, **Danau Lendo
+Oen** — a protected wetland complex (KEE) and the habitat of the **critically
+endangered Rote Island snake-necked turtle**, with researchers pressing for a
+reserve at Tapuafu. Ledulu is a release site. Not swimming water, and it
+should not be treated as any.
+
+### Cut on access or crowd
+
+Pantai Sebanjar 14.5 *(listed as "a popular attraction")* · Air Terjun Kolana
+14.5 · Pantai Tablolong 14 *(25 km from Kupang, snorkelling)* · Pantai
+Lawolein 13.5 *(on the Trans Lembata road, with photo spots)* · Pantai
+Motadikin 13 *(where local youths go most afternoons)* · Pantai Lasiana 13
+*(12 km from Kupang)* · Pantai Waijarang 13 *(a 17-minute drive from a hotel)*
+
+### Corrected downward
+
+**Pantai Mingar** *(Lembata)* 16 → **14.5**. Its white sand **turns to coral
+rock from April to January**, and August sits inside that window. The 16 was
+scored on the sand it has in February. Road also reported in very poor
+condition.
+
+### Confirmed
+
+**Pulau Venu** holds at **17**, and is better than the first read: the
+outermost southern island of Kaimana, **80 km from the regency centre**, with
+a saltwater lake inside it, and a **wildlife sanctuary under Ministry of
+Forestry Decree No. 783/2014**. Boat plus permission is Access band 5.
+
+### Still unresolved — found, not scoreable
+
+**Air Terjun Bonemnaisio** *(Tun-tun, Miomaffo Timur, TTU)* — **Discovery 8.5,
+Colour unproven.** A university study records it as unmanaged, with no
+facilities and a road visitors called very difficult. The terrain score is
+solid; nothing anywhere says what the water looks like. **Scored on one column
+and left there, per the rule.**
+
+Air Terjun Tanirang *(Pantar)* · Air Terjun Murondao *(Flores)* · Riam Dait
+*(Landak)* · Pantai Enagera *(Nagekeo)* · Gelanalalu *(Savu)* · Bull Rock and
+Pulau Ndao *(Rote — dive sites, no clarity figure)* · Pantai Nubi, Pantai Wai
+Lei, Pantai Lolong *(Lembata — names on a tourism priority list and nothing
+else)*
+
+---
+
+## THE SWEEP'S OWN SCORECARD
+
+| | |
+|---|---|
+| **At 15+** | **170** |
+| Found and added | **53** |
+| **Corrected downward — my own scores** | **4** |
+| Cut on evidence | 30+ |
+| Still unresolved | 10 |
+
+**The four corrections are the part worth keeping**, because each came from an
+Indonesian source contradicting an English-language adjective:
+
+| | Was | Now | What the local source said |
+|---|---|---|---|
+| **Pantai Napae** *(Savu)* | 16.5 | ~13 | *"di Seba"* — the town centre, with homestays and gazebos |
+| **Pantai Maimol Bai Usman** *(Alor)* | 16 | ~14 | **15 minutes by motorbike from Kalabahi** |
+| **Pantai Mingar** *(Lembata)* | 16 | 14.5 | White sand **becomes coral rock April–January** |
+| **Air Terjun Weekacura** *(Sumba)* | 13 | 15 | Spring-fed **terraced natural pools**, not "a waterfall in rice fields" |
+
+Three too generous, one too harsh. The habit that caught all four is the one
+in CLAUDE.md: **search in the language of the place, before concluding
+anything.**
