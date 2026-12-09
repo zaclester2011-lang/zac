@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **192** |
+| **At 15+** | **196** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **192** |
+| **At 15+** | **196** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -686,3 +686,69 @@ The mechanism, applied consistently to all 192:
 **August is the biggest trip by a distance**, and it holds four of the ten
 18s. **October is the cleverest month** — it opens Raja Ampat's clear-sky
 season *and* the shoulder places, and it is a UK half-term.
+
+---
+
+# FOURTH PASS — the cave seam, Gorontalo, Kalimantan lakes
+
+## Buton: 300+ caves, three named
+
+**Buton Tengah's tourism office has recorded more than 300 caves with
+development potential**, which is why the district is nicknamed the **"land of
+a thousand caves"**. Buton is coral limestone — the exact geology that makes
+turquoise — and this catalogue already rates cave pools at the very top:
+**Gua Allo 18**, Swimming Pool Cave 17, Gua Kontamale, Goa Hawang, Gua Rangko.
+
+**Three are named in anything reachable from a desk.**
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Gua Lakasa** *(Sulaa, 9 km south of Baubau)* | 8.5 | 8 | **16.5** | **Fifteen minutes of walking *inside* the cave** to a lake at its base — *Pemandian Lakasa*. Crystal clear, "pure and chilly", stalactites throughout. ✅ **Stays full even in the dry season — one of the few freshwater sites that works in August** |
+| **Gua Loba-Loba** *(One Waara, Lakudo)* | — | — | **unresolved** | Nominated for the 2018 Anugerah Pesona Indonesia award; no water detail anywhere |
+| Gua Lanto *(Baubau)* | 6.5 | 8 | 14.5 ❌ | Contains **seawater**, but city-designated as a tourism area and popular |
+
+**This is the third unexplored seam, and probably the largest.** Misool's
+dozens of anchialine lakes, Pulau Banyak's unexplored lagoons, and now 300+
+Butonese caves — against three named.
+
+## Gorontalo — never previously swept
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Taman Laut Olele** | 7 | 8.5 | **15.5** | Clear enough that *"wisatawan bisa melihat dasar lautan dari permukaan"*. Salvador Dali coral. Aug ✅ |
+| **Pantai Dunu** *(N Gorontalo)* | 7.5 | 8 | **15.5** | Quiet, white sand, *"dikelilingi deretan bukit hijau"*. Aug ✅ |
+
+Cut: **Danau Limboto** 11 — the largest lake in Gorontalo, 5–8 m deep,
+agricultural catchment. **Hungayono** *(Bone Bolango)* — limestone caves and
+primary forest, but no water established. Unresolved.
+
+## Kalimantan
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Telaga Biru Tulung Ni' Lenggo** *(E Kalimantan)* | 8 | 8 | **16** | Renowned for clarity, in the middle of forest. Mar–Oct ✅ |
+
+Cut: **Telaga Biru Cisoka** *(Tangerang)* — a flooded sand quarry, like Danau
+Biru Semin. Not karst, not natural.
+
+## Confirmed
+
+**Telaga Samares** *(Biak)* holds at 16.5 — a second source calls the water
+*"seperti kaca"* and confirms it is swum.
+
+---
+
+## THE THREE SEAMS
+
+Not findable from a desk. Each needs an operator, a diver or someone who has
+been.
+
+| | Known | Named |
+|---|---|---|
+| **Buton caves** | **300+** recorded by the tourism office | **3** |
+| **Misool anchialine lakes** | **"Puluhan"** — dozens, per Purba et al. 2018 | **5** |
+| **Pulau Banyak lagoons** | *"Several lagoons and unexplored marine parks"* | **2** *(Palambak, Tailana)* |
+
+Three of the five named Misool lakes score 16.5–17.5. The one named Buton cave
+with a described pool scores 16.5. **If those hit rates hold, these three
+seams are worth more than several of the provinces already swept.**
