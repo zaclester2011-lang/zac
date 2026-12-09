@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **131** |
+| **At 15+** | **168** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -134,3 +134,117 @@ Checked and confirmed irrecoverable, December 2026:
 **The only route back is re-research**, and the sweep above is the first pass
 of it. One pass over six islands found thirteen places at 15+ and corrected
 two. Other regions have never been swept at all.
+
+---
+
+## THE NATIONAL SWEEP — December 2026
+
+After the six islands, every remaining region was swept in Indonesian.
+**Thirty-seven more entries at 15+.** All provisional — judged from the sweep's
+own sources, not researched individually.
+
+### Sulawesi — 8
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Laguna Tobelo** *(Labengki)* | 9 | 8.5 | **17.5** | **Enterable only through a cave, and only at full low tide.** Rarely visited for that reason |
+| **Danau Maobu** *(Buton Tengah)* | 8 | 8 | **16** | Ringed by dry karst cliffs, Desa Lalibo |
+| **Air Terjun Tumburano** *(Wawonii)* | 8 | 7.5 | **15.5** | Multi-tier, *"masih asri dan alami"* |
+| **Pantai Lakadao** *(Buton Selatan)* | 7.5 | 8 | **15.5** | |
+| **Pantai Labobo** *(Buton Tengah)* | 7.5 | 8 | **15.5** | Distinct from Labobo in Banggai |
+| **Pulo Dua** *(Banggai)* | 7 | 8.5 | **15.5** | Promoted since a 2017 festival — discounted for it |
+| **Air Terjun Namu** *(Konawe Selatan)* | 7.5 | 7.5 | **15** | Flows through the long dry season. A former fish-bombing village |
+| **Pusentasi** *(Towale, Donggala)* | 6.5 | 8.5 | **15** | A giant natural sea-well, 50 km from Palu |
+
+Cut: **Danau Sombano** *(Kaledupa)* 13.5 — brackish, blood-red shrimp habitat.
+
+### Maluku & Papua — 11
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Teluk Toran** *(Fakfak)* | 8.5 | 8.5 | **17** | Karst islands hung with Papuan orchids |
+| **Pulau Venu** *(Kaimana)* | 8.5 | 8.5 | **17** | Lagoon and fine sand |
+| **Pulau Liwo** *(Halmahera Tengah)* | 8.5 | 8.5 | **17** | *"Masih jarang terekspos"* |
+| **Teluk Sebakor** *(Fakfak)* | 9 | 7.5 | **16.5** | A limestone cave **whose roof has collapsed**; thousands of bats |
+| **Namatota lagoon** *(Kaimana)* | 8.5 | 8 | **16.5** | *"Laguna tersembunyi"*, mangrove and karst wall paintings |
+| **Pulau Kokoya** *(Morotai)* | 8 | 8.5 | **16.5** | Small, uninhabited |
+| **Air Jodoh Ninifala** *(Seram)* | 9 | 7 | **16** | A lake at the foot of Gunung Binaiya |
+| **Danau Tebing Makariki** *(Seram)* | 8.5 | 7 | **15.5** | 3 km and two hours on foot, Desa Hatu |
+| **Air Terjun Wafsarak** *(Biak)* | 7.5 | 8 | **15.5** | *"Air biru kehijauan yang bersih dan jernih"* |
+| **Pantai Harlem** *(Jayapura)* | 7.5 | 8 | **15.5** | |
+| **Air Terjun Hoko** *(Kei)* | 7.5 | 7.5 | **15** | |
+
+**Teluk Triton revised 16.5 → 17.** Universitas Papua research records **more
+coral and reef-fish species than Raja Ampat**, and no dive or snorkel gear is
+available locally — you carry your own.
+
+Cut: **Air Panas Tehoru** — a hot spring, not the DNA. **Pantai Ora** stays at
+13.5; the "Maldives of Indonesia" tag confirms it rather than rescuing it.
+
+### Sumatra — 6
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Danau Laut Tinggal** *(Pasaman Barat)* | 8.5 | 7.5 | **16** | Found by German researchers with an Andalas University expedition club |
+| **Air Terjun Lubuk Bulan** | 8 | 8 | **16** | A crescent-shaped pool under a 50 m fall |
+| **Air Terjun Jeruk Manis** *(Bengkulu Selatan)* | 8 | 7.5 | **15.5** | 50 m, trekking in |
+| **Air Terjun Siluman** *(Langkat)* | 8 | 7.5 | **15.5** | *"Jernih kehijauan"* |
+| **Air Terjun Lubuk Hitam** *(Solok)* | 7.5 | 7.5 | **15** | Three tiers, walk-in |
+| **Air Terjun Limbong** *(Samosir)* | 8 | 7 | **15** | Access undefined |
+
+Cut: **Teluk Kiluan** *(Lampung)* 14 — wild dolphins, but it is boat tourism.
+
+### Kalimantan — 6
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Riam Bedawan** *(Landak, Kalbar)* | 9 | 7.5 | **16.5** | **Seven tiers**, deep forest, *"akses jalan termasuk sulit"* |
+| **Danau Dua Rasa** | 8 | 8 | **16** | Salt over fresh — the Labuan Cermin mechanism |
+| **Air Terjun Inih** *(Barito Utara)* | 8 | 7.5 | **15.5** | Clear water among dense trees |
+| **Pulau Beras Basah** *(Bontang)* | 7 | 8.5 | **15.5** | 45 min from Tanjung Laut |
+| **Pulau Temajo** *(Mempawah)* | 7.5 | 8 | **15.5** | |
+| **Air Terjun Haratai** *(Loksado, Meratus)* | 7.5 | 7.5 | **15** | |
+
+Cut: **Danau Sentarum** — a blackwater seasonal lake; tannin kills the colour.
+
+### Flores, Lombok & Sumbawa — 6
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Batu Cincin** *(Ende)* | 8 | 8 | **16** | *"Akses jalannya lumayan sulit"* |
+| **Air Terjun Sarang Walet** *(Lombok Timur)* | 8.5 | 7.5 | **16** | **Hidden directly behind a cave** and a line of boulders |
+| **Pantai Tanjung Bloam** *(Lombok Timur)* | 7.5 | 8.5 | **16** | Clear blue into turquoise over coral rock |
+| **Pantai Lepu** *(Sumbawa)* | 7.5 | 8 | **15.5** | *"Masih sepi pengunjung"* |
+| **Air Terjun Kedebodu** *(Ende)* | 7.5 | 7.5 | **15** | |
+| **Air Terjun Cunca Rami** *(Manggarai Barat)* | 7.5 | 7.5 | **15** | 30 km from Labuan Bajo |
+
+**Revised up by the sweep:**
+**Mata Jitu** *(Moyo)* 15 → **16** — four tiers and **seven pools**, clear,
+hidden among dense trees. **Pantai Lambu / Pink Lambu** *(Bima)* 15.5 →
+**16.5** — pink sand against *"biru toska"*, far and challenging access,
+visitors *"often feel they have the beach to themselves"*.
+
+Cut: **Danau Ranamese** 13 *(a crater lake beside the road)* · **Rana Tonjong**
+*(a lotus lake — the surface is covered)* · **Tiu Kelep** 14.5 *(clear and
+cold, but popular)* · **Pantai Nambung** 14.5 *(a salt "waterfall" off wave
+spray — a curiosity, not a swim)*.
+
+---
+
+## WHAT THE WHOLE SWEEP FOUND
+
+| | |
+|---|---|
+| Scored from the file's own names | **194** |
+| Six-island sweep | **+13 at 15+**, 2 corrected down |
+| National sweep | **+37 at 15+** |
+| **TOTAL AT 15+** | **168** |
+
+**The pattern is consistent across every region.** What comes up is remote,
+tidal, cave-guarded or hard to walk into — Laguna Tobelo, Riam Bedawan, Teluk
+Sebakor, Mulut Seribu, Sarang Walet. What goes down is a village jetty, a
+roadside crater lake, a resort beach or a dolphin boat trip.
+
+**And the sweep caught two of my own scores**, which is the part worth
+keeping: Napae is in a town centre, and Maimol Bai Usman is fifteen minutes
+from Kalabahi. Neither survived contact with an Indonesian source.
