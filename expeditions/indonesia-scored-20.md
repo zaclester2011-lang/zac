@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **235** |
+| **At 15+** | **237** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **235** |
+| **At 15+** | **237** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1715,3 +1715,67 @@ list rather than written off, with the spelling warning from pass 17
 attached: **Buol · Boul · Butol** all appear.
 
 **This takes the catalogue to 235 at 15 or above.**
+
+## Pass 20 — Buol, and the distinction that paid off immediately
+
+Pass 19 recorded Buol as **genuinely unsearched rather than empty**, on the
+grounds that two queries aimed at it had returned only Tolitoli. **Searching
+it with the regency name quoted and its district names attached produced
+eight places on the first attempt.**
+
+> **Keep the distinction.** *"I found nothing"* and *"there is nothing"* are
+> different claims, and only one of them is ever evidence. Buol was written
+> down as the first and turned out to hold a 16.
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Boki** *(Paleleh Barat)* | 8 | 8 | **16** | Clear water, white sand, **high mountain views from the island** |
+| **Air Terjun Talokan** *(Paleleh)* | 8 | 7.5 | **15.5** | **40 km from Buol town.** *"Masih rimbun"* and the water explicitly clear. **Nov–Mar for flow** |
+
+### ⚠️ A name collision one regency wide — and it would have been scored twice
+
+**There are two Pulau Panjang**, in adjacent regencies, and this catalogue
+now touches both:
+
+| | |
+|---|---|
+| **Pulau Panjang = Pulau Dolangan** | Tolitoli Utara, facing Desa Santigi. **Uninhabited. Scored 16.5 in pass 19** |
+| **Pulau Panjang Paleleh** | Desa Paleleh, Kecamatan Paleleh, **Kabupaten Buol**. Reached by speedboat or fishing boat; its summit is a popular viewpoint |
+
+**Different islands, different regencies, different provinces — one name.**
+Pass 17's lesson was that one place hides behind four spellings; this is the
+inverse and more dangerous, **four places behind one name.** Nothing in the
+"Pulau Panjang" string distinguishes them, so a sweep that matched on name
+alone would have merged a 16.5 with an unscored viewpoint.
+
+**The rule from `CLAUDE.md` is already written for this** — *a name alone
+never establishes place.* It is usually quoted about photographs. It applies
+at least as hard to search results. **Every entry needs its district, not
+just its island.**
+
+**Air Terjun Ogomojolo** is the same problem unresolved: one listing files
+it under Paleleh, Buol, while its own title places it in **Parigi Moutong**.
+Not scored until somebody settles which.
+
+### Recorded, Colour unproven
+
+| | Discovery evidence |
+|---|---|
+| **Pantai Paleleh** | **Clownfish, giant clams (*kima*) and green turtles are easily encountered**, and facilities are *"masih relatif sederhana"*. But **the road into Desa Paleleh is paved** — Discovery ~7 |
+| **Pulau Busak** *(Desa Busak I, Karamat)* | A small island known for snorkelling and diving. **Snorkelling is not a colour claim** — Olele earned 8.5 on *"wisatawan bisa melihat dasar lautan dari permukaan"*, an explicit statement. Busak has nothing equivalent |
+| **Air Terjun Bodi** | **Clear water and a natural pool at its base that you can swim in** — it passes the Water gate outright, and there is **no access information at all**, so Discovery cannot be set |
+| **Air Terjun Bunsel** | One listing, credited to Instagram, with no detail |
+| **Pulau Panjang Paleleh** | Speedboat or fishing boat; **the summit is a popular viewpoint**, which cuts both ways |
+
+**Air Terjun Bodi is the inverse of Pantai Abadi.** Abadi has the arrival and
+no water description; Bodi has the water and no arrival. **Neither is scored,
+and for opposite reasons** — which is the system working rather than failing.
+One sentence each would settle them.
+
+### Distrusted rather than scored
+
+**Pantai Lakea** — *"salah satu pantai paling terkenal di Kabupaten Buol."*
+By question 4 of the Discovery checklist, fame with no crowd figure means
+the search is incomplete, not that the place is quiet. **Left out.**
+
+**This takes the catalogue to 237 at 15 or above.**
