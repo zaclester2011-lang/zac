@@ -2309,3 +2309,103 @@ four returned **nothing**, flagged **unsearched rather than empty**.
 finding from pass 23.
 
 **This takes the catalogue to 251 at 15 or above.**
+
+## Pass 26 — no new entries, and the most useful finding in ten passes
+
+**Count unchanged at 251.** Two regions searched, nothing clears the bar, and
+the pass is worth more than the two before it.
+
+### 🏭 IMIP — the nickel park — is marketing Sombori as a hidden paradise
+
+The first result for *"wisata tersembunyi Morowali"* was hosted on
+**`imip.co.id`**.
+
+**IMIP is PT Indonesia Morowali Industrial Park** — the nickel smelting
+complex this file already carries as the standing environmental flag on
+route ① *("Morowali is IMIP, one of the largest nickel parks on earth —
+name it")*. Its corporate site publishes a travel feature titled
+***"Menyusuri Surga Tersembunyi Sulawesi Tengah: Danau Poisupok hingga
+Pulau Sombori."***
+
+> **The company whose smelters are the reason to be careful about that
+> coast is itself selling the islands next door as an undiscovered
+> paradise.**
+
+**What this changes, concretely:**
+
+1. **Sombori's 18 is unaffected** — the score rests on the islands having no
+   accommodation, shop or fee and about twenty visitors a day, and nothing
+   here contradicts that. **But the trajectory flag is now severe.** A place
+   being promoted by the largest industrial employer in its regency, to its
+   own workforce and visitors, is not a place that stays at twenty a day.
+   Under *"where it is heading, not only where it is"*, **discount Sombori's
+   Crowd outlook even though today's number holds.**
+2. **It is the single best argument in the Wild Frontiers proposal.** Section
+   2 claims Indonesia offers the same perception-challenging proposition as
+   Iraq or Papua New Guinea, and cites Sulawesi's east coast as *"world-class
+   water inside Indonesia's nickel belt — a trip that names that honestly is
+   a different product from one that photographs around it."* **This is the
+   evidence for that sentence.** The nickel park has its own tourism copy.
+3. **It is a source-provenance case with no precedent in the file.** Not a
+   hijacked domain and not SEO filler — a **real, accurate, well-informed
+   page with a motive**. The facts in it are usable; the framing is
+   corporate PR from the most interested party on the coast.
+
+### ✅ Hard evidence added to two entries already in the catalogue
+
+| | New figure |
+|---|---|
+| **Danau Paisu Pok** *(Banggai Kepulauan)* | **51 km and about 1½ hours from the regency centre**, and the water is clear to ***"belasan meter"*** — a dozen metres and more. **The first clarity figure this entry has had**, and it supports its score |
+| **Sombori** *(Morowali)* | Access confirmed: **12–14 hours overland from Palu to Morowali**, then by sea. The catalogue reaches it by air instead *(Makassar → Morowali, Wings Air)*, and **this is what route ① avoids** |
+
+**Region season confirmed from an operator:** the calmest sea and the best
+underwater visibility in Banggai and Morowali is the dry season, **May–
+October**, which matches the **Apr–Oct** already recorded for both. **An
+independent confirmation of a season already in the file is worth recording
+precisely because it is boring** — the seasoning has mostly rested on the
+monsoon mechanism rather than on anybody's observation.
+
+### ❌ Pesisir Selatan — zero, and it reinforces last week's rule
+
+**Kawasan Mandeh** is **3–4 hours overland from Padang**, the provincial
+capital, and billed throughout as ***"Raja Ampat-nya Sumatera Barat."***
+Two disqualifiers already written into this file, together. **Discovery ~6,
+so ~14. Cut.**
+
+With it: **Pulau Cingkuak** *(a short boat from Carocok Painan, one of the
+busiest beaches in West Sumatra)*, **Pulau Sironjong Ketek** *(inside the
+Mandeh tourism zone)*, and **Kapo-Kapo** — which is only ever described
+relatively, ***"belum serame Carocok atau Mandeh"***, quieter than the busy
+ones. **A comparative crowd claim is not a crowd figure.**
+
+> **Pass 22's rule holds for the third region running.** Bulukumba and Sinjai
+> at 3–5 hours from Makassar: nothing. Pesisir Selatan at 3–4 hours from
+> Padang: nothing. Nagekeo, Tanimbar, Yapen, Buol — all many hours and
+> usually a boat or a flight from any capital: **fifteen entries between
+> them.**
+
+### 🔬 A third hijacked domain
+
+`ccgit.crown.edu` — **a US college domain** — returned Indonesian travel
+copy about Pesisir Selatan. After the Brazilian municipal government site in
+pass 23, that is **two hijacked institutional domains in four passes**. The
+rule stands and now covers `.edu` as well as `.gov`: **an institutional
+suffix is not provenance.**
+
+### Recorded, Colour unproven
+
+**Pantai Oyama** *(Banggai Laut)* — ***"hanya bisa dicapai dengan perahu,
+sehingga hampir selalu sepi"*** — reachable only by boat, so almost always
+empty. **That single clause answers Access question 5 and the Crowd column
+at once**, which almost nothing in this catalogue does. **Discovery 8.5**,
+and **not one word about the water.** It joins Pantai Abadi and Panca Saneo
+as a high-Discovery place waiting on a single sentence.
+
+**Danau Lemelu** *(Banggai Kepulauan)* — named beside Paisu Pok, no detail.
+**The three stacked lakes at Dusun Alani** — *"tiga danau yang lokasinya
+bersusun dan sangat luas"*, **and the villagers already run it as a nature
+tourism site**, which is Build. Both unscored.
+
+**Morowali Utara** returned nothing at all and is flagged **unsearched
+rather than empty**, joining Muna Barat, Kolaka Utara, Bombana, Seram Bagian
+Timur, Aceh Jaya and Nias Selatan.
