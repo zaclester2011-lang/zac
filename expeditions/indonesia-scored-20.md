@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **243** |
+| **At 15+** | **244** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **243** |
+| **At 15+** | **244** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1981,3 +1981,123 @@ volcano and two coasts is not empty. **Recorded as unsearched, the way Buol
 was**, and Buol produced a 16 on the next attempt.
 
 **This takes the catalogue to 243 at 15 or above.**
+
+## Pass 23 — Ende resolved, NTB's east, and a Bawe catch
+
+### ✅ Pulau Nisa Pudu *(Dompu, NTB)* — 16.5
+
+**Discovery 8 · Colour 8.5.** A small island with water described as
+***"jernih berwarna hijau toska"*** — clear, turquoise-green — *"masih
+alami"*, and good for swimming and snorkelling. **Boat required, nothing
+built, nothing sold.**
+
+**An explicit turquoise claim is rare in this catalogue** and it is what
+carries the 8.5. Everything in passes 19–22 stopped at Colour 8 because the
+sources said *clear and blue* and nothing more. This one says toska.
+
+### ❌ Ende — resolved, and nothing clears the bar
+
+Pass 22 recorded Ende as **unsearched rather than empty**. Searched properly,
+it holds four beaches and **not one of them scores.**
+
+**Pantai Enabara** *(Desa Aewora, Maurole)* is the instructive failure.
+
+> White sand and ***"gradasi hijau toska hingga biru tua"*** — a gradation
+> from turquoise green to deep blue. **Colour 8.5**, one of the best colour
+> readings found in ten passes.
+
+**And it is a rest stop on the Flores north-coast trunk road.** 87 km and
+three hours from Ende town, two from Maumere, and *"tempat favorit wisatawan
+untuk menikmati sunset."* **Discovery 6** — a car park on a beach, on a
+highway, that people drive to for the sunset. **14.5, cut.**
+
+> **The cleanest demonstration yet that Colour alone cannot carry a place.**
+> Enabara's water may be the best-described in this pass and it loses to
+> Pulau Nisa Pudu by two points on where it sits. That is the scale behaving
+> exactly as the DNA asks — *nothing built in the frame*, and *it has to be
+> earned*.
+
+Also cut: **Pantai Batu Biru** *(Penggajawa, Nangapanda)* — a beach of blue
+pebbles, commercially collected; **no sand, so no pale bottom**. **Pantai
+Batu Cincin** *(Raporendu)* — a hollowed cliff that forms a doorway when the
+swell hits it, spectacular and **not established as swimmable**. **Pantai
+Mbu'u** *(Ndona)* — **5 km from Ende town centre.**
+
+> **The "unsearched, not empty" flag has now resolved both ways, which is
+> what makes it worth keeping.** Buol was flagged and produced a 16 on the
+> next attempt. Ende was flagged and produced nothing. **The flag is not
+> optimism — it is a statement about the search rather than the place**, and
+> it gets settled either way.
+
+### 🔴 A Bawe catch: Pulau Moyo holds an Aman resort
+
+**Pantai Ai Manis, Pulau Moyo** came back as *"pasir putih, air laut yang
+biru jernih, dan terumbu karang yang indah"* — and **Pulau Moyo holds
+Amanwana**, a luxury Aman resort.
+
+**This is precisely the Bawe error** — an island described as pristine in
+copy that does not mention the resort on it. Bawe sat at 27 on pages
+describing it as uninhabited and is 22 because of a 70-villa resort.
+**Build on Moyo is 3.** Ai Manis is not scored until somebody establishes
+how far it sits from Amanwana, and **Mata Jitu, already in the catalogue, is
+on the same island** and should be re-read against this.
+
+### ⚠️ Pantai Rantung *(Sumbawa Barat)* — not scored, and why
+
+Described as *"permata tersembunyi… pasir putih bersih dan air laut biru
+yang jernih… tenang dan sepi."* **Rantung is a surf break on the Maluk
+coast**, which is a developed surf strip with camps and homestays. The copy
+and the geography do not agree, and when they disagree **the copy is the one
+that is selling something.** **Flagged, not scored**, pending a build check.
+
+### ❌ Pantai Ria *(Dompu)* — cut on mechanism, cleanly
+
+*"Air lautnya jernih kebiruan dengan ombaknya yang tenang… belum banyak
+dikunjungi wisatawan"* — clear, blue, calm, few visitors. Everything the
+Discovery column wants.
+
+**And it is a black-sand beach.** `CLAUDE.md`: turquoise needs *sunlight
+returning off a pale bottom*; **dark rock, mud and weed kill it.** Volcanic
+black sand is the darkest bottom there is. **Colour ~6.5–7, so ~14.5 and
+cut** — no colour search needed, the same way Pulau Baun was cut on mangrove.
+
+### 🔬 Research hazard found: SEO spam and a hijacked government domain
+
+Two results in this pass carried **irrelevant gambling promotion text**:
+**sis-medan.com**, and — worse — **covid.fabriciano.mg.gov.br**, a
+*Brazilian municipal government* domain serving Indonesian travel copy.
+
+**Neither was used.** Recorded because this is a new failure mode for the
+method: not a bad source, a **hijacked** one. A `.gov` suffix is not
+provenance. **Check that the domain matches the subject's country**, and
+treat any page mixing travel copy with unrelated promotion as worthless
+regardless of what it says about the water.
+
+### ⚠️ Two more name collisions
+
+**Pantai Pink** — this pass found one at **Lambu, Bima** *(pink sand, clear
+blue, snorkelling — Colour ~8.5 on the Balos precedent of pink shell sand)*.
+There is also the famous **Pink Beach in Komodo** and **Pantai Pink Tangsi
+in Lombok**. **Three, in one province group.**
+
+**Pantai Sambolo** — found at **Bima** *("air laut sangat jernih")*, and
+there is a well-known Sambolo at **Anyer, Banten**, on the other end of the
+country.
+
+**Running total of repeated names in this catalogue: Panjang ×2 · Rani ×2 ·
+Sembilan ×3 · Pink ×3 · Sambolo ×2 · Liang ×2 · Biru ×4 · Abadi ×2.**
+
+### Recorded, Colour unproven
+
+| | Discovery evidence |
+|---|---|
+| **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* | ***"Masih tersembunyi di dalam hutan"* and *"belum dikelola secara profesional sebagai objek wisata komersil"*** — hidden in forest and not commercially managed. **Discovery 8.5**, and no word on the water |
+| **Pulau Kelapa** *(near Sape, Bima)* | *"Cukup jauh dari Kota Bima membuat pulau ini masih sangat terjaga keasriannya."* Discovery ~8 |
+| **Pantai Pink Lambu** · **Pantai Sambolo** *(Bima)* | **Colour is the proven column on both** — pink sand and *"sangat jernih"* — and neither has access evidence. Inverse pairs again |
+
+**Pantai Lariti** *(Bima)* — the sea appears to split along a sandbar to a
+small island, **visible only between 16:00 and 18:00 WITA.** A genuine tidal
+mechanism and a famous one; **left out pending a crowd figure**, per the
+fame rule.
+
+**This takes the catalogue to 244 at 15 or above.**
