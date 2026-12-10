@@ -1312,3 +1312,85 @@ should be distrusted until it is explained. **Danau Ilato** *(mountain
 lake)* and **Danau Pohuwato** are unscored — no colour evidence either way.
 
 **This takes the catalogue to 229 at 15 or above.**
+
+## Pass 15 — the mechanism search, and a naming collision caught
+
+Three provinces searched by name in this pass *(West Sulawesi, South
+Halmahera, Aceh Singkil)* returned **places already in the catalogue** —
+Karampuang, Tamasapi, Widi, Guraici, Palambak, Tailana. The place-led search
+has converged.
+
+**So the search changed shape: stop asking where, ask what.** Searching the
+*mechanism* — `danau ubur-ubur`, stingless-jellyfish lakes nationally — found
+in one query what province sweeps had stopped producing. **That is the method
+note worth keeping from this pass.**
+
+### ⚠️ Danau Keramat and Danau Tomolol may be the same water
+
+The catalogue holds **Danau Keramat *(Misool)* at 17**. This pass found
+**Danau Tomolol**, described as a stingless-jellyfish lake beside **Gua
+Keramat Tomolol**, in **Teluk Tomolol, Misool Selatan**. One source names
+Misool's three jellyfish lakes as *Lenmakana, Karawapop and Tomolol* — with
+no Keramat in the list.
+
+**They are in the same bay and share a name element, so they are not being
+counted twice until somebody establishes they are two bodies.** This is the
+rule in `CLAUDE.md` that proximity never establishes identity, applied in the
+direction it is usually needed: not to admit a place, but to refuse to
+inflate the count with one. **The total stays at 229.**
+
+**What the pass did add is the first hard survey figure for that water:**
+
+> **3.23 ha, 7.3 m deep** *(Mongabay, via MyTrip)*
+
+That is real evidence on a 17 that previously rested on description alone,
+and it supports the score. On the Colour rule — shallow and well-flushed is
+where turquoise comes from — **7.3 m sits between Karawapop's 4.5 m (17.5)
+and Lenmakana's 18 m (17)**, which is exactly where a 17 belongs. The
+arrival is modest: the boat pulls up, you step onto rock or a narrow strip
+of sand, then climb **a non-permanent wooden ladder**. Nothing built, and
+nothing that will still be there if the ladder rots.
+
+### 🕌 Gua Keramat Tomolol — Discovery 9, Colour unproven
+
+**The best Discovery found in several passes, and it cannot be scored.**
+
+A sea cave in Teluk Tomolol that **a boat cannot enter — you get in only by
+swimming.** 1 hour 20 minutes by fast boat from Desa Harapan Jaya; Sorong to
+Misool is 4–5 hours before that. Visitors are told to leave everything on
+the boat and carry snorkel and buoyancy aid only.
+
+That is **Access 5** — nothing in view, a boat required, and the entry is a
+swim, which `CLAUDE.md` names explicitly as part of the feeling rather than
+a separate column. **Crowd 1, Build 1. Discovery 9**, level with Wayag and
+Vumawimbi.
+
+**No source describes the colour of the water inside**, so Colour is
+**unproven and is not being invented.** It is listed, not scored, exactly as
+Bonemnaisio is. A cave interior may also be the one case where the Colour
+question cannot be answered in principle — there is no sunlight returning
+off a pale bottom, which is the physics the whole column rests on.
+
+⚠️ **It is a sacred site, not a swimming hole.** At the cave mouth are the
+graves of the couple believed to have brought Islam to Misool. **Women who
+are menstruating are not permitted in the grave area.** Handle it the way
+Danau Rana is handled — the restriction goes in the itinerary, in advance,
+not discovered on arrival.
+
+### Added to the marine-lake seam, unscored
+
+**Danau Mangiatan / Pulau Sembilan** *(Komodo National Park, Flores — not
+the Pulau Sembilan in South Kalimantan)*. Home to **blue stingless
+jellyfish in quantity.** No route, no fee, no crowd figure, and it sits
+inside a national park whose visitor numbers are high overall — so the quiet
+reading is the one to distrust. **Unscored pending a real source.**
+
+**The known Indonesian marine lakes now stand at ten or eleven**, depending
+on the Keramat–Tomolol question: Kakaban · Haji Buang *(Maratua)* · Mariona
+*(Togean)* · Ubur-Ubur Lohia *(Muna)* · Mangiatan *(Komodo)* · Lenmakana ·
+Karawapop · Keramat **/ Tomolol** · Lenkafal · Balbullol *(Misool)*.
+
+⚠️ **One dated observation that applies to all of them:** in **October
+2017** the jellyfish were recorded as **absent from both Lenmakana and
+Karawapop at the same time.** Two lakes, one month. The jellyfish are the
+draw and they cannot be promised in writing.
