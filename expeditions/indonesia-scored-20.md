@@ -1394,3 +1394,78 @@ Karawapop · Keramat **/ Tomolol** · Lenkafal · Balbullol *(Misool)*.
 2017** the jellyfish were recorded as **absent from both Lenmakana and
 Karawapop at the same time.** Two lakes, one month. The jellyfish are the
 draw and they cannot be promised in writing.
+
+## Pass 16 — the sweep has converged, and one real seasoning finding
+
+Three more mechanism searches: **natural sea pools**, **saltwater lakes with
+a tunnel to the sea**, **underground rivers you can swim**. Combined result
+above the bar: **nothing.**
+
+| Mechanism searched | What came back |
+|---|---|
+| Natural sea pools *(`kolam alami air laut`)* | Angel's Billabong, Tegal Wangi, Balangan, Kedung Tumpang — **all Bali or Java mass tourism.** Kedung Tumpang is recorded as *"makin populer"* |
+| Saltwater lakes with a sea tunnel | **All five already catalogued** — Napabale, Weekuri, Satonda, Kakaban, Lenmakana |
+| Underground rivers *(`sungai bawah tanah`)* | Goa Pindul and Kalisuci, Gunungkidul. Pindul is *"sangat populer"* and *"sangat ramai"* at midday, weekends and national holidays |
+
+**That is the answer on whether to keep sweeping: no.** Pass 12 found the
+general web exhausted, passes 13–14 showed that *province by name* still
+worked, pass 15 showed that *mechanism* worked once, and this pass shows the
+mechanism angle closing too. Three different search strategies have all
+converged on the same catalogue.
+
+**229 at 15 or above is close to the real ceiling of desk research on
+Indonesia.** What is left needs a person, a boat, or an Indonesian regency
+office — not another query.
+
+### 🗓️ The finding worth more than a new place: caves and waterfalls want opposite seasons
+
+Buried in the cave results: **the dry season, around May–September, is when
+cave water runs clearest.** Less surface runoff means less sediment carried
+underground.
+
+**That is the exact opposite of the waterfall rule in this file**, where all
+twenty-two waterfalls sit at minimum flow in August and want November–March.
+The two are not a compromise — they are two different trips:
+
+| | Best season | Why |
+|---|---|---|
+| **Waterfalls** *(22 in this catalogue)* | **Nov–Mar** | Flow. In August they are a trickle |
+| **Caves and underground rivers** | **May–Sep** | Clarity. Runoff is what clouds them |
+| **Reefs and lagoons, east** | **Oct–Apr** | The SE trades, 20–30 kt May–Sep |
+| **Reefs and lagoons, west-facing** | **May–Oct** | The trades do not reach the Makassar Strait |
+
+**This strengthens the six-route structure rather than complicating it.**
+Route ⑥ The Waterfall Traverse is already Nov–Mar. The cave content —
+Salukang Kallang's 12 km system, Gua Allo, Buton Tengha's 300+, Gua Keramat
+Tomolol — belongs in the **May–September** routes, which is where ① Classic
+Sulawesi and ⑤ The Bird's Head already sit. **The seasons were right by
+accident; now there is a mechanism behind them.**
+
+### What is actually left — the complete open list
+
+**Three seams needing a person on the ground:**
+
+1. **Buton Tengah's 300+ caves** — the regency's own tourism office records
+   over 300 with development potential. **Three are named anywhere.** It is
+   called *"negeri seribu gua"*, the land of a thousand caves
+2. **Lahat's 75 waterfalls** — landscape degrading from oil palm and coal
+3. **Pulau Banyak's lagoons** — *"several lagoons and unexplored marine
+   parks"*, **two named** (Palambak, Tailana)
+
+**One seam worth more than all three:** **Romang and Damer**, Maluku Barat
+Daya — the most complete marine biodiversity in Asia per WWF Indonesia 2025,
+with no colour description, no access route and no visitor figure anywhere.
+
+**Named but unscorable from a desk — Colour unproven, not invented:**
+Gua Keramat Tomolol *(Discovery 9)* · Bonemnaisio *(Discovery 8.5)* ·
+Air Terjun Uhaimayang *(Mamuju)* · Air Terjun Liawan and Indo Rannuang
+*(Mamasa)* · Pantai Tutunamere and Pantai Lerek *(Leti)* · Ujung Batu
+*(Pulau Banyak)* · Danau Mangiatan *(Komodo)* · Pulau Saronde, Pulau Pangi,
+Botu Barani *(Gorontalo)* · Danau Ilato, Danau Pohuwato · Gulamo *(Kampar)* ·
+Pulau Berhala · Gua Loba-Loba · Air Terjun Tanirang · Riam Dait · Murondao ·
+Enagera · Gelanalalu · Bull Rock · Pulau Ndao · Pantai Nubi · Wai Lei ·
+Lolong
+
+**Two scored entries needing crowd evidence specifically:** Mulut Seribu
+*(16)* and Teluk Toran *(17)*, both national *"hidden paradise"* award
+winners — which this file established is a crowd signal, not an endorsement.
