@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **217** |
+| **At 15+** | **218** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **217** |
+| **At 15+** | **218** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1022,3 +1022,70 @@ sweeps, then a 17 when searched by name.
 
 Still unresolved by name: **Sumba Tengah** · **Parigi Moutong** · **Papua's
 Asmat and Mamberamo**.
+
+---
+
+# TENTH PASS — the Misool lakes scored on their depths
+
+## Depth reorders them
+
+The survey figures allow Colour question 1 — *"what is the bottom, and how
+deep?"* — to be answered properly for the first time.
+
+| | Depth | From sea | D | C | **/20** | |
+|---|---|---|---|---|---|---|
+| **Karawapop** | **4.5 m** | 23.9 m | 8.5 | **9** | **17.5** | **Shallowest and best-flushed.** 4.5 m over pale karst is where turquoise comes from |
+| **Lenmakana** | 18 m | 55.8 m | 9 | 8 | **17** | Deeper, so darker; jellyfish abundant |
+| **Keramat** | — | **109 m** | 9 | 7.5 | **17** | **Furthest inland, least flushed.** *Keramat* means sacred |
+| **Balbullol** | **Deepest** | — | 9 | 7.5 | **16.5** ↓ | Unstudied and isolated — but **deepest means darkest** |
+| **Lenkafal** | — | — | 8.5 | 7.5 | **16** ↓ | Jellyfish not abundant. Thin evidence |
+
+**Balbullol revised down 17 → 16.5.** Its depth was being read as a virtue
+when the Colour rule makes it a fault: *"deep water goes navy whatever the
+bottom."* Lake Matano sits at Colour 7.5 for the same reason at 590 m.
+**Lenkafal 16.5 → 16** on thin evidence.
+
+**The famous heart-shaped Karawapop now leads the five — on being shallow,
+not on being photogenic.**
+
+## Added — Parigi Moutong
+
+| | D | C | /20 | Season | |
+|---|---|---|---|---|---|
+| **Air Terjun Ogomojolo** | 8 | 7.5 | **15.5** | Nov–Mar | *"Terletak lebih jauh ke pedalaman"* |
+| **Pantai Kucing** *(Tandaigi)* | 7 | 8.5 | **15.5** | Aug ✅ | On **Teluk Tomini** — the enclosed sea that makes the Togeans an August peak |
+
+A local tourism official is the best evidence for the regency: it *"baru bisa
+menawarkan paket wisata 2–3 hari kepada wisatawan khusus penyelaman, dan
+potensi alam lainnya belum terkelola secara maksimal."*
+
+Cut: **Air Terjun Mambuku** 14 — the regency has just **launched a festival**
+there. **Pantai Kayu Bura** — a 2017 festival site.
+Unresolved: **Air Terjun Boloung**, **Air Terjun Desa Gangga** *(Moutong)*.
+
+## Correction six — Weekacura, moved three times
+
+| Read | Source | Score |
+|---|---|---|
+| First | *"A waterfall in rice fields"* | 13 |
+| Second | **Spring-fed terraced natural pools**, 45 min from Tambolaka | **15** ↑ |
+| Third | *"Di tengah area persawahan yang luas, **tidak di hutan atau tebing**"* | **14** ↓ |
+
+**The water is good. The terrain is farmland**, and Discovery is terrain-led.
+This is the plantation-enclosure rule from the sixth pass applied to one of
+this file's own entries. **Discovery 6, Colour 8 — it leaves the catalogue.**
+
+Three adjustments on one place is poor, and each followed new evidence. The
+final reading is the best-sourced of the three.
+
+## Sumba Tengah — a genuine negative
+
+Searched directly, Sumba Tengah returns **nothing**. The single hit was an
+Airbnb page carrying a duplicate ID that resolves to Lapopu in **West** Sumba.
+
+**This is the first province where searching by name did not work**, after
+Buru, North Kalimantan and Jambi all did. Recorded so it is not searched a
+fourth time.
+
+Confirmed in passing: **Waimarang** holds at 17.5 — *"jernih dan berwarna
+biru tosca"*, in *"hutan yang sulit dijangkau."*
