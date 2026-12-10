@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **229** |
+| **At 15+** | **231** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **229** |
+| **At 15+** | **231** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1469,3 +1469,177 @@ Lolong
 **Two scored entries needing crowd evidence specifically:** Mulut Seribu
 *(16)* and Teluk Toran *(17)*, both national *"hidden paradise"* award
 winners — which this file established is a crowd signal, not an endorsement.
+
+## Pass 17 — Tanimbar, and the Papuan highlands finished
+
+Two more regions that had **no entries at all**: the **Tanimbar Islands**
+*(formerly Maluku Tenggara Barat)* and the **Papua Tengah / Papua
+Pegunungan highlands**. One new entry, one honest cut, one unscorable.
+
+### ✅ Pantai Sembunyi *(Tanjung Boina, Saumlaki, Tanimbar)* — 16.5
+
+**Discovery 8.5 · Colour 8.** The name means *hidden beach*, and for once
+the name is doing honest work.
+
+It sits **behind the cliffs of Pulau Asutubun**. You drive from central
+Saumlaki to Pantai Kelyar *(Rp 8,000 to enter that beach)*, then take a boat
+— **30 minutes by long boat, 40 by speedboat**, or charter from Saumlaki
+Port at about **Rp 500,000 return for up to ten people.**
+
+**The access is tide-gated and that is what earns the score.** The entrance
+is narrow and shallow; at low tide **boats run aground on the reef**, so you
+need the tide up. Sources advise going with a local. Once at the cliff there
+are **two ways in — through the cliff gate at the front, or round the side,
+which means climbing over rocks.**
+
+**Access 5** *(nothing built, boat required, behind a cliff)*, **Crowd 1**,
+**Build 0** — the Rp 8,000 fee is at Kelayar, not here. **No warung and no
+lodging at the beach**: bring supplies, sleep back at Kelayar. The
+concealment is total, which is the Discovery discriminator — you cannot see
+it until you are through the gate.
+
+**Colour 8, not higher.** Several independent reviewers say *clear sea
+water*, *clear blue water*, pale sand, and the coral is called very
+beautiful with snorkelling recommended. **Nobody calls it turquoise**, and
+the rule holds: without that, it stops at 8. Better than Preveli's river
+mouth, short of the 9s.
+
+⚠️ **The only litter report in the catalogue.** A Wanderlog reviewer records
+**rubbish left by previous visitors.** That is not a crowd *count*, but it
+is physical evidence that people come and do not care for it — worth more
+than any adjective about how empty a place is.
+
+### 🔬 A research lesson: the same beach has four spellings
+
+**Sembunyi · Sambunyi · Asutubun · Astubun.** Sources use them
+interchangeably for one place. This is the mechanism by which desk research
+loses places — a name search in the wrong spelling returns nothing and the
+place looks like it does not exist. **Search every variant before concluding
+a region is empty.** Tanimbar looked empty until it was not.
+
+### 🔴 Danau Habema *(Jayawijaya, Papua Pegunungan)* — Discovery 9, and not scored
+
+**The strongest Discovery profile in the highlands, and it probably fails
+the trip rather than the scale.**
+
+At the foot of **Mount Trikora inside Lorentz National Park**, a UNESCO
+World Heritage site, at **3,200–3,300 m**. **41–48 km from Wamena, 2–3 hours
+by 4WD** on a rocky, winding road. A **SIMAKSI permit** from the national
+park is required. The lake is under the custodianship of the **Dani**, and
+the provincial election commission has publicly warned about damage from
+rubbish and uncontrolled tourism there.
+
+Permit required, nothing built but a ranger resort, a long rough drive:
+**Access 5, Crowd 1, Build 1 → Discovery 9**, level with Wayag and Vumawimbi.
+
+**Why it is not going in the count — judgement, stated:**
+
+1. **Colour is unproven.** No source describes the water as anything but
+   present. At 3,200 m in alpine tundra the likely reading is dark or steel
+   grey, not turquoise, and it is not being invented either way.
+2. **The temperature falls to near 0 °C.** `CLAUDE.md` says what counts is
+   that there is *something to do* when you arrive, and that something the
+   youngest cannot do is worth less than its number says. **Danau Anggi Gida
+   already carries a cold warning at 1,800 m and 8–20 °C.** Habema is 1,400 m
+   higher and near freezing. Four and a bit years between James and Jacob,
+   and this is not a swim either of them will take.
+
+**Recorded at Discovery 9 so the number is not lost, and kept out of the
+229 because the water fails the trip.** That is a judgement, it is visible,
+and it can be checked.
+
+### ❌ Danau Paniai *(Paniai & Deiyai, Papua Tengah)* — 14.5, cut
+
+**The biggest and most-praised lake in Papua Tengah does not clear the bar**,
+and the reason is instructive.
+
+**154 km²** *(Wikipedia; a tourism source says 14,500 ha)*, reached via
+**Enarotali** — fly to Nabire or Enarotali, then overland, **by hired bus.**
+Entry is free; the only cost is a boat round the lake. The activities listed
+are fishing, boat trips and local food.
+
+**Discovery 7.** A bus ride to a lake with fishing villages on it. It is
+remote in absolute terms and it conceals nothing — you can see where you are
+going the whole way, which is the Preveli reading exactly.
+
+**Colour 7.5.** The only claim is *"air jernih"*, plus a tourism-board line
+calling it one of the most beautiful lakes in the world, which is precisely
+the source class this file discounts. And the physics caps it anyway:
+**154 km² of highland lake reads navy whatever the clarity** — the Lake
+Matano rule, which holds a measured 23 m Secchi depth to Colour 7.5 because
+the water is 590 m deep.
+
+**14.5. Cut.** Size and a sunset are not what this scale measures.
+
+### Still open in Tanimbar
+
+**Pulau Matakus** and **Pulau Seira** — named in listings, **no access or
+water detail in any source found.** **Pantai Weluan** *(white sand, calm,
+near Saumlaki)* and **Air Bomaki** *(north of Saumlaki, described as easy to
+reach)* — both too close to the town to clear Discovery on what is known.
+
+**This takes the catalogue to 230 at 15 or above.**
+
+## Pass 18 — South Kalimantan, and a place that rules out August
+
+### ✅ Pulau Samber Gelap *(Kotabaru, South Kalimantan)* — 16.5
+
+**Discovery 8.5 · Colour 8.** **Uninhabited**, and the **largest turtle
+conservation site in South Kalimantan** — green and hawksbill, and with luck
+you see them nesting at night. A **Rp 10,000** conservation fee to see them.
+
+**Access 5.** Two hours by speedboat from **Pelabuhan Panjang, Kotabaru**
+*(about Rp 200,000)*, or from Pantai Gedambaan; **or seven hours on a
+wooden fishing boat.** **No lodging** — the island is uninhabited and holds
+**one house for certain guests only**, and **camping requires written
+permission from the authorities.** Build 1, Crowd 1.
+
+That puts it level with **Misali** at 8.5 — uninhabited, protected, a fee,
+one boat leg — which is the right company and arrived at the same way.
+
+**Colour 8.** Several sources say white sand and *"air laut jernih"*, with
+snorkelling and diving recommended. **No turquoise claim anywhere**, so it
+stops at 8.
+
+### ⚠️ And it is closed in August — a hard, sourced season rule
+
+> **Entry is prohibited January–March and June–September** on wind and high
+> waves. **Recommended months: April, May, October, November, December.**
+> *(id.wikipedia)*
+
+**That is the strictest season rule in the catalogue and it kills the UK
+summer outright.** It also fits the mechanism already established here
+rather than contradicting it: **Jun–Sep is the SE monsoon, Jan–Mar is the
+NW monsoon**, and the island is open only in the two transition windows.
+
+**Samber Gelap therefore joins the shoulder group** — Takabonerate, Anano,
+Moromaho, Rondo, Enggano, Simeulue, Mursala — the places that need **April–May
+or October–November** and are the reason a single summer product cannot
+carry Indonesia.
+
+### Found, unscorable — no colour evidence
+
+| | |
+|---|---|
+| **Riam Tujuh Bidadari** *(Meratus)* | Seven rapids. *"Air yang mengalir sangat jernih"* — clear water taken as a sign the forest above is intact, which is a real mechanism, but no colour reading |
+| **Riam Hanai** | *"Menantang sekaligus mempesona"* — big boulders in fast water. Challenging, and nothing on the water itself |
+| **Danau Malutu** *(Hulu Sungai Selatan)* | *"Masih alami dan belum banyak tersentuh pembangunan modern"* — the only claim made about it |
+
+**Air Terjun Haratai** *(Loksado)* was already in at **15**, which is why
+this region was not empty to begin with.
+
+### ❌ Cut: Danau Biru Pengaron *(Banjar)*
+
+**A flooded former mine pit, and now one of the most popular destinations in
+South Kalimantan.** Two separate disqualifications in one sentence. It joins
+**Danau Biru Kijang** *(swimming forbidden)* and **Danau Biru Semin** *(a
+flooded quarry)* — **three "Blue Lakes" cut on three different grounds.**
+
+> **The pattern is worth stating: in Indonesia, a lake called *Danau Biru*
+> is usually a flooded extraction pit.** The colour that earns the name
+> comes from dissolved minerals in mine water, not from sunlight off pale
+> sand. **Treat the name as a warning, not a lead** — with one exception
+> already in the catalogue, **Danau Biru Kolaka at 15.5**, which is
+> cliff-ringed and snorkelled and was checked.
+
+**This takes the catalogue to 231 at 15 or above.**
