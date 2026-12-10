@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **207** |
+| **At 15+** | **213** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **207** |
+| **At 15+** | **213** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -910,3 +910,59 @@ Canyon Lahat"*** — a school student went missing while bathing there.
 **Grand Canyon Lahat is not entering this catalogue without a proper look.**
 Record drowning reports the way closures and advisories are recorded: they are
 planning information, and they outrank a pretty description.
+
+---
+
+# EIGHTH PASS — Buru and North Kalimantan, both untouched
+
+## Buru — an island never swept
+
+Buru had produced **nothing** in every previous pass. Searched directly it
+gives four entries, and it is **8–12 hours by ferry from Ambon**.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Desa Tifu** *(Buru Selatan)* | 8.5 | 8.5 | **17** | *"Masih jarang dikunjungi wisatawan"* — clear sea, striking coral, rich local culture |
+| **Danau Rana** *(Air Buaya)* | 8.5 | 7 | **15.5** | **The largest natural lake in Maluku**, 63 km from Namlea. ⚠️ **A spiritual centre and cultural identity for the Rana people** — handle as the Rote turtle lakes were handled |
+| **Jikumerasa tidal lake** | 7 | 8 | **15** | A lake **that turns salty at high tide** as the sea enters |
+| **Air Terjun Waeremat** | 8 | 7 | **15** | *"Tersembunyi di balik rimbunnya hutan tropis"* |
+
+Cut: **Watalele** 14.5 *(15 m, 40 km from Namlea)*.
+
+### Buru is a Wild Frontiers destination in waiting
+
+It was **Suharto's political prison island** — where Pramoedya Ananta Toer
+composed the Buru Quartet. A beautiful place carrying a dark reputation that
+needs correcting is **precisely** their stated purpose: *"to challenge
+perceptions and inspire connections… breaking down barriers, dispelling
+myths."* **Nobody sells it.** Alongside Sulawesi and Timor-Leste, this is a
+third proposal.
+
+## North Kalimantan — also never swept
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Air Terjun Krayan** *(Desa Lembudud, Nunukan)* | 9 | 7.5 | **16.5** | *"Surga tersembunyi di perbatasan."* **Access is costly because you must fly in** — the Krayan highlands have no road connection |
+| **Air Terjun Semolon** *(Desa Paking, Mentarang, Malinau)* | 7.5 | 7.5 | **15** | **Nine tiers** of natural stone, with hot springs beside it. 44 km from Malinau |
+
+Cut: **Air Terjun KM 18** 12.5 *(14 km from central Tarakan)* · **Pantai
+Amal** *(Tarakan's city beach)*.
+
+Unresolved: **Gua Karst Batu Putih** and **Batu Tumpuk** *(Tanjung Palas
+Utara, Bulungan)* — karst caves, no water established. **Pulau Sapi**
+*(Malinau)*.
+
+## Confirmed
+
+**Pantai Ora** holds at **13.5** on a third independent source calling it
+busy and *"the Maldives of Indonesia"*. Three sources, same verdict.
+
+**Air Jodoh Ninifala** and **Danau Tebing Makariki** confirmed on Seram, with
+Makariki's two hours and 3 km restated.
+
+## The lesson of this pass
+
+**Buru and North Kalimantan each produced nothing in six passes of regional
+searching and four entries each when searched by name.** Regional sweeps miss
+whole islands. **Any province that has returned nothing should be searched
+directly before it is believed to be empty.**
