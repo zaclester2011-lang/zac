@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **222** |
+| **At 15+** | **229** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **222** |
+| **At 15+** | **229** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1173,3 +1173,142 @@ of the sea on the day, and treat **Teluk Kiluan itself as a 14 and cut**:
 it is dolphin-boat tourism, which is the opposite of this.
 
 **This takes the catalogue to 222 at 15 or above.**
+
+## Pass 13 — Maluku Barat Daya, a whole regency that was missing
+
+**The name-search rule caught a gap bigger than any single place.** Maluku
+Barat Daya — the southernmost regency in Maluku, on the Timor-Leste and
+Australian maritime border — had **not one entry in this catalogue**. Kei and
+Banda were in; the regency beyond them was not. Searching it by name produced
+five entries.
+
+### QUAD BIKING, BALI — Zac's entry, now scored
+
+**Discovery 9 · Colour 8.5 · 17.5.** Zac's own numbers, given standing on
+nothing but the ride itself. Recorded as he set them.
+
+### The five
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Oirata** *(Pulau Kisar)* | 8.5 | 8 | **16.5** | White sand, clear water, reef with turtles and rays |
+| **Pantai Tonweru** *(Pulau Moa)* | 8 | 7.5 | **15.5** | *"Belum banyak wisatawan"* — blue, not turquoise, rock along the shore |
+| **Pantai Liukety** *(Pulau Moa)* | 7.5 | 8 | **15.5** | Fine white sand, *"gradasi warna air laut yang indah"*, 21 km from Moa town |
+| **Pantai Syota** *(Pulau Moa)* | 7 | 8 | **15** | 1.2 km of white sand, calm, explicitly safe to swim and snorkel |
+
+**Pulau Kisar leads on access, and it is the access that earns it.** Pioneer
+flights are **once a week** *(Susi Air / SAM Air)*; by sea it is **12–18
+hours from Ambon**, or 1 hour by speedboat and 2–3 hours by ferry from Moa.
+A weekly flight is a hard capacity cap, which is the most reliable crowd
+figure there is — **Crowd band 1 on any date.** Build 1: Oirata is a village,
+nothing is sold at the water.
+
+**Moa is the opposite case and scores lower for it.** Sources describe
+*"jalannya beraspal mulus"* — smooth asphalt — plus ferry and fast-boat
+access from Tual and an airstrip. Moa is the regency's administrative centre
+and is getting easier, not harder. Syota is the named swimming beach and
+takes Discovery 7 for it; Tonweru keeps 8 because one source says outright
+that few tourists come.
+
+### ⚠️ The evidence here is the thinnest in the catalogue
+
+Every one of the four rests on **popular travel blogs and listicles with
+near-identical wording**, and the search itself reported finding *"no
+official data on water quality or crowd levels"*. There is no visitor
+count for the regency, no `Dinas Pariwisata` figure, and no dated first-hand
+account. By the standard in `CLAUDE.md` — *"a 27 resting on one operator's
+page is not a 27 resting on three independent dated sources"* — these four
+are carried at their numbers **with that flagged in writing**, exactly as
+Niamembe was.
+
+### 🔴 Romang and Damer — the highest-value unresolved seam in Indonesia
+
+A **WWF Indonesia expedition in 2025** reported that the waters of **Pulau
+Romang and Pulau Damer**, Maluku Barat Daya, hold **the most complete marine
+biodiversity in Asia** *(«keanekaragaman hayati terlengkap se-Asia»)*.
+
+**That is not a colour score and must not be read as one.** Biodiversity is
+not clarity and it is not turquoise — Mafia's whale sharks score Colour 4
+precisely because the richest water is often the greyest. What it does
+establish is that two islands with almost no tourism infrastructure sit on
+the best reef anyone has measured on the continent.
+
+**Unresolved and worth more than any remaining search:** no colour
+description, no access route, no accommodation, no visitor figure. If
+Romang or Damer has swimmable turquoise, it is a plausible 18.
+
+### Also found, not scored
+
+**Pantai Tutunamere** and **Pantai Lerek** *(Pulau Leti)* — named as the
+island's two leading destinations, with *"akses transportasi yang masih
+terbatas"*. **No source describes the water**, so Colour is unproven and
+they are listed rather than scored, per the rule that a frame which cannot
+answer is left unrated. **Pantai Lawain** *(Desa Laitutun)* — actively being
+promoted by the regency, which under the "where it is heading" rule is a
+discount, not a recommendation.
+
+**This takes the catalogue to 227 at 15 or above.**
+
+## Pass 14 — Gorontalo, returned to and not yet empty
+
+Gorontalo was swept in the fourth pass and gave Olele 15.5 and Dunu 15.5.
+Searching it again on different terms gave **two more**, which is a result
+worth recording in itself: **a swept region is not a finished region.**
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Bitila** *(Boalemo)* | 8 | 8 | **16** | **Uninhabited.** No lodging, no food stalls, no gear hire — bring everything |
+| **Pantai Biluhu** *(Biluhu)* | 8 | 8 | **16** | *"Hidden paradise"*, snorkelling, described as feeling like a private beach |
+
+### Pulau Bitila, checked against the Bawe error
+
+CLAUDE.md's standing warning is that an undated source describing an island
+as uninhabited may simply predate the resort. **Checked, and it holds.**
+Three independent sources agree the island is uninhabited with **no
+accommodation on it**: the nearest beds are homestays and simple huts on the
+mainland at Desa Kramat. On the island there are **wooden gazebos and basic
+toilets and nothing else** — no warung, no snorkel or dive hire, so food,
+water and kit all come with you. Boat charter runs from about **Rp 300,000**,
+which is itself the crowd throttle: you cannot arrive without hiring a boat.
+
+That gives **Access 4** *(boat required, but the gazebos are in the frame)*,
+**Crowd 1**, **Build 2** *(gazebos and toilets)* → **Discovery 8**, the same
+rung as Seitan Limania and a half-band under Misali, which is the right
+company for it.
+
+**Colour 8**, not higher. The strongest claim found is *"tidak kalah dari
+Bunaken"* — no worse than Bunaken — which is an operator-grade comparison,
+not a measurement. **No visibility figure exists for it.** The useful source
+is a **2017 first-hand blog account** titled *"Pulau tidak berpenghuni"*,
+which is the evidence class CLAUDE.md ranks above all the listicles, and it
+does not claim turquoise.
+
+⚠️ **Its location is genuinely disputed in the sources** — one puts it in
+Desa Kramat, Mananggu district, another in Desa Panta, Panguat district.
+That is a boat-departure question, not a scoring one, but it has to be
+settled before anybody plans a day there.
+
+### Pantai Biluhu — carried, with the source quality stated
+
+**16, and the weakest-evidenced 16 in the catalogue.** The *"hidden
+paradise"* framing comes from **RRI**, state radio, which is better than a
+blog; but the supporting description comes from **indonesia.travel, the
+national tourism board**, which under the rule that operators and tourism
+boards all say *"undiscovered"* carries almost no weight. No build
+information, no fee, no visitor count, and no dated first-hand report was
+found for it at all.
+
+**Rechecked before anyone books it.** Named here so the next pass knows
+exactly what is missing rather than finding a 16 and trusting it.
+
+### Still open in this region
+
+**Pulau Saronde**, **Pulau Pangi**, **Pantai Botu Barani** — all appear in
+Gorontalo listicles with the same wording and none was checked for build.
+Saronde in particular is the one to check properly: it is the best-known
+island off North Gorontalo, which by question 4 of the Discovery checklist
+*(is it famous, and if so where are the crowds?)* means the quiet reading
+should be distrusted until it is explained. **Danau Ilato** *(mountain
+lake)* and **Danau Pohuwato** are unscored — no colour evidence either way.
+
+**This takes the catalogue to 229 at 15 or above.**
