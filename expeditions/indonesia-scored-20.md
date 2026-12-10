@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **237** |
+| **At 15+** | **238** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **237** |
+| **At 15+** | **238** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1779,3 +1779,106 @@ By question 4 of the Discovery checklist, fame with no crowd figure means
 the search is incomplete, not that the place is quiet. **Left out.**
 
 **This takes the catalogue to 237 at 15 or above.**
+
+## Pass 21 — Aru and Supiori: one entry, one government figure, two more collisions
+
+Two more regencies with no entries: the **Aru Islands** *(Dobo)* and
+**Supiori**, the regency next to Biak that gave Padaido 18.
+
+### ✅ Pulau Rani *(Supiori, Papua)* — 16
+
+**Discovery 8 · Colour 8.** *"Pasir putih, laut biru jernih"* — white sand
+and clear blue sea, stated explicitly, which is the Colour 8 rung and not
+turquoise. An island with a beach, a tropical shore and local culture.
+
+**Discovery 8, not higher, and the reason is a cooperative.** The Supiori
+culture and tourism office lists a **Koperasi Wisata Desa Rani** — a village
+tourism cooperative — which means a village, organised visits and somebody
+whose job is to bring people. Access 4, Crowd 1, Build 1. **An organised
+cooperative is build, even when nothing is constructed.**
+
+### 🏛️ Pulau Enu *(SE Aru, Suaka Alam)* — the hardest figure found in 21 passes
+
+> **84% coral cover**, category *"sangat baik"*, **Acropora** dominant.
+> A survey by the **KKP** — the Ministry of Marine Affairs and Fisheries —
+> in the waters of the **Suaka Alam Kepulauan Aru Bagian Tenggara.**
+
+**That is a government survey figure about the place itself**, which
+`CLAUDE.md` ranks above every adjective and operator claim in the file. It
+outranks Sombori's *"30 m visibility"* as evidence class.
+
+**And it still cannot set Colour, for a reason worth writing down.** Coral
+cover is not clarity and it is not turquoise — the same trap as Romang and
+Damer's biodiversity. Worse: the Colour rule says turquoise comes from
+**sunlight returning off a pale bottom**, and **84% Acropora cover means the
+bottom is coral, not white sand.** A dense reef is a magnificent thing to
+swim over and it is not what makes water turquoise.
+
+**So Enu is recorded with the figure, Colour unproven, and Discovery
+unproven too** — no access route, no boat time, no permit information was
+found for a nature reserve in the far south-east of Aru. **It is the single
+best-evidenced unscored place in the catalogue**, and what it is missing is
+the two things the scale actually measures.
+
+### ⚠️ Two more name collisions, one pass after the last
+
+| | |
+|---|---|
+| **Pulau Rani** | Supiori, **Papua**. *"Pasir putih, laut biru jernih."* **Scored 16 above** |
+| **Pantai Rani** | Kepulauan **Aru**, Maluku. Listed with insufficient detail |
+
+**Pass 20 found two Pulau Panjang. This pass found Rani twice, in two
+provinces, in two searches run minutes apart.** The pattern is now
+established well enough to state as a rule rather than a warning:
+
+> **Indonesian place names repeat across the archipelago constantly.**
+> *Panjang, Rani, Liang, Biru, Abadi* — all appear in this catalogue more
+> than once, for different places. **Every entry carries its district and
+> its province, or it is not an entry.**
+
+### 🔴 A source error caught: Ambon's beach filed under Aru
+
+One Aru listing includes **"Pantai Liang (Hunimua)"** with swimming,
+snorkelling, diving and fishing. **Pantai Liang at Hunimua is in Central
+Maluku, on Ambon island** — one of the best-known beaches in the province
+and roughly 600 km from Dobo.
+
+**It is a copy-paste error in a travel listicle, and it is exactly how a
+catalogue gets corrupted.** Not scored, and recorded here because the next
+pass will meet the same listing. It also explains why the sources that
+produce most of these finds have to be checked against a map, not just
+read — a beach does not move provinces.
+
+### ❌ Cut on mechanism
+
+**Pulau Baun** *(Aru)* — a **13-hectare conservation area of mangrove
+forest**, six hours from Dobo by speedboat. The access is superb and the
+mechanism settles it: **mangrove kills colour.** **Uzi scored 5 on exactly
+this** — mangrove and seaweed farming. Six hours of speedboat does not
+recover a Colour of 5. **Cut without a colour search**, the way Asmat and
+Mamberamo were cut on river sediment.
+
+**Air Terjun Masriv** *(Supiori Selatan)* — **14.5, cut, and its location is
+disputed.** One source puts it 10 minutes from **Dermaga Korido**; another
+puts it at **Kampung Odori, 1.5 hours from Sorendiweri, *"di pinggir
+jalan"*** — at the roadside. The water is described as cold and clean with
+a calm pool below a strong fall, and **it is explicitly swimmable**, so it
+passes the Water gate. **But a roadside waterfall is Discovery 6–7 however
+clean the pool**, and that is what cuts it. Same unresolved-location problem
+as **Air Terjun Ogomojolo** from pass 20.
+
+### Recorded, Colour unproven
+
+| | Discovery evidence |
+|---|---|
+| **Air Terjun Wabudori** *(Supiori Barat)* | **Seven tiers** on the Sungai Wabudori at Kampung Sabarmiokre, **30 min trekking from the parking area**, high volume, called suitable for rafting. **Discovery 8** — a half-band under Riam Bedawan's 9, which is deeper forest and deliberately harder |
+| **Pantai Sorendiweri** *(Supiori Timur)* | ***"Jauh dari pemukiman warga, sehingga kebersihannya tetap terjaga"*** — far from any settlement, and clean because of it. Discovery ~7.5 |
+| **Pulau Insumbabi** *(Supiori)* | *"Salah satu wisata laut terindah di Supiori"* and nothing more specific |
+| **Pantai Papaliseran** *(Pulau Wamar, Aru)* | **Red orchids growing on the beach itself**, 45 minutes from Dobo |
+
+**Distrusted:** **Pantai Batu Kora** *(Aru)* — the most popular beach in the
+regency, white sand and boulders, **close to Dobo and easy to reach.**
+**Pantai Belakang Wamar** — *where Dobo goes on Sundays*, which is a crowd
+figure in everything but numbers.
+
+**This takes the catalogue to 238 at 15 or above.**
