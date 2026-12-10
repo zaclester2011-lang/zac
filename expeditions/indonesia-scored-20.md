@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **249** |
+| **At 15+** | **251** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **249** |
+| **At 15+** | **251** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -2192,3 +2192,120 @@ local destination**, which the source says outright makes it busier than
 anything else on its own list.
 
 **This takes the catalogue to 249 at 15 or above.**
+
+## Pass 25 — Buton Selatan, Seram, and the value of an admission against interest
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Wabula** *(Buton Selatan)* | 8 | 8 | **16** | White sand, clear water, **2–3 hours from Bau-Bau then light trekking**, facilities limited |
+| **Pulau Osi** *(Seram Bagian Barat)* | 7.5 | 8 | **15.5** | Clear blue, soft white sand, snorkelling from the shore — **and lodging and restaurants "masih terbatas"** |
+
+### 🔬 Pulau Osi, and the one thing worth having from a tourism board
+
+The source for Osi is the **Dinas Pariwisata Maluku** — the provincial
+tourism office. `CLAUDE.md` is explicit that this is the class to discount:
+*"Operators, affiliates and tourism boards all say 'undiscovered' and
+'turquoise'."* So its *"tenang dan jauh dari keramaian"* is worth close to
+nothing.
+
+**But the same page says *"penginapan atau restoran masih terbatas"*** —
+lodging and restaurants are still limited.
+
+> **That is an admission against interest, and it is the most valuable
+> sentence a promotional source can contain.** A tourism board has every
+> reason to claim a place is quiet and no reason at all to tell you there is
+> nowhere to eat. **Discount what a seller asserts; weight what a seller
+> concedes.**
+
+It is the same shape as **Tolundadu's** Build evidence from pass 19 — a
+resident complaining the facilities were *"sangat kurang dan belum
+memadai"*. On this scale, a complaint about missing facilities is a
+recommendation, and a seller conceding the same thing is better still.
+
+**Osi takes Build 2 rather than 0 on that concession** *(limited is not
+none)*, Access 3–4, Crowd 1 → **Discovery 7.5**.
+
+### ⚠️ Two trajectory flags on Pantai Lakadao, already in the catalogue
+
+Lakadao *(Desa Burangasi, Lapandewa)* is already scored. This pass found two
+things about it that both point the same way:
+
+1. **It won first place in the *Lomba Promosi Desa Wisata Nusantara 2022*.**
+   This file has already established that **a national award is a crowd
+   signal, not an endorsement** — predicted, then confirmed when Pahawang,
+   an API 2016 nominee, scored 13. Mulut Seribu and Teluk Toran carry the
+   same flag.
+2. ***"Tiket masuk belum diberlakukan karena masih dalam proses
+   pengurusan"*** — **there is no entry fee yet because one is being
+   processed.** A fee in progress is Build about to rise from 1 to 2.
+
+Also recorded: its cliffs are **80 m**, which is a real figure and supports
+its Discovery rather than changing it.
+
+> **"Not yet" is a tense, not a state.** *No fee yet, no road yet, no resort
+> yet* — Vumawimbi's permitted-but-unbuilt resort is already carried as a
+> standing risk on exactly this basis. Lakadao now joins it.
+
+### 🔴 Pantai Ora needs re-reading downward
+
+**Ora sits at 26 in the old /30 file** and has never been re-read onto the
+/20. This pass found MyTrip saying Ora ***"sempat happening beberapa waktu
+lalu dan hingga kini pun masih jadi favorit"*** — it had a moment and is
+still a favourite — and every other source treats it as **the popular
+choice, explicitly contrasted with the hidden ones.**
+
+**Ora is the famous over-water resort beach of Seram.** Added to the open
+list as a **re-read, not a new entry**, and the expectation is that it falls
+well below 15 on Discovery.
+
+### 🔬 SEO spam is now a pattern, not an incident
+
+Pass 23 found gambling text on two domains. **This pass found it again**, on
+`rumahorkestrajogja.com`, and the other Buton Selatan results came from
+domain classes that should not be writing travel copy at all:
+
+| Domain pattern | What it actually is |
+|---|---|
+| `pafi-<place>.org` | **PAFI** is the Indonesian Pharmacists' Association. Hundreds of these subdomains exist and they publish SEO travel filler |
+| `viecmarketing24.com` | A marketing domain |
+| `rumahorkestrajogja.com` · `asmorobangun.com` | Blogs carrying unrelated gambling promotion |
+| `covid.fabriciano.mg.gov.br` *(pass 23)* | A **hijacked Brazilian government** domain |
+
+**Rule, now that it has recurred: the Indonesian travel web has a large SEO
+layer that paraphrases real places using invented detail.** Wabula's 16
+rests on one such page and is **flagged for it in the table above** — the
+place is real and in the regency's own listings, but *"2–3 hours from
+Bau-Bau then light trekking"* has one source of poor provenance and needs
+confirming before it is planned.
+
+### ⚠️ A fourth collision type: a place in the wrong regency again
+
+One Seram Bagian Barat listing includes **"Pulau Moa"**. **Pulau Moa is in
+Maluku Barat Daya** — it is where Tonweru, Liukety and Syota were scored in
+pass 13, roughly 600 km south. **Same error shape as Pantai Liang filed
+under Aru.**
+
+**That is twice now that a listicle has moved a real island between
+regencies**, and both times it was caught only by having already scored the
+real place. **The catalogue is now its own error-detector**, which is an
+argument for recording district and province on every entry that goes beyond
+avoiding duplicates.
+
+### Cut or distrusted
+
+**Waburi Park** *(Lapandewa)* — **popular and busy at weekends**, per
+Kompas. **Pantai Bahari** *(Sampolawa)* — one source calls the reef intact,
+**another says it is often crowded.** **Pantai Kairatu** *(Seram)* — beside
+the **Trans Seram road, 15 minutes from Waipirit port**, and marketed as
+family tourism. **Pantai Katembe** *(Buton Selatan)* — called a hidden gem
+by a marketing domain with **no village, no access and no water detail**.
+
+### Still open after 25 passes
+
+**Pulau Marsegu** *(SBB)* — snorkelling straight off the beach, no other
+detail. **Muna Barat, Kolaka Utara, Bombana, Seram Bagian Timur** — all
+four returned **nothing**, flagged **unsearched rather than empty**.
+**Mata Jitu** *(Pulau Moyo)* — **re-read pending** against the Amanwana
+finding from pass 23.
+
+**This takes the catalogue to 251 at 15 or above.**
