@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **218** |
+| **At 15+** | **221** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **218** |
+| **At 15+** | **221** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1089,3 +1089,59 @@ fourth time.
 
 Confirmed in passing: **Waimarang** holds at 17.5 — *"jernih dan berwarna
 biru tosca"*, in *"hutan yang sulit dijangkau."*
+
+---
+
+# ELEVENTH PASS — Papua Barat Daya, and two provinces cut on mechanism
+
+## Added
+
+| | D | C | /20 | Season | |
+|---|---|---|---|---|---|
+| **Danau Framu** *(Ayamaru, Maybrat)* | 8 | **9** | **17** | Jun–Sep | *"Sangat jernih dan berwarna biru tosca."* **"Tak banyak yang mengetahui keberadaan danau ini."** 158 km from Sorong |
+| **Danau Ayamaru** *(Doberai Peninsula, Maybrat)* | 7.5 | 8.5 | **16** | Jun–Sep | *"Keindahan bak kristal"* — a December 2025 source. ~170 km south of Sorong |
+| **Air Terjun Meyah** *(Tambrauw)* | 8.5 | 7.5 | **16** | Nov–Mar | *"Jarang dipublikasikan"*, and **the regency has built no tourist facilities there** |
+
+## Asmat and Mamberamo — cut on mechanism, not on missing data
+
+The Mamberamo runs **1,102 km from the Jayawijaya mountains to the Pacific**,
+and **Danau Rombebai and Danau Bira sit between its channels** — floodplain
+lakes on one of the largest sediment-carrying rivers in the world. CLAUDE.md,
+Colour question 2: **river sediment kills colour.** Asmat is tidal swamp,
+known for carving rather than water.
+
+**Neither is a research gap. Both are the wrong geology**, and they are
+recorded as cut rather than left unresolved, so no further passes are spent
+on them. *(Provincial sources do confirm Mamberamo Raya's ecotourism
+potential and note access is more limited than Jayapura or Biak — but no
+source anywhere describes clear water there.)*
+
+## Where the region is heading — a standing flag
+
+CLAUDE.md says to weigh **where a place is heading, not only where it is**.
+Two signals on Papua Barat Daya, both from 2026:
+
+- **Sorong Selatan was still mapping its tourism destinations as of July
+  2026** — the regency does not yet know what it has.
+- **Tambrauw is *"sedang membuka diri untuk pariwisata"*** — opening up.
+
+**Empty now, and both governments are working to change that.** Score these
+on today and revisit before booking.
+
+## The name-search rule, final tally
+
+Searching a province by name after regional sweeps returned nothing:
+
+| | Result |
+|---|---|
+| **Buru** | **4 entries**, one at 17 |
+| **North Kalimantan** | **2 entries**, one at 16.5 |
+| **Jambi** | **1 entry at 17** — Danau Kaco |
+| **Papua Barat Daya** | **3 entries**, one at 17 |
+| **Parigi Moutong** | **2 entries** |
+| Sumba Tengah | **Nothing** |
+| Asmat · Mamberamo | **Cut on mechanism** |
+
+**Six provinces searched by name, five produced, four produced a 16.5 or
+better.** The rule holds and is the single most productive habit found in
+this sweep after local-language searching itself.
