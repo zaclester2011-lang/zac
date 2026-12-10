@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **201** |
+| **At 15+** | **205** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **201** |
+| **At 15+** | **205** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -815,3 +815,52 @@ Not as a source of places — it found two the sweep already had, and only one
 genuinely new. **It is good as a crowd check.** Any place on it has been
 nationally broadcast, and on this scale that is a reason to look harder at
 the Crowd band, not a reason to score it higher.
+
+---
+
+# SIXTH PASS — Sumatran waterfalls, the Gaspar islands
+
+## The award warning, confirmed
+
+**Pulau Pahawang** — an API 2016 nominee for *Surga Tersembunyi*, and called
+*"the Maldives of Lampung"* — scores **13**. The source says it *"never runs
+short of visitors"*, with numbers spiking at weekends and school holidays.
+
+**That is the prediction made one pass earlier, tested and confirmed: an award
+nomination is a crowd signal.** Treat API appearances as a reason to check the
+Crowd band harder, never as evidence of hiddenness.
+
+## Added
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Air Terjun Sengkuang** *(Kepahiang, Bengkulu)* | 8.5 | 7.5 | **16** | Nov–Mar. 25 m. *"Posisi tersembunyi dan medan yang sulit membuat kawasan ini belum begitu populer"* |
+| **Pulau Kelapan** *(Selat Gaspar, Bangka Selatan)* | 8 | 8 | **16** | Apr–Oct |
+| **Curup Maung** *(Lahat, S Sumatra)* | 8 | 7.5 | **15.5** | Nov–Mar. Spring-fed, *"sangat jernih dan dingin"*, hidden behind coffee plantations and forest |
+| **Sungai Kandi** *(Hulu Kuantan, Riau)* | 8 | 7 | **15** | Nov–Mar |
+
+**Batu Dinding** revised 15 → **15.5**: a second source confirms a clear
+natural pool for swimming deep in forest, and advises bringing food because
+there are few warungs.
+
+## Cut
+
+**Pulau Pahawang** 13 *(see above)* · **Air Terjun Temam** 14 *(98 steps, a
+4 m pool)* · **Lubuk Nginio** 14.5 · **Batu Betiang** 14.5 *(2.5 m)* ·
+**Pulau Lengkuas** holds at 14 — a colonial lighthouse and *"a favourite
+destination for nature lovers and photographers"*.
+
+**Patisoni / Bukit Betabuh 12.5** deserves its own line. The falls are fine;
+they are **surrounded by oil palm plantation**. That is not a crowd and not a
+resort — it is the landscape itself, and the DNA's *"feeling of being alone in
+a massive beautiful world"* does not survive a monoculture. **Record
+plantation enclosure as a Discovery fault in its own right.**
+
+## A fourth seam
+
+A January 2026 article is titled ***"7 air terjun tersembunyi di Lahat yang
+belum banyak orang tahu"*** — seven hidden waterfalls in one regency, of which
+this pass names one. And **Hulu Kuantan** holds a cluster — **Lubuk Kula** and
+**Air Terjun Cupang** — described as *"masih menunggu untuk dieksplorasi."*
+
+**Unresolved after three attempts:** **Pulau Berhala** · **Gulamo** *(Kampar)*.
