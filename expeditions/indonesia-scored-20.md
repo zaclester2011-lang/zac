@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **231** |
+| **At 15+** | **235** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **231** |
+| **At 15+** | **235** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1643,3 +1643,75 @@ flooded quarry)* — **three "Blue Lakes" cut on three different grounds.**
 > cliff-ringed and snorkelled and was checked.
 
 **This takes the catalogue to 231 at 15 or above.**
+
+## Pass 19 — the north Sulawesi arc between Gorontalo and Minahasa
+
+**Two regencies with no entries, both in the gap this catalogue had left
+between Gorontalo (swept twice) and the Minahasa islands.** Bolaang
+Mongondow, North Sulawesi, and Tolitoli, Central Sulawesi. **Four scored,
+five recorded unscorable, one cut.**
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Dolangan / Panjang** *(Tolitoli Utara)* | 8.5 | 8 | **16.5** | **Uninhabited.** White sand, clear sea, facing Taragusung at Desa Santigi |
+| **Pulau Laga** *(Nuangan, Boltim)* | 8 | 8 | **16** | *"Laut jernih dengan warna kebiruan"* — clear and blue |
+| **Pulau Salando** *(Tolitoli)* | 8 | 8 | **16** | *"Dikelilingi air laut yang tenang dan jernih"* |
+| **Pantai Tolundadu** *(Bolsel)* | 7.5 | 8 | **15.5** | *"Jernih dan berwarna biru kehijauan"*. 30–40 min from Bolaang Uki, **part of the road still dirt** |
+
+**Colour 8 on all four, and none of them higher.** Every source says clear,
+and *blue* or *blue-green*; **not one says turquoise.** That is the Preveli
+rung — clear but not turquoise — and it holds four times over without
+anybody inventing a 9.
+
+### Tolundadu's Build, from a resident rather than a brochure
+
+The strongest single line found in this pass is a local in Bolsel saying the
+facilities are ***"sangat kurang dan belum memadai"*** — very lacking and
+not yet adequate. **That is a first-hand dated complaint, which is the
+evidence class this file ranks above everything else**, and for Build it is
+worth more than any number of listings calling a place untouched. A
+complaint about missing facilities is a *recommendation* on this scale.
+
+### 🔬 Why Tolitoli proves per-place scoring over per-region
+
+One regency, two islands, and they sit **two and a half points apart**:
+
+- **Pulau Dolangan — 16.5.** Uninhabited, boat required, nothing built.
+- **Pulau Lutungan — 14, cut.** *"Tidak jauh dari pusat kota"*, popular,
+  clear water and good snorkelling — and that is exactly the problem. The
+  water is fine; the place is a short hop from town and everybody goes.
+
+**Same regency, same sea, same water colour, and a region-level score would
+have averaged them into one wrong number.** This is the argument against
+ever scoring a destination rather than a water body, made cleanly.
+
+### Recorded, Colour unproven — not inferred
+
+Five places where the Discovery evidence is good and **no source describes
+the water at all.** Inferring a colour from the neighbours is precisely the
+**Vundwe error** — given 27 because it was a Menai Bay island, researched and
+actually 20. So these are listed, not scored:
+
+| | Discovery evidence |
+|---|---|
+| **Pantai Abadi** *(Boltim)* | **4 hours overland from Manado, then 30 min by local boat.** At the far end of the regency, *"masih terjaga keasliannya jauh dari keramaian"*. **Discovery 8.5** — the best of the five |
+| **Pantai Diule** *(Tolitoli Utara)* | **Barely developed, and the road is still hard to travel**, especially from Tolitoli town |
+| **Pantai Patokan** *(Desa Jiko, Nuangan)* | *"Masih terbilang perawan dan belum banyak dikunjungi wisatawan"* |
+| **Pantai Dami** *(Desa Kombot, Pinolosian)* | *"Belum banyak tersentuh pelancong dan wisatawan"* |
+| **Pulau Lingayan** *(Tolitoli)* | The outermost island north of Tolitoli, and **the only inhabited one of its three** — so Discovery ~7.5, not higher |
+| **Pulau Kabetan** *(Tolitoli)* | *"Masih asri"*, and that is the whole of it |
+
+**Pantai Abadi is the one to chase.** A four-hour drive plus a boat leg to
+the end of a regency is a Discovery 8.5 on the evidence already in hand —
+**a single description of the water would likely make it a 16.5 or 17.**
+
+### Buol remains genuinely unsearched
+
+Two queries aimed at **Kabupaten Buol** returned **nothing about Buol** —
+both times the results were Tolitoli, including from *Butol Post*, a
+Buol-based outlet writing about its neighbour. **That is not evidence Buol is
+empty**, it is evidence the search has not reached it. Added to the open
+list rather than written off, with the spelling warning from pass 17
+attached: **Buol · Boul · Butol** all appear.
+
+**This takes the catalogue to 235 at 15 or above.**
