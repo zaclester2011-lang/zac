@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **244** |
+| **At 15+** | **249** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **244** |
+| **At 15+** | **249** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -2101,3 +2101,94 @@ mechanism and a famous one; **left out pending a crowd figure**, per the
 fame rule.
 
 **This takes the catalogue to 244 at 15 or above.**
+
+## Pass 24 — Yapen and Nabire: five entries and a mechanism conflict
+
+**Kepulauan Yapen** and **Nabire** had no entries. Nabire is the gateway to
+**Cenderawasih**, which is already in the catalogue, so the regency around it
+being blank was a gap of the same kind as Maluku Barat Daya.
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Aiwai** *(Yapen)* | 8.5 | 8 | **16.5** | *"Jarang terjamah"* — clear blue water, white sand, unpolluted |
+| **Teluk Mioka** *(Yapen)* | 8 | 8.5 | **16.5** | ***"Gugusan pulau karang kecil di air yang sangat jernih"*** — small karst islets in very clear water |
+| **Pulau Mandena** *(Yapen)* | 8 | 8 | **16** | *"Masih sangat terjaga keasriannya"*, soft white sand, green hills |
+| **Teluk Sarawandori** *(Yapen)* | 7 | 8.5 | **15.5** | ***"Airnya berwarna tosca yang jernih dan tenang."*** **10 km overland from Serui** |
+| **Air Terjun Mantembu** *(Yapen)* | 7.5 | 7.5 | **15** | Rainforest, clear and cold — **and the favourite bathing spot of local people.** Nov–Mar |
+
+### Sarawandori: an explicit toska, held down by 10 km of road
+
+**Colour 8.5** on a direct turquoise statement, and **Discovery 7** because
+it is **ten kilometres by road from the regency capital.** That is the
+Preveli rung — a road reaches it, nothing is sold, few people come — and it
+is the second time in two passes that a genuine toska reading has been
+capped by proximity. **Enabara 14.5 on a trunk road, Sarawandori 15.5 at
+10 km from town.** The column is doing its job.
+
+### Teluk Mioka carries the "mini Raja Ampat" flag
+
+The source compares it to a miniature Raja Ampat. `CLAUDE.md` says to
+**discount that now** rather than later, because a place marketed as the
+next Raja Ampat is about to get busier. **Applied as a discount to Discovery
+(8 rather than 8.5), not as a disqualification** — the difference from
+Apparalang, cut last pass on the same nickname, is that Apparalang is 40
+minutes from Bulukumba town and Mioka is a karst archipelago in Yapen.
+**The nickname is a trajectory warning; what cuts a place is where it sits.**
+
+### 🔴 Pantai Sowa, Nabire — a mechanism conflict, not scored
+
+The source says **tame sharks you can swim with**, and water *"sangat jernih
+dan alami."*
+
+**Those two claims probably cannot both be true.** Nabire sits on
+**Cenderawasih Bay**, and its swimmable sharks will be **whale sharks** —
+the ones that gather under the fishing platforms there. And this file has
+already ruled on that water:
+
+> **Mafia's whale sharks score Colour 4** *"precisely because plankton-rich
+> water is grey-green by definition."*
+
+**Whale sharks are where the plankton is. Plankton is what makes water
+grey.** So either the sharks are not whale sharks, or the water is not
+*sangat jernih* — and a travel page calling it clear is not evidence against
+the biology.
+
+**Not scored, and recorded as a conflict rather than a gap**, because the
+resolution is checkable: establish the species and the Colour follows. If
+they are whale sharks, Sowa is a **Colour 4–5 place** whatever its
+Discovery, and it fails the weak-link flag.
+
+*(It would still be a superb day. Swimming with whale sharks is exactly the
+"something to do" the DNA asks for. It is just not a turquoise day, and the
+two should not be confused.)*
+
+### ❌ Pantai Erari *(Nabire, Distrik Makimi)* — 14.5, cut on its own source
+
+White sand, blue-green water, *"suasana yang tenang dan alam yang masih
+asri"* — **and the same sentence lists pondok, toilets and homestays.**
+
+**Build 2–3, stated by the source that is recommending it.** Discovery ~6.5.
+**The cut needs no further research**, which is the useful kind: a page that
+lists the facilities while calling a place untouched has answered question 2
+of the Discovery checklist for you.
+
+### ⚠️ All five Yapen entries rest on thin sourcing — stated, not hidden
+
+**None of these five has a dated first-hand account, a visitor figure, or a
+`Dinas Pariwisata` number.** Worse, the source mix is unusual: two came from
+**dprdkepulauanyapen.id — the regency *parliament's* website** — which is not
+a tourism authority and is an odd host for travel copy, and the rest from
+blogs, one of them a travel wiki with a single entry per place.
+
+**Carried at their numbers with that in writing**, the way Niamembe was and
+the Maluku Barat Daya four were. **Yapen is now the largest block of
+thinly-evidenced entries in the catalogue** — five places, one weak source
+each. If any region needs a person rather than a query, it is this one.
+
+### Distrusted
+
+**Pantai Manabay** *(Serui)* — **35 minutes from Serui and a long-standing
+local destination**, which the source says outright makes it busier than
+anything else on its own list.
+
+**This takes the catalogue to 249 at 15 or above.**
