@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **213** |
+| **At 15+** | **217** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **213** |
+| **At 15+** | **217** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -966,3 +966,59 @@ Makariki's two hours and 3 km restated.
 searching and four entries each when searched by name.** Regional sweeps miss
 whole islands. **Any province that has returned nothing should be searched
 directly before it is believed to be empty.**
+
+---
+
+# NINTH PASS — the Misool lakes resolved, and a correction
+
+## The Misool marine lakes — the real figures
+
+**Purba & Haryono surveyed five**, and five is the full named set. Hard
+numbers at last:
+
+| | Area | Depth | Distance from the sea | Jellyfish |
+|---|---|---|---|---|
+| **Lenmakana** | 1.25 ha | **18 m** | **55.8 m** | *Mastigias papua* abundant |
+| **Karawapop** | 0.57 ha | 4.5 m | **23.9 m** | Abundant — **population lost in the 2015 El Niño** |
+| **Keramat** | — | — | 109 m from the shoreline, on Pulau Keramat | — |
+| **Balbullol** | — | **The deepest of all Misool's sea lakes** | — | **"Alienated, and has never been studied"** |
+| **Lenkafal** | — | — | — | — |
+
+The lake water enters from the sea **through underground cavities formed
+before the Holocene**.
+
+### ⚠️ Correction to the fourth pass
+
+The fourth pass recorded **"puluhan — dozens — of anchialine lakes in
+Misool"**. That came from a secondary source. **The research surveyed five,
+and five are named.** The seam is smaller than claimed here two passes ago,
+and that entry should be read with this correction attached.
+
+**What survives as a lead is narrower and better:** **Danau Balbullol is the
+deepest sea lake in Misool and has never been studied.** Recorded separately
+from the Balbulol karst islets.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Danau Balbullol** | 9 | 8 | **17** | Deepest of the Misool lakes, unstudied, *"alienated"*. Oct–Apr |
+
+### Climate risk on both jellyfish lakes
+
+**Lenmakana's stingless jellyfish have vanished several times on rising
+temperatures, and Karawapop's went in the 2015 El Niño** — hot winds raised
+the water temperature. Both 17s carry this, the way Vumawimbi carries its
+permitted-but-unbuilt resort.
+
+## Added elsewhere
+
+| | D | C | /20 | Season | |
+|---|---|---|---|---|---|
+| **Danau Kaco** *(Kerinci Seblat, Jambi)* | 8.5 | 8.5 | **17** | Nov–Mar | *"Air jernih kebiruan."* **Jambi had returned nothing in eight passes** |
+| **Air Terjun Mokokawa** *(Banggai)* | 8 | 7.5 | **15.5** | Nov–Mar | *"Pesona alam tersembunyi di jantung Banggai"* |
+| **Air Terjun Pabeti Lakera** *(Desa Delo, Wewewa Selatan)* | 7.5 | 7.5 | **15** | Nov–Mar | Sumba Barat Daya |
+
+**Jambi proves the eighth pass's rule again:** nothing across eight regional
+sweeps, then a 17 when searched by name.
+
+Still unresolved by name: **Sumba Tengah** · **Parigi Moutong** · **Papua's
+Asmat and Mamberamo**.
