@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **205** |
+| **At 15+** | **207** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **205** |
+| **At 15+** | **207** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -864,3 +864,49 @@ this pass names one. And **Hulu Kuantan** holds a cluster — **Lubuk Kula** and
 **Air Terjun Cupang** — described as *"masih menunggu untuk dieksplorasi."*
 
 **Unresolved after three attempts:** **Pulau Berhala** · **Gulamo** *(Kampar)*.
+
+---
+
+# SEVENTH PASS — Lahat and Hulu Kuantan
+
+## Lahat: 75 waterfalls, and a landscape going
+
+**Lahat is nicknamed "Negeri Seribu Air Terjun"** — the land of a thousand
+waterfalls — and **Mongabay records 75**, adding that the count will rise
+*"sejalan dengan penemuan sejumlah air terjun yang belum terakses di dalam
+hutan rimbanya."* The seven-waterfall article found in the sixth pass is a
+fraction of it.
+
+⚠️ **The same source records why the seam is worth less than the number
+suggests:** *"banyak hutan di sekitar air terjun di Kabupaten Lahat yang rusak
+akibat dibuka untuk perkebunan maupun aktivitas pertambangan batubara."*
+**Plantation clearing and coal mining are damaging the forest around many of
+them.** This is the Patisoni fault at regency scale — **the seam is degrading
+while it is being found**, and anything scored here should be scored on what
+the landscape is now, not on the waterfall alone.
+
+## Added
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Lubuk Kula** *(Desa Sungai Kelelawar, Hulu Kuantan)* | 9 | 7.5 | **16.5** | Nov–Mar. **Four hours on foot**, per a first-hand trip report |
+| **Curup Buluh** *(Lahat)* | 8 | 7.5 | **15.5** | Nov–Mar. Also **Curup 7 Tingkatan** — seven rock steps. Named for the bamboo around it |
+
+## Hulu Kuantan — a small, finishable seam
+
+The village tourism group (Pokdarwis) in Sungai Kelelawar has explored
+**Lubuk Kula · Lubuk Sako · Lubuk Samak · Air Terjun Cupang**, and the article
+says they *"remain open for further exploration."* Sungai Kandi charges
+**Rp2,000** to enter — village-run, not commercial, which is a good sign on
+Build.
+
+Cut: **Air Terjun Batang Koban** 14.5 · **Guruh Gemurai** 14 *(a known
+Kuansing attraction with facilities)*.
+
+## A safety flag
+
+A Lahat news item reads ***"Pelajar SMK Hilang Saat Mandi di Air Terjun Grand
+Canyon Lahat"*** — a school student went missing while bathing there.
+**Grand Canyon Lahat is not entering this catalogue without a proper look.**
+Record drowning reports the way closures and advisories are recorded: they are
+planning information, and they outrank a pretty description.
