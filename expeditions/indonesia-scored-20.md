@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **238** |
+| **At 15+** | **243** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **238** |
+| **At 15+** | **243** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1882,3 +1882,102 @@ regency, white sand and boulders, **close to Dobo and easy to reach.**
 figure in everything but numbers.
 
 **This takes the catalogue to 238 at 15 or above.**
+
+## Pass 22 — South Sulawesi's east coast gives nothing, and Nagekeo gives five
+
+Two regions in one pass, with opposite results that explain each other.
+
+### ❌ Bulukumba, Sinjai and Bone — zero entries, and the reason is a rule
+
+**Nothing on South Sulawesi's east coast clears 15.** Not one place, from a
+coast with islands, cliffs and clear water.
+
+| | Why it failed |
+|---|---|
+| **Tebing Apparalang** *(Desa Ara, Bontobahari)* | Limestone cliffs over clear sea, 40 min from Bulukumba town, *"belum terlalu ramai"* — **and billed as "Raja Ampat-nya Bulukumba."** `CLAUDE.md` says to discount a place being marketed as the next Raja Ampat **now**, because it is about to get busier. **~14.5** |
+| **Pantai Ujung Tiro** | 40 km and an hour from town, and **rocky with no sand at all.** No pale bottom, no turquoise — the Colour mechanism settles it before access matters. **~14.5** |
+| **Pantai Mallenreng** *(Desa Panaikang, Sinjai)* | *"Cukup ramai, terutama akhir pekan."* A crowd figure in all but numbers |
+| **Pantai Bulokkong** *(Tellulimpoe, Sinjai)* | **Opened as a destination in late 2019** and closed during the pandemic. A place that was *opened* is managed |
+| **Tanjung Bira · Pantai Koka · Magepanda** | Widely known; Magepanda is **30 minutes from Maumere** |
+| **Darubiah · Kahayya** | A tourism village and a 1,323 m mountain spot. **Neither is water** |
+
+> **The rule this pass earns: distance from the provincial capital predicts
+> failure better than any other single fact.** Bulukumba and Sinjai are
+> three to five hours from Makassar on good roads, and everything on that
+> coast is either developed, busy at weekends, or being marketed. Compare
+> **Nagekeo below** — comparable coastline, four times further from anywhere,
+> and it produced two 16.5s.
+
+### ✅ Nagekeo, Ngada and Sikka — five entries
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* | 8.5 | 8 | **16.5** | **Uninhabited.** White sand, clear water, **1½ hours by hired boat** from Pesisir Kaburea |
+| **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* | 8.5 | 8 | **16.5** | **No vehicle road exists.** Hire a fisherman's motorboat, or walk the shore |
+| **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* | 8 | 7.5 | **15.5** | 30 m, **2 km from the main road**, *"belum banyak terekspos"*, facilities limited. **Nov–Mar** |
+| **Pantai Wairterang** *(Sikka)* | 7.5 | 8 | **15.5** | *"Masih jarang dikunjungi"*, water ***"sangat jernih"***, green hills around it |
+| **Pantai Ena Gera** *(Mauponggo, Nagekeo)* | 7 | 8 | **15** | White sand, clear water — **and rice fields around it** |
+
+### Pantai Ena Bhala has the cleanest Access evidence in the catalogue
+
+> ***"Karena belum ada akses jalan kendaraan, maka kita harus berjalan kaki
+> menyusuri pantai"*** — because there is no vehicle road, you have to walk
+> along the shore. The alternative is hiring a fisherman's motorboat.
+
+**No road at all is a stronger statement than any amount of "secluded".**
+It answers question 3 of the Access checklist — *how far is the nearest
+vehicle from the water* — with *there isn't one*, and it answers question 4,
+*can a coach get there*, outright.
+
+### Ena Gera held to Discovery 7 by rice fields, on precedent
+
+The sources are good: white sand, clear water, about **2 hours by motorbike
+from Ende**. What caps it is that it sits among **sawah** — rice paddy.
+
+**This file has already made that ruling twice.** **Air Terjun Weekacura**
+was moved three times and settled at **14** on precisely this: *"di tengah
+area persawahan yang luas, tidak di hutan atau tebing"* — in the middle of
+wide rice fields, not in forest or on a cliff. And **Patisoni** took 12.5
+for oil-palm enclosure. **Cultivated land conceals nothing**, and
+concealment is the Discovery discriminator. Ena Gera keeps a 15 because the
+water evidence is explicit; it does not get an 8.
+
+### ⚠️ Flags on two of the five
+
+**Pantai Wairterang** — the source places it on **south Sikka**. Wairterang
+is on the island's **north coast, east of Maumere**, and is known for a
+**WWII Japanese shipwreck dive**. If dive operators work it, Build is 2–3
+and the 15.5 falls. **Scored provisionally, with the build check named.**
+This is the **Pantai Liang error from pass 21 in a milder form** — a source
+putting a real beach on the wrong coast.
+
+**Pulau Kinde's boat** is a 1½-hour charter from Pesisir Kaburea, with no
+scheduled service found. That is the Samber Gelap pattern: **the charter is
+the crowd throttle**, and it is also the cost and the reliability risk.
+
+### ⚠️ Pulau Sembilan — a third one
+
+**Pulau Sembilan, Sinjai** *(South Sulawesi)*, with its Larea-rea
+snorkelling. The catalogue already notes **Pulau Sembilan, South
+Kalimantan** and **Danau Mangiatan at Pulau Sembilan, Komodo**. **Three
+places, three provinces, one name** — in a file that found two Pulau Panjang
+two passes ago and two Rani one pass ago. The district-and-province rule
+from pass 21 is now carrying real weight.
+
+### Recorded, one column unproven
+
+| | |
+|---|---|
+| **Pantai Pasir Putih Dai Dewa** *(Nagekeo)* | **No toilets and no signage** — Build 0, and the absence of signage is a genuine hidden signal. **Discovery ~8.** The name establishes white *sand*; **no source describes the water**, and sand is not a colour reading |
+| **Pantai Nangaroro** *(Nagekeo)* | **Colour is the proven column here** — clear, calm, good snorkelling — and **access is unknown.** It shares a name with the district town, which usually means roadside. The inverse of Dai Dewa, and the third such pair in the file |
+| **Pulau Enu** *(Aru)* | Still the best-evidenced unscored place: 84% coral cover, both columns open |
+
+### Ende returned nothing, and that is not a finding
+
+**Not one Ende result** came back across a search that produced nine places
+from its neighbours. Ende holds **Kelimutu** — already cut at Water 1 for
+being a crater lake you can only look at — but a regency with a famous
+volcano and two coasts is not empty. **Recorded as unsearched, the way Buol
+was**, and Buol produced a 16 on the next attempt.
+
+**This takes the catalogue to 243 at 15 or above.**
