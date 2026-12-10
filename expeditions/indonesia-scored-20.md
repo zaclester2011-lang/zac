@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **221** |
+| **At 15+** | **222** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -319,7 +319,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **221** |
+| **At 15+** | **222** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1145,3 +1145,31 @@ Searching a province by name after regional sweeps returned nothing:
 **Six provinces searched by name, five produced, four produced a 16.5 or
 better.** The rule holds and is the single most productive habit found in
 this sweep after local-language searching itself.
+
+## Pass 12 — the general web is exhausted
+
+A final sweep on the broad terms *(`wisata tersembunyi`, `belum ramai`,
+"hidden Indonesia")* returned seven places. **Six were already in this
+catalogue.** That is the clearest signal yet that the general-interest web
+has been worked out, and that anything further has to come from the three
+named seams below, from a province-by-province name search, or from somebody
+standing in the water.
+
+The one new entry:
+
+**Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* — **15.5**
+
+A natural saltwater rock pool on the seaward side of the Kiluan headland,
+filled and flushed by the swell over a shelf of dead coral and volcanic rock.
+Reached on foot over the headland from Kiluan Negeri — around 30 minutes,
+steep, no road to it and nothing built at the pool. Discovery **8**: the
+terrain conceals it until you are on the rim, and the walk is real without
+being committing. Colour **7.5**: clear and green-blue over pale rock rather
+than turquoise over sand, and no independent source calls it turquoise.
+
+⚠️ **Open water on an exposed coast.** The pool is swimmable at low swell and
+dangerous at high — drownings are reported on this stretch. Check the state
+of the sea on the day, and treat **Teluk Kiluan itself as a 14 and cut**:
+it is dolphin-boat tourism, which is the opposite of this.
+
+**This takes the catalogue to 222 at 15 or above.**

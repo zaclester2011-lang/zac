@@ -131,7 +131,9 @@ with swimmability as a gate.** Bar of 15.
 
 **It has been tested twice out of sample.** Two Italian coves were scored in
 writing before the ratings were revealed: **mean error 0.75**, with Discovery
-exact both times and Colour running a consistent **+1.0**, a bias that is
+exact once and half a point harsh once, and Colour running **+1.0** both
+times — off two different methods, so a reading habit rather than a
+photographic artefact. A bias that is
 recorded rather than corrected because it is uniform and therefore does not
 affect ranking.
 
