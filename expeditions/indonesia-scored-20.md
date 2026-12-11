@@ -1,0 +1,2411 @@
+# Indonesia — the /20 catalogue
+
+**Status: RE-SCORED onto Discovery + Colour, December 2026**
+
+| | |
+|---|---|
+| **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
+| **Bar** | **15** |
+| **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
+| **At 15+** | **251** |
+
+> **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
+> records **totals only** — no Discovery · Colour · Water split per place. So
+> this is a **re-score, not a conversion**: there was nothing to convert from.
+> That file stays as the August 2027 trip record. This one is the catalogue.
+
+> **Confidence.** Only **Sombori, Labengki and Lake Matano** were researched
+> fresh. Everything else is judged from the recorded notes plus the sweep.
+> Treat the rest as provisional until checked.
+
+> **Known bias: Colour runs +1.0.** Measured against Zac at Baia di Ieranto
+> and Bagni della Regina Giovanna, Discovery was exact and Colour was a point
+> high both times. Deliberately **not corrected** — see CLAUDE.md. The bias
+> looks uniform, so the ranking holds. Where two places tie, the one with a
+> hard figure from the place itself beats the one scored off an adjective.
+
+---
+
+## THE NINE AT 18
+
+| | Region | Note |
+|---|---|---|
+| **Sombori** | C Sulawesi | No accommodation, shop or fee. ~20 visitors a day |
+| **The Five Lagoons** | Sombori | |
+| **Gua Allo** | Sombori | Turquoise pool inside a cave |
+| **Padaido** | Biak, Papua | 54 islets, no hotels |
+| **Telo (Batu) Islands** | Sumatra | No rivers, no towns — clearer than anywhere on Nias |
+| **Jaco Island** | Timor-Leste | Uninhabited, sacred, nobody stays overnight |
+| **Wayag** | Raja Ampat | ⛔ **Kawei blockade since July 2025** |
+| **Ayau** | Raja Ampat | Far-north atolls. August-closed |
+| **Widi** | Maluku | Crossings dangerous May–Sep |
+
+---
+
+## WHAT THE RE-SCORE CHANGED
+
+**Demoted below the bar** — every one famous, accessible or built on:
+Lake Matano 13.5 *(Vale's nickel mine on it; chromium-3 in the runoff)* ·
+Bunaken 14 *(sells out months ahead)* · Lake Poso 13 · Sungai Tamborasi 12.5 ·
+Padar/Pink Beach 14 · Kelingking & Broken Beach 13 · Crystal Bay 12.5 ·
+Nusa Lembongan 11 · Teluk Saleh 12 *(whale sharks mean plankton — the Mafia
+lesson)* · Kri 13.5 · Arborek 13 · Piaynemo 14.5
+
+**Promoted** — overwhelmingly remote places the old system punished for being
+hard to reach: Takabonerate 17.5 · Pulau Anano 17.5 · Moromaho 17.5 ·
+Rondo 17 · Pulau Pisang & Pantai Komang 16.5 *(Enggano)* · Atauro 16.5 ·
+Nirun 16.5 · Kali Biru 16 · Mursala 15.5 · Atecru 15.5 · Friwen Wall 15.5 ·
+Mata Jitu 15
+
+---
+
+## THE SIX-ISLAND SWEEP — December 2026
+
+`indonesia-2027.md` flagged six islands as **never swept**: *Rote · Savu ·
+Timor · Alor · Lembata · Sumba*, noting "two of Zac's three catches were in
+this block". Swept in Indonesian. **Thirteen new entries at 15+, and two
+existing entries corrected downward.**
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Tolanamon** *(Rote)* | 8 | 8.5 | **16.5** | Lagoon ringed by land and islands |
+| **Mulut Seribu** *(Papela, Rote Timur)* | 8.5 | 7.5 | **16** | Labyrinth of clear water through karst islets, "the Raja Ampat of NTT". **Boat only, Rp500k–1m. Tidal — out before 15:00 or the labyrinth floods** |
+| **Pantai Rae Mea** *(Savu)* | 8 | 8 | **16** | 3 km from Rae Nalai traditional village |
+| **Pantai Kepo** *(Savu)* | 8 | 8 | **16** | Halla Paji, Liae |
+| **Pantai Lingal** *(Alor)* | 7.5 | 8.5 | **16** | *"pasir putih, air biru toska"* — Halerman, Alor Barat Daya |
+| **Pantai Ternate** *(Alor)* | 7.5 | 8.5 | **16** | Quiet, white sand, clear |
+| **Pantai Tiga Warna / Puntaru** *(Pantar)* | 8 | 8 | **16** | Reached by crossing to Pulau Marisa |
+| **Watu Bella** *(Sumba Barat)* | 7.5 | 8 | **15.5** | *"belum ramai wisatawan"*, big coral rock, far southwest |
+| **Air Terjun Mataru** *(Alor)* | 8 | 7 | **15** | 1.5 km into forest, 7 m. **Free, no toilets, no warung** |
+| **Air Terjun Lodovavo** *(Lembata)* | 8 | 7 | **15** | 50 m, mid-forest, swimmable pool |
+| **Air Terjun Oehala** *(Timor, TTS)* | 7 | 8 | **15** | **Seven tiers, a natural pool at each**, limestone you can sit under |
+| **Air Terjun Weekacura** *(Sumba Barat Daya)* | 7 | 8 | **15** | Spring-fed terraced natural pools, 45 min from Tambolaka. **Revised up from 13** — first read called it "a waterfall in rice fields" |
+| **Pantai Bean** *(Lembata)* | 7 | 8 | **15** | Compared to Phuket — a promotional line, discounted |
+
+### Corrected downward by the sweep
+
+| | Was | Now | Why |
+|---|---|---|---|
+| **Pantai Napae** *(Savu)* | 16.5 | **~13** | *"di Seba"* — the **town centre**, with homestays and gazebos. Scored as remote Savu. Wrong |
+| **Pantai Maimol Bai Usman** *(Alor)* | 16 | **~14** | **15 minutes by motorbike from Kalabahi**, the district capital. "Rarely visited" was the only evidence and it does not survive |
+
+### Cut by the sweep
+
+**Danau Merah** *(Ndana)* — *"coklat kemerahan, rasa payau"*: brown-red and
+brackish · **Air Terjun Oenesu** *(Kupang)* — four tiers and natural pools,
+but *"sampah menjadi masalah serius"* and heavy lime · **Kolam Susuk**
+*(Belu)* — a natural pool used for **milkfish farming**, which is the Uzi
+problem · **Waikelo Sawah** *(SBD)* — an irrigation weir ·
+**Tuti Adagae** and **Gunung Sirung** hot springs — 37–99 °C, and hot springs
+are not the DNA · **Kelabba Maja** *(Savu)* and **Tuamese** *(TTU)* —
+viewpoints, no water to get into
+
+### Still unresolved — found but not scoreable
+
+Danau Undun *(Tapuafu, Landu Leko)* · Danau Peto · Danau Ledulu *(a Rote
+snake-necked turtle release site — critically endangered, probably
+inappropriate)* · Danau Lendo Oen · Air Terjun Tanirang *(Pantar)* ·
+Air Terjun Bonemnaisio *(TTU)* · Air Terjun Kolana *(Alor, 14.5)* ·
+Lie Mabala Cave *(Savu)* · Gelanalalu *(Savu)* · Pantai Sebanjar,
+Pantai Lawolein, Pantai Waijarang, Pantai Lolong, Pantai Nubi, Pantai Wai Lei
+*(Lembata)* · Motadikin *(Malaka)* · Tablolong *(Kupang)* · Bull Rock ·
+Pulau Ndao *(Rote)*
+
+---
+
+## THE HOLE THAT CANNOT BE FILLED
+
+`indonesia-2027.md` says **~360 water bodies catalogued nationwide**, but only
+held *"everything scoring 26+ that is in season in August"*. Counting the
+excluded, cut and closed-in-August blocks, **~194 are named in writing. The
+other ~166 are gone** — they were in a conversation that was compacted.
+
+Checked and confirmed irrecoverable, December 2026:
+
+- **Git history** — the earliest version of the file is 288 lines and already
+  carries the "never written down" warning. It never held more.
+- **The surviving index** — `site/d/2, 7, 41, 42` hold **3,370 Indonesian
+  rows**, but only **79 have a measured colour** and the water-shaped ones are
+  Kuta Beach, **Beach Walk Mall**, a dive shop, a clothing shop and a housing
+  estate, concentrated in Badung and Klungkung. The index maps the developed
+  parts and misses exactly the places this catalogue is about — the same
+  failure as Wayag, where "Overture maps nothing there".
+
+**The only route back is re-research**, and the sweep above is the first pass
+of it. One pass over six islands found thirteen places at 15+ and corrected
+two. Other regions have never been swept at all.
+
+---
+
+## THE NATIONAL SWEEP — December 2026
+
+After the six islands, every remaining region was swept in Indonesian.
+**Thirty-seven more entries at 15+.** All provisional — judged from the sweep's
+own sources, not researched individually.
+
+### Sulawesi — 8
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Laguna Tobelo** *(Labengki)* | 9 | 8.5 | **17.5** | **Enterable only through a cave, and only at full low tide.** Rarely visited for that reason |
+| **Danau Maobu** *(Buton Tengah)* | 8 | 8 | **16** | Ringed by dry karst cliffs, Desa Lalibo |
+| **Air Terjun Tumburano** *(Wawonii)* | 8 | 7.5 | **15.5** | Multi-tier, *"masih asri dan alami"* |
+| **Pantai Lakadao** *(Buton Selatan)* | 7.5 | 8 | **15.5** | |
+| **Pantai Labobo** *(Buton Tengah)* | 7.5 | 8 | **15.5** | Distinct from Labobo in Banggai |
+| **Pulo Dua** *(Banggai)* | 7 | 8.5 | **15.5** | Promoted since a 2017 festival — discounted for it |
+| **Air Terjun Namu** *(Konawe Selatan)* | 7.5 | 7.5 | **15** | Flows through the long dry season. A former fish-bombing village |
+| **Pusentasi** *(Towale, Donggala)* | 6.5 | 8.5 | **15** | A giant natural sea-well, 50 km from Palu |
+
+Cut: **Danau Sombano** *(Kaledupa)* 13.5 — brackish, blood-red shrimp habitat.
+
+### Maluku & Papua — 11
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Teluk Toran** *(Fakfak)* | 8.5 | 8.5 | **17** | Karst islands hung with Papuan orchids |
+| **Pulau Venu** *(Kaimana)* | 8.5 | 8.5 | **17** | Lagoon and fine sand |
+| **Pulau Liwo** *(Halmahera Tengah)* | 8.5 | 8.5 | **17** | *"Masih jarang terekspos"* |
+| **Teluk Sebakor** *(Fakfak)* | 9 | 7.5 | **16.5** | A limestone cave **whose roof has collapsed**; thousands of bats |
+| **Namatota lagoon** *(Kaimana)* | 8.5 | 8 | **16.5** | *"Laguna tersembunyi"*, mangrove and karst wall paintings |
+| **Pulau Kokoya** *(Morotai)* | 8 | 8.5 | **16.5** | Small, uninhabited |
+| **Air Jodoh Ninifala** *(Seram)* | 9 | 7 | **16** | A lake at the foot of Gunung Binaiya |
+| **Danau Tebing Makariki** *(Seram)* | 8.5 | 7 | **15.5** | 3 km and two hours on foot, Desa Hatu |
+| **Air Terjun Wafsarak** *(Biak)* | 7.5 | 8 | **15.5** | *"Air biru kehijauan yang bersih dan jernih"* |
+| **Pantai Harlem** *(Jayapura)* | 7.5 | 8 | **15.5** | |
+| **Air Terjun Hoko** *(Kei)* | 7.5 | 7.5 | **15** | |
+
+**Teluk Triton revised 16.5 → 17.** Universitas Papua research records **more
+coral and reef-fish species than Raja Ampat**, and no dive or snorkel gear is
+available locally — you carry your own.
+
+Cut: **Air Panas Tehoru** — a hot spring, not the DNA. **Pantai Ora** stays at
+13.5; the "Maldives of Indonesia" tag confirms it rather than rescuing it.
+
+### Sumatra — 6
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Danau Laut Tinggal** *(Pasaman Barat)* | 8.5 | 7.5 | **16** | Found by German researchers with an Andalas University expedition club |
+| **Air Terjun Lubuk Bulan** | 8 | 8 | **16** | A crescent-shaped pool under a 50 m fall |
+| **Air Terjun Jeruk Manis** *(Bengkulu Selatan)* | 8 | 7.5 | **15.5** | 50 m, trekking in |
+| **Air Terjun Siluman** *(Langkat)* | 8 | 7.5 | **15.5** | *"Jernih kehijauan"* |
+| **Air Terjun Lubuk Hitam** *(Solok)* | 7.5 | 7.5 | **15** | Three tiers, walk-in |
+| **Air Terjun Limbong** *(Samosir)* | 8 | 7 | **15** | Access undefined |
+
+Cut: **Teluk Kiluan** *(Lampung)* 14 — wild dolphins, but it is boat tourism.
+
+### Kalimantan — 6
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Riam Bedawan** *(Landak, Kalbar)* | 9 | 7.5 | **16.5** | **Seven tiers**, deep forest, *"akses jalan termasuk sulit"* |
+| **Danau Dua Rasa** | 8 | 8 | **16** | Salt over fresh — the Labuan Cermin mechanism |
+| **Air Terjun Inih** *(Barito Utara)* | 8 | 7.5 | **15.5** | Clear water among dense trees |
+| **Pulau Beras Basah** *(Bontang)* | 7 | 8.5 | **15.5** | 45 min from Tanjung Laut |
+| **Pulau Temajo** *(Mempawah)* | 7.5 | 8 | **15.5** | |
+| **Air Terjun Haratai** *(Loksado, Meratus)* | 7.5 | 7.5 | **15** | |
+
+Cut: **Danau Sentarum** — a blackwater seasonal lake; tannin kills the colour.
+
+### Flores, Lombok & Sumbawa — 6
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Batu Cincin** *(Ende)* | 8 | 8 | **16** | *"Akses jalannya lumayan sulit"* |
+| **Air Terjun Sarang Walet** *(Lombok Timur)* | 8.5 | 7.5 | **16** | **Hidden directly behind a cave** and a line of boulders |
+| **Pantai Tanjung Bloam** *(Lombok Timur)* | 7.5 | 8.5 | **16** | Clear blue into turquoise over coral rock |
+| **Pantai Lepu** *(Sumbawa)* | 7.5 | 8 | **15.5** | *"Masih sepi pengunjung"* |
+| **Air Terjun Kedebodu** *(Ende)* | 7.5 | 7.5 | **15** | |
+| **Air Terjun Cunca Rami** *(Manggarai Barat)* | 7.5 | 7.5 | **15** | 30 km from Labuan Bajo |
+
+**Revised up by the sweep:**
+**Mata Jitu** *(Moyo)* 15 → **16** — four tiers and **seven pools**, clear,
+hidden among dense trees. **Pantai Lambu / Pink Lambu** *(Bima)* 15.5 →
+**16.5** — pink sand against *"biru toska"*, far and challenging access,
+visitors *"often feel they have the beach to themselves"*.
+
+Cut: **Danau Ranamese** 13 *(a crater lake beside the road)* · **Rana Tonjong**
+*(a lotus lake — the surface is covered)* · **Tiu Kelep** 14.5 *(clear and
+cold, but popular)* · **Pantai Nambung** 14.5 *(a salt "waterfall" off wave
+spray — a curiosity, not a swim)*.
+
+---
+
+## WHAT THE WHOLE SWEEP FOUND
+
+| | |
+|---|---|
+| Scored from the file's own names | **194** |
+| Six-island sweep | **+13 at 15+**, 2 corrected down |
+| National sweep | **+37 at 15+** |
+| **TOTAL AT 15+** | **168** |
+
+**The pattern is consistent across every region.** What comes up is remote,
+tidal, cave-guarded or hard to walk into — Laguna Tobelo, Riam Bedawan, Teluk
+Sebakor, Mulut Seribu, Sarang Walet. What goes down is a village jetty, a
+roadside crater lake, a resort beach or a dolphin boat trip.
+
+**And the sweep caught two of my own scores**, which is the part worth
+keeping: Napae is in a town centre, and Maimol Bai Usman is fifteen minutes
+from Kalabahi. Neither survived contact with an Indonesian source.
+
+---
+
+## CLOSING OUT THE STRAGGLERS — December 2026
+
+Nineteen places had been found but not scored. Resolved:
+
+### Added at 15+
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Kolam Sisir** *(Kampung Masri, Kaimana)* | 7.5 | 8.5 | **16** | A pool walled by high cliffs on both sides, calm and clear. 20–30 min from town |
+| **Air Terjun Karawawi** *(Kaimana)* | 8.5 | 7.5 | **16** | **145 m.** Reached by following a river up over steep rock |
+| **Gua Kristal** *(Bolok, Kupang)* | 7 | 8.5 | **15.5** | A cave whose water is clear enough to be the reason people go. 20 km from Kupang |
+
+### Cut on the water gate
+
+**Lie Mabala / Gua Mabala** *(Desa Eimau, Sabu Tengah)* — the sources describe
+the cave walls and the light through its openings and **no water in it at
+all**. Fails the gate, like Kelimutu.
+
+### Cut on conservation
+
+**Danau Undun** *(Tapuafu)*, **Danau Peto**, **Danau Ledulu**, **Danau Lendo
+Oen** — a protected wetland complex (KEE) and the habitat of the **critically
+endangered Rote Island snake-necked turtle**, with researchers pressing for a
+reserve at Tapuafu. Ledulu is a release site. Not swimming water, and it
+should not be treated as any.
+
+### Cut on access or crowd
+
+Pantai Sebanjar 14.5 *(listed as "a popular attraction")* · Air Terjun Kolana
+14.5 · Pantai Tablolong 14 *(25 km from Kupang, snorkelling)* · Pantai
+Lawolein 13.5 *(on the Trans Lembata road, with photo spots)* · Pantai
+Motadikin 13 *(where local youths go most afternoons)* · Pantai Lasiana 13
+*(12 km from Kupang)* · Pantai Waijarang 13 *(a 17-minute drive from a hotel)*
+
+### Corrected downward
+
+**Pantai Mingar** *(Lembata)* 16 → **14.5**. Its white sand **turns to coral
+rock from April to January**, and August sits inside that window. The 16 was
+scored on the sand it has in February. Road also reported in very poor
+condition.
+
+### Confirmed
+
+**Pulau Venu** holds at **17**, and is better than the first read: the
+outermost southern island of Kaimana, **80 km from the regency centre**, with
+a saltwater lake inside it, and a **wildlife sanctuary under Ministry of
+Forestry Decree No. 783/2014**. Boat plus permission is Access band 5.
+
+### Still unresolved — found, not scoreable
+
+**Air Terjun Bonemnaisio** *(Tun-tun, Miomaffo Timur, TTU)* — **Discovery 8.5,
+Colour unproven.** A university study records it as unmanaged, with no
+facilities and a road visitors called very difficult. The terrain score is
+solid; nothing anywhere says what the water looks like. **Scored on one column
+and left there, per the rule.**
+
+Air Terjun Tanirang *(Pantar)* · Air Terjun Murondao *(Flores)* · Riam Dait
+*(Landak)* · Pantai Enagera *(Nagekeo)* · Gelanalalu *(Savu)* · Bull Rock and
+Pulau Ndao *(Rote — dive sites, no clarity figure)* · Pantai Nubi, Pantai Wai
+Lei, Pantai Lolong *(Lembata — names on a tourism priority list and nothing
+else)*
+
+---
+
+## THE SWEEP'S OWN SCORECARD
+
+| | |
+|---|---|
+| **At 15+** | **251** |
+| Found and added | **53** |
+| **Corrected downward — my own scores** | **4** |
+| Cut on evidence | 30+ |
+| Still unresolved | 10 |
+
+**The four corrections are the part worth keeping**, because each came from an
+Indonesian source contradicting an English-language adjective:
+
+| | Was | Now | What the local source said |
+|---|---|---|---|
+| **Pantai Napae** *(Savu)* | 16.5 | ~13 | *"di Seba"* — the town centre, with homestays and gazebos |
+| **Pantai Maimol Bai Usman** *(Alor)* | 16 | ~14 | **15 minutes by motorbike from Kalabahi** |
+| **Pantai Mingar** *(Lembata)* | 16 | 14.5 | White sand **becomes coral rock April–January** |
+| **Air Terjun Weekacura** *(Sumba)* | 13 | 15 | Spring-fed **terraced natural pools**, not "a waterfall in rice fields" |
+
+Three too generous, one too harsh. The habit that caught all four is the one
+in CLAUDE.md: **search in the language of the place, before concluding
+anything.**
+
+---
+
+# THE SEASONS — four Indonesian trips, not one
+
+Keeping all 170 and recording when each works turns one blocked catalogue
+into four separate trips. The mechanism is the monsoon, and it is the same
+one the /30 file identified:
+
+> **The governing rule.** The **southeast trades** blow 20–30 knots from about
+> **May to September** — the *musim timur*. The **northwest monsoon** runs
+> about **November to March** — the *musim barat*. **April and October are the
+> transitions and the calmest months of the year.** Indonesia rewards the
+> sheltered and punishes the exposed, and which coasts count as sheltered
+> **flips** between the two.
+
+A second, separate filter applies only to fresh water:
+
+> **BMKG puts peak dry season at July–September.** Every waterfall in this
+> catalogue is at minimum flow in August. Waterfalls fed by **large rivers**
+> hold up; those fed by **small springs or irrigation** do not. Mata Jitu was
+> cut for exactly this.
+
+---
+
+## ① THE AUGUST TRIP — sheltered seas, east of the trades
+
+**Verified.** These are the 90 from the /30 file, every one carrying a ✓✓ or ✓
+because that file only ever admitted places in season in August.
+
+| Region | Why August works |
+|---|---|
+| **Sulawesi** — Sombori · Five Lagoons · Gua Allo · Labengki · **Laguna Tobelo** · Togean · Hoga · Paisu Pok · Bunaken side | **Tomini Bay is enclosed — July–August is the Togeans' peak**, 25–30 m visibility. Labengki and Sombori sit in sheltered bays |
+| **Nusa Tenggara** — Waimarang · Matayangu · Lapopu · Weekuri · Telaga Nirwana · Rote · Ndana · Alor · Selat Pantar | Dry season April–November |
+| **Kei** — Ngurtafur · Bair · Ngur Mun Vatwahan · Daftel · Wahan | Ngur Mun Vatwahan is recorded as **"calm in August"** |
+| **Timor-Leste** — Jaco · Atauro · Atecru | **Dry season May–November. August is peak** |
+| **Berau, Kalimantan** — Labuan Cermin · Kakaban · Sangalaki · Goa Haji Mangku | **August is peak turtle nesting at Sangalaki** |
+| **Sheltered west coasts** — Pusentasi *(Donggala)* · Tanjung Karang | Donggala **faces west into the Makassar Strait**, so the trades do not reach it |
+| **Self-sheltering archipelagos** — Telo · Banyak · Bangkaru · Rubiah | Inner islands shelter each other; dry March–October |
+
+**One waterfall survives August on the record:** **Air Terjun Namu**
+*(Konawe Selatan)* — *"airnya tetap mengalir meski kemarau panjang."*
+
+---
+
+## ② THE OCTOBER–APRIL TRIP — Raja Ampat, Banda, and the Papuan south
+
+**Everything here is shut or compromised in August and excellent in the
+northern winter.** This is the strongest single trip in the catalogue and it
+cannot be done in a UK summer holiday.
+
+| | /20 | |
+|---|---|---|
+| **Wayag** | 18 | ⛔ **Also blockaded by the Kawei community since July 2025** — a land dispute, not a season |
+| **Ayau** | 18 | Far-north atolls |
+| **Widi** *(Maluku)* | 18 | **Crossings dangerous May–September** |
+| **Misool · Karawapop · Balbulol** | 17.5 | Southern Raja Ampat karst |
+| **Hatta** *(Banda)* | 17.5 | |
+| **Kiti Kiti** *(Papua south)* | 17.5 | A waterfall straight into the sea |
+| **Teluk Toran** *(Fakfak)* | 17 | **Kaimana and Fakfak are October–April** |
+| **Pulau Venu** *(Kaimana)* | 17 | Wildlife sanctuary, Decree 783/2014 |
+| **Lenmakana · Ai** | 17 | |
+| **Teluk Sebakor** *(Fakfak)* · **Namatota** *(Kaimana)* | 16.5 | |
+| **Run · Guraici · Triton Bay** | 16.5 | |
+| **Kolam Sisir · Air Terjun Karawawi** *(Kaimana)* | 16 | |
+| **Kabui · Dodola · Yeben · Friwen Wall** | 15.5–16.5 | |
+| **Kali Biru** | 16 | **Cut on light, not sea** — the blue is a midday-sun effect and northern Raja Ampat's clear-sky season is **October–April, best November–March** |
+
+---
+
+## ③ THE NOVEMBER–MARCH TRIP — the waterfalls, at flow
+
+Twenty waterfalls sit in this catalogue and **August is the worst month for
+every one of them.** In the wet season they are a trip of their own.
+
+**Sumatra** — Lubuk Bulan *(a crescent pool under a 50 m fall)* · Jeruk Manis ·
+Siluman · Lubuk Hitam · Limbong
+**Kalimantan** — **Riam Bedawan** *(seven tiers, deliberately hard access)* ·
+Inih · Haratai
+**Nusa Tenggara & Flores** — Mataru *(Alor)* · Lodovavo *(Lembata, 50 m)* ·
+Oehala *(Timor, seven tiers and a pool at each)* · Weekacura *(Sumba)* ·
+Kedebodu · Cunca Rami
+**Sulawesi & Papua** — Tumburano *(Wawonii)* · Kandawu-Ndawuna · Wafsarak
+*(Biak)* · Hoko *(Kei)* · **Sarang Walet** *(Lombok — hidden behind a cave)*
+**Unproven colour** — Bonemnaisio *(TTU)*
+
+*(Mata Jitu 16 belongs here too — four tiers and seven pools, cut from August
+precisely because the flow weakens in the dry.)*
+
+---
+
+## ④ THE SHOULDER WINDOWS — April–May and October–November
+
+The transitions are the calmest months of the year, and a few places are only
+reachable then.
+
+| | /20 | Window |
+|---|---|---|
+| **Takabonerate** | **17.5** | **April–May and October–November.** The third-largest atoll on earth, cut from August on 15 hours of travel each way rather than on season |
+| **Pulau Anano** | 17.5 | Cut from August on **eight hours of open Banda Sea in 20–30 knot trades**. Fine in April or October |
+| **Moromaho** *(Wakatobi outer)* | 17.5 | Wakatobi runs roughly April–November |
+| **Rondo** | 17 | Indonesia's northernmost point — exposed on all sides, needs a calm window |
+| **Pulau Pisang · Pantai Komang** *(Enggano)* | 16.5 | Furthest out in the Sumatran chain with **nothing seaward of it** |
+| **Mursala** | 15.5 | Sumatra's west coast — Indian Ocean swell |
+
+---
+
+## WHAT THIS MEANS FOR PLANNING
+
+**August 2027 is the Sulawesi–Nusa Tenggara trip**, and that is not a
+compromise: it holds Sombori, the Five Lagoons, Gua Allo and Laguna Tobelo,
+four of the best entries in the whole catalogue, plus the Togeans at their
+annual peak.
+
+**Raja Ampat, Banda and the Papuan south are a different holiday**, in the
+northern winter, and it is arguably the stronger one — three 18s and eight
+more at 17 or above.
+
+**The waterfalls are a third trip** and should never be planned for a UK
+summer.
+
+**And two of the top five places in the country need a shoulder month** —
+Takabonerate and Anano — which is an argument for an October half-term rather
+than an August fortnight.
+
+---
+
+# SECOND NATIONAL PASS — December 2026
+
+A further sweep of Sangihe–Talaud, South and West Sulawesi, the Papuan lakes
+and Indonesia's uninhabited outer islands. **Fourteen more at 15+**, one new
+18, and a fifth correction to a score made earlier in the same session.
+
+## A tenth place at 18
+
+**Pulau Nailaka** *(Banda, Maluku)* — **D 9 · C 9 · 18.** Uninhabited, water
+*"begitu jernih dan tidak terkontaminasi oleh polutan"*, and visitors are told
+to **bring their own tent and supplies**. No shop, no accommodation, nothing on
+it. Sombori's profile in the Banda Sea. **October–April**, with the rest of
+Banda.
+
+## Sangihe & Talaud — August-viable
+
+The file already ticks Marore and Miangas ✓✓ for August, so this whole group
+sits in the August trip.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Tinakareng** *(Sangihe)* | 8.5 | 8.5 | **17** | Boat from Tahuna's Petta. Water *"sejernih kaca"* |
+| **Pulau Mendaku** *(Sangihe)* | 8 | 8.5 | **16.5** | |
+| **Air Terjun Matei** *(Sangihe)* | 8.5 | 7.5 | **16** | 30 m, untouched forest, **forms a lake 5–7 m deep** |
+| **Pantai Tampan Amma** *(Karakelong, Talaud)* | 8 | 8 | **16** | *"Tersembunyi di balik bukit"* |
+| **Air Terjun Kadadima** *(Manganitu Selatan)* | 8 | 7.5 | **15.5** | Three falls; the lake at Nahepese is swum |
+| **Air Terjun Nguralawo** *(Tamako)* | 8 | 7.5 | **15.5** | Two falls sharing one river channel |
+
+## Lakes
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Telaga Samares** *(Biak)* | 7.5 | 9 | **16.5** | **"Danau paling biru di Indonesia."** Less known than Labuan Cermin. August — Biak's seas are calmest Jun–Sep |
+| **Danau Haji Buang** *(Berau)* | 8.5 | 8 | **16.5** | Karst marine lake, stingless jellyfish. **Mongabay calls its biodiversity unexplored.** August |
+| **Danau Biru Kolaka** | 7 | 8.5 | **15.5** | Cliff-ringed, snorkelling. August |
+
+## Uninhabited outer islands
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Bunta** *(Aceh Besar)* | 8.5 | 8.5 | **17** | Uninhabited, pristine, **one hour by sea** from the nearest port |
+| **Pulau Harapan** *(Jeneponto)* | 8 | 8.5 | **16.5** | *"Pulau perawan"*, still rarely visited |
+| **Pulau Mandiki** *(Cemara Besar)* | 7.5 | 7.5 | **15** | Karimunjawa group — **documented bleaching applies** |
+
+## South & West Sulawesi
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Karampuang** *(Mamuju)* | 7.5 | 8 | **15.5** | |
+| **Air Terjun Tamasapi** *(Mamuju)* | 7.5 | 7.5 | **15** | 30 min on an up-and-down footpath from the village |
+
+Cut: **Air Terjun Parangloe** *(Gowa)* 14.5 · **Puncak Bio** *(Sangihe)* — a
+peak, no water · **Danau Biru Kijang** *(Riau)* — **swimming is forbidden**,
+so it fails the gate · **Danau Biru Semin** *(Gunungkidul)* — a flooded
+quarry.
+
+## Correction five
+
+**Pulau Meko** *(Flores Timur)* 15.5 → **14.5**. A sandbar visible only at low
+tide, which is why it scored — but *"setiap akhir pekan atau pada musim libur
+dikunjungi banyak wisatawan."* **Busy every weekend and every holiday.** The
+geology was scored and the crowd was missed.
+
+## A conflict resolved
+
+A travel page describes **Kodingareng Keke** as clear, with well-preserved
+coral. **It stays at 11.5.** A peer-reviewed study calls inshore Spermonde
+turbid, and the rule holds: a dated study beats a listicle.
+
+---
+
+# THIRD PASS — marine lakes, Papuan highlands, Aceh, Java
+
+## Marine lakes — a seam, not a list
+
+Purba et al. (2018) record **"puluhan" — dozens — of anchialine lakes in the
+Misool islands alone.** Only five are named in any reachable source.
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Danau Keramat** *(Misool)* | 9 | 8 | **17** | Oct–Apr |
+| **Danau Lenkafal** *(Misool)* | 8.5 | 8 | **16.5** | Oct–Apr |
+
+⚠️ **Standing risk on Lenmakana (17):** its stingless jellyfish have
+**disappeared several times as water temperatures rose.** Record it with the
+score, the way Vumawimbi's permitted-but-unbuilt resort is recorded.
+
+**The known Indonesian marine lakes now stand at:** Kakaban · Haji Buang
+*(Maratua)* · Mariona *(Togean)* · Ubur-Ubur Lohia *(Muna)* · Lenmakana ·
+Karawapop · Keramat · Lenkafal · Balbullol *(all Misool)*. **Dozens more in
+Misool are unnamed in anything reachable from a desk.**
+
+## Papuan highlands
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Danau Anggi Gida** *(Arfak)* | 9 | 8 | **17** | Shoreline **dark blue to turquoise**. 4–5 hrs and 110 km from Manokwari, the last stretch **a dirt road over large boulders and across fast rivers**. ⚠️ **1,800 m, air 8–20 °C — it will be cold** |
+| **Danau Anggi Giji** *(Arfak)* | 9 | 6.5 | **15.5** | Darker — forest reflection and plankton |
+
+Cut: **Paniai** 14.5 *(boat hire, fishing trips)* · **Sentani** 12 *(9,360 ha,
+50 km from Jayapura)*.
+
+## Aceh
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Palambak** *(Pulau Banyak)* | 8 | 8.5 | **16.5** | Aug — the Banyaks are dry Mar–Oct and shelter each other |
+| **Tailana** *(Pulau Banyak)* | 8 | 8.5 | **16.5** | Aug |
+| **Pantai Pasir Tinggi** *(Simeulue)* | 7.5 | 8.5 | **16** | ⚠️ **West-facing Indian Ocean. August is peak swell** — the mechanism that cut Mentawai |
+| **Pantai Mincau** *(Simeulue)* | 7 | 8 | **15** | ⚠️ Same |
+
+**Bangkaru's 17.5 is confirmed and strengthened:** a turtle conservation zone
+with **strictly controlled access** — Access band 5, *"nothing in view, and a
+boat or permission is required."*
+
+**Pulau Banyak also holds "several lagoons and unexplored marine parks"** — a
+second seam, alongside Misool's.
+
+## Java returns nothing
+
+Every candidate came in below the bar: **Curug Cikaso** 13.5 · **Leuwi Hejo**
+13.5 *(near Jakarta)* · **Sumber Nyonya** 14.5 · **Tancak Kembar** 14.5.
+
+And **Pantai Banyu Tiba is Banyu Tibo**, already cut in the /30 file because
+*"Java's south coast faces the open Indian Ocean with no outer chain to break
+the swell."* Java scoring 2 of 5 was not an accident — it is the most
+developed island and the scale reports it.
+
+---
+
+# QUAD BIKING, BALI — Zac's entry
+
+**Discovery 9 · Water 8.5**, as rated by Zac, December 2026.
+
+**Recorded as he gave it, with one structural note that does not change the
+numbers.** Water on the current scale is a **gate** — 10 or the place does not
+appear — so an 8.5 is a reading on the **old /30 gradient**, where Water ran
+from 1 to 10. It cannot sit in the /20 table beside Sombori without a Colour,
+and a Colour needs a named body of water.
+
+**What it does mean, read against the gate:** 8.5 says there is real water and
+it is not a full swim. Under the current rules that is an **itinerary day**,
+not a catalogue entry — the same place the Baunei coast swim occupies in the
+Sardinia plan, and the cave walk at Niamembe in Zanzibar. CLAUDE.md is
+explicit that this is where adventures live:
+
+> *"The adventure still gets written down, as a fact in the description rather
+> than a number… Those say what the day is. They do not move a score."*
+
+**Discovery 9 is well earned on the terrain**: Ubud-area quad routes run
+through jungle, rice terraces, mud and river crossings, and several finish at
+a waterfall or a cave. That is the 8.5–9 band — *"a gorge, a ravine, a cliff
+descent… and it conceals the place until you arrive."*
+
+**To put it in the /20 table, name the water it ends at** and it gets scored
+with the quad bike as the access — which would score high, because a vehicle
+you drive yourself is exactly what the DNA means by earned.
+
+**Season: April–October.** Bali's dry season. The mud routes are at their
+worst — meaning best — at the shoulders, April–May and September–October.
+
+---
+
+# EVERY SEASON, BY REGION
+
+The mechanism, applied consistently to all 192:
+
+> **Southeast trades, May–September.** Exposed south- and east-facing coasts
+> are out. **Northwest monsoon, November–March.** North- and west-facing
+> coasts are out. **April and October are the transitions and the calmest
+> months of the year.** And separately: **peak dry is July–September**, so
+> every waterfall is at minimum flow then and best November–March.
+
+| Region | Window | August? | Why |
+|---|---|---|---|
+| **Togean & Tomini Bay** | **Jul–Aug peak** | ✅ | Tomini Bay is enclosed. 25–30 m visibility at the peak |
+| **SE Sulawesi** — Labengki, Sombori, Laguna Tobelo, Five Lagoons, Gua Allo | **May–Oct** | ✅ | Sheltered bays behind the mainland |
+| **Buton & Muna** — Maobu, Napabale, Lohia, Lakadao, Labobo | **Apr–Nov** | ✅ | Sheltered western sides |
+| **Banggai** — Paisu Pok, Pulo Dua, Bokan, Labobo & Bangkurung | **Apr–Oct** | ✅ | |
+| **N Sulawesi** — Bunaken, Siladen, Pulau Bangka, Lihaga | **Mar–Oct** | ✅ | |
+| **Sangihe & Talaud** — Tinakareng, Mendaku, Matei, Tampan Amma, Kadadima, Nguralawo, Marore, Miangas | **Mar–Oct** | ✅ | The /30 file already ticks Marore and Miangas ✓✓ for August |
+| **S Sulawesi** — Kapoposang, Cangke, Panambungan, Salukang Kallang | **Apr–Oct** | ✅ | |
+| **W Sulawesi** — Karampuang, Tamasapi, Pusentasi, Tanjung Karang | **May–Oct** | ✅ | **Faces west into the Makassar Strait — the trades do not reach it** |
+| **Wakatobi inner** — Hoga, Tomia, Kontamale, Hendaopa | **Apr–Nov** | ✅ | |
+| **Wakatobi outer** — Anano, Moromaho | **Apr–May, Oct–Nov** | ❌ | 8 hrs of open Banda Sea in 20–30 kt trades |
+| **Takabonerate** | **Apr–May, Oct–Nov** | ❌ | And 15 hrs of travel each way regardless |
+| **Komodo & Flores** — Padar, Namong, Riung, Gua Rangko, Batu Cincin, Koka | **Apr–Nov** | ✅ | |
+| **Sumba, Rote, Savu, Timor, Alor, Lembata** — Waimarang, Matayangu, Lapopu, Weekuri, Telaga Nirwana, Mulut Seribu, Tolanamon, Lingal, Ternate, Rae Mea, Kepo, Tiga Warna, Watu Bella, Ndana, Batek, Napae | **Apr–Nov dry** | ✅ | |
+| **Timor-Leste** — Jaco, Atauro, Atecru | **May–Nov** | ✅ | **August is peak** |
+| **Lombok & Sumbawa** — Tanjung Bloam, Lambu, Lepu, Gili Layar, Gili Asahan, Satonda, Kertasari, Segara Anak | **Apr–Nov** | ✅ | |
+| **Bali & the Nusas** — Menjangan, Suwehan, **quad biking** | **Apr–Oct** | ✅ | |
+| **Kei** — Ngurtafur, Bair, Ngur Mun Vatwahan, Daftel, Wahan, Ohoidertawun, Goa Hawang | **Apr–Oct** | ✅ | Ngur Mun Vatwahan is recorded **"calm in August"** |
+| **Berau & Maratua** — Labuan Cermin, Kakaban, Sangalaki, Haji Buang, Goa Haji Mangku | **Mar–Oct** | ✅ | **August is peak turtle nesting at Sangalaki** |
+| **Kalimantan islands** — Karimata, Temajo, Beras Basah | **Mar–Oct** | ✅ | |
+| **N Papua** — Padaido, Telaga Samares, Cenderawasih, Wafsarak, Pantai Harlem | **Jun–Sep** | ✅ | Padaido's seas are **calmest Jun–Sep** |
+| **Arfak highlands** — Anggi Gida, Anggi Giji | **Jun–Sep** | ✅ | Dry season for the boulder road. ⚠️ 1,800 m, cold |
+| **Aceh sheltered** — Rubiah, Sumur Tiga, Pulau Bunta | **Mar–Oct** | ✅ | |
+| **Pulau Banyak & Telo** — Palambak, Tailana, Bangkaru, Banyak, Telo | **Mar–Oct** | ✅ | **Inner islands shelter each other** |
+| **Anambas & Natuna** — Anambas, Durai, Temawan, Natuna | **May–Sep** | ✅ | The /30 file: **"the SW monsoon is its good season"** |
+| **Belitung** — Lengkuas, Pulau Pasir | **Apr–Oct** | ✅ | |
+| **Simeulue, Mentawai, Nias, Enggano** — Pasir Tinggi, Mincau, Pulau Pisang, Pantai Komang | **Apr–May, Oct–Nov** | ❌ | **West-facing Indian Ocean. August is peak swell** and the busiest surf month |
+| **Mursala & Sumatra west coast** | **Apr–May, Oct–Nov** | ❌ | Indian Ocean swell |
+| **Rondo** | **Apr–May, Oct–Nov** | ❌ | Northernmost point — exposed on all sides, strong through-currents |
+| **Raja Ampat & Misool** — Wayag⛔, Ayau, Misool, Karawapop, Balbulol, Lenmakana, Keramat, Lenkafal, Yeben, Kabui, Friwen Wall, Kali Biru | **Oct–Apr, best Nov–Mar** | ❌ | Clear-sky season. **Wayag additionally blockaded since Jul 2025** |
+| **Banda & Maluku** — Nailaka, Hatta, Ai, Run, Widi, Guraici, Dodola, Liwo, Kokoya | **Oct–Apr** | ❌ | **Widi's crossings are dangerous May–Sep** |
+| **Seram** — Ninifala, Tebing Makariki | **Oct–Apr** | ❌ | |
+| **Papua south** — Kiti Kiti, Triton Bay, Teluk Toran, Sebakor, Venu, Namatota, Kolam Sisir, Karawawi | **Oct–Apr** | ❌ | Kaimana and Fakfak run Oct–Apr |
+| **ALL WATERFALLS** — Mataru, Lodovavo, Oehala, Weekacura, Tumburano, Kandawu-Ndawuna, Hoko, Sarang Walet, Kedebodu, Cunca Rami, Lubuk Bulan, Jeruk Manis, Siluman, Lubuk Hitam, Limbong, Inih, Riam Bedawan, Haratai, Mata Jitu, Bonemnaisio, Tumpak Sewu, Saluopa | **Nov–Mar for flow** | ❌ | **Peak dry is Jul–Sep.** One exception: **Air Terjun Namu** — *"airnya tetap mengalir meski kemarau panjang"* |
+
+## THE COUNT, BY TRIP
+
+| Trip | Window | Roughly |
+|---|---|---|
+| **① Sulawesi & Nusa Tenggara** | **August** | **~115** |
+| **② Raja Ampat, Banda, Papuan south** | **Oct–Apr** | **~35** |
+| **③ The waterfalls** | **Nov–Mar** | **~22** |
+| **④ The shoulder** — Takabonerate, Anano, Moromaho, Rondo, Enggano, Simeulue, Mursala | **Apr–May, Oct–Nov** | **~10** |
+
+**August is the biggest trip by a distance**, and it holds four of the ten
+18s. **October is the cleverest month** — it opens Raja Ampat's clear-sky
+season *and* the shoulder places, and it is a UK half-term.
+
+---
+
+# FOURTH PASS — the cave seam, Gorontalo, Kalimantan lakes
+
+## Buton: 300+ caves, three named
+
+**Buton Tengah's tourism office has recorded more than 300 caves with
+development potential**, which is why the district is nicknamed the **"land of
+a thousand caves"**. Buton is coral limestone — the exact geology that makes
+turquoise — and this catalogue already rates cave pools at the very top:
+**Gua Allo 18**, Swimming Pool Cave 17, Gua Kontamale, Goa Hawang, Gua Rangko.
+
+**Three are named in anything reachable from a desk.**
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Gua Lakasa** *(Sulaa, 9 km south of Baubau)* | 8.5 | 8 | **16.5** | **Fifteen minutes of walking *inside* the cave** to a lake at its base — *Pemandian Lakasa*. Crystal clear, "pure and chilly", stalactites throughout. ✅ **Stays full even in the dry season — one of the few freshwater sites that works in August** |
+| **Gua Loba-Loba** *(One Waara, Lakudo)* | — | — | **unresolved** | Nominated for the 2018 Anugerah Pesona Indonesia award; no water detail anywhere |
+| Gua Lanto *(Baubau)* | 6.5 | 8 | 14.5 ❌ | Contains **seawater**, but city-designated as a tourism area and popular |
+
+**This is the third unexplored seam, and probably the largest.** Misool's
+dozens of anchialine lakes, Pulau Banyak's unexplored lagoons, and now 300+
+Butonese caves — against three named.
+
+## Gorontalo — never previously swept
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Taman Laut Olele** | 7 | 8.5 | **15.5** | Clear enough that *"wisatawan bisa melihat dasar lautan dari permukaan"*. Salvador Dali coral. Aug ✅ |
+| **Pantai Dunu** *(N Gorontalo)* | 7.5 | 8 | **15.5** | Quiet, white sand, *"dikelilingi deretan bukit hijau"*. Aug ✅ |
+
+Cut: **Danau Limboto** 11 — the largest lake in Gorontalo, 5–8 m deep,
+agricultural catchment. **Hungayono** *(Bone Bolango)* — limestone caves and
+primary forest, but no water established. Unresolved.
+
+## Kalimantan
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Telaga Biru Tulung Ni' Lenggo** *(E Kalimantan)* | 8 | 8 | **16** | Renowned for clarity, in the middle of forest. Mar–Oct ✅ |
+
+Cut: **Telaga Biru Cisoka** *(Tangerang)* — a flooded sand quarry, like Danau
+Biru Semin. Not karst, not natural.
+
+## Confirmed
+
+**Telaga Samares** *(Biak)* holds at 16.5 — a second source calls the water
+*"seperti kaca"* and confirms it is swum.
+
+---
+
+## THE THREE SEAMS
+
+Not findable from a desk. Each needs an operator, a diver or someone who has
+been.
+
+| | Known | Named |
+|---|---|---|
+| **Buton caves** | **300+** recorded by the tourism office | **3** |
+| **Misool anchialine lakes** | **"Puluhan"** — dozens, per Purba et al. 2018 | **5** |
+| **Pulau Banyak lagoons** | *"Several lagoons and unexplored marine parks"* | **2** *(Palambak, Tailana)* |
+
+Three of the five named Misool lakes score 16.5–17.5. The one named Buton cave
+with a described pool scores 16.5. **If those hit rates hold, these three
+seams are worth more than several of the provinces already swept.**
+
+---
+
+# FIFTH PASS — the national awards, Morotai, Riau
+
+## The Anugerah Pesona Indonesia test — the method validated, then warned
+
+The **API awards** run a national public vote for *Surga Tersembunyi
+Terpopuler* — most popular hidden paradise. The **2020 top three**:
+
+| | | This catalogue |
+|---|---|---|
+| 1 | **Batu Tilam** *(Kampar, Riau)* | Not found until now |
+| 2 | **Mulut Seribu** *(Rote Ndao)* | **Found in the six-island sweep. Scored 16** |
+| 3 | **Toran Beach** *(Fakfak)* | **Found in the national sweep. Scored 17** |
+
+**Two of Indonesia's three official hidden paradises were found independently
+by sweeping in Indonesian, and scored before the award was known about.**
+
+⚠️ **But the award is a crowd signal, not an endorsement, and it cuts against
+those two scores.** CLAUDE.md: *"A place being marketed as 'the next Raja
+Ampat' is about to get busier, so discount it now."* A place that wins a
+national vote run across YouTube, Twitter and a phone app has been broadcast
+to the whole country.
+
+**Mulut Seribu (16) and Teluk Toran (17) both need crowd evidence before
+either number is trusted.** Neither has a visitor figure.
+
+**API 2019** top three: **Tansaran Bidin** *(Bener Meriah)* · **Pulau
+Mursala** *(already in at 15.5)* · **Gulamo** *(Kampar)*.
+**API 2016** nominees included **Pulau Anambas** *(in, 17.5)*, **Pulau
+Karampuang** *(in, 15.5)* and **Pulau Maratua** *(in, 14.5)* — three more
+already caught.
+
+## Added
+
+| | D | C | /20 | Season | |
+|---|---|---|---|---|---|
+| **Pulau Tabailenge** *(Morotai)* | 8.5 | 8.5 | **17** | Oct–Apr | Uninhabited, *"air jernih kebiruan"*, **walkable round in 15–20 minutes** |
+| **Tanjung Gorango** *(Morotai)* | 8 | 8 | **16** | Oct–Apr | Three hours by car from Daruba |
+| **Batu Tilam** *(Kampar Kiri Hulu, Riau)* | 8.5 | 7.5 | **16** | **Nov–Mar** | **27 waterfalls, only 3 open to visitors.** Caves and cliffs. Rp35,000/day. ⚠️ API 2020 winner — crowd discount applies |
+| **Tansaran Bidin** *(Bener Meriah)* | 8 | 7 | **15** | **Nov–Mar** | Hilly crossing to reach it; water *"sangat dingin dan segar"*. ⚠️ API 2019 winner |
+| **Batu Dinding** *(Riau)* | 7.5 | 7.5 | **15** | **Nov–Mar** | *"Air jernih dengan warna kehijauan"* |
+
+Cut: **Pantai Rorasa** 14.5 *(WWII wreck diving)* · **Pantai Kupakupa** 14.5
+*(beside Tobelo)* · **Telaga Biru Tobelo** 13 — **locals have had to clear
+rubbish out of it**.
+
+Confirmed: **Pulau Kokoya** 16.5 — 30 min by speedboat from Daruba, with a
+chance of dugong. **Dodola** 16 — two islands that join at low tide.
+
+## Unresolved from the awards
+
+**Gulamo** *(Kampar)* — a headline only: *"Surga Alam dan Tebing Menawan."*
+**Pulau Pahawang** *(Lampung)* and **Pulau Berhala** — API 2016 nominees, no
+usable results in three attempts.
+
+## What the award list is actually good for
+
+Not as a source of places — it found two the sweep already had, and only one
+genuinely new. **It is good as a crowd check.** Any place on it has been
+nationally broadcast, and on this scale that is a reason to look harder at
+the Crowd band, not a reason to score it higher.
+
+---
+
+# SIXTH PASS — Sumatran waterfalls, the Gaspar islands
+
+## The award warning, confirmed
+
+**Pulau Pahawang** — an API 2016 nominee for *Surga Tersembunyi*, and called
+*"the Maldives of Lampung"* — scores **13**. The source says it *"never runs
+short of visitors"*, with numbers spiking at weekends and school holidays.
+
+**That is the prediction made one pass earlier, tested and confirmed: an award
+nomination is a crowd signal.** Treat API appearances as a reason to check the
+Crowd band harder, never as evidence of hiddenness.
+
+## Added
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Air Terjun Sengkuang** *(Kepahiang, Bengkulu)* | 8.5 | 7.5 | **16** | Nov–Mar. 25 m. *"Posisi tersembunyi dan medan yang sulit membuat kawasan ini belum begitu populer"* |
+| **Pulau Kelapan** *(Selat Gaspar, Bangka Selatan)* | 8 | 8 | **16** | Apr–Oct |
+| **Curup Maung** *(Lahat, S Sumatra)* | 8 | 7.5 | **15.5** | Nov–Mar. Spring-fed, *"sangat jernih dan dingin"*, hidden behind coffee plantations and forest |
+| **Sungai Kandi** *(Hulu Kuantan, Riau)* | 8 | 7 | **15** | Nov–Mar |
+
+**Batu Dinding** revised 15 → **15.5**: a second source confirms a clear
+natural pool for swimming deep in forest, and advises bringing food because
+there are few warungs.
+
+## Cut
+
+**Pulau Pahawang** 13 *(see above)* · **Air Terjun Temam** 14 *(98 steps, a
+4 m pool)* · **Lubuk Nginio** 14.5 · **Batu Betiang** 14.5 *(2.5 m)* ·
+**Pulau Lengkuas** holds at 14 — a colonial lighthouse and *"a favourite
+destination for nature lovers and photographers"*.
+
+**Patisoni / Bukit Betabuh 12.5** deserves its own line. The falls are fine;
+they are **surrounded by oil palm plantation**. That is not a crowd and not a
+resort — it is the landscape itself, and the DNA's *"feeling of being alone in
+a massive beautiful world"* does not survive a monoculture. **Record
+plantation enclosure as a Discovery fault in its own right.**
+
+## A fourth seam
+
+A January 2026 article is titled ***"7 air terjun tersembunyi di Lahat yang
+belum banyak orang tahu"*** — seven hidden waterfalls in one regency, of which
+this pass names one. And **Hulu Kuantan** holds a cluster — **Lubuk Kula** and
+**Air Terjun Cupang** — described as *"masih menunggu untuk dieksplorasi."*
+
+**Unresolved after three attempts:** **Pulau Berhala** · **Gulamo** *(Kampar)*.
+
+---
+
+# SEVENTH PASS — Lahat and Hulu Kuantan
+
+## Lahat: 75 waterfalls, and a landscape going
+
+**Lahat is nicknamed "Negeri Seribu Air Terjun"** — the land of a thousand
+waterfalls — and **Mongabay records 75**, adding that the count will rise
+*"sejalan dengan penemuan sejumlah air terjun yang belum terakses di dalam
+hutan rimbanya."* The seven-waterfall article found in the sixth pass is a
+fraction of it.
+
+⚠️ **The same source records why the seam is worth less than the number
+suggests:** *"banyak hutan di sekitar air terjun di Kabupaten Lahat yang rusak
+akibat dibuka untuk perkebunan maupun aktivitas pertambangan batubara."*
+**Plantation clearing and coal mining are damaging the forest around many of
+them.** This is the Patisoni fault at regency scale — **the seam is degrading
+while it is being found**, and anything scored here should be scored on what
+the landscape is now, not on the waterfall alone.
+
+## Added
+
+| | D | C | /20 | Season |
+|---|---|---|---|---|
+| **Lubuk Kula** *(Desa Sungai Kelelawar, Hulu Kuantan)* | 9 | 7.5 | **16.5** | Nov–Mar. **Four hours on foot**, per a first-hand trip report |
+| **Curup Buluh** *(Lahat)* | 8 | 7.5 | **15.5** | Nov–Mar. Also **Curup 7 Tingkatan** — seven rock steps. Named for the bamboo around it |
+
+## Hulu Kuantan — a small, finishable seam
+
+The village tourism group (Pokdarwis) in Sungai Kelelawar has explored
+**Lubuk Kula · Lubuk Sako · Lubuk Samak · Air Terjun Cupang**, and the article
+says they *"remain open for further exploration."* Sungai Kandi charges
+**Rp2,000** to enter — village-run, not commercial, which is a good sign on
+Build.
+
+Cut: **Air Terjun Batang Koban** 14.5 · **Guruh Gemurai** 14 *(a known
+Kuansing attraction with facilities)*.
+
+## A safety flag
+
+A Lahat news item reads ***"Pelajar SMK Hilang Saat Mandi di Air Terjun Grand
+Canyon Lahat"*** — a school student went missing while bathing there.
+**Grand Canyon Lahat is not entering this catalogue without a proper look.**
+Record drowning reports the way closures and advisories are recorded: they are
+planning information, and they outrank a pretty description.
+
+---
+
+# EIGHTH PASS — Buru and North Kalimantan, both untouched
+
+## Buru — an island never swept
+
+Buru had produced **nothing** in every previous pass. Searched directly it
+gives four entries, and it is **8–12 hours by ferry from Ambon**.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Desa Tifu** *(Buru Selatan)* | 8.5 | 8.5 | **17** | *"Masih jarang dikunjungi wisatawan"* — clear sea, striking coral, rich local culture |
+| **Danau Rana** *(Air Buaya)* | 8.5 | 7 | **15.5** | **The largest natural lake in Maluku**, 63 km from Namlea. ⚠️ **A spiritual centre and cultural identity for the Rana people** — handle as the Rote turtle lakes were handled |
+| **Jikumerasa tidal lake** | 7 | 8 | **15** | A lake **that turns salty at high tide** as the sea enters |
+| **Air Terjun Waeremat** | 8 | 7 | **15** | *"Tersembunyi di balik rimbunnya hutan tropis"* |
+
+Cut: **Watalele** 14.5 *(15 m, 40 km from Namlea)*.
+
+### Buru is a Wild Frontiers destination in waiting
+
+It was **Suharto's political prison island** — where Pramoedya Ananta Toer
+composed the Buru Quartet. A beautiful place carrying a dark reputation that
+needs correcting is **precisely** their stated purpose: *"to challenge
+perceptions and inspire connections… breaking down barriers, dispelling
+myths."* **Nobody sells it.** Alongside Sulawesi and Timor-Leste, this is a
+third proposal.
+
+## North Kalimantan — also never swept
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Air Terjun Krayan** *(Desa Lembudud, Nunukan)* | 9 | 7.5 | **16.5** | *"Surga tersembunyi di perbatasan."* **Access is costly because you must fly in** — the Krayan highlands have no road connection |
+| **Air Terjun Semolon** *(Desa Paking, Mentarang, Malinau)* | 7.5 | 7.5 | **15** | **Nine tiers** of natural stone, with hot springs beside it. 44 km from Malinau |
+
+Cut: **Air Terjun KM 18** 12.5 *(14 km from central Tarakan)* · **Pantai
+Amal** *(Tarakan's city beach)*.
+
+Unresolved: **Gua Karst Batu Putih** and **Batu Tumpuk** *(Tanjung Palas
+Utara, Bulungan)* — karst caves, no water established. **Pulau Sapi**
+*(Malinau)*.
+
+## Confirmed
+
+**Pantai Ora** holds at **13.5** on a third independent source calling it
+busy and *"the Maldives of Indonesia"*. Three sources, same verdict.
+
+**Air Jodoh Ninifala** and **Danau Tebing Makariki** confirmed on Seram, with
+Makariki's two hours and 3 km restated.
+
+## The lesson of this pass
+
+**Buru and North Kalimantan each produced nothing in six passes of regional
+searching and four entries each when searched by name.** Regional sweeps miss
+whole islands. **Any province that has returned nothing should be searched
+directly before it is believed to be empty.**
+
+---
+
+# NINTH PASS — the Misool lakes resolved, and a correction
+
+## The Misool marine lakes — the real figures
+
+**Purba & Haryono surveyed five**, and five is the full named set. Hard
+numbers at last:
+
+| | Area | Depth | Distance from the sea | Jellyfish |
+|---|---|---|---|---|
+| **Lenmakana** | 1.25 ha | **18 m** | **55.8 m** | *Mastigias papua* abundant |
+| **Karawapop** | 0.57 ha | 4.5 m | **23.9 m** | Abundant — **population lost in the 2015 El Niño** |
+| **Keramat** | — | — | 109 m from the shoreline, on Pulau Keramat | — |
+| **Balbullol** | — | **The deepest of all Misool's sea lakes** | — | **"Alienated, and has never been studied"** |
+| **Lenkafal** | — | — | — | — |
+
+The lake water enters from the sea **through underground cavities formed
+before the Holocene**.
+
+### ⚠️ Correction to the fourth pass
+
+The fourth pass recorded **"puluhan — dozens — of anchialine lakes in
+Misool"**. That came from a secondary source. **The research surveyed five,
+and five are named.** The seam is smaller than claimed here two passes ago,
+and that entry should be read with this correction attached.
+
+**What survives as a lead is narrower and better:** **Danau Balbullol is the
+deepest sea lake in Misool and has never been studied.** Recorded separately
+from the Balbulol karst islets.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Danau Balbullol** | 9 | 8 | **17** | Deepest of the Misool lakes, unstudied, *"alienated"*. Oct–Apr |
+
+### Climate risk on both jellyfish lakes
+
+**Lenmakana's stingless jellyfish have vanished several times on rising
+temperatures, and Karawapop's went in the 2015 El Niño** — hot winds raised
+the water temperature. Both 17s carry this, the way Vumawimbi carries its
+permitted-but-unbuilt resort.
+
+## Added elsewhere
+
+| | D | C | /20 | Season | |
+|---|---|---|---|---|---|
+| **Danau Kaco** *(Kerinci Seblat, Jambi)* | 8.5 | 8.5 | **17** | Nov–Mar | *"Air jernih kebiruan."* **Jambi had returned nothing in eight passes** |
+| **Air Terjun Mokokawa** *(Banggai)* | 8 | 7.5 | **15.5** | Nov–Mar | *"Pesona alam tersembunyi di jantung Banggai"* |
+| **Air Terjun Pabeti Lakera** *(Desa Delo, Wewewa Selatan)* | 7.5 | 7.5 | **15** | Nov–Mar | Sumba Barat Daya |
+
+**Jambi proves the eighth pass's rule again:** nothing across eight regional
+sweeps, then a 17 when searched by name.
+
+Still unresolved by name: **Sumba Tengah** · **Parigi Moutong** · **Papua's
+Asmat and Mamberamo**.
+
+---
+
+# TENTH PASS — the Misool lakes scored on their depths
+
+## Depth reorders them
+
+The survey figures allow Colour question 1 — *"what is the bottom, and how
+deep?"* — to be answered properly for the first time.
+
+| | Depth | From sea | D | C | **/20** | |
+|---|---|---|---|---|---|---|
+| **Karawapop** | **4.5 m** | 23.9 m | 8.5 | **9** | **17.5** | **Shallowest and best-flushed.** 4.5 m over pale karst is where turquoise comes from |
+| **Lenmakana** | 18 m | 55.8 m | 9 | 8 | **17** | Deeper, so darker; jellyfish abundant |
+| **Keramat** | — | **109 m** | 9 | 7.5 | **17** | **Furthest inland, least flushed.** *Keramat* means sacred |
+| **Balbullol** | **Deepest** | — | 9 | 7.5 | **16.5** ↓ | Unstudied and isolated — but **deepest means darkest** |
+| **Lenkafal** | — | — | 8.5 | 7.5 | **16** ↓ | Jellyfish not abundant. Thin evidence |
+
+**Balbullol revised down 17 → 16.5.** Its depth was being read as a virtue
+when the Colour rule makes it a fault: *"deep water goes navy whatever the
+bottom."* Lake Matano sits at Colour 7.5 for the same reason at 590 m.
+**Lenkafal 16.5 → 16** on thin evidence.
+
+**The famous heart-shaped Karawapop now leads the five — on being shallow,
+not on being photogenic.**
+
+## Added — Parigi Moutong
+
+| | D | C | /20 | Season | |
+|---|---|---|---|---|---|
+| **Air Terjun Ogomojolo** | 8 | 7.5 | **15.5** | Nov–Mar | *"Terletak lebih jauh ke pedalaman"* |
+| **Pantai Kucing** *(Tandaigi)* | 7 | 8.5 | **15.5** | Aug ✅ | On **Teluk Tomini** — the enclosed sea that makes the Togeans an August peak |
+
+A local tourism official is the best evidence for the regency: it *"baru bisa
+menawarkan paket wisata 2–3 hari kepada wisatawan khusus penyelaman, dan
+potensi alam lainnya belum terkelola secara maksimal."*
+
+Cut: **Air Terjun Mambuku** 14 — the regency has just **launched a festival**
+there. **Pantai Kayu Bura** — a 2017 festival site.
+Unresolved: **Air Terjun Boloung**, **Air Terjun Desa Gangga** *(Moutong)*.
+
+## Correction six — Weekacura, moved three times
+
+| Read | Source | Score |
+|---|---|---|
+| First | *"A waterfall in rice fields"* | 13 |
+| Second | **Spring-fed terraced natural pools**, 45 min from Tambolaka | **15** ↑ |
+| Third | *"Di tengah area persawahan yang luas, **tidak di hutan atau tebing**"* | **14** ↓ |
+
+**The water is good. The terrain is farmland**, and Discovery is terrain-led.
+This is the plantation-enclosure rule from the sixth pass applied to one of
+this file's own entries. **Discovery 6, Colour 8 — it leaves the catalogue.**
+
+Three adjustments on one place is poor, and each followed new evidence. The
+final reading is the best-sourced of the three.
+
+## Sumba Tengah — a genuine negative
+
+Searched directly, Sumba Tengah returns **nothing**. The single hit was an
+Airbnb page carrying a duplicate ID that resolves to Lapopu in **West** Sumba.
+
+**This is the first province where searching by name did not work**, after
+Buru, North Kalimantan and Jambi all did. Recorded so it is not searched a
+fourth time.
+
+Confirmed in passing: **Waimarang** holds at 17.5 — *"jernih dan berwarna
+biru tosca"*, in *"hutan yang sulit dijangkau."*
+
+---
+
+# ELEVENTH PASS — Papua Barat Daya, and two provinces cut on mechanism
+
+## Added
+
+| | D | C | /20 | Season | |
+|---|---|---|---|---|---|
+| **Danau Framu** *(Ayamaru, Maybrat)* | 8 | **9** | **17** | Jun–Sep | *"Sangat jernih dan berwarna biru tosca."* **"Tak banyak yang mengetahui keberadaan danau ini."** 158 km from Sorong |
+| **Danau Ayamaru** *(Doberai Peninsula, Maybrat)* | 7.5 | 8.5 | **16** | Jun–Sep | *"Keindahan bak kristal"* — a December 2025 source. ~170 km south of Sorong |
+| **Air Terjun Meyah** *(Tambrauw)* | 8.5 | 7.5 | **16** | Nov–Mar | *"Jarang dipublikasikan"*, and **the regency has built no tourist facilities there** |
+
+## Asmat and Mamberamo — cut on mechanism, not on missing data
+
+The Mamberamo runs **1,102 km from the Jayawijaya mountains to the Pacific**,
+and **Danau Rombebai and Danau Bira sit between its channels** — floodplain
+lakes on one of the largest sediment-carrying rivers in the world. CLAUDE.md,
+Colour question 2: **river sediment kills colour.** Asmat is tidal swamp,
+known for carving rather than water.
+
+**Neither is a research gap. Both are the wrong geology**, and they are
+recorded as cut rather than left unresolved, so no further passes are spent
+on them. *(Provincial sources do confirm Mamberamo Raya's ecotourism
+potential and note access is more limited than Jayapura or Biak — but no
+source anywhere describes clear water there.)*
+
+## Where the region is heading — a standing flag
+
+CLAUDE.md says to weigh **where a place is heading, not only where it is**.
+Two signals on Papua Barat Daya, both from 2026:
+
+- **Sorong Selatan was still mapping its tourism destinations as of July
+  2026** — the regency does not yet know what it has.
+- **Tambrauw is *"sedang membuka diri untuk pariwisata"*** — opening up.
+
+**Empty now, and both governments are working to change that.** Score these
+on today and revisit before booking.
+
+## The name-search rule, final tally
+
+Searching a province by name after regional sweeps returned nothing:
+
+| | Result |
+|---|---|
+| **Buru** | **4 entries**, one at 17 |
+| **North Kalimantan** | **2 entries**, one at 16.5 |
+| **Jambi** | **1 entry at 17** — Danau Kaco |
+| **Papua Barat Daya** | **3 entries**, one at 17 |
+| **Parigi Moutong** | **2 entries** |
+| Sumba Tengah | **Nothing** |
+| Asmat · Mamberamo | **Cut on mechanism** |
+
+**Six provinces searched by name, five produced, four produced a 16.5 or
+better.** The rule holds and is the single most productive habit found in
+this sweep after local-language searching itself.
+
+## Pass 12 — the general web is exhausted
+
+A final sweep on the broad terms *(`wisata tersembunyi`, `belum ramai`,
+"hidden Indonesia")* returned seven places. **Six were already in this
+catalogue.** That is the clearest signal yet that the general-interest web
+has been worked out, and that anything further has to come from the three
+named seams below, from a province-by-province name search, or from somebody
+standing in the water.
+
+The one new entry:
+
+**Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* — **15.5**
+
+A natural saltwater rock pool on the seaward side of the Kiluan headland,
+filled and flushed by the swell over a shelf of dead coral and volcanic rock.
+Reached on foot over the headland from Kiluan Negeri — around 30 minutes,
+steep, no road to it and nothing built at the pool. Discovery **8**: the
+terrain conceals it until you are on the rim, and the walk is real without
+being committing. Colour **7.5**: clear and green-blue over pale rock rather
+than turquoise over sand, and no independent source calls it turquoise.
+
+⚠️ **Open water on an exposed coast.** The pool is swimmable at low swell and
+dangerous at high — drownings are reported on this stretch. Check the state
+of the sea on the day, and treat **Teluk Kiluan itself as a 14 and cut**:
+it is dolphin-boat tourism, which is the opposite of this.
+
+**This takes the catalogue to 222 at 15 or above.**
+
+## Pass 13 — Maluku Barat Daya, a whole regency that was missing
+
+**The name-search rule caught a gap bigger than any single place.** Maluku
+Barat Daya — the southernmost regency in Maluku, on the Timor-Leste and
+Australian maritime border — had **not one entry in this catalogue**. Kei and
+Banda were in; the regency beyond them was not. Searching it by name produced
+five entries.
+
+### QUAD BIKING, BALI — Zac's entry, now scored
+
+**Discovery 9 · Colour 8.5 · 17.5.** Zac's own numbers, given standing on
+nothing but the ride itself. Recorded as he set them.
+
+### The five
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Oirata** *(Pulau Kisar)* | 8.5 | 8 | **16.5** | White sand, clear water, reef with turtles and rays |
+| **Pantai Tonweru** *(Pulau Moa)* | 8 | 7.5 | **15.5** | *"Belum banyak wisatawan"* — blue, not turquoise, rock along the shore |
+| **Pantai Liukety** *(Pulau Moa)* | 7.5 | 8 | **15.5** | Fine white sand, *"gradasi warna air laut yang indah"*, 21 km from Moa town |
+| **Pantai Syota** *(Pulau Moa)* | 7 | 8 | **15** | 1.2 km of white sand, calm, explicitly safe to swim and snorkel |
+
+**Pulau Kisar leads on access, and it is the access that earns it.** Pioneer
+flights are **once a week** *(Susi Air / SAM Air)*; by sea it is **12–18
+hours from Ambon**, or 1 hour by speedboat and 2–3 hours by ferry from Moa.
+A weekly flight is a hard capacity cap, which is the most reliable crowd
+figure there is — **Crowd band 1 on any date.** Build 1: Oirata is a village,
+nothing is sold at the water.
+
+**Moa is the opposite case and scores lower for it.** Sources describe
+*"jalannya beraspal mulus"* — smooth asphalt — plus ferry and fast-boat
+access from Tual and an airstrip. Moa is the regency's administrative centre
+and is getting easier, not harder. Syota is the named swimming beach and
+takes Discovery 7 for it; Tonweru keeps 8 because one source says outright
+that few tourists come.
+
+### ⚠️ The evidence here is the thinnest in the catalogue
+
+Every one of the four rests on **popular travel blogs and listicles with
+near-identical wording**, and the search itself reported finding *"no
+official data on water quality or crowd levels"*. There is no visitor
+count for the regency, no `Dinas Pariwisata` figure, and no dated first-hand
+account. By the standard in `CLAUDE.md` — *"a 27 resting on one operator's
+page is not a 27 resting on three independent dated sources"* — these four
+are carried at their numbers **with that flagged in writing**, exactly as
+Niamembe was.
+
+### 🔴 Romang and Damer — the highest-value unresolved seam in Indonesia
+
+A **WWF Indonesia expedition in 2025** reported that the waters of **Pulau
+Romang and Pulau Damer**, Maluku Barat Daya, hold **the most complete marine
+biodiversity in Asia** *(«keanekaragaman hayati terlengkap se-Asia»)*.
+
+**That is not a colour score and must not be read as one.** Biodiversity is
+not clarity and it is not turquoise — Mafia's whale sharks score Colour 4
+precisely because the richest water is often the greyest. What it does
+establish is that two islands with almost no tourism infrastructure sit on
+the best reef anyone has measured on the continent.
+
+**Unresolved and worth more than any remaining search:** no colour
+description, no access route, no accommodation, no visitor figure. If
+Romang or Damer has swimmable turquoise, it is a plausible 18.
+
+### Also found, not scored
+
+**Pantai Tutunamere** and **Pantai Lerek** *(Pulau Leti)* — named as the
+island's two leading destinations, with *"akses transportasi yang masih
+terbatas"*. **No source describes the water**, so Colour is unproven and
+they are listed rather than scored, per the rule that a frame which cannot
+answer is left unrated. **Pantai Lawain** *(Desa Laitutun)* — actively being
+promoted by the regency, which under the "where it is heading" rule is a
+discount, not a recommendation.
+
+**This takes the catalogue to 227 at 15 or above.**
+
+## Pass 14 — Gorontalo, returned to and not yet empty
+
+Gorontalo was swept in the fourth pass and gave Olele 15.5 and Dunu 15.5.
+Searching it again on different terms gave **two more**, which is a result
+worth recording in itself: **a swept region is not a finished region.**
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Bitila** *(Boalemo)* | 8 | 8 | **16** | **Uninhabited.** No lodging, no food stalls, no gear hire — bring everything |
+| **Pantai Biluhu** *(Biluhu)* | 8 | 8 | **16** | *"Hidden paradise"*, snorkelling, described as feeling like a private beach |
+
+### Pulau Bitila, checked against the Bawe error
+
+CLAUDE.md's standing warning is that an undated source describing an island
+as uninhabited may simply predate the resort. **Checked, and it holds.**
+Three independent sources agree the island is uninhabited with **no
+accommodation on it**: the nearest beds are homestays and simple huts on the
+mainland at Desa Kramat. On the island there are **wooden gazebos and basic
+toilets and nothing else** — no warung, no snorkel or dive hire, so food,
+water and kit all come with you. Boat charter runs from about **Rp 300,000**,
+which is itself the crowd throttle: you cannot arrive without hiring a boat.
+
+That gives **Access 4** *(boat required, but the gazebos are in the frame)*,
+**Crowd 1**, **Build 2** *(gazebos and toilets)* → **Discovery 8**, the same
+rung as Seitan Limania and a half-band under Misali, which is the right
+company for it.
+
+**Colour 8**, not higher. The strongest claim found is *"tidak kalah dari
+Bunaken"* — no worse than Bunaken — which is an operator-grade comparison,
+not a measurement. **No visibility figure exists for it.** The useful source
+is a **2017 first-hand blog account** titled *"Pulau tidak berpenghuni"*,
+which is the evidence class CLAUDE.md ranks above all the listicles, and it
+does not claim turquoise.
+
+⚠️ **Its location is genuinely disputed in the sources** — one puts it in
+Desa Kramat, Mananggu district, another in Desa Panta, Panguat district.
+That is a boat-departure question, not a scoring one, but it has to be
+settled before anybody plans a day there.
+
+### Pantai Biluhu — carried, with the source quality stated
+
+**16, and the weakest-evidenced 16 in the catalogue.** The *"hidden
+paradise"* framing comes from **RRI**, state radio, which is better than a
+blog; but the supporting description comes from **indonesia.travel, the
+national tourism board**, which under the rule that operators and tourism
+boards all say *"undiscovered"* carries almost no weight. No build
+information, no fee, no visitor count, and no dated first-hand report was
+found for it at all.
+
+**Rechecked before anyone books it.** Named here so the next pass knows
+exactly what is missing rather than finding a 16 and trusting it.
+
+### Still open in this region
+
+**Pulau Saronde**, **Pulau Pangi**, **Pantai Botu Barani** — all appear in
+Gorontalo listicles with the same wording and none was checked for build.
+Saronde in particular is the one to check properly: it is the best-known
+island off North Gorontalo, which by question 4 of the Discovery checklist
+*(is it famous, and if so where are the crowds?)* means the quiet reading
+should be distrusted until it is explained. **Danau Ilato** *(mountain
+lake)* and **Danau Pohuwato** are unscored — no colour evidence either way.
+
+**This takes the catalogue to 229 at 15 or above.**
+
+## Pass 15 — the mechanism search, and a naming collision caught
+
+Three provinces searched by name in this pass *(West Sulawesi, South
+Halmahera, Aceh Singkil)* returned **places already in the catalogue** —
+Karampuang, Tamasapi, Widi, Guraici, Palambak, Tailana. The place-led search
+has converged.
+
+**So the search changed shape: stop asking where, ask what.** Searching the
+*mechanism* — `danau ubur-ubur`, stingless-jellyfish lakes nationally — found
+in one query what province sweeps had stopped producing. **That is the method
+note worth keeping from this pass.**
+
+### ⚠️ Danau Keramat and Danau Tomolol may be the same water
+
+The catalogue holds **Danau Keramat *(Misool)* at 17**. This pass found
+**Danau Tomolol**, described as a stingless-jellyfish lake beside **Gua
+Keramat Tomolol**, in **Teluk Tomolol, Misool Selatan**. One source names
+Misool's three jellyfish lakes as *Lenmakana, Karawapop and Tomolol* — with
+no Keramat in the list.
+
+**They are in the same bay and share a name element, so they are not being
+counted twice until somebody establishes they are two bodies.** This is the
+rule in `CLAUDE.md` that proximity never establishes identity, applied in the
+direction it is usually needed: not to admit a place, but to refuse to
+inflate the count with one. **The total stays at 229.**
+
+**What the pass did add is the first hard survey figure for that water:**
+
+> **3.23 ha, 7.3 m deep** *(Mongabay, via MyTrip)*
+
+That is real evidence on a 17 that previously rested on description alone,
+and it supports the score. On the Colour rule — shallow and well-flushed is
+where turquoise comes from — **7.3 m sits between Karawapop's 4.5 m (17.5)
+and Lenmakana's 18 m (17)**, which is exactly where a 17 belongs. The
+arrival is modest: the boat pulls up, you step onto rock or a narrow strip
+of sand, then climb **a non-permanent wooden ladder**. Nothing built, and
+nothing that will still be there if the ladder rots.
+
+### 🕌 Gua Keramat Tomolol — Discovery 9, Colour unproven
+
+**The best Discovery found in several passes, and it cannot be scored.**
+
+A sea cave in Teluk Tomolol that **a boat cannot enter — you get in only by
+swimming.** 1 hour 20 minutes by fast boat from Desa Harapan Jaya; Sorong to
+Misool is 4–5 hours before that. Visitors are told to leave everything on
+the boat and carry snorkel and buoyancy aid only.
+
+That is **Access 5** — nothing in view, a boat required, and the entry is a
+swim, which `CLAUDE.md` names explicitly as part of the feeling rather than
+a separate column. **Crowd 1, Build 1. Discovery 9**, level with Wayag and
+Vumawimbi.
+
+**No source describes the colour of the water inside**, so Colour is
+**unproven and is not being invented.** It is listed, not scored, exactly as
+Bonemnaisio is. A cave interior may also be the one case where the Colour
+question cannot be answered in principle — there is no sunlight returning
+off a pale bottom, which is the physics the whole column rests on.
+
+⚠️ **It is a sacred site, not a swimming hole.** At the cave mouth are the
+graves of the couple believed to have brought Islam to Misool. **Women who
+are menstruating are not permitted in the grave area.** Handle it the way
+Danau Rana is handled — the restriction goes in the itinerary, in advance,
+not discovered on arrival.
+
+### Added to the marine-lake seam, unscored
+
+**Danau Mangiatan / Pulau Sembilan** *(Komodo National Park, Flores — not
+the Pulau Sembilan in South Kalimantan)*. Home to **blue stingless
+jellyfish in quantity.** No route, no fee, no crowd figure, and it sits
+inside a national park whose visitor numbers are high overall — so the quiet
+reading is the one to distrust. **Unscored pending a real source.**
+
+**The known Indonesian marine lakes now stand at ten or eleven**, depending
+on the Keramat–Tomolol question: Kakaban · Haji Buang *(Maratua)* · Mariona
+*(Togean)* · Ubur-Ubur Lohia *(Muna)* · Mangiatan *(Komodo)* · Lenmakana ·
+Karawapop · Keramat **/ Tomolol** · Lenkafal · Balbullol *(Misool)*.
+
+⚠️ **One dated observation that applies to all of them:** in **October
+2017** the jellyfish were recorded as **absent from both Lenmakana and
+Karawapop at the same time.** Two lakes, one month. The jellyfish are the
+draw and they cannot be promised in writing.
+
+## Pass 16 — the sweep has converged, and one real seasoning finding
+
+Three more mechanism searches: **natural sea pools**, **saltwater lakes with
+a tunnel to the sea**, **underground rivers you can swim**. Combined result
+above the bar: **nothing.**
+
+| Mechanism searched | What came back |
+|---|---|
+| Natural sea pools *(`kolam alami air laut`)* | Angel's Billabong, Tegal Wangi, Balangan, Kedung Tumpang — **all Bali or Java mass tourism.** Kedung Tumpang is recorded as *"makin populer"* |
+| Saltwater lakes with a sea tunnel | **All five already catalogued** — Napabale, Weekuri, Satonda, Kakaban, Lenmakana |
+| Underground rivers *(`sungai bawah tanah`)* | Goa Pindul and Kalisuci, Gunungkidul. Pindul is *"sangat populer"* and *"sangat ramai"* at midday, weekends and national holidays |
+
+**That is the answer on whether to keep sweeping: no.** Pass 12 found the
+general web exhausted, passes 13–14 showed that *province by name* still
+worked, pass 15 showed that *mechanism* worked once, and this pass shows the
+mechanism angle closing too. Three different search strategies have all
+converged on the same catalogue.
+
+**229 at 15 or above is close to the real ceiling of desk research on
+Indonesia.** What is left needs a person, a boat, or an Indonesian regency
+office — not another query.
+
+### 🗓️ The finding worth more than a new place: caves and waterfalls want opposite seasons
+
+Buried in the cave results: **the dry season, around May–September, is when
+cave water runs clearest.** Less surface runoff means less sediment carried
+underground.
+
+**That is the exact opposite of the waterfall rule in this file**, where all
+twenty-two waterfalls sit at minimum flow in August and want November–March.
+The two are not a compromise — they are two different trips:
+
+| | Best season | Why |
+|---|---|---|
+| **Waterfalls** *(22 in this catalogue)* | **Nov–Mar** | Flow. In August they are a trickle |
+| **Caves and underground rivers** | **May–Sep** | Clarity. Runoff is what clouds them |
+| **Reefs and lagoons, east** | **Oct–Apr** | The SE trades, 20–30 kt May–Sep |
+| **Reefs and lagoons, west-facing** | **May–Oct** | The trades do not reach the Makassar Strait |
+
+**This strengthens the six-route structure rather than complicating it.**
+Route ⑥ The Waterfall Traverse is already Nov–Mar. The cave content —
+Salukang Kallang's 12 km system, Gua Allo, Buton Tengha's 300+, Gua Keramat
+Tomolol — belongs in the **May–September** routes, which is where ① Classic
+Sulawesi and ⑤ The Bird's Head already sit. **The seasons were right by
+accident; now there is a mechanism behind them.**
+
+### What is actually left — the complete open list
+
+**Three seams needing a person on the ground:**
+
+1. **Buton Tengah's 300+ caves** — the regency's own tourism office records
+   over 300 with development potential. **Three are named anywhere.** It is
+   called *"negeri seribu gua"*, the land of a thousand caves
+2. **Lahat's 75 waterfalls** — landscape degrading from oil palm and coal
+3. **Pulau Banyak's lagoons** — *"several lagoons and unexplored marine
+   parks"*, **two named** (Palambak, Tailana)
+
+**One seam worth more than all three:** **Romang and Damer**, Maluku Barat
+Daya — the most complete marine biodiversity in Asia per WWF Indonesia 2025,
+with no colour description, no access route and no visitor figure anywhere.
+
+**Named but unscorable from a desk — Colour unproven, not invented:**
+Gua Keramat Tomolol *(Discovery 9)* · Bonemnaisio *(Discovery 8.5)* ·
+Air Terjun Uhaimayang *(Mamuju)* · Air Terjun Liawan and Indo Rannuang
+*(Mamasa)* · Pantai Tutunamere and Pantai Lerek *(Leti)* · Ujung Batu
+*(Pulau Banyak)* · Danau Mangiatan *(Komodo)* · Pulau Saronde, Pulau Pangi,
+Botu Barani *(Gorontalo)* · Danau Ilato, Danau Pohuwato · Gulamo *(Kampar)* ·
+Pulau Berhala · Gua Loba-Loba · Air Terjun Tanirang · Riam Dait · Murondao ·
+Enagera · Gelanalalu · Bull Rock · Pulau Ndao · Pantai Nubi · Wai Lei ·
+Lolong
+
+**Two scored entries needing crowd evidence specifically:** Mulut Seribu
+*(16)* and Teluk Toran *(17)*, both national *"hidden paradise"* award
+winners — which this file established is a crowd signal, not an endorsement.
+
+## Pass 17 — Tanimbar, and the Papuan highlands finished
+
+Two more regions that had **no entries at all**: the **Tanimbar Islands**
+*(formerly Maluku Tenggara Barat)* and the **Papua Tengah / Papua
+Pegunungan highlands**. One new entry, one honest cut, one unscorable.
+
+### ✅ Pantai Sembunyi *(Tanjung Boina, Saumlaki, Tanimbar)* — 16.5
+
+**Discovery 8.5 · Colour 8.** The name means *hidden beach*, and for once
+the name is doing honest work.
+
+It sits **behind the cliffs of Pulau Asutubun**. You drive from central
+Saumlaki to Pantai Kelyar *(Rp 8,000 to enter that beach)*, then take a boat
+— **30 minutes by long boat, 40 by speedboat**, or charter from Saumlaki
+Port at about **Rp 500,000 return for up to ten people.**
+
+**The access is tide-gated and that is what earns the score.** The entrance
+is narrow and shallow; at low tide **boats run aground on the reef**, so you
+need the tide up. Sources advise going with a local. Once at the cliff there
+are **two ways in — through the cliff gate at the front, or round the side,
+which means climbing over rocks.**
+
+**Access 5** *(nothing built, boat required, behind a cliff)*, **Crowd 1**,
+**Build 0** — the Rp 8,000 fee is at Kelayar, not here. **No warung and no
+lodging at the beach**: bring supplies, sleep back at Kelayar. The
+concealment is total, which is the Discovery discriminator — you cannot see
+it until you are through the gate.
+
+**Colour 8, not higher.** Several independent reviewers say *clear sea
+water*, *clear blue water*, pale sand, and the coral is called very
+beautiful with snorkelling recommended. **Nobody calls it turquoise**, and
+the rule holds: without that, it stops at 8. Better than Preveli's river
+mouth, short of the 9s.
+
+⚠️ **The only litter report in the catalogue.** A Wanderlog reviewer records
+**rubbish left by previous visitors.** That is not a crowd *count*, but it
+is physical evidence that people come and do not care for it — worth more
+than any adjective about how empty a place is.
+
+### 🔬 A research lesson: the same beach has four spellings
+
+**Sembunyi · Sambunyi · Asutubun · Astubun.** Sources use them
+interchangeably for one place. This is the mechanism by which desk research
+loses places — a name search in the wrong spelling returns nothing and the
+place looks like it does not exist. **Search every variant before concluding
+a region is empty.** Tanimbar looked empty until it was not.
+
+### 🔴 Danau Habema *(Jayawijaya, Papua Pegunungan)* — Discovery 9, and not scored
+
+**The strongest Discovery profile in the highlands, and it probably fails
+the trip rather than the scale.**
+
+At the foot of **Mount Trikora inside Lorentz National Park**, a UNESCO
+World Heritage site, at **3,200–3,300 m**. **41–48 km from Wamena, 2–3 hours
+by 4WD** on a rocky, winding road. A **SIMAKSI permit** from the national
+park is required. The lake is under the custodianship of the **Dani**, and
+the provincial election commission has publicly warned about damage from
+rubbish and uncontrolled tourism there.
+
+Permit required, nothing built but a ranger resort, a long rough drive:
+**Access 5, Crowd 1, Build 1 → Discovery 9**, level with Wayag and Vumawimbi.
+
+**Why it is not going in the count — judgement, stated:**
+
+1. **Colour is unproven.** No source describes the water as anything but
+   present. At 3,200 m in alpine tundra the likely reading is dark or steel
+   grey, not turquoise, and it is not being invented either way.
+2. **The temperature falls to near 0 °C.** `CLAUDE.md` says what counts is
+   that there is *something to do* when you arrive, and that something the
+   youngest cannot do is worth less than its number says. **Danau Anggi Gida
+   already carries a cold warning at 1,800 m and 8–20 °C.** Habema is 1,400 m
+   higher and near freezing. Four and a bit years between James and Jacob,
+   and this is not a swim either of them will take.
+
+**Recorded at Discovery 9 so the number is not lost, and kept out of the
+229 because the water fails the trip.** That is a judgement, it is visible,
+and it can be checked.
+
+### ❌ Danau Paniai *(Paniai & Deiyai, Papua Tengah)* — 14.5, cut
+
+**The biggest and most-praised lake in Papua Tengah does not clear the bar**,
+and the reason is instructive.
+
+**154 km²** *(Wikipedia; a tourism source says 14,500 ha)*, reached via
+**Enarotali** — fly to Nabire or Enarotali, then overland, **by hired bus.**
+Entry is free; the only cost is a boat round the lake. The activities listed
+are fishing, boat trips and local food.
+
+**Discovery 7.** A bus ride to a lake with fishing villages on it. It is
+remote in absolute terms and it conceals nothing — you can see where you are
+going the whole way, which is the Preveli reading exactly.
+
+**Colour 7.5.** The only claim is *"air jernih"*, plus a tourism-board line
+calling it one of the most beautiful lakes in the world, which is precisely
+the source class this file discounts. And the physics caps it anyway:
+**154 km² of highland lake reads navy whatever the clarity** — the Lake
+Matano rule, which holds a measured 23 m Secchi depth to Colour 7.5 because
+the water is 590 m deep.
+
+**14.5. Cut.** Size and a sunset are not what this scale measures.
+
+### Still open in Tanimbar
+
+**Pulau Matakus** and **Pulau Seira** — named in listings, **no access or
+water detail in any source found.** **Pantai Weluan** *(white sand, calm,
+near Saumlaki)* and **Air Bomaki** *(north of Saumlaki, described as easy to
+reach)* — both too close to the town to clear Discovery on what is known.
+
+**This takes the catalogue to 230 at 15 or above.**
+
+## Pass 18 — South Kalimantan, and a place that rules out August
+
+### ✅ Pulau Samber Gelap *(Kotabaru, South Kalimantan)* — 16.5
+
+**Discovery 8.5 · Colour 8.** **Uninhabited**, and the **largest turtle
+conservation site in South Kalimantan** — green and hawksbill, and with luck
+you see them nesting at night. A **Rp 10,000** conservation fee to see them.
+
+**Access 5.** Two hours by speedboat from **Pelabuhan Panjang, Kotabaru**
+*(about Rp 200,000)*, or from Pantai Gedambaan; **or seven hours on a
+wooden fishing boat.** **No lodging** — the island is uninhabited and holds
+**one house for certain guests only**, and **camping requires written
+permission from the authorities.** Build 1, Crowd 1.
+
+That puts it level with **Misali** at 8.5 — uninhabited, protected, a fee,
+one boat leg — which is the right company and arrived at the same way.
+
+**Colour 8.** Several sources say white sand and *"air laut jernih"*, with
+snorkelling and diving recommended. **No turquoise claim anywhere**, so it
+stops at 8.
+
+### ⚠️ And it is closed in August — a hard, sourced season rule
+
+> **Entry is prohibited January–March and June–September** on wind and high
+> waves. **Recommended months: April, May, October, November, December.**
+> *(id.wikipedia)*
+
+**That is the strictest season rule in the catalogue and it kills the UK
+summer outright.** It also fits the mechanism already established here
+rather than contradicting it: **Jun–Sep is the SE monsoon, Jan–Mar is the
+NW monsoon**, and the island is open only in the two transition windows.
+
+**Samber Gelap therefore joins the shoulder group** — Takabonerate, Anano,
+Moromaho, Rondo, Enggano, Simeulue, Mursala — the places that need **April–May
+or October–November** and are the reason a single summer product cannot
+carry Indonesia.
+
+### Found, unscorable — no colour evidence
+
+| | |
+|---|---|
+| **Riam Tujuh Bidadari** *(Meratus)* | Seven rapids. *"Air yang mengalir sangat jernih"* — clear water taken as a sign the forest above is intact, which is a real mechanism, but no colour reading |
+| **Riam Hanai** | *"Menantang sekaligus mempesona"* — big boulders in fast water. Challenging, and nothing on the water itself |
+| **Danau Malutu** *(Hulu Sungai Selatan)* | *"Masih alami dan belum banyak tersentuh pembangunan modern"* — the only claim made about it |
+
+**Air Terjun Haratai** *(Loksado)* was already in at **15**, which is why
+this region was not empty to begin with.
+
+### ❌ Cut: Danau Biru Pengaron *(Banjar)*
+
+**A flooded former mine pit, and now one of the most popular destinations in
+South Kalimantan.** Two separate disqualifications in one sentence. It joins
+**Danau Biru Kijang** *(swimming forbidden)* and **Danau Biru Semin** *(a
+flooded quarry)* — **three "Blue Lakes" cut on three different grounds.**
+
+> **The pattern is worth stating: in Indonesia, a lake called *Danau Biru*
+> is usually a flooded extraction pit.** The colour that earns the name
+> comes from dissolved minerals in mine water, not from sunlight off pale
+> sand. **Treat the name as a warning, not a lead** — with one exception
+> already in the catalogue, **Danau Biru Kolaka at 15.5**, which is
+> cliff-ringed and snorkelled and was checked.
+
+**This takes the catalogue to 231 at 15 or above.**
+
+## Pass 19 — the north Sulawesi arc between Gorontalo and Minahasa
+
+**Two regencies with no entries, both in the gap this catalogue had left
+between Gorontalo (swept twice) and the Minahasa islands.** Bolaang
+Mongondow, North Sulawesi, and Tolitoli, Central Sulawesi. **Four scored,
+five recorded unscorable, one cut.**
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Dolangan / Panjang** *(Tolitoli Utara)* | 8.5 | 8 | **16.5** | **Uninhabited.** White sand, clear sea, facing Taragusung at Desa Santigi |
+| **Pulau Laga** *(Nuangan, Boltim)* | 8 | 8 | **16** | *"Laut jernih dengan warna kebiruan"* — clear and blue |
+| **Pulau Salando** *(Tolitoli)* | 8 | 8 | **16** | *"Dikelilingi air laut yang tenang dan jernih"* |
+| **Pantai Tolundadu** *(Bolsel)* | 7.5 | 8 | **15.5** | *"Jernih dan berwarna biru kehijauan"*. 30–40 min from Bolaang Uki, **part of the road still dirt** |
+
+**Colour 8 on all four, and none of them higher.** Every source says clear,
+and *blue* or *blue-green*; **not one says turquoise.** That is the Preveli
+rung — clear but not turquoise — and it holds four times over without
+anybody inventing a 9.
+
+### Tolundadu's Build, from a resident rather than a brochure
+
+The strongest single line found in this pass is a local in Bolsel saying the
+facilities are ***"sangat kurang dan belum memadai"*** — very lacking and
+not yet adequate. **That is a first-hand dated complaint, which is the
+evidence class this file ranks above everything else**, and for Build it is
+worth more than any number of listings calling a place untouched. A
+complaint about missing facilities is a *recommendation* on this scale.
+
+### 🔬 Why Tolitoli proves per-place scoring over per-region
+
+One regency, two islands, and they sit **two and a half points apart**:
+
+- **Pulau Dolangan — 16.5.** Uninhabited, boat required, nothing built.
+- **Pulau Lutungan — 14, cut.** *"Tidak jauh dari pusat kota"*, popular,
+  clear water and good snorkelling — and that is exactly the problem. The
+  water is fine; the place is a short hop from town and everybody goes.
+
+**Same regency, same sea, same water colour, and a region-level score would
+have averaged them into one wrong number.** This is the argument against
+ever scoring a destination rather than a water body, made cleanly.
+
+### Recorded, Colour unproven — not inferred
+
+Five places where the Discovery evidence is good and **no source describes
+the water at all.** Inferring a colour from the neighbours is precisely the
+**Vundwe error** — given 27 because it was a Menai Bay island, researched and
+actually 20. So these are listed, not scored:
+
+| | Discovery evidence |
+|---|---|
+| **Pantai Abadi** *(Boltim)* | **4 hours overland from Manado, then 30 min by local boat.** At the far end of the regency, *"masih terjaga keasliannya jauh dari keramaian"*. **Discovery 8.5** — the best of the five |
+| **Pantai Diule** *(Tolitoli Utara)* | **Barely developed, and the road is still hard to travel**, especially from Tolitoli town |
+| **Pantai Patokan** *(Desa Jiko, Nuangan)* | *"Masih terbilang perawan dan belum banyak dikunjungi wisatawan"* |
+| **Pantai Dami** *(Desa Kombot, Pinolosian)* | *"Belum banyak tersentuh pelancong dan wisatawan"* |
+| **Pulau Lingayan** *(Tolitoli)* | The outermost island north of Tolitoli, and **the only inhabited one of its three** — so Discovery ~7.5, not higher |
+| **Pulau Kabetan** *(Tolitoli)* | *"Masih asri"*, and that is the whole of it |
+
+**Pantai Abadi is the one to chase.** A four-hour drive plus a boat leg to
+the end of a regency is a Discovery 8.5 on the evidence already in hand —
+**a single description of the water would likely make it a 16.5 or 17.**
+
+### Buol remains genuinely unsearched
+
+Two queries aimed at **Kabupaten Buol** returned **nothing about Buol** —
+both times the results were Tolitoli, including from *Butol Post*, a
+Buol-based outlet writing about its neighbour. **That is not evidence Buol is
+empty**, it is evidence the search has not reached it. Added to the open
+list rather than written off, with the spelling warning from pass 17
+attached: **Buol · Boul · Butol** all appear.
+
+**This takes the catalogue to 235 at 15 or above.**
+
+## Pass 20 — Buol, and the distinction that paid off immediately
+
+Pass 19 recorded Buol as **genuinely unsearched rather than empty**, on the
+grounds that two queries aimed at it had returned only Tolitoli. **Searching
+it with the regency name quoted and its district names attached produced
+eight places on the first attempt.**
+
+> **Keep the distinction.** *"I found nothing"* and *"there is nothing"* are
+> different claims, and only one of them is ever evidence. Buol was written
+> down as the first and turned out to hold a 16.
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Boki** *(Paleleh Barat)* | 8 | 8 | **16** | Clear water, white sand, **high mountain views from the island** |
+| **Air Terjun Talokan** *(Paleleh)* | 8 | 7.5 | **15.5** | **40 km from Buol town.** *"Masih rimbun"* and the water explicitly clear. **Nov–Mar for flow** |
+
+### ⚠️ A name collision one regency wide — and it would have been scored twice
+
+**There are two Pulau Panjang**, in adjacent regencies, and this catalogue
+now touches both:
+
+| | |
+|---|---|
+| **Pulau Panjang = Pulau Dolangan** | Tolitoli Utara, facing Desa Santigi. **Uninhabited. Scored 16.5 in pass 19** |
+| **Pulau Panjang Paleleh** | Desa Paleleh, Kecamatan Paleleh, **Kabupaten Buol**. Reached by speedboat or fishing boat; its summit is a popular viewpoint |
+
+**Different islands, different regencies, different provinces — one name.**
+Pass 17's lesson was that one place hides behind four spellings; this is the
+inverse and more dangerous, **four places behind one name.** Nothing in the
+"Pulau Panjang" string distinguishes them, so a sweep that matched on name
+alone would have merged a 16.5 with an unscored viewpoint.
+
+**The rule from `CLAUDE.md` is already written for this** — *a name alone
+never establishes place.* It is usually quoted about photographs. It applies
+at least as hard to search results. **Every entry needs its district, not
+just its island.**
+
+**Air Terjun Ogomojolo** is the same problem unresolved: one listing files
+it under Paleleh, Buol, while its own title places it in **Parigi Moutong**.
+Not scored until somebody settles which.
+
+### Recorded, Colour unproven
+
+| | Discovery evidence |
+|---|---|
+| **Pantai Paleleh** | **Clownfish, giant clams (*kima*) and green turtles are easily encountered**, and facilities are *"masih relatif sederhana"*. But **the road into Desa Paleleh is paved** — Discovery ~7 |
+| **Pulau Busak** *(Desa Busak I, Karamat)* | A small island known for snorkelling and diving. **Snorkelling is not a colour claim** — Olele earned 8.5 on *"wisatawan bisa melihat dasar lautan dari permukaan"*, an explicit statement. Busak has nothing equivalent |
+| **Air Terjun Bodi** | **Clear water and a natural pool at its base that you can swim in** — it passes the Water gate outright, and there is **no access information at all**, so Discovery cannot be set |
+| **Air Terjun Bunsel** | One listing, credited to Instagram, with no detail |
+| **Pulau Panjang Paleleh** | Speedboat or fishing boat; **the summit is a popular viewpoint**, which cuts both ways |
+
+**Air Terjun Bodi is the inverse of Pantai Abadi.** Abadi has the arrival and
+no water description; Bodi has the water and no arrival. **Neither is scored,
+and for opposite reasons** — which is the system working rather than failing.
+One sentence each would settle them.
+
+### Distrusted rather than scored
+
+**Pantai Lakea** — *"salah satu pantai paling terkenal di Kabupaten Buol."*
+By question 4 of the Discovery checklist, fame with no crowd figure means
+the search is incomplete, not that the place is quiet. **Left out.**
+
+**This takes the catalogue to 237 at 15 or above.**
+
+## Pass 21 — Aru and Supiori: one entry, one government figure, two more collisions
+
+Two more regencies with no entries: the **Aru Islands** *(Dobo)* and
+**Supiori**, the regency next to Biak that gave Padaido 18.
+
+### ✅ Pulau Rani *(Supiori, Papua)* — 16
+
+**Discovery 8 · Colour 8.** *"Pasir putih, laut biru jernih"* — white sand
+and clear blue sea, stated explicitly, which is the Colour 8 rung and not
+turquoise. An island with a beach, a tropical shore and local culture.
+
+**Discovery 8, not higher, and the reason is a cooperative.** The Supiori
+culture and tourism office lists a **Koperasi Wisata Desa Rani** — a village
+tourism cooperative — which means a village, organised visits and somebody
+whose job is to bring people. Access 4, Crowd 1, Build 1. **An organised
+cooperative is build, even when nothing is constructed.**
+
+### 🏛️ Pulau Enu *(SE Aru, Suaka Alam)* — the hardest figure found in 21 passes
+
+> **84% coral cover**, category *"sangat baik"*, **Acropora** dominant.
+> A survey by the **KKP** — the Ministry of Marine Affairs and Fisheries —
+> in the waters of the **Suaka Alam Kepulauan Aru Bagian Tenggara.**
+
+**That is a government survey figure about the place itself**, which
+`CLAUDE.md` ranks above every adjective and operator claim in the file. It
+outranks Sombori's *"30 m visibility"* as evidence class.
+
+**And it still cannot set Colour, for a reason worth writing down.** Coral
+cover is not clarity and it is not turquoise — the same trap as Romang and
+Damer's biodiversity. Worse: the Colour rule says turquoise comes from
+**sunlight returning off a pale bottom**, and **84% Acropora cover means the
+bottom is coral, not white sand.** A dense reef is a magnificent thing to
+swim over and it is not what makes water turquoise.
+
+**So Enu is recorded with the figure, Colour unproven, and Discovery
+unproven too** — no access route, no boat time, no permit information was
+found for a nature reserve in the far south-east of Aru. **It is the single
+best-evidenced unscored place in the catalogue**, and what it is missing is
+the two things the scale actually measures.
+
+### ⚠️ Two more name collisions, one pass after the last
+
+| | |
+|---|---|
+| **Pulau Rani** | Supiori, **Papua**. *"Pasir putih, laut biru jernih."* **Scored 16 above** |
+| **Pantai Rani** | Kepulauan **Aru**, Maluku. Listed with insufficient detail |
+
+**Pass 20 found two Pulau Panjang. This pass found Rani twice, in two
+provinces, in two searches run minutes apart.** The pattern is now
+established well enough to state as a rule rather than a warning:
+
+> **Indonesian place names repeat across the archipelago constantly.**
+> *Panjang, Rani, Liang, Biru, Abadi* — all appear in this catalogue more
+> than once, for different places. **Every entry carries its district and
+> its province, or it is not an entry.**
+
+### 🔴 A source error caught: Ambon's beach filed under Aru
+
+One Aru listing includes **"Pantai Liang (Hunimua)"** with swimming,
+snorkelling, diving and fishing. **Pantai Liang at Hunimua is in Central
+Maluku, on Ambon island** — one of the best-known beaches in the province
+and roughly 600 km from Dobo.
+
+**It is a copy-paste error in a travel listicle, and it is exactly how a
+catalogue gets corrupted.** Not scored, and recorded here because the next
+pass will meet the same listing. It also explains why the sources that
+produce most of these finds have to be checked against a map, not just
+read — a beach does not move provinces.
+
+### ❌ Cut on mechanism
+
+**Pulau Baun** *(Aru)* — a **13-hectare conservation area of mangrove
+forest**, six hours from Dobo by speedboat. The access is superb and the
+mechanism settles it: **mangrove kills colour.** **Uzi scored 5 on exactly
+this** — mangrove and seaweed farming. Six hours of speedboat does not
+recover a Colour of 5. **Cut without a colour search**, the way Asmat and
+Mamberamo were cut on river sediment.
+
+**Air Terjun Masriv** *(Supiori Selatan)* — **14.5, cut, and its location is
+disputed.** One source puts it 10 minutes from **Dermaga Korido**; another
+puts it at **Kampung Odori, 1.5 hours from Sorendiweri, *"di pinggir
+jalan"*** — at the roadside. The water is described as cold and clean with
+a calm pool below a strong fall, and **it is explicitly swimmable**, so it
+passes the Water gate. **But a roadside waterfall is Discovery 6–7 however
+clean the pool**, and that is what cuts it. Same unresolved-location problem
+as **Air Terjun Ogomojolo** from pass 20.
+
+### Recorded, Colour unproven
+
+| | Discovery evidence |
+|---|---|
+| **Air Terjun Wabudori** *(Supiori Barat)* | **Seven tiers** on the Sungai Wabudori at Kampung Sabarmiokre, **30 min trekking from the parking area**, high volume, called suitable for rafting. **Discovery 8** — a half-band under Riam Bedawan's 9, which is deeper forest and deliberately harder |
+| **Pantai Sorendiweri** *(Supiori Timur)* | ***"Jauh dari pemukiman warga, sehingga kebersihannya tetap terjaga"*** — far from any settlement, and clean because of it. Discovery ~7.5 |
+| **Pulau Insumbabi** *(Supiori)* | *"Salah satu wisata laut terindah di Supiori"* and nothing more specific |
+| **Pantai Papaliseran** *(Pulau Wamar, Aru)* | **Red orchids growing on the beach itself**, 45 minutes from Dobo |
+
+**Distrusted:** **Pantai Batu Kora** *(Aru)* — the most popular beach in the
+regency, white sand and boulders, **close to Dobo and easy to reach.**
+**Pantai Belakang Wamar** — *where Dobo goes on Sundays*, which is a crowd
+figure in everything but numbers.
+
+**This takes the catalogue to 238 at 15 or above.**
+
+## Pass 22 — South Sulawesi's east coast gives nothing, and Nagekeo gives five
+
+Two regions in one pass, with opposite results that explain each other.
+
+### ❌ Bulukumba, Sinjai and Bone — zero entries, and the reason is a rule
+
+**Nothing on South Sulawesi's east coast clears 15.** Not one place, from a
+coast with islands, cliffs and clear water.
+
+| | Why it failed |
+|---|---|
+| **Tebing Apparalang** *(Desa Ara, Bontobahari)* | Limestone cliffs over clear sea, 40 min from Bulukumba town, *"belum terlalu ramai"* — **and billed as "Raja Ampat-nya Bulukumba."** `CLAUDE.md` says to discount a place being marketed as the next Raja Ampat **now**, because it is about to get busier. **~14.5** |
+| **Pantai Ujung Tiro** | 40 km and an hour from town, and **rocky with no sand at all.** No pale bottom, no turquoise — the Colour mechanism settles it before access matters. **~14.5** |
+| **Pantai Mallenreng** *(Desa Panaikang, Sinjai)* | *"Cukup ramai, terutama akhir pekan."* A crowd figure in all but numbers |
+| **Pantai Bulokkong** *(Tellulimpoe, Sinjai)* | **Opened as a destination in late 2019** and closed during the pandemic. A place that was *opened* is managed |
+| **Tanjung Bira · Pantai Koka · Magepanda** | Widely known; Magepanda is **30 minutes from Maumere** |
+| **Darubiah · Kahayya** | A tourism village and a 1,323 m mountain spot. **Neither is water** |
+
+> **The rule this pass earns: distance from the provincial capital predicts
+> failure better than any other single fact.** Bulukumba and Sinjai are
+> three to five hours from Makassar on good roads, and everything on that
+> coast is either developed, busy at weekends, or being marketed. Compare
+> **Nagekeo below** — comparable coastline, four times further from anywhere,
+> and it produced two 16.5s.
+
+### ✅ Nagekeo, Ngada and Sikka — five entries
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* | 8.5 | 8 | **16.5** | **Uninhabited.** White sand, clear water, **1½ hours by hired boat** from Pesisir Kaburea |
+| **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* | 8.5 | 8 | **16.5** | **No vehicle road exists.** Hire a fisherman's motorboat, or walk the shore |
+| **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* | 8 | 7.5 | **15.5** | 30 m, **2 km from the main road**, *"belum banyak terekspos"*, facilities limited. **Nov–Mar** |
+| **Pantai Wairterang** *(Sikka)* | 7.5 | 8 | **15.5** | *"Masih jarang dikunjungi"*, water ***"sangat jernih"***, green hills around it |
+| **Pantai Ena Gera** *(Mauponggo, Nagekeo)* | 7 | 8 | **15** | White sand, clear water — **and rice fields around it** |
+
+### Pantai Ena Bhala has the cleanest Access evidence in the catalogue
+
+> ***"Karena belum ada akses jalan kendaraan, maka kita harus berjalan kaki
+> menyusuri pantai"*** — because there is no vehicle road, you have to walk
+> along the shore. The alternative is hiring a fisherman's motorboat.
+
+**No road at all is a stronger statement than any amount of "secluded".**
+It answers question 3 of the Access checklist — *how far is the nearest
+vehicle from the water* — with *there isn't one*, and it answers question 4,
+*can a coach get there*, outright.
+
+### Ena Gera held to Discovery 7 by rice fields, on precedent
+
+The sources are good: white sand, clear water, about **2 hours by motorbike
+from Ende**. What caps it is that it sits among **sawah** — rice paddy.
+
+**This file has already made that ruling twice.** **Air Terjun Weekacura**
+was moved three times and settled at **14** on precisely this: *"di tengah
+area persawahan yang luas, tidak di hutan atau tebing"* — in the middle of
+wide rice fields, not in forest or on a cliff. And **Patisoni** took 12.5
+for oil-palm enclosure. **Cultivated land conceals nothing**, and
+concealment is the Discovery discriminator. Ena Gera keeps a 15 because the
+water evidence is explicit; it does not get an 8.
+
+### ⚠️ Flags on two of the five
+
+**Pantai Wairterang** — the source places it on **south Sikka**. Wairterang
+is on the island's **north coast, east of Maumere**, and is known for a
+**WWII Japanese shipwreck dive**. If dive operators work it, Build is 2–3
+and the 15.5 falls. **Scored provisionally, with the build check named.**
+This is the **Pantai Liang error from pass 21 in a milder form** — a source
+putting a real beach on the wrong coast.
+
+**Pulau Kinde's boat** is a 1½-hour charter from Pesisir Kaburea, with no
+scheduled service found. That is the Samber Gelap pattern: **the charter is
+the crowd throttle**, and it is also the cost and the reliability risk.
+
+### ⚠️ Pulau Sembilan — a third one
+
+**Pulau Sembilan, Sinjai** *(South Sulawesi)*, with its Larea-rea
+snorkelling. The catalogue already notes **Pulau Sembilan, South
+Kalimantan** and **Danau Mangiatan at Pulau Sembilan, Komodo**. **Three
+places, three provinces, one name** — in a file that found two Pulau Panjang
+two passes ago and two Rani one pass ago. The district-and-province rule
+from pass 21 is now carrying real weight.
+
+### Recorded, one column unproven
+
+| | |
+|---|---|
+| **Pantai Pasir Putih Dai Dewa** *(Nagekeo)* | **No toilets and no signage** — Build 0, and the absence of signage is a genuine hidden signal. **Discovery ~8.** The name establishes white *sand*; **no source describes the water**, and sand is not a colour reading |
+| **Pantai Nangaroro** *(Nagekeo)* | **Colour is the proven column here** — clear, calm, good snorkelling — and **access is unknown.** It shares a name with the district town, which usually means roadside. The inverse of Dai Dewa, and the third such pair in the file |
+| **Pulau Enu** *(Aru)* | Still the best-evidenced unscored place: 84% coral cover, both columns open |
+
+### Ende returned nothing, and that is not a finding
+
+**Not one Ende result** came back across a search that produced nine places
+from its neighbours. Ende holds **Kelimutu** — already cut at Water 1 for
+being a crater lake you can only look at — but a regency with a famous
+volcano and two coasts is not empty. **Recorded as unsearched, the way Buol
+was**, and Buol produced a 16 on the next attempt.
+
+**This takes the catalogue to 243 at 15 or above.**
+
+## Pass 23 — Ende resolved, NTB's east, and a Bawe catch
+
+### ✅ Pulau Nisa Pudu *(Dompu, NTB)* — 16.5
+
+**Discovery 8 · Colour 8.5.** A small island with water described as
+***"jernih berwarna hijau toska"*** — clear, turquoise-green — *"masih
+alami"*, and good for swimming and snorkelling. **Boat required, nothing
+built, nothing sold.**
+
+**An explicit turquoise claim is rare in this catalogue** and it is what
+carries the 8.5. Everything in passes 19–22 stopped at Colour 8 because the
+sources said *clear and blue* and nothing more. This one says toska.
+
+### ❌ Ende — resolved, and nothing clears the bar
+
+Pass 22 recorded Ende as **unsearched rather than empty**. Searched properly,
+it holds four beaches and **not one of them scores.**
+
+**Pantai Enabara** *(Desa Aewora, Maurole)* is the instructive failure.
+
+> White sand and ***"gradasi hijau toska hingga biru tua"*** — a gradation
+> from turquoise green to deep blue. **Colour 8.5**, one of the best colour
+> readings found in ten passes.
+
+**And it is a rest stop on the Flores north-coast trunk road.** 87 km and
+three hours from Ende town, two from Maumere, and *"tempat favorit wisatawan
+untuk menikmati sunset."* **Discovery 6** — a car park on a beach, on a
+highway, that people drive to for the sunset. **14.5, cut.**
+
+> **The cleanest demonstration yet that Colour alone cannot carry a place.**
+> Enabara's water may be the best-described in this pass and it loses to
+> Pulau Nisa Pudu by two points on where it sits. That is the scale behaving
+> exactly as the DNA asks — *nothing built in the frame*, and *it has to be
+> earned*.
+
+Also cut: **Pantai Batu Biru** *(Penggajawa, Nangapanda)* — a beach of blue
+pebbles, commercially collected; **no sand, so no pale bottom**. **Pantai
+Batu Cincin** *(Raporendu)* — a hollowed cliff that forms a doorway when the
+swell hits it, spectacular and **not established as swimmable**. **Pantai
+Mbu'u** *(Ndona)* — **5 km from Ende town centre.**
+
+> **The "unsearched, not empty" flag has now resolved both ways, which is
+> what makes it worth keeping.** Buol was flagged and produced a 16 on the
+> next attempt. Ende was flagged and produced nothing. **The flag is not
+> optimism — it is a statement about the search rather than the place**, and
+> it gets settled either way.
+
+### 🔴 A Bawe catch: Pulau Moyo holds an Aman resort
+
+**Pantai Ai Manis, Pulau Moyo** came back as *"pasir putih, air laut yang
+biru jernih, dan terumbu karang yang indah"* — and **Pulau Moyo holds
+Amanwana**, a luxury Aman resort.
+
+**This is precisely the Bawe error** — an island described as pristine in
+copy that does not mention the resort on it. Bawe sat at 27 on pages
+describing it as uninhabited and is 22 because of a 70-villa resort.
+**Build on Moyo is 3.** Ai Manis is not scored until somebody establishes
+how far it sits from Amanwana, and **Mata Jitu, already in the catalogue, is
+on the same island** and should be re-read against this.
+
+### ⚠️ Pantai Rantung *(Sumbawa Barat)* — not scored, and why
+
+Described as *"permata tersembunyi… pasir putih bersih dan air laut biru
+yang jernih… tenang dan sepi."* **Rantung is a surf break on the Maluk
+coast**, which is a developed surf strip with camps and homestays. The copy
+and the geography do not agree, and when they disagree **the copy is the one
+that is selling something.** **Flagged, not scored**, pending a build check.
+
+### ❌ Pantai Ria *(Dompu)* — cut on mechanism, cleanly
+
+*"Air lautnya jernih kebiruan dengan ombaknya yang tenang… belum banyak
+dikunjungi wisatawan"* — clear, blue, calm, few visitors. Everything the
+Discovery column wants.
+
+**And it is a black-sand beach.** `CLAUDE.md`: turquoise needs *sunlight
+returning off a pale bottom*; **dark rock, mud and weed kill it.** Volcanic
+black sand is the darkest bottom there is. **Colour ~6.5–7, so ~14.5 and
+cut** — no colour search needed, the same way Pulau Baun was cut on mangrove.
+
+### 🔬 Research hazard found: SEO spam and a hijacked government domain
+
+Two results in this pass carried **irrelevant gambling promotion text**:
+**sis-medan.com**, and — worse — **covid.fabriciano.mg.gov.br**, a
+*Brazilian municipal government* domain serving Indonesian travel copy.
+
+**Neither was used.** Recorded because this is a new failure mode for the
+method: not a bad source, a **hijacked** one. A `.gov` suffix is not
+provenance. **Check that the domain matches the subject's country**, and
+treat any page mixing travel copy with unrelated promotion as worthless
+regardless of what it says about the water.
+
+### ⚠️ Two more name collisions
+
+**Pantai Pink** — this pass found one at **Lambu, Bima** *(pink sand, clear
+blue, snorkelling — Colour ~8.5 on the Balos precedent of pink shell sand)*.
+There is also the famous **Pink Beach in Komodo** and **Pantai Pink Tangsi
+in Lombok**. **Three, in one province group.**
+
+**Pantai Sambolo** — found at **Bima** *("air laut sangat jernih")*, and
+there is a well-known Sambolo at **Anyer, Banten**, on the other end of the
+country.
+
+**Running total of repeated names in this catalogue: Panjang ×2 · Rani ×2 ·
+Sembilan ×3 · Pink ×3 · Sambolo ×2 · Liang ×2 · Biru ×4 · Abadi ×2.**
+
+### Recorded, Colour unproven
+
+| | Discovery evidence |
+|---|---|
+| **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* | ***"Masih tersembunyi di dalam hutan"* and *"belum dikelola secara profesional sebagai objek wisata komersil"*** — hidden in forest and not commercially managed. **Discovery 8.5**, and no word on the water |
+| **Pulau Kelapa** *(near Sape, Bima)* | *"Cukup jauh dari Kota Bima membuat pulau ini masih sangat terjaga keasriannya."* Discovery ~8 |
+| **Pantai Pink Lambu** · **Pantai Sambolo** *(Bima)* | **Colour is the proven column on both** — pink sand and *"sangat jernih"* — and neither has access evidence. Inverse pairs again |
+
+**Pantai Lariti** *(Bima)* — the sea appears to split along a sandbar to a
+small island, **visible only between 16:00 and 18:00 WITA.** A genuine tidal
+mechanism and a famous one; **left out pending a crowd figure**, per the
+fame rule.
+
+**This takes the catalogue to 244 at 15 or above.**
+
+## Pass 24 — Yapen and Nabire: five entries and a mechanism conflict
+
+**Kepulauan Yapen** and **Nabire** had no entries. Nabire is the gateway to
+**Cenderawasih**, which is already in the catalogue, so the regency around it
+being blank was a gap of the same kind as Maluku Barat Daya.
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Aiwai** *(Yapen)* | 8.5 | 8 | **16.5** | *"Jarang terjamah"* — clear blue water, white sand, unpolluted |
+| **Teluk Mioka** *(Yapen)* | 8 | 8.5 | **16.5** | ***"Gugusan pulau karang kecil di air yang sangat jernih"*** — small karst islets in very clear water |
+| **Pulau Mandena** *(Yapen)* | 8 | 8 | **16** | *"Masih sangat terjaga keasriannya"*, soft white sand, green hills |
+| **Teluk Sarawandori** *(Yapen)* | 7 | 8.5 | **15.5** | ***"Airnya berwarna tosca yang jernih dan tenang."*** **10 km overland from Serui** |
+| **Air Terjun Mantembu** *(Yapen)* | 7.5 | 7.5 | **15** | Rainforest, clear and cold — **and the favourite bathing spot of local people.** Nov–Mar |
+
+### Sarawandori: an explicit toska, held down by 10 km of road
+
+**Colour 8.5** on a direct turquoise statement, and **Discovery 7** because
+it is **ten kilometres by road from the regency capital.** That is the
+Preveli rung — a road reaches it, nothing is sold, few people come — and it
+is the second time in two passes that a genuine toska reading has been
+capped by proximity. **Enabara 14.5 on a trunk road, Sarawandori 15.5 at
+10 km from town.** The column is doing its job.
+
+### Teluk Mioka carries the "mini Raja Ampat" flag
+
+The source compares it to a miniature Raja Ampat. `CLAUDE.md` says to
+**discount that now** rather than later, because a place marketed as the
+next Raja Ampat is about to get busier. **Applied as a discount to Discovery
+(8 rather than 8.5), not as a disqualification** — the difference from
+Apparalang, cut last pass on the same nickname, is that Apparalang is 40
+minutes from Bulukumba town and Mioka is a karst archipelago in Yapen.
+**The nickname is a trajectory warning; what cuts a place is where it sits.**
+
+### 🔴 Pantai Sowa, Nabire — a mechanism conflict, not scored
+
+The source says **tame sharks you can swim with**, and water *"sangat jernih
+dan alami."*
+
+**Those two claims probably cannot both be true.** Nabire sits on
+**Cenderawasih Bay**, and its swimmable sharks will be **whale sharks** —
+the ones that gather under the fishing platforms there. And this file has
+already ruled on that water:
+
+> **Mafia's whale sharks score Colour 4** *"precisely because plankton-rich
+> water is grey-green by definition."*
+
+**Whale sharks are where the plankton is. Plankton is what makes water
+grey.** So either the sharks are not whale sharks, or the water is not
+*sangat jernih* — and a travel page calling it clear is not evidence against
+the biology.
+
+**Not scored, and recorded as a conflict rather than a gap**, because the
+resolution is checkable: establish the species and the Colour follows. If
+they are whale sharks, Sowa is a **Colour 4–5 place** whatever its
+Discovery, and it fails the weak-link flag.
+
+*(It would still be a superb day. Swimming with whale sharks is exactly the
+"something to do" the DNA asks for. It is just not a turquoise day, and the
+two should not be confused.)*
+
+### ❌ Pantai Erari *(Nabire, Distrik Makimi)* — 14.5, cut on its own source
+
+White sand, blue-green water, *"suasana yang tenang dan alam yang masih
+asri"* — **and the same sentence lists pondok, toilets and homestays.**
+
+**Build 2–3, stated by the source that is recommending it.** Discovery ~6.5.
+**The cut needs no further research**, which is the useful kind: a page that
+lists the facilities while calling a place untouched has answered question 2
+of the Discovery checklist for you.
+
+### ⚠️ All five Yapen entries rest on thin sourcing — stated, not hidden
+
+**None of these five has a dated first-hand account, a visitor figure, or a
+`Dinas Pariwisata` number.** Worse, the source mix is unusual: two came from
+**dprdkepulauanyapen.id — the regency *parliament's* website** — which is not
+a tourism authority and is an odd host for travel copy, and the rest from
+blogs, one of them a travel wiki with a single entry per place.
+
+**Carried at their numbers with that in writing**, the way Niamembe was and
+the Maluku Barat Daya four were. **Yapen is now the largest block of
+thinly-evidenced entries in the catalogue** — five places, one weak source
+each. If any region needs a person rather than a query, it is this one.
+
+### Distrusted
+
+**Pantai Manabay** *(Serui)* — **35 minutes from Serui and a long-standing
+local destination**, which the source says outright makes it busier than
+anything else on its own list.
+
+**This takes the catalogue to 249 at 15 or above.**
+
+## Pass 25 — Buton Selatan, Seram, and the value of an admission against interest
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Wabula** *(Buton Selatan)* | 8 | 8 | **16** | White sand, clear water, **2–3 hours from Bau-Bau then light trekking**, facilities limited |
+| **Pulau Osi** *(Seram Bagian Barat)* | 7.5 | 8 | **15.5** | Clear blue, soft white sand, snorkelling from the shore — **and lodging and restaurants "masih terbatas"** |
+
+### 🔬 Pulau Osi, and the one thing worth having from a tourism board
+
+The source for Osi is the **Dinas Pariwisata Maluku** — the provincial
+tourism office. `CLAUDE.md` is explicit that this is the class to discount:
+*"Operators, affiliates and tourism boards all say 'undiscovered' and
+'turquoise'."* So its *"tenang dan jauh dari keramaian"* is worth close to
+nothing.
+
+**But the same page says *"penginapan atau restoran masih terbatas"*** —
+lodging and restaurants are still limited.
+
+> **That is an admission against interest, and it is the most valuable
+> sentence a promotional source can contain.** A tourism board has every
+> reason to claim a place is quiet and no reason at all to tell you there is
+> nowhere to eat. **Discount what a seller asserts; weight what a seller
+> concedes.**
+
+It is the same shape as **Tolundadu's** Build evidence from pass 19 — a
+resident complaining the facilities were *"sangat kurang dan belum
+memadai"*. On this scale, a complaint about missing facilities is a
+recommendation, and a seller conceding the same thing is better still.
+
+**Osi takes Build 2 rather than 0 on that concession** *(limited is not
+none)*, Access 3–4, Crowd 1 → **Discovery 7.5**.
+
+### ⚠️ Two trajectory flags on Pantai Lakadao, already in the catalogue
+
+Lakadao *(Desa Burangasi, Lapandewa)* is already scored. This pass found two
+things about it that both point the same way:
+
+1. **It won first place in the *Lomba Promosi Desa Wisata Nusantara 2022*.**
+   This file has already established that **a national award is a crowd
+   signal, not an endorsement** — predicted, then confirmed when Pahawang,
+   an API 2016 nominee, scored 13. Mulut Seribu and Teluk Toran carry the
+   same flag.
+2. ***"Tiket masuk belum diberlakukan karena masih dalam proses
+   pengurusan"*** — **there is no entry fee yet because one is being
+   processed.** A fee in progress is Build about to rise from 1 to 2.
+
+Also recorded: its cliffs are **80 m**, which is a real figure and supports
+its Discovery rather than changing it.
+
+> **"Not yet" is a tense, not a state.** *No fee yet, no road yet, no resort
+> yet* — Vumawimbi's permitted-but-unbuilt resort is already carried as a
+> standing risk on exactly this basis. Lakadao now joins it.
+
+### 🔴 Pantai Ora needs re-reading downward
+
+**Ora sits at 26 in the old /30 file** and has never been re-read onto the
+/20. This pass found MyTrip saying Ora ***"sempat happening beberapa waktu
+lalu dan hingga kini pun masih jadi favorit"*** — it had a moment and is
+still a favourite — and every other source treats it as **the popular
+choice, explicitly contrasted with the hidden ones.**
+
+**Ora is the famous over-water resort beach of Seram.** Added to the open
+list as a **re-read, not a new entry**, and the expectation is that it falls
+well below 15 on Discovery.
+
+### 🔬 SEO spam is now a pattern, not an incident
+
+Pass 23 found gambling text on two domains. **This pass found it again**, on
+`rumahorkestrajogja.com`, and the other Buton Selatan results came from
+domain classes that should not be writing travel copy at all:
+
+| Domain pattern | What it actually is |
+|---|---|
+| `pafi-<place>.org` | **PAFI** is the Indonesian Pharmacists' Association. Hundreds of these subdomains exist and they publish SEO travel filler |
+| `viecmarketing24.com` | A marketing domain |
+| `rumahorkestrajogja.com` · `asmorobangun.com` | Blogs carrying unrelated gambling promotion |
+| `covid.fabriciano.mg.gov.br` *(pass 23)* | A **hijacked Brazilian government** domain |
+
+**Rule, now that it has recurred: the Indonesian travel web has a large SEO
+layer that paraphrases real places using invented detail.** Wabula's 16
+rests on one such page and is **flagged for it in the table above** — the
+place is real and in the regency's own listings, but *"2–3 hours from
+Bau-Bau then light trekking"* has one source of poor provenance and needs
+confirming before it is planned.
+
+### ⚠️ A fourth collision type: a place in the wrong regency again
+
+One Seram Bagian Barat listing includes **"Pulau Moa"**. **Pulau Moa is in
+Maluku Barat Daya** — it is where Tonweru, Liukety and Syota were scored in
+pass 13, roughly 600 km south. **Same error shape as Pantai Liang filed
+under Aru.**
+
+**That is twice now that a listicle has moved a real island between
+regencies**, and both times it was caught only by having already scored the
+real place. **The catalogue is now its own error-detector**, which is an
+argument for recording district and province on every entry that goes beyond
+avoiding duplicates.
+
+### Cut or distrusted
+
+**Waburi Park** *(Lapandewa)* — **popular and busy at weekends**, per
+Kompas. **Pantai Bahari** *(Sampolawa)* — one source calls the reef intact,
+**another says it is often crowded.** **Pantai Kairatu** *(Seram)* — beside
+the **Trans Seram road, 15 minutes from Waipirit port**, and marketed as
+family tourism. **Pantai Katembe** *(Buton Selatan)* — called a hidden gem
+by a marketing domain with **no village, no access and no water detail**.
+
+### Still open after 25 passes
+
+**Pulau Marsegu** *(SBB)* — snorkelling straight off the beach, no other
+detail. **Muna Barat, Kolaka Utara, Bombana, Seram Bagian Timur** — all
+four returned **nothing**, flagged **unsearched rather than empty**.
+**Mata Jitu** *(Pulau Moyo)* — **re-read pending** against the Amanwana
+finding from pass 23.
+
+**This takes the catalogue to 251 at 15 or above.**
+
+## Pass 26 — no new entries, and the most useful finding in ten passes
+
+**Count unchanged at 251.** Two regions searched, nothing clears the bar, and
+the pass is worth more than the two before it.
+
+### 🏭 IMIP — the nickel park — is marketing Sombori as a hidden paradise
+
+The first result for *"wisata tersembunyi Morowali"* was hosted on
+**`imip.co.id`**.
+
+**IMIP is PT Indonesia Morowali Industrial Park** — the nickel smelting
+complex this file already carries as the standing environmental flag on
+route ① *("Morowali is IMIP, one of the largest nickel parks on earth —
+name it")*. Its corporate site publishes a travel feature titled
+***"Menyusuri Surga Tersembunyi Sulawesi Tengah: Danau Poisupok hingga
+Pulau Sombori."***
+
+> **The company whose smelters are the reason to be careful about that
+> coast is itself selling the islands next door as an undiscovered
+> paradise.**
+
+**What this changes, concretely:**
+
+1. **Sombori's 18 is unaffected** — the score rests on the islands having no
+   accommodation, shop or fee and about twenty visitors a day, and nothing
+   here contradicts that. **But the trajectory flag is now severe.** A place
+   being promoted by the largest industrial employer in its regency, to its
+   own workforce and visitors, is not a place that stays at twenty a day.
+   Under *"where it is heading, not only where it is"*, **discount Sombori's
+   Crowd outlook even though today's number holds.**
+2. **It is the single best argument in the Wild Frontiers proposal.** Section
+   2 claims Indonesia offers the same perception-challenging proposition as
+   Iraq or Papua New Guinea, and cites Sulawesi's east coast as *"world-class
+   water inside Indonesia's nickel belt — a trip that names that honestly is
+   a different product from one that photographs around it."* **This is the
+   evidence for that sentence.** The nickel park has its own tourism copy.
+3. **It is a source-provenance case with no precedent in the file.** Not a
+   hijacked domain and not SEO filler — a **real, accurate, well-informed
+   page with a motive**. The facts in it are usable; the framing is
+   corporate PR from the most interested party on the coast.
+
+### ✅ Hard evidence added to two entries already in the catalogue
+
+| | New figure |
+|---|---|
+| **Danau Paisu Pok** *(Banggai Kepulauan)* | **51 km and about 1½ hours from the regency centre**, and the water is clear to ***"belasan meter"*** — a dozen metres and more. **The first clarity figure this entry has had**, and it supports its score |
+| **Sombori** *(Morowali)* | Access confirmed: **12–14 hours overland from Palu to Morowali**, then by sea. The catalogue reaches it by air instead *(Makassar → Morowali, Wings Air)*, and **this is what route ① avoids** |
+
+**Region season confirmed from an operator:** the calmest sea and the best
+underwater visibility in Banggai and Morowali is the dry season, **May–
+October**, which matches the **Apr–Oct** already recorded for both. **An
+independent confirmation of a season already in the file is worth recording
+precisely because it is boring** — the seasoning has mostly rested on the
+monsoon mechanism rather than on anybody's observation.
+
+### ❌ Pesisir Selatan — zero, and it reinforces last week's rule
+
+**Kawasan Mandeh** is **3–4 hours overland from Padang**, the provincial
+capital, and billed throughout as ***"Raja Ampat-nya Sumatera Barat."***
+Two disqualifiers already written into this file, together. **Discovery ~6,
+so ~14. Cut.**
+
+With it: **Pulau Cingkuak** *(a short boat from Carocok Painan, one of the
+busiest beaches in West Sumatra)*, **Pulau Sironjong Ketek** *(inside the
+Mandeh tourism zone)*, and **Kapo-Kapo** — which is only ever described
+relatively, ***"belum serame Carocok atau Mandeh"***, quieter than the busy
+ones. **A comparative crowd claim is not a crowd figure.**
+
+> **Pass 22's rule holds for the third region running.** Bulukumba and Sinjai
+> at 3–5 hours from Makassar: nothing. Pesisir Selatan at 3–4 hours from
+> Padang: nothing. Nagekeo, Tanimbar, Yapen, Buol — all many hours and
+> usually a boat or a flight from any capital: **fifteen entries between
+> them.**
+
+### 🔬 A third hijacked domain
+
+`ccgit.crown.edu` — **a US college domain** — returned Indonesian travel
+copy about Pesisir Selatan. After the Brazilian municipal government site in
+pass 23, that is **two hijacked institutional domains in four passes**. The
+rule stands and now covers `.edu` as well as `.gov`: **an institutional
+suffix is not provenance.**
+
+### Recorded, Colour unproven
+
+**Pantai Oyama** *(Banggai Laut)* — ***"hanya bisa dicapai dengan perahu,
+sehingga hampir selalu sepi"*** — reachable only by boat, so almost always
+empty. **That single clause answers Access question 5 and the Crowd column
+at once**, which almost nothing in this catalogue does. **Discovery 8.5**,
+and **not one word about the water.** It joins Pantai Abadi and Panca Saneo
+as a high-Discovery place waiting on a single sentence.
+
+**Danau Lemelu** *(Banggai Kepulauan)* — named beside Paisu Pok, no detail.
+**The three stacked lakes at Dusun Alani** — *"tiga danau yang lokasinya
+bersusun dan sangat luas"*, **and the villagers already run it as a nature
+tourism site**, which is Build. Both unscored.
+
+**Morowali Utara** returned nothing at all and is flagged **unsearched
+rather than empty**, joining Muna Barat, Kolaka Utara, Bombana, Seram Bagian
+Timur, Aceh Jaya and Nias Selatan.
