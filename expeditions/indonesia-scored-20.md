@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **269** |
+| **At 15+** | **272** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **269** |
+| **At 15+** | **272** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -3940,3 +3940,151 @@ been tried** — the language table in `CLAUDE.md` does not list Timor-Leste
 at all.
 
 **This takes the catalogue to 269 at 15 or above.**
+
+---
+
+# PASS 40 — THE TWO CAVES AND VALU, SCORED; AND CROCODILES IN TIMOR-LESTE
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Gua Keramat Tomolol** *(Misool)* | 9 | 7.5 | **16.5** | Scored on request |
+| **Goa Berlian** *(Kepulauan Sombori)* | 9 | 6.5 | **15.5** | ⚠️ **Conditional** |
+| **Valu Beach** *(Tutuala, Lautém)* | 7 | 8 | **15** | Colour now sourced |
+
+## Scoring a cave: light is the variable, not the roof
+
+**I twice called these unscorable. Zac asked for numbers, and he is right that
+a flagged number beats a blank** — the file's own rule is that judgement moves
+a score **and must say so**, not that judgement refuses to act.
+
+**And there is a precedent in the file that settles the method.** The Colour
+ladder already holds a cave at the very top:
+
+> **10 — Kuza Cave** *(Zanzibar)* — *"spring-fed turquoise **under an open
+> roof**"*
+
+**Kuza scores 10 because light reaches the water.** So the variable is not
+"is it a cave" — it is **how much sunlight returns off a pale bottom**, which
+is what the Colour column has always measured. That scales a cave the same
+way it scales anything else.
+
+| | Light | Colour |
+|---|---|---|
+| **Kuza Cave** | Open roof, full sun on spring water | **10** |
+| **Seitan Limania** | Open sky down a limestone cleft | **8.5** |
+| **Gua Keramat Tomolol** | **A sea-cave mouth** — lit at the entrance, falling off inward | **7.5** |
+| **Goa Berlian** | **None. A head torch is required** | **6.5** |
+
+**Both numbers are judgement from the mechanism, not readings, and that is
+stated rather than hidden.** No source describes the water colour in either
+cave, and if one ever does it beats this.
+
+### ✅ Gua Keramat Tomolol — 16.5
+
+**Discovery 9.** A sea cave **a boat cannot enter — you get in only by
+swimming.** 1 h 20 by fast boat from Desa Harapan Jaya; Sorong to Misool is
+4–5 hours before that. Leave everything on the boat; snorkel and buoyancy aid
+only. Access 5, Crowd 1, Build 1.
+
+**Colour 7.5.** The water is **Misool's own seawater**, which reads 8.5–9
+outside, over **pale limestone** — but you are swimming into a cave mouth and
+the light falls away. **Half a point under Preveli's 8**, which has full sky
+over sand.
+
+🕌 **The restriction stands and goes in the itinerary in advance:** the
+graves of the couple believed to have brought Islam to Misool are at the
+cave mouth, and **women who are menstruating are not permitted in the grave
+area.**
+
+### ⚠️ Goa Berlian — 15.5, and conditional
+
+**Discovery 9.** **A 70° cliff of bare rock and tree roots** after two boat
+legs — 2 hours to Labengki, 1 more to Sombori. Stalactites that glitter like
+diamonds in torchlight. ~10 m above sea level.
+
+**Colour 6.5**, which **trips the weak-link flag** *(below 7 in one column)*.
+The file says to treat that as a flag forcing a reason rather than an
+automatic cut, so here is the reason: **the arrival is a 9 and the water is
+unlit.** It is carried the way Nakupenda was carried at Discovery 6 — in,
+with the weakness visible.
+
+🔴 **And the Water gate itself is unverified.** One source says there is a
+**saltwater pool inside**; another describes the cave with no pool at all.
+
+> **If there is no pool, Goa Berlian fails the gate outright and leaves the
+> catalogue** — the file is explicit that a place you cannot get into does not
+> appear at all. **The 15.5 is conditional on the pool existing**, and that is
+> one question for one guide at Sombori.
+
+### ✅ Valu Beach — 15, and the colour is sourced now
+
+Pass 39 recorded Valu as *"not scored — it is a public beach."* **Found
+properly:**
+
+> **Valu Beach's waters are *translucent*, and suitable for swimming,
+> snorkelling and diving.**
+
+**Colour 8** on a direct clarity statement — not inferred from Jaco across
+the strait, which would have been the Vundwe error.
+
+**Discovery 7.** A track down to it, **basic huts at the southern end** at
+about $20 a night, and **you can camp with your own tent on the beach or on
+the grass in front of the accommodation for a few dollars.** Access 3,
+Crowd 1, Build 2. The honest line from a guide:
+
+> ***"Facilities at Valu are minimal. On Jaco they are nonexistent."***
+
+**Boat to Jaco: about $10 return**, run by local fishermen, **weather
+dependent**. ⚠️ **And the Jaco Strait currents are too strong to swim
+across** — the boat is not optional.
+
+**This matters beyond its own score: Valu is where you sleep before Jaco 18**,
+and route ④ opens with Jaco.
+
+## 🔴 CROCODILES — a country filter on Timor-Leste, not a score
+
+**The Timor-Leste sweep the /30 called *"a live gap"* turned up a hazard that
+is not in this file anywhere.**
+
+| | |
+|---|---|
+| **South coast, Suai–Betano** | ***"Firmly not swimming beaches: beyond the strong currents and undertow, the south coast has dangerous crocodile populations"*** |
+| **Watabo (Coconut Beach), Baucau** | **Crocodile warning signs are posted.** *"Swim with caution"* |
+| **Piscina de Baucau** | *"If there are crocodile warning signs, take them seriously"* |
+
+**`CLAUDE.md` puts this in the right place: country filters are decided
+before any water body is scored** — Jewish-friendly, the FCDO advisory, the
+season, whether you can get there. **Saltwater crocodiles belong on that
+list, and they are not on it.**
+
+**What it changes:**
+
+1. **Route ④ *Timor-Leste & the Outer Arc* needs this written into it.** The
+   proposal sells the country and says nothing about crocodiles. **A product
+   manager will ask, and the honest answer is that the north coast and the
+   islands are the ones people swim.**
+2. **Three of four Timor-Leste entries are north coast or offshore** — Jaco,
+   Atauro, Dollar Beach *(Atauro)* — **and Valu is the easternmost point, not
+   the south coast.** So the itinerary is already on the right side of it, by
+   accident rather than design.
+3. **Who is going matters here more than anywhere else in the file.** Four
+   and a bit years between James and Jacob, and crocodile-inhabited water is
+   not a judgement call you make standing on the sand.
+
+**Added as a standing instruction for any tropical destination from here on:
+ask whether the water has crocodiles before scoring it.** Northern Australia,
+Palawan, parts of Borneo and the Solomons all carry the same question, and
+**this catalogue has never asked it once in 40 passes.**
+
+### ❌ Watabo / Coconut Beach *(Baucau)* — ~14
+
+White sand, **7 km from Baucau on a dirt road** — and *"a beautiful and
+**popular** white sand beach **with bungalows and camping**."* Build 2–3,
+Discovery ~6. **Plus the crocodile signs.** Cut.
+
+**Still unfound in Timor-Leste:** **Akrema** *(23 on the /30)*, **Com**
+*(22)*, **Dolok Oan.** ⚠️ **And Tetun-language sources still have not been
+tried** — `CLAUDE.md`'s language table has no row for Timor-Leste, which is
+itself the gap.
+
+**This takes the catalogue to 272 at 15 or above.**
