@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **272** |
+| **At 15+** | **276** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **272** |
+| **At 15+** | **276** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -4406,3 +4406,180 @@ implied. What the question has produced instead:
 | **The mechanism, stated by an authority** | **River mouths and brackish, sea-connected water.** Not reef, not offshore karst, not sandbar |
 
 **The count stays at 272.**
+
+---
+
+# PASS 45 — THE BATCH: EIGHT SEARCHES, FIVE IN, ONE OUT
+
+**Run in parallel rather than one query.** A single bundled query cannot do
+this, and this file has the evidence: **Teluk Toran + Mulut Seribu returned
+only Rote; Bolaang Mongondow + Buol returned only Boltim; Patokan + Dami
+returned only Patokan.** Bundling loses the thing you bundled. Running eight
+separate searches in one go does not.
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Gala Kecil** *(Maginti, Muna Barat)* | 8.5 | 8 | **16.5** | ✅ **Uninhabited** |
+| **Pantai Ilmarang** *(Pulau Metimarang, Mdona Hiera)* | 8 | 8 | **16** | ✅ |
+| **Pulau Bintang Tolala** *(Kolaka Utara)* | 8 | 8 | **16** | ✅ |
+| **Akrema** *(Atauro, Timor-Leste)* | 7.5 | 8 | **15.5** | ✅ **An audit name, found at last** |
+| **Pulau Indo** *(Tiworo, Muna Barat)* | 7 | 8 | **15** | ✅ |
+| **Pantai Sorendiweri** *(Supiori)* | 6 | 8 | **14** | ❌ **CUT** |
+
+**272 → 276.**
+
+### ✅ Pulau Gala Kecil 16.5 — uninhabited, with a tidal sandbar
+
+> ***"Pulau ini tidak berpenghuni"*** — uninhabited — with ***"laut yang
+> bening"***, good snorkelling, and ***a kilometre of clean white sand
+> exposed at low tide.***
+
+**That is the *pasir timbul* mechanism attached to an uninhabited island**, which
+is the best combination in the file: pale sand under shallow water, boat
+required, nobody living on it, and the exposed sand cannot be built on.
+Access 5, Crowd 1, Build 0 → **Discovery 8.5.** **Colour 8** — *bening* is
+clear, and nobody says toska.
+
+### ✅ Pantai Ilmarang 16 — Mdona Hiera finally produces
+
+**The fourth and last of Maluku Barat Daya's protected areas**, flagged
+unsearched since pass 28. **Pulau Metimarang**, Mdona Hiera district: white
+sand, clear sea water, diving and fishing, per the **Kemenpar** attraction
+database.
+
+⚠️ **Two caveats, both stated:** the source is **official but promotional**,
+and it calls the beach *"a favourite of foreign tourists"* — which in one of
+Indonesia's remotest regencies probably means a handful of divers, but is a
+crowd phrase nonetheless. **The search also could not confirm which island
+Ilmarang sits on.** Carried at 16 with both flagged, as the MBD four were in
+pass 13.
+
+### ✅ Pulau Bintang Tolala 16 · Pulau Indo 15
+
+**Bintang Tolala** *(Kolaka Utara)* — a cluster of small islands, white sand,
+clear water, reached via Sangia Nibandera airport at Kolaka; sources advise
+**coming in the morning**. One listicle source only.
+
+**Pulau Indo** *(Tiworo group)* — white sand and clear water, good for
+underwater photography, **and *"sering disebut ikon wisata Muna Barat"*** —
+often called the icon of Muna Barat tourism. **Pass 42's rule applies: the
+regency's icon is discounted.** Discovery 7, so 15.
+
+### ✅ Akrema 15.5 — found on the Tetun/Portuguese attempt
+
+**An audit name that two previous searches could not place.** It is on
+**Atauro's northernmost tip**:
+
+> ***"Akrema is home to long stretches of white sand and is surrounded by
+> cliffs"***, and *"this beach is a favorite for many travelers."*
+
+**Discovery 7.5** — cliff-enclosed at the far end of the island from Beloi,
+with the favourite-of-travellers line as the discount. **Colour 8, and the
+basis is flagged:** it rests on *long stretches of white sand* and Atauro's
+reputation for diving, **not on any statement about the water.** Lower it if a
+water description ever contradicts this.
+
+### ❌ Pantai Sorendiweri 15 → 14, cut
+
+**Pass 31 scored it provisionally and named it "the single weakest entry in
+the catalogue until somebody establishes whether that beach is at the capital
+or an hour from it." Established: it is at the capital.**
+
+- **Sorendiweri is the regency capital of Supiori**, on Pulau Supiori across
+  the **Selat Sorendiweri** from Biak
+- **Pantai Sorendiweri appears only in lists of popular Supiori places**, with
+  **no location or distance given by any source**
+- **The Sorendidori/Sorendiweri theory fails.** *Sorendidori* turns out to be
+  **a kampung in Distrik Supiori Timur — not a beach name at all**, and no
+  source links it to one
+- The nearest beach with an actual distance is **Pantai Pariem**, *"kurang
+  lebih 5 menit dari ibukota"*
+
+**So pass 21's *"jauh dari pemukiman warga"* cannot be reconciled with the
+name, and the alternative explanation evaporated.** Discovery 6. **Cut.**
+
+> **Second provisional entry to fail its own check, after Wairterang.** Both
+> were scored with the check named, and **both failed** — which is an argument
+> for scoring provisionally *and* writing the check down, rather than for not
+> scoring at all.
+
+### ❌ Pulau Geser — cut on mechanism, before any colour search
+
+Billed *"the Maldives of Indonesia"* **(the fifth somewhere-else-of-somewhere
+label in this file)** with clear water, white sand and reef. **And the local
+government's own page says the villagers of Kampung Geser *farm seaweed and
+plant mangrove.***
+
+**`CLAUDE.md`: "Dark rock, mud, weed, kelp or seaweed farming kills it."
+Uzi scores Colour 5 for exactly this.** Cut without a colour search, like
+Pulau Baun on mangrove and Pantai Ria on black sand.
+
+### ⚠️ Danau Napabale — flagged, and it has the Fotu phrase
+
+| | |
+|---|---|
+| **The mechanism** | A **saltwater lake fed from Selat Buton through a natural tunnel about 30 m long and 9 m wide** — sea-connected, the named habitat type |
+| **The evidence** | A **~3 m crocodile was evacuated from around Napabale Beach**, Lohia, Muna — and ***officials often receive reports that the crocodile appears in that area*** |
+
+***"Often receive reports"* is the Fotu phrase.** Fotu's village head said
+crocodiles *"had appeared often before"*; that plus an attack made it a
+population. **Napabale has the repeated reports and the sea connection, and
+no attack.** It keeps its place and carries a substantive flag.
+
+### ⚠️ Danau Paisu Pok — and why the reassurance is itself a signal
+
+**The only sources saying Paisu Pok is crocodile-free are an Instagram
+account (Sept 2023), a TikTok video, and a listicle headlined *"Berenang di
+Area ini Dijamin Tidak ada Buaya!"*** — *swimming here guaranteed no
+crocodiles.* **No official assessment exists.**
+
+> **A destination advertising that it has no crocodiles tells you the question
+> is live locally.** Nobody markets the absence of a hazard nobody asks about.
+> Paisu Pok is in **Banggai Kepulauan**, adjacent to **Kepulauan Sula**, where
+> Basarnas calls the habitat *"very extensive."* **Flag light, and ask a guide.**
+
+### ⚠️ A fifth Danau Biru, and a possible collision
+
+**Danau Biru, Desa Walasiho, Kecamatan Wawo — Kolaka *Utara*.** The catalogue
+already holds **Danau Biru Kolaka at 15.5**, in **Kolaka**. **Two different
+regencies, one name.**
+
+And pass 18's rule applies to the new one: **in Indonesia a lake called *Danau
+Biru* is usually a flooded extraction pit**, and **Kolaka Utara is nickel
+country.** Not scored. **But the collision needs settling before anyone plans
+around the 15.5** — this is the Pulau Panjang problem again.
+
+### 🗓️ Two itinerary findings for route ④
+
+1. **Tutuala's accommodation is NGO-run.** *"Local guest houses and 'Ethical
+   Tourism' beach bungalows at Tutuala, administered by the Timorese
+   environmental NGO **Haburas Foundation**."* **That is where you sleep
+   before Jaco**, and it refines Valu's Build from "basic huts" to something
+   with a named steward.
+2. ⭐ **Atauro's whale migration runs September–December.** Route ④ is
+   **May–November**, so **September to November carries both the dry season
+   and the whales.** That is a date, not a preference, and it is the first
+   time two independent seasons in this file have pointed at the same month.
+
+### Still open
+
+**Pulau Koon** *(Seram Bagian Timur)* — **in the middle of the sea, about 2
+hours by motorboat from Geser**, which is itself reached from Bula. A known
+dive site. **Discovery ~8.5 and no colour statement** — the strongest
+remaining candidate on the unproven list.
+
+**Pulau Mapia** *(north of Supiori)* — a **new name**, a remote atoll group
+far north of Papua. Never searched.
+
+**Pantai Muidau** *(Kisar)* — clear water, no access detail. **Tanjung Owan**
+*(Gorom)* · **Pulau Karang Bais** *(30 min by speedboat from Bula)* ·
+**Pantai Pajala** *(Muna Barat — **red sand**, rare, and no water
+description)*.
+
+**Cut on proximity:** **Areia Branca** *(Dili's city beach — "a variety of
+restaurants and guesthouses")* · **Pantai Englas** and **Gumumae** *(Bula)* ·
+**Pantai Pariem** *(5 min from Sorendiweri)*. **Pantai Mowuru** *(Tiworo
+Utara)* — *"gazebo dan warung mulai dibangun warga"*, facilities going up,
+and no colour evidence.
+
+**This takes the catalogue to 276 at 15 or above.**
