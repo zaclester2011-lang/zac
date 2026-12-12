@@ -4212,3 +4212,76 @@ cluster that holds three 18s.
 > file found its entries on the second or third screen.
 
 **The count stays at 272.**
+
+## Pass 43 — the crocodile checks: Kakaban cleared, Raja Ampat has a rule
+
+### 🔴 Raja Ampat, 29 March 2016 — a tourist was killed
+
+> **Sergey Lykhvar**, a Russian visitor, was killed by a **saltwater
+> crocodile** at **Pulau Manyaifun**, near Waigeo. He went snorkelling
+> **alone** — ***"padahal sebelumnya sudah dilarang snorkeling di Pulau
+> Manyaifun apalagi tanpa didampingi guide"*** — having already been told not
+> to snorkel there, and certainly not unaccompanied.
+
+**And the regency's own tourism chief said why:**
+
+> ***"Di beberapa titik di gugusan kepulauan Raja Ampat memang menjadi
+> habitat buaya karena merupakan muara sungai"*** — some points in the
+> archipelago are crocodile habitat **because they are river mouths.**
+
+**That is the mechanism from pass 41, confirmed by the authority responsible
+for it.** River mouths and brackish water are the habitat. Reef, offshore
+karst and sandbar are not. **The pattern was inferred from four incidents;
+this is a government department stating it directly.**
+
+**The rule that followed:** ***all visitors must be accompanied by a guide
+when snorkelling or diving.*** The government called the death human error —
+**a failure of that rule, not an unforeseeable event.**
+
+⚠️ **Misool, 9 June 2024:** villagers at **Kampung Waigama, Misool Utara**
+caught a **large crocodile** that appeared near the settlement. Not a tourist
+incident, but it establishes crocodiles in Misool's coastal water.
+
+### What this does to the Misool entries
+
+| | Verdict |
+|---|---|
+| **Lenmakana · Karawapop · Keramat · Lenkafal · Balbullol** *(anchialine lakes)* | **Likely clear.** These are **enclosed karst lakes with no river input** — the opposite of the stated habitat. Flag noted, not severe |
+| **Gua Keramat Tomolol** *(16.5, scored last pass)* | ⚠️ **The flag matters here.** It is **open coastal water on Misool, and you get in by swimming** — a boat cannot enter. Waigama is Misool Utara and Tomolol is Misool Selatan, but it is one island |
+| **All Raja Ampat entries** | **A guide is compulsory**, by regulation, for snorkelling and diving |
+
+> **The guide rule is the control, and it is also a cost.** The proposal's
+> section 6 lists ground pricing as unpriced work — **this is one of the
+> items.** Raja Ampat is not a place where you swim off a boat unaccompanied,
+> and route ② is built on it.
+
+### ✅ Kakaban cleared, Haji Buang's flag stays — and the reason is the difference
+
+**No source reports crocodiles at either lake.** But the absence of a report
+means **opposite things** at the two, and this is the useful part:
+
+| | |
+|---|---|
+| **Danau Kakaban** | **Managed, with posted rules** — *no chemical sunscreen, no touching or lifting the jellyfish, no fins while snorkelling* — and regular organised groups. **A lake with an operator, rules and daily snorkellers would report a crocodile.** The absence of a report is therefore evidence |
+| **Danau Haji Buang** | Its own sources call it Kakaban's *"kembaran"* with **far harder access**: *"akses menuju lokasi masih alami dan sulit dilalui kendaraan"*, needing extra effort and preparation. **No management, no rules, no regular groups — so nobody would report one.** The absence of a report is **not** evidence |
+
+> **A managed lake self-reports on hazards. An unmanaged one does not.**
+> That is why Kakaban comes off the list and **Haji Buang's 16.5 keeps its
+> flag** — on the same island where a crocodile killed a man in July 2026 and
+> another was secured on a beach in 2025.
+>
+> **It is the inverse of everything else in this file.** Management normally
+> costs a place points, and here it is the only thing providing evidence. Both
+> readings are correct at once: **Kakaban is worse to visit and better
+> documented.**
+
+### Where the crocodile question now stands
+
+| | |
+|---|---|
+| **Cleared** | Kakaban · all reef, offshore karst and sandbar entries — **which is every 17 and 18 in the catalogue** |
+| **Flag stands** | **Danau Haji Buang 16.5** *(Maratua)* · **Gua Keramat Tomolol 16.5** *(open water, swim-in)* |
+| **Still to ask** | Paisu Pok · Maobu · Napabale · Danau Rana · Jikumerasa · Framu · Ayamaru · Samares · Kaco · Malutu · Danau Biru Kolaka — **all freshwater or brackish lakes** |
+| **Confirmed habitat** | **River mouths**, by the Raja Ampat tourism department's own statement |
+
+**The count stays at 272.**
