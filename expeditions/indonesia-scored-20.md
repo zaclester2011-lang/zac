@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **260** |
+| **At 15+** | **262** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **260** |
+| **At 15+** | **262** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -3095,3 +3095,106 @@ unproven after two targeted searches is an answer*:
 look, because **it is now reachable on foot** from a place that scores 16.5.
 
 **This takes the catalogue to 260 at 15 or above.**
+
+## Pass 32 — the sandbar seam, and the deflating thing about it
+
+**The `pasir timbul` seam was predicted in pass 31 to be the best category in
+the catalogue. The prediction was structurally right and practically wrong.**
+
+Seven documented Indonesian sandbars came back. **Four are already in the
+catalogue, one is cut on crowds, and the two additions are at the bottom of
+the range:**
+
+| | | |
+|---|---|---|
+| **Pasir Timbul** *(Mansuar, Raja Ampat)* | **16** ✅ | **Re-scored from the old /30's 26** — never carried onto the /20 |
+| **Pasir Timbul Rangko** *(Labuan Bajo)* | **15** ✅ | New |
+| **Taka Makassar** *(Komodo)* | **~14.5 ❌** | Cut on crowds |
+| Ngurtafur *(Kei)* · Dodola *(Morotai)* · Pulau Pasir *(Belitung)* | already in | Dodola's colour now confirmed |
+| Pulau Nain *(Bunaken)* | unscored | Too thin |
+
+### 🔬 Why the best category produced the weakest results
+
+> **A sandbar that is documented is documented because boats go there.**
+
+The structural argument from pass 31 holds completely — pale sand, shallow
+water on all sides, boat-only, **unbuildable because the sea covers it twice
+a day.** What it missed is that **the only sandbars with any written record
+are the ones on day-trip circuits**, because a feature with no village, no
+name on most maps and no landowner gets written about only by the operators
+who sell it.
+
+**Pasir Timbul Mansuar** is the signature photograph of Raja Ampat day
+trips from Waisai. **Taka Makassar** is on every Komodo liveaboard. **Rangko
+is 30 minutes from Labuan Bajo.** **Ngurtafur, Dodola and Pulau Pasir** were
+already in the catalogue for the same reason — they are the famous ones.
+
+**The undocumented sandbars are undocumented. That is not a search problem.**
+
+### ✅ Pasir Timbul, Mansuar — 16, and a bookkeeping finding
+
+> White sand **emerging as the tide falls into a long strip**, surrounded by
+> *"air biru kehijauan"*, clear, with a **gradation from light blue to dark
+> blue.**
+
+**Colour 9** — among the best-described water in the catalogue. **Discovery
+7**: Access 5 on paper *(nothing built, boat required, unbuildable)*,
+dragged down by Crowd — it is the standard stop on the Waisai circuit and
+one of the most photographed spots in Indonesia.
+
+**It sat at 26 in the old /30 file and was never re-read onto the /20.**
+That matters beyond this one place: **the /30 file lists Raja Ampat entries
+at 26–27 — Sauwandarek, Kri, Arborek, Sawinggrai — and it is not established
+that any of them were re-scored.** Logged as a reservoir to audit.
+
+### ❌ Taka Makassar ~14.5 — the most famous sandbar in Indonesia, cut
+
+A crescent of sand that surfaces only at low tide, with very clear water
+around it. **Colour 9.** And it sits **inside Komodo National Park**, on
+effectively every liveaboard and day-trip itinerary out of Labuan Bajo.
+**Discovery ~5.5.**
+
+**The mechanism that makes a sandbar structurally safe does nothing about
+crowds.** It cannot be built on — and it does not need to be, because the
+boats bring everything with them and take it away again. **Build 0 and Crowd
+4 at the same time** is a combination no other category in this file
+produces.
+
+### ✅ Pasir Timbul Rangko — 15
+
+Near **Desa Rangko**, **about 30 minutes overland from Labuan Bajo port**,
+then a wooden boat. The water around it is described as **visible to the
+bottom** — Colour 8.5.
+
+**Discovery 6.5**, and the reason is a claim this file has already ruled on:
+sources say it is *"masih relatif belum ramai dibanding Pulau Padar atau
+Komodo"* — less busy than the busiest places in NTT. **Pass 26 established
+that a comparative crowd claim is not a crowd figure.** Thirty minutes from
+Labuan Bajo is the binding fact.
+
+*(Not to be confused with **Gua Rangko**, the lit cave with stalagmites in
+the same area, which the /30 file carries separately. **A sixth name
+collision**, and this one is two different attractions sharing a village
+name.)*
+
+### Dodola's colour confirmed, with a flag
+
+**Dodola 16** is already in the catalogue as *"two islands that join at low
+tide"*. Its colour is now documented: **the sea shifts from *biru muda* to
+*hijau toska* to *biru tua*** — an explicit toska gradation that supports
+the existing score rather than changing it.
+
+⚠️ **Flagged: *"Maldives-nya Indonesia Timur."*** That is the **fourth**
+"somewhere else of somewhere" label in the catalogue, after *Raja Ampat of
+Bulukumba/Sumatra/NTT* and *Maya Bay duplicate*. **Every one of them has
+been a trajectory warning and none has ever been a recommendation.**
+
+### Still unscored from this seam
+
+**Pulau Nain** *(Bunaken, North Sulawesi)* — *"area yang dangkal membuat
+pasir terlihat seperti pulau tersendiri ketika air agak surut."* Shallow
+enough that the sand reads as its own island at low water, and **that is the
+whole of the evidence.** Nain is an inhabited island inside **Bunaken
+National Park**, which cuts both ways. Needs its own search.
+
+**This takes the catalogue to 262 at 15 or above.**
