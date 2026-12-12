@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **251** |
+| **At 15+** | **252** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -69,7 +69,7 @@ existing entries corrected downward.**
 | | D | C | /20 | |
 |---|---|---|---|---|
 | **Pantai Tolanamon** *(Rote)* | 8 | 8.5 | **16.5** | Lagoon ringed by land and islands |
-| **Mulut Seribu** *(Papela, Rote Timur)* | 8.5 | 7.5 | **16** | Labyrinth of clear water through karst islets, "the Raja Ampat of NTT". **Boat only, Rp500k–1m. Tidal — out before 15:00 or the labyrinth floods** |
+| **Mulut Seribu** *(Papela, Rote Timur)* | 7.5 | 7.5 | **15** | Labyrinth of clear water through karst islets, "the Raja Ampat of NTT". Tidal — **out before 15:00 or the labyrinth floods**. ⚠️ **Revised down from 16 in pass 27: the NTT government declared it an international destination and built four cottages on the site** |
 | **Pantai Rae Mea** *(Savu)* | 8 | 8 | **16** | 3 km from Rae Nalai traditional village |
 | **Pantai Kepo** *(Savu)* | 8 | 8 | **16** | Halla Paji, Liae |
 | **Pantai Lingal** *(Alor)* | 7.5 | 8.5 | **16** | *"pasir putih, air biru toska"* — Halerman, Alor Barat Daya |
@@ -219,7 +219,9 @@ Cut: **Danau Sentarum** — a blackwater seasonal lake; tannin kills the colour.
 | **Air Terjun Cunca Rami** *(Manggarai Barat)* | 7.5 | 7.5 | **15** | 30 km from Labuan Bajo |
 
 **Revised up by the sweep:**
-**Mata Jitu** *(Moyo)* 15 → **16** — four tiers and **seven pools**, clear,
+**Mata Jitu** *(Moyo)* 15 → **16** ⚠️ *(revised back to **15** in pass 27 — a
+packaged day trip with a car park, a Rp150k foreigner fee and ojek drivers)*
+— four tiers and **seven pools**, clear,
 hidden among dense trees. **Pantai Lambu / Pink Lambu** *(Bima)* 15.5 →
 **16.5** — pink sand against *"biru toska"*, far and challenging access,
 visitors *"often feel they have the beach to themselves"*.
@@ -319,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **251** |
+| **At 15+** | **252** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -424,7 +426,7 @@ Kedebodu · Cunca Rami
 *(Biak)* · Hoko *(Kei)* · **Sarang Walet** *(Lombok — hidden behind a cave)*
 **Unproven colour** — Bonemnaisio *(TTU)*
 
-*(Mata Jitu 16 belongs here too — four tiers and seven pools, cut from August
+*(Mata Jitu — now 15 — belongs here too, four tiers and seven pools, cut from August
 precisely because the flow weakens in the dry.)*
 
 ---
@@ -1915,7 +1917,7 @@ coast with islands, cliffs and clear water.
 | **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* | 8.5 | 8 | **16.5** | **Uninhabited.** White sand, clear water, **1½ hours by hired boat** from Pesisir Kaburea |
 | **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* | 8.5 | 8 | **16.5** | **No vehicle road exists.** Hire a fisherman's motorboat, or walk the shore |
 | **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* | 8 | 7.5 | **15.5** | 30 m, **2 km from the main road**, *"belum banyak terekspos"*, facilities limited. **Nov–Mar** |
-| **Pantai Wairterang** *(Sikka)* | 7.5 | 8 | **15.5** | *"Masih jarang dikunjungi"*, water ***"sangat jernih"***, green hills around it |
+| ~~**Pantai Wairterang** *(Sikka)*~~ | ~~7.5~~ **6.5** | 8 | ~~15.5~~ **14.5 ❌ CUT** | ⚠️ **Build check failed in pass 27.** A popular Japanese-shipwreck dive site 28–30 km east of Maumere, with Sunset Cottage on the beach and **villas under construction without an environmental permit (June 2026)** |
 | **Pantai Ena Gera** *(Mauponggo, Nagekeo)* | 7 | 8 | **15** | White sand, clear water — **and rice fields around it** |
 
 ### Pantai Ena Bhala has the cleanest Access evidence in the catalogue
@@ -2409,3 +2411,177 @@ tourism site**, which is Build. Both unscored.
 **Morowali Utara** returned nothing at all and is flagged **unsearched
 rather than empty**, joining Muna Barat, Kolaka Utara, Bombana, Seram Bagian
 Timur, Aceh Jaya and Nias Selatan.
+
+---
+
+# PASS 27 — THE VERIFICATION PASS
+
+**Five unconfirmed items checked. Two became entries, three existing scores
+moved, and two of my own errors came out.** This is the most productive pass
+since the national sweep, and none of it was new places.
+
+| | Was | Now | |
+|---|---|---|---|
+| **Pantai Sowa** *(Nabire)* | conflict, unscored | **15** ✅ | My reasoning for the conflict was wrong |
+| **Pantai Abadi** *(Boltim)* | D 8.5, Colour unproven | **15.5** ✅ | Colour resolved — **and Discovery revised DOWN** |
+| **Mata Jitu** *(Moyo)* | 16 | **15** ⬇ | A packaged day trip with a fee and a car park |
+| **Mulut Seribu** *(Rote)* | 16 | **15** ⬇ | **Four government cottages on the site** |
+| **Pantai Wairterang** *(Sikka)* | 15.5 | **14.5 ❌** | Dive site, cottage, **villas going up without a permit** |
+
+**Net: 251 → 252.** One in, one out, and three numbers corrected.
+
+## 🔴 I was wrong about Pantai Sowa, and the mechanism matters
+
+Pass 24 refused to score Sowa on this reasoning: the sharks must be whale
+sharks, **Mafia's whale sharks score Colour 4 because plankton-rich water is
+grey-green by definition**, therefore the *"sangat jernih"* claim had to be
+false.
+
+**The species was right. The inference was wrong.**
+
+They are whale sharks — *Rhincodon typus*, the icon of **Teluk Cenderawasih
+National Park**. But they do not gather there in a plankton bloom. **They
+gather at the *bagan*** — the fishermen's lamp-lit floating platforms — to
+feed on **small baitfish, *ikan puri*, out of the nets.**
+
+> **The aggregation is anthropogenic, not planktonic.** At Mafia the sharks
+> are *in* the plankton, which is what makes that water grey. At Cenderawasih
+> they are at the fishing platforms, and the water can be — and by several
+> independent sources including the Nabire government's own site is —
+> genuinely clear.
+
+**The Mafia precedent does not transfer, and I applied it without checking
+whether the mechanism behind it was present.** That is the Vundwe error in a
+new form: reasoning from a category instead of looking at the place.
+
+**Pantai Sowa: Discovery 7 · Colour 8 · 15.** Discovery 7 because there is a
+**Whale Shark Center** — a floating research and management facility — the
+local government promotes it, and it has a TikTok and Tripadvisor presence.
+
+⚠️ **Plan it honestly: the sharks are not guaranteed.** *"Tidak setiap saat
+hiu paus akan muncul"* — you go out by boat and **check the bagan one by
+one.** Population estimates conflict badly: **~100** per Detik, **~175** per
+a reviewer who adds that you may see only **1–2 at a single bagan.** There
+is also a **rule against touching them.**
+
+## 🔴 And I inflated Pantai Abadi's Discovery with a drive
+
+Pass 19 recorded Abadi at **Discovery 8.5** — *"the best of the five"* — on
+*"4 hours overland from Manado, then 30 min by local boat."*
+
+**`CLAUDE.md` says, in bold: "The drive does not count."** It was taken out
+of the Access criteria deliberately, because *every* place worth scoring has
+a secluded road, and a factor constant across the whole set cannot rank
+anything in it. **Only the last part counts.** I quoted the four hours as if
+it were evidence. It is not.
+
+**And the last part is smaller than I recorded.** Checked: **10–25 minutes
+by motorboat from Desa Jiko Port, Kecamatan Motongkad**, at **Rp 20,000–
+35,000 per person, minimum five people** — a shared fare on a regular
+service, not a charter. Snorkel hire: one source says there is none, **a
+newer source says there is**, so Build is rising. And a 2018 headline reads
+***"Pesona Pantai di Timur Bolaang Mongondow Ini Semakin Viral."***
+
+**Pantai Abadi: Discovery 7.5 · Colour 8 · 15.5.** Colour on *"biru jernih"*
+with fine white sand, cliffs and boulders, and good coral — clear blue, not
+turquoise, so 8.
+
+> **An 18-minute shared boat is worth less than a kilometre of descent, and
+> both are worth less than a cliff with nothing in view.** Abadi still earns
+> a 15.5 and it is not a Sombori.
+
+## ⬇️ Mata Jitu 16 → 15
+
+The re-read was ordered in pass 23 on the Amanwana finding. **That part of
+pass 23 was also too harsh** and is corrected here: **Amanwana is a tented
+camp on the coast, reached by its own speedboat in 45 minutes, and Mata Jitu
+is inland.** The resort is **not in the frame at the waterfall**, so the
+Bawe comparison does not hold the way I put it.
+
+**What does hold is everything else.** Mata Jitu is a **packaged day trip**
+sold by Expedia and multiple operators out of Sumbawa Besar, with:
+
+- a **car park**, and a 15-minute walk or 20-minute ojek from Labuan Aji
+- **ojek drivers at Rp 100,000**
+- an **entrance fee of Rp 150,000 for foreigners** in the recent sources
+  *(disputed — one reviewer says it is no longer collected, an older source
+  says it was free; the trend is upward)*
+- its **own Tripadvisor review page**, as does the island
+
+**Discovery 6.5 · Colour 8.5 · 15.** The colour is real — four tiers, seven
+pools, travertine — and it keeps the entry in. **Barely.**
+
+## ⬇️ Mulut Seribu 16 → 15, and the award flag was right
+
+This file predicted that **a national "hidden paradise" award is a crowd
+signal, not an endorsement.** Mulut Seribu carried that flag from the
+six-island sweep. **Checked, and the prediction is confirmed with interest:**
+
+> The **NTT provincial government designated the bay an international
+> tourist destination**, and the governor said so **while inaugurating four
+> cottages the provincial government had built at the site** — built
+> expressly *to prepare for the rise in visitors the designation was
+> expected to bring.*
+
+**Build 2, stated by the government that built them.** Access is also softer
+than recorded: **58 km and about two hours by two- or four-wheeled vehicle
+from Ba'a**, the regency capital, and only then a boat into the labyrinth.
+**Discovery 7.5 · Colour 7.5 · 15.**
+
+Still no visitor count anywhere. Two real details worth keeping: **a boat
+holds 5–6 people including the skipper**, and **first-timers are advised to
+hire a local fisherman**, because the entry and exit channels look almost
+identical. **Avoid the western monsoon.**
+
+## ❌ Pantai Wairterang 15.5 → 14.5, cut
+
+Pass 22 scored it provisionally and named the build check. **The check
+failed on every point.**
+
+- **Location:** my flag was right. It is **Desa Wairterang, Kecamatan
+  Waigete — 28–30 km EAST of Maumere**, on the north coast. The source
+  saying "south Sikka" was wrong.
+- **It is a well-known dive site.** A **Japanese shipwreck** at 12–34 m,
+  about 31 m off the beach, *"sering dikunjungi penyelam lokal maupun
+  nasional."*
+- **There is accommodation on it** — divers moor *"di depan Sunset Cottage
+  Wairterang."*
+- 🔴 **June 2026: villa construction on the Wairterang coast faces closure
+  for having no environmental permit.**
+
+**Discovery 6.5 · Colour 8 · 14.5. Out of the catalogue.**
+
+> **The villas are the Vumawimbi flag inverted.** Vumawimbi carries a resort
+> that is *permitted and unbuilt*. Wairterang has one being **built without
+> permission.** Both are standing risks; the second is worse, because
+> nothing in the planning system is holding it.
+
+## 🔬 The catalogue is now big enough to re-find its own places
+
+Pass 23 recorded **Pantai Pink Lambu** *(Bima)* as a new find with *"Colour
+proven, access unknown."* **It was already in the catalogue at 16.5** — revised
+up from 15.5 by an earlier sweep, with *"pink sand against 'biru toska', far
+and challenging access"* and visitors who *"often feel they have the beach
+to themselves."*
+
+**My pass-23 entry was redundant, and the earlier one is better evidenced.**
+At 252 entries this will keep happening, and it argues for one habit:
+**grep the catalogue before writing up a find, not after.** It is the same
+discipline that caught the two Pulau Panjang and the two Rani — only turned
+inward.
+
+## Still unconfirmed after this pass
+
+**Teluk Toran (17)** — the crowd check **did not run**; the query was
+combined with Mulut Seribu's and returned only Rote. It is the
+highest-scoring entry in the catalogue still resting on an award flag and no
+crowd figure. **Next.**
+
+**Romang and Damer** *(MBD)* — still the highest-value seam in the country.
+**Pulau Enu** *(Aru)* — 84% coral cover, both columns open. **Gua Keramat
+Tomolol** *(D 9)*, **Pantai Oyama** *(D 8.5)*, **Panca Saneo** *(D 8.5)*,
+**Pantai Dai Dewa** — all waiting on a colour sentence. **Air Terjun Bodi**,
+**Pantai Nangaroro**, **Pantai Sambolo** — all waiting on an access
+sentence. **Danau Keramat / Tomolol** identity. **Ogomojolo** and **Masriv**
+locations. **Pantai Ora** — re-read still pending. **Pantai Rantung** —
+build check still pending.
