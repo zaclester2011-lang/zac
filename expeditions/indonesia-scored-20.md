@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **252** |
+| **At 15+** | **254** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **252** |
+| **At 15+** | **254** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -2585,3 +2585,117 @@ Tomolol** *(D 9)*, **Pantai Oyama** *(D 8.5)*, **Panca Saneo** *(D 8.5)*,
 sentence. **Danau Keramat / Tomolol** identity. **Ogomojolo** and **Masriv**
 locations. **Pantai Ora** — re-read still pending. **Pantai Rantung** —
 build check still pending.
+
+## Pass 28 — Teluk Toran confirmed, Romang–Damer resolved, Babar opened
+
+### ✅ Teluk Toran 17 — CONFIRMED, and the crowd question has a real answer
+
+The highest-scoring entry resting on an award flag with no crowd figure.
+**The flag is cleared, and not by finding a number.**
+
+| | |
+|---|---|
+| **Access** | ***"Akses satu-satunya harus melalui wilayah perairan"*** — the only way in is by water. **50 minutes by speedboat** from Fakfak town, or **2 hours by 40 PK longboat** |
+| **Fee** | ***"Gratis, tidak dipungut biaya"*** — free, nothing charged |
+| **Facilities** | ***"Tidak lengkap seperti fasilitas yang ada di tempat wisata pada umumnya"*** — not as complete as an ordinary tourist site |
+| **Where** | **Distrik Karas, Fakfak** — Kampung Mas and Antalisa, 132°46′E 3°38′S |
+
+**Still no visitor count — and there is a reason there is no visitor count.**
+A free site with no gate and no fee generates no records. **The absence of a
+number is itself explained by the facts that make the place good.**
+
+**The award was real and it has not converted.** Fakfak entered *Anugerah
+Pesona Indonesia* at national level with SMS public voting — a promotion
+campaign, which is exactly why this file treats an award as a crowd signal.
+**Years later the facilities are still incomplete and entry is still free.**
+
+> **That is the Wayag answer, and `CLAUDE.md` names it as legitimate:** *"Is
+> it famous? If it is, and you have found no crowds, you have not looked
+> hard enough — go back and find out why the fame has not converted.
+> Sometimes there is a real answer: Wayag is the signature image of Raja
+> Ampat and still nearly empty, because eight hours of open sea throttles
+> it."* **At Toran the throttle is that there is no road at all.**
+
+**17 stands.** One honest note: **this check added no Colour evidence.** The
+8.5 came from the original sweep and nothing found here supports or
+contradicts it. Coral diversity is mentioned and — per the Pulau Enu
+ruling — **coral is not colour.**
+
+### 🔴 Romang and Damer — RESOLVED, and the answer is no
+
+Carried for five passes as *"the highest-value unresolved seam in
+Indonesia."* **The KKP–WWF expedition report settles it, and settles it
+against us.**
+
+**The expedition:** WWF-Indonesia with Maluku's marine and fisheries agency,
+**3 October – 3 November 2025**, about **425 nautical miles** surveyed, the
+last two of four MBD marine protected areas. **Access: 4–8 hours from
+Tiakur on Moa.**
+
+**The findings, all hard figures:**
+
+- **32 dugongs counted near Romang** — described as possibly the largest
+  dugong habitat in Indonesia
+- **Reef cover averaging 51.4%**, against a regional average of **34%**
+- **Nine of Indonesia's fourteen seagrass species**
+
+**And that is precisely why it fails.**
+
+> **Dugongs eat seagrass.** The largest dugong habitat in the country means
+> the most extensive shallow **seagrass meadows** in the country. `CLAUDE.md`
+> on Colour: *"White sand or pale limestone in the shallows is what makes
+> turquoise. Dark rock, mud, **weed**, kelp or seaweed farming kills it."*
+> **Seagrass is weed. The superlative and the disqualifier are the same
+> fact.**
+
+**Discovery would be 9** — 4–8 hours of open sea is Wayag-class, and the
+islands are governed partly by **sasi**, customary marine closure, which is
+the Tumbatu dimension. **Colour is likely 5–7**, which trips the weak-link
+flag outright.
+
+**Recorded as resolved on mechanism, not as unproven.** It is a world-class
+conservation site and swimming with dugongs over nine seagrass species
+would be an extraordinary day. **It is not a turquoise day, and the two
+must not be confused.**
+
+> **Third time a biological superlative has capped Colour**, and the pattern
+> is now a rule: **Mafia's plankton (4), Enu's 84% coral, Romang's
+> seagrass.** *Whatever makes the water biologically rich makes it optically
+> poor.* Plankton clouds it, coral darkens the bottom, weed covers the sand.
+> **Expect a conservation superlative to predict a mediocre Colour, and
+> check rather than hope.**
+
+### ✅ Two new entries from Babar, which the expedition pointed at
+
+Babar and Mdona Hiera were the **2024** legs of the same survey, and
+searching them produced the pass's only new places.
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Tutu** *(Babar, by Pantai Nama)* | 8.5 | 8 | **16.5** | **No vehicle access — you climb the cliff at Pantai Nama.** White firm sand, clear water |
+| **Pantai Losarley** *(Desa Analutur, Babar Timur)* | 7.5 | 8 | **15.5** | White sand against ***"laut yang berwarna gradasi"***. 12 km from the district centre |
+
+**Pantai Tutu's Access evidence is the second-best in the catalogue**, behind
+Ena Bhala's *there is no road*: **no vehicle route exists and the way in is
+over a cliff.** That answers Access questions 3 and 4 together.
+
+⚠️ **And its source is a blog from 2015 — eleven years old.** That is the
+**Bawe pattern in its exact form**: an old source saying nothing is built,
+when build only ever increases. **Flagged in writing rather than discounted**,
+because Babar is one of the remotest island groups in Indonesia and a road
+appearing there is less likely than at Bawe — but it is **not** verified and
+must not be planned on.
+
+**Losarley's source is better**: the **local Dinas Pariwisata**, relayed by
+**Kompas**. A tourism office, so its adjectives are discounted — but
+*"gradasi"* over white sand is a specific optical description rather than a
+sales word, and it is what carries the Colour 8.
+
+### Mdona Hiera stays open
+
+The district covers **Amartaun, Dona, Kalapu** and other islands, and **not
+one source describes a beach on any of them.** It is the fourth MBD protected
+area and the only one of the four this catalogue still knows nothing about.
+**Flagged unsearched rather than empty.**
+
+**This takes the catalogue to 254 at 15 or above.**
