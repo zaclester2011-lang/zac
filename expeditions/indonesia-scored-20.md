@@ -37,7 +37,7 @@
 | **Telo (Batu) Islands** | Sumatra | No rivers, no towns — clearer than anywhere on Nias |
 | **Jaco Island** | Timor-Leste | Uninhabited, sacred, nobody stays overnight |
 | **Wayag** | Raja Ampat | ⛔ **Kawei blockade since July 2025** |
-| **Ayau** | Raja Ampat | Far-north atolls. August-closed |
+| **Ayau** | Raja Ampat | Far-north island group, **nine kampung**. August-closed. ⚠️ **18 → 16.5, pass 55** |
 | **Widi** | Maluku | Crossings dangerous May–Sep |
 
 ---
@@ -394,7 +394,7 @@ cannot be done in a UK summer holiday.
 | | /20 | |
 |---|---|---|
 | **Wayag** | 18 | ⛔ **Also blockaded by the Kawei community since July 2025** — a land dispute, not a season |
-| **Ayau** | 18 | Far-north atolls |
+| **Ayau** | ~~18~~ **16.5** | ⚠️ **Revised in pass 55.** **Nine kampung across two districts** *(Kepulauan Ayau: Boiseran, Dorehkar, Runi, Yenkanfan, Yenkawir; Ayau: four more incl. Rutum)*. **No source calls them atolls**, and the only colour claim is a promotional article nine years old |
 | **Widi** *(Maluku)* | 18 | **Crossings dangerous May–September** |
 | **Misool · Karawapop · Balbulol** | 17.5 | Southern Raja Ampat karst |
 | **Hatta** *(Banda)* | 17.5 | |
@@ -5586,3 +5586,96 @@ assumed.**
 > **The scale never changed. The evidence rules changed on almost every pass.**
 > That is `CLAUDE.md` working exactly as written: *the fix for a soft score is
 > better evidence, never a harder-sounding column.*
+
+---
+
+# PASS 55 — ZAC ASKED ABOUT AYAU. IT COST THE CATALOGUE AN 18.
+
+**He asked whether the Ayau islands had been rated. They had — at 18, one of
+only four. Researched, the 18 does not survive.**
+
+| | Was | Now |
+|---|---|---|
+| **Ayau** *(Raja Ampat)* | **18** | **16.5** ⬇ |
+
+**Count unchanged at 286.**
+
+### What the 18 was resting on
+
+**Two words: *"Far-north atolls."*** That was the entire description, carried
+from the old /30 file where Ayau sat at **28** — level with Misool and
+Lenmakana and behind only Wayag.
+
+**Compare the other three 18s:**
+
+| | What the 18 rests on |
+|---|---|
+| **Sombori** | *"No accommodation, shop or fee on the islands"* + **7,234 visitors in 2021** from the Morowali tourism department |
+| **Padaido** | **54 islets, no hotels**, calmest seas Jun–Sep |
+| **Jaco** | Uninhabited, **held sacred, nobody stays overnight**, no shops, no water |
+| **Ayau** | *"Far-north atolls"* |
+
+### What the research found
+
+| | |
+|---|---|
+| **Habitation** | ⚠️ **Nine kampung across two separate districts.** *Kepulauan Ayau* holds **Boiseran, Dorehkar, Runi, Yenkanfan, Yenkawir**; *Distrik Ayau* is a **different district** with four more, including **Rutum** |
+| **The islands** | Dorekhar, Rutum, **Reni**, Yenkawar, **Meosros**, **Fani** and others |
+| **"Atolls"** | 🔴 ***No source mentions atolls, and none mentions white sand.*** The word was never sourced |
+| **The water** | *"Lautnya biru, jernih dan menakjubkan"* — **from one promotional Kompasiana article about nine years old** |
+| **Access** | **Sea only.** Visitors from **Kabare** on north Waigeo hire a speedboat |
+
+### The re-read
+
+**Discovery 8.5, not 9+.** Sea-only access by charter from Kabare, far north
+of Waigeo — that is genuinely remote, Access 4–5 and Crowd 1. **But nine
+villages across two districts is Build 1 and a village in the frame at any
+inhabited island.** That is **Misali's rung**, and Misali is 8.5.
+
+**Colour 8, not 9.** The only claim is *"biru, jernih"* — **blue and clear,
+not turquoise** — and it comes from the single source class `CLAUDE.md`
+discounts hardest: **a promotional article, undated in practice, nine years
+old.** Every entry scored this session on those exact words got **8**:
+Dolangan, Laga, Salando, Tolundadu, Urbinasi, Pulau Kelapa.
+
+**16.5. Still excellent, still in the top twenty, and no longer an 18.**
+
+> **This is the Bawe pattern for the fourth time, and the clearest instance
+> yet.** Bawe 27 → 22, Ora 26 → ~12, Tolondono 26 → ~12, **Ayau 18 → 16.5** —
+> **all four were top-tier old scores resting on an adjective nobody had
+> checked.** The difference here is that nothing is *wrong* with Ayau. It is a
+> fine, remote place. **The 18 was simply never earned.**
+
+### 🔴 And it answers the real question better than I did
+
+**I have said for several passes that "the desk search is finished." That was
+true and it was the wrong emphasis.**
+
+> **Zac asked about one place and it produced a 1.5-point correction to a
+> top-four entry.** The catalogue's weak point is no longer **coverage** — it
+> is the **thinly-evidenced entries already in it.**
+
+**What that implies, concretely:**
+
+- **Wayag 18** rests on *"4–8 h of open sea, permits, periodic closure;
+  almost no tourists"* — **well-evidenced**, and ⛔ blockaded since July 2025
+- **Widi 18** rests on *"crossings dangerous May–September"* — **that is a
+  season note, not a Discovery or Colour reading.** It is the next one to
+  check, and it may go the way of Ayau
+- **Sombori, Padaido and Jaco are solid** — hard figures or hard facts behind
+  each
+
+**So: the searching is done. The verifying is not.** Pass 27 established that
+corrections change the itinerary more than discoveries do, and **Ayau is the
+proof at the top of the scale rather than the middle.**
+
+### Still unscored inside the Ayau group
+
+**Pulau Fani** — named as one of the Ayau islands and one of **Indonesia's
+outermost islands**, facing the open Pacific. **Never scored separately.**
+**Pulau Reni** and **Pulau Meosros** likewise. ⚠️ **And *Kepulauan Asia*** —
+a separate Indonesian outermost group north of Papua, near **Mapia 17.5** —
+**has never been searched at all.** *(There is no place called "Asia Fani";
+that was two island names running together.)*
+
+**Final count: 286 at 15 or above — with three 18s, not four.**
