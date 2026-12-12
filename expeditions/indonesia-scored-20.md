@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **268** |
+| **At 15+** | **269** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **268** |
+| **At 15+** | **269** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -3840,3 +3840,103 @@ sweeping**, and it is holding up: the /30 had already filtered these for
 quality once.
 
 **This takes the catalogue to 268 at 15 or above.**
+
+## Pass 39 — the audit list closes, and three of my own classifications were wrong
+
+### 🔴 First, three corrections to pass 35's triage
+
+**I placed three audit names in the wrong regions, and mis-classified three
+more as unsearched when the /30 file had already resolved them.**
+
+| | What I said | What the /30 actually says |
+|---|---|---|
+| **Rebi-Rebi** | *"Aru"* | **Labengki–Sombori.** It is in that cluster's own list of nine water bodies, at 26 |
+| **Goa Berlian** | *"Unplaced"* | **Kepulauan Sombori**, same list, at 26 |
+| **Dollar Beach · Akrema** | *"Unplaced"* | **Timor-Leste**, 24 and 23, under *"Timor Leste is otherwise unresearched — a live gap"* |
+| **Tokobao · Kampenaune · N & S Lintea** | *"Worth searching"* | ***"UNSCORABLE, not cut"*** — the /30 says so outright. Seven Wakatobi names with no data |
+
+> **Pass 38 retired Rebi-Rebi "on zero results" after searching it as an Aru
+> place. It is not in Aru.** The retirement happens to stand — a second
+> search as a Sombori place also found nothing — but **it stood for the wrong
+> reason for a pass**, and that is the kind of thing this file exists to
+> catch. **The context was three lines above the name in the file I was
+> auditing.**
+
+**The audit list is therefore 18 real names, not 22.**
+
+### ✅ Dollar Beach *(Atauro, Timor-Leste)* — 16.5
+
+**And there are two Dollar Beaches in one small country, three points
+apart.** The /30's *"Dollar Beach 24"* could have been either.
+
+| | |
+|---|---|
+| **Dollar Beach, Atauro** | A small cove on the **east coast**, *"reachable by boat or a **scramble along the rocks** from Beloi"*, **crystal-clear water**, one of the island's best snorkelling spots. **D 8 · C 8.5 · 16.5** ✅ |
+| **One Dollar Beach, Manatuto** | On the north coast, **45 minutes by taxi or microlet from Dili**, white sand and crystal-clear water — with **toilets, pools, a gate and walls**. **D 5 · C 8.5 · 13.5** ❌ |
+
+**The Atauro cove earns it on the arrival:** *a scramble along the rocks* is
+the Access evidence this file rates highest after *there is no road*, and it
+is the same shape as Pantai Tutu's cliff at Babar and Mahumalalang's sharp
+coral. **Atauro itself is already in at 16.5** — this is a specific cove on
+it, recorded the way Labengki's lagoons are recorded separately from
+Labengki.
+
+⚠️ **And One Dollar Beach is shut.** *"The beach is closed with the gate
+locked and facilities (toilets, pools, etc) out of action. There is no
+timeline for when the beach will reopen"* — though you can walk round the
+walls. **A live closure, logged with Wayag's blockade**, and a reminder that
+the thing which made it score 24 on the old scale is the thing now padlocked.
+
+### 🗝️ Valu Beach — not an entry, but route ④ needs it
+
+**Valu Beach, Lautém** — a **public beach at the easternmost tip of mainland
+Timor-Leste**, inside **Nino Konis Santana National Park**, and ***the
+gateway to Jaco Island.***
+
+**Jaco is already in the catalogue at 18**, and the proposal's route ④ opens
+with it. **Valu is where you launch from**, and it had not been written down
+anywhere. Not scored — it is a public beach — but **no itinerary reaches
+Jaco without it.**
+
+### 🕳️ Goa Berlian *(Kepulauan Sombori)* — Discovery 9, and unscorable
+
+> **To reach the cave mouth you climb a cliff of up to 70 degrees**, on a
+> route of **bare rock and tree roots.** Bring a head torch; inside is dark.
+> Named for stalactites that glitter like diamonds in the light. About 10 m
+> above sea level.
+
+**Access 5, Crowd 1, Build 0 → Discovery 9.** Two boat legs *(2 hours to
+Labengki, 1 more to Sombori)* **and then a 70° scramble.** That is level with
+Wayag and Vumawimbi, and in the same cluster as Sombori's own 9.
+
+**And it cannot be scored.** One source says there is a **saltwater pool
+inside**; another does not mention a pool at all. **So the Water gate itself
+is unverified**, let alone the colour — and a dark cave has no sunlight
+returning off a pale bottom, which is the physics the Colour column rests on.
+
+> **This is now the second Discovery-9 cave in exactly this position**, after
+> **Gua Keramat Tomolol** in Misool. **It is `CLAUDE.md`'s known hole #1
+> stated concretely:** *"Colour only works on water… gorges, caves and peaks
+> get a Discovery number and nothing else. The scale cannot rank them."*
+>
+> **Two of the best arrivals found in 39 passes are both unrankable**, and
+> the scale is not going to fix that — the file is explicit that an Adventure
+> column was proposed and is a trap. **They are recorded as facts in the
+> description, which is what the file says to do with an adventure.**
+
+### Still unfound
+
+**Akrema** *(Timor-Leste, 23 on the /30)* and **Com** *(22)* returned
+nothing in Portuguese or English. **Dolok Oan** surfaced as a new Timor-Leste
+name with no detail. **Rebi-Rebi** found nothing in either of its two
+plausible regions.
+
+⚠️ **The /30's own words stand: *"Timor Leste is otherwise unresearched — a
+live gap."*** It is the only country in the catalogue with that written
+beside it, **and the proposal sells it as route ④.** Three entries there
+*(Jaco 18, Atauro 16.5, Atecru 15.5, now Dollar Beach 16.5)* rest on a
+country nobody has swept properly, and **Tetun-language sources have never
+been tried** — the language table in `CLAUDE.md` does not list Timor-Leste
+at all.
+
+**This takes the catalogue to 269 at 15 or above.**
