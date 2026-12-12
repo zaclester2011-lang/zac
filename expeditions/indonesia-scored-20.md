@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **254** |
+| **At 15+** | **257** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **254** |
+| **At 15+** | **257** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -2824,3 +2824,137 @@ Manggarai Timur · Mimika · Donggala
 
 **Seams needing a person:** Buton Tengah's 300+ caves *(3 named)* · Lahat's
 75 waterfalls · Pulau Banyak's lagoons *(2 named)*
+
+## Pass 30 — the colour hunt, and a tidal island that nearly disappears
+
+**Four Colour-unproven entries targeted by name with colour vocabulary.
+Three resolved, and one of the searches turned up a 17 nobody had named.**
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Oyama** *(Lokotoy, Banggai Laut)* | 8.5 | 8.5 | **17** | ✅ Colour resolved |
+| **Pulau Ri'i Ta'a** *(Aesesa, Nagekeo)* | 8.5 | 8.5 | **17** | ✅ **New** |
+| **Air Terjun Panca Saneo** *(Woja, Dompu)* | 7.5 | 7.5 | **15** | ✅ Colour resolved, **Discovery revised down** |
+| **Pantai Dai Dewa** *(Totomala, Nagekeo)* | 7 | — | **retired** | ❌ Searched twice, still nothing |
+
+### 🔬 The method that worked: search the place's name *with* colour words
+
+The pass-29 inversion failed because searching the *phrase* nationally hits
+the SEO layer. **Searching a named place alongside colour vocabulary —
+`pasir putih`, `air jernih`, `biru`, `toska` — resolved three of four on the
+first attempt.**
+
+> **The name anchors the search to a real place; the colour words aim it at
+> the sentence you need.** Neither works alone. This is now the way to close
+> out the Colour-unproven list, and there are fifteen entries on it.
+
+### ✅ Pantai Oyama 17 — toska and "clear as glass"
+
+Pass 26 scored its Discovery at 8.5 on one superb clause — *"hanya bisa
+dicapai dengan perahu, sehingga hampir selalu sepi"* — and had nothing on
+the water. Now:
+
+> **White sand, and water showing a *"gradasi biru-toska"* that reflects the
+> sunlight.** Another source: ***"air sejernih kaca"*** — clear as glass.
+
+**Colour 8.5.** Fixed properly as well: **Desa Lokotoy, Kecamatan Banggai
+Utara, Kabupaten Banggai Laut**, at **-1.4813, 123.5249**, and **1½ hours by
+boat from Banggai Laut port.** *(A blog places it in Banggai Kepulauan — the
+coordinates and the two better sources say Banggai Laut.)*
+
+⚠️ **Flag: *"Viral di Instagram."*** One headline reads *"Pantai Oyama
+Banggai Laut, 'Kepingan Surga' Sulawesi Tengah yang Kian Terverifikasi."*
+**Discovery 8.5 holds today** — boat-only access is a hard throttle — but
+this is a trajectory warning of the Sombori/IMIP kind. ⚠️ Also **mangroves
+nearby**, which would matter if they were in the swimming water; the direct
+claims are white sand and toska, so **8.5 stands with the note.**
+
+### ✅ Pulau Ri'i Ta'a 17 — and it is 30 square metres at high tide
+
+**Found inside the Dai Dewa search, which is how the best finds keep
+arriving.** Offshore from **Tonggurambang, Kecamatan Aesesa, Nagekeo.**
+
+> **Sand white mixed with reddish-pink**, *"pantai bersih, air laut jernih"*,
+> and shade. One source: the white sand and clear water **with pink tones**.
+
+**Colour 8.5** on the **Balos precedent** — pink shell sand is what holds the
+top of the Colour ladder at 9.5 — but Balos has a measured reading and a
+shallow lagoon, and Ri'i Ta'a's sources say *clear*, not *turquoise*. **8.5,
+not 9.**
+
+**Discovery 8.5.** Access 5: **fisherman's boat only**, about **1 hour by
+motorboat from Marapokot dock at Nangadhero**, or **30 minutes via Gheru
+Moreng**, charter **Rp 200,000–300,000**. *"Bring your own food"*, and go in
+a group. **Build 0** — and it cannot be anything else, for the reason below.
+
+### 🌊 The mechanism: the island's size is a tidal variable
+
+> **About 30 m² at high tide. Twenty to thirty hectares at low tide.**
+
+**That is a range of four orders of magnitude**, and it is the most extreme
+tidal mechanism in the catalogue — further than Mulut Seribu's flooding
+channels, Laguna Tobelo's cave entrance or Pantai Sembunyi's reef bar.
+
+**Two consequences, both hard planning facts:**
+
+1. **You must go at low tide or there is effectively nothing there.** Thirty
+   square metres is a patch the size of a small room.
+2. **Nothing can ever be built on it**, which is why Build is 0 and why it
+   will stay 0. **The tide protects it in a way no permit system does** —
+   compare Wairterang, where villas are going up without an environmental
+   permit, and Vumawimbi, where a permitted resort waits.
+
+⚠️ **Trajectory flag: *"Tour de Flores lirik keindahan Pulau Pasir Putih Rii
+Taa"*** — the Tour de Flores cycling race has taken an interest. Noted, and
+it changes nothing today.
+
+### ✅ Panca Saneo 15 — colour found, Discovery cut
+
+**Colour resolved:** *"kolam-kolam alami yang jernih dan menyegarkan"* under
+each tier, the water *"cukup deras, jernih dan dingin"*. **Colour 7.5**, the
+waterfall rung — clear and cold, nobody claims turquoise.
+
+**The arrival is genuinely good:** no four-wheeled vehicle can reach it,
+**motor trail only**, then 15–20 minutes down a steep and sometimes dangerous
+slope, with the **last 10 metres on an emergency ladder made of wood**
+*(tangga darurat dari kayu)*. Height disputed at 60–100 m, most sources ~75 m.
+2–3 hours from Dompu town.
+
+**And pass 23's Discovery 8.5 was too generous. It is 7.5.** What pulls it
+down is not the terrain, it is the traffic and the management:
+
+- ***"Air Terjun Panca Makin Ramai Dikunjungi"*** — getting busier *(2015)*
+- ***"Viral… Ramai dikunjung Wisatawan"***
+- **Weekend parking retribution, Rp 10,000 a motorbike**
+- **Pokdarwis Ncuhi Saneo** runs it, and it is registered as a **Desa
+  Wisata on Jadesta**, the ministry's tourism-village platform
+
+> **Third time an organised village body has cost a place a point.** Pulau
+> Rani's cooperative, Mulut Seribu's government cottages, now Panca Saneo's
+> Pokdarwis and Jadesta listing. **A Pokdarwis is Build even when nothing is
+> constructed** — it is somebody whose job is bringing people.
+
+### ❌ Pantai Dai Dewa — retired, not merely unproven
+
+**Two targeted searches, no description of the water in either.** What the
+second one did establish works against it:
+
+- **Half an hour by vehicle from Mbay**, the regency capital *(15 min from
+  Desa Totomala)* — so **Discovery 7**, not the ~8 estimated in pass 22
+- The name is literal: ***Dai* = sand, *Dewa* = long** — a **10 km** strip
+- Facilities *(MCK, entrance, signposts)* **not yet available** — the one
+  thing in its favour
+
+**At Discovery 7 it needs Colour 8 to reach the bar, and two searches have
+found nothing.** Moved off the active list. **Unproven after one search is a
+gap; unproven after two targeted searches is an answer.**
+
+### Also surfaced, unresolved
+
+**Pantai Nangateke** *(Flores)* — white sand, Kompas 2015, nothing on the
+water. **Pantai Kota Jogo** *(Mbay)* — a sunset beach at the regency
+capital. **Bukit Cinta**, the hill by Dai Dewa, gives views to **Pulau
+Kinde** *(already scored 16.5)* and Pulau Palue — useful confirmation that
+Kinde is where the catalogue says it is.
+
+**This takes the catalogue to 257 at 15 or above.**
