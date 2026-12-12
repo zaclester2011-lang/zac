@@ -5017,3 +5017,108 @@ searches found nothing about the water.** **Pantai Nangateke** *(Flores)* —
 **two searches, nothing beyond "white sand" from a 2015 Kompas line.**
 
 **This takes the catalogue to 285 at 15 or above.**
+
+---
+
+# PASS 50 — TWO PREDICTIONS TESTED, BOTH CONFIRMED
+
+**Count unchanged at 285** — neither place was in the catalogue. **Both were
+predictions written down in earlier passes, and testing them is worth more
+than the entries would have been.**
+
+### ❌ Botubarani ~9.5 — pass 35 predicted 12–14, and it is worse
+
+**Pass 35 triaged it as *"fails on a rule already in the file"* — whale sharks
+mean plankton, and plankton-rich water is grey-green by definition. Tested:**
+
+> ***"Perairan Botubarani kaya plankton sumber makanan ikan-ikan itu"*** —
+> Botubarani's waters are **rich in plankton**, the sharks' food source.
+
+**Stated outright, by the sources that are selling the place. Colour 4–5** —
+the Mafia rung, and the floor of the ladder.
+
+**And the Discovery side is worse than the prediction too:**
+
+| | |
+|---|---|
+| **A hard crowd figure** | **475 visitors in two days, June 2026** — about **240 a day**, Crowd band 2–3 |
+| **Managed swimming** | ***Only 15 visitors may swim with the sharks at once*** |
+| **Fees** | **Rp 10,000 local / Rp 50,000 foreign**, or Rp 100,000 with the boat |
+| **Governance** | A **Pokdarwis** runs it, and **Gorontalo's DPRD was revising the regional tax and retribution bylaw in June 2026 specifically to capture more revenue from it** |
+| **Profile** | Celebrity visits and a transparent-hulled boat |
+
+**Discovery ~5. Total ~9.5** — below Santa Monica's rung on the Discovery
+ladder territory, and the lowest thing this sweep has scored.
+
+⚠️ **The sharks are not reliable either:** *"tidak sepanjang tahun kawanan hiu
+paus menetap"*, and the **Nikè journal (2016)** records that after the sharks
+left, **water quality was a factor in the fall in visits**, noting *reduced
+suitability of the waters* for them.
+
+### ⭐ The two whale shark sites now split cleanly, and that settles pass 27
+
+**This is the most satisfying result in fifty passes, because it tests a
+correction I made against myself.**
+
+Pass 24 refused to score **Pantai Sowa** on the reasoning that whale sharks
+mean plankton means grey water. **Pass 27 overturned that** — Sowa's sharks
+gather at the **fishermen's *bagan***, feeding on baitfish out of the nets,
+**not in a bloom** — and scored it **15** on water several sources call clear.
+**I recorded that as my own error: reasoning from a category instead of
+looking at the place.**
+
+**Botubarani is the other half of the experiment, and it lands exactly where
+the mechanism says:**
+
+| | The aggregation | Colour | /20 |
+|---|---|---|---|
+| **Pantai Sowa** *(Cenderawasih)* | **Anthropogenic** — sharks at lamp-lit fishing platforms | **8** *(clear, several sources)* | **15** |
+| **Botubarani** *(Gorontalo)* | **Planktonic** — *"perairan kaya plankton"* | **4–5** | **~9.5** |
+
+> **Same animal, opposite colour, for a stated reason — and a 5.5-point gap.**
+> The category *"whale shark site"* predicts nothing. **The mechanism predicts
+> everything.** Pass 24 was wrong to apply the category; pass 27 was right to
+> ask what the sharks were eating; **and pass 50 confirms that asking was the
+> whole of it.**
+
+### ❌ Pantai Pajala ~12 — cut on two mechanisms at once
+
+**Pass 23 flagged it as *"red sand, rare, and no water description."* The
+water description never arrived, and two other things did:**
+
+> Known locally as ***Bone Kadea*** — **red sand** — running the length of the
+> beach, **and visitors describe mangrove-lined shores alongside it.**
+> Facilities: **gazebos, a place of worship, toilets and food stalls.**
+
+**Three strikes, no colour search needed:**
+
+1. **Mangrove at the shore** — Uzi scores 5 for this; Pulau Baun was cut on it
+2. **Red sand is not a pale bottom.** The Colour physics needs sunlight
+   returning off **pale** sand. **Balos's 9.5 is pink *shell* sand — pale
+   carbonate. "Pasir merah" is iron-rich and dark**, which is the Pantai Ria
+   problem *(black sand, cut at ~14.5)*
+3. **Build 2** — gazebos, toilets, stalls, a place of worship
+
+⚠️ **And it is in *Kecamatan Maginti, Muna Barat* — the same subdistrict as
+Pulau Gala Kecil, which scored 16.5 in pass 45.** **Four and a half points
+apart, one subdistrict.** The per-place-not-per-region argument, for the third
+time *(after Tolitoli's Dolangan 16.5 / Lutungan 14, and Buton Tengah's Fotu
+and Maobu)*.
+
+### Fifty passes in — what the method actually caught
+
+**Recorded here because it is the honest summary and not a victory lap.**
+Across fifty passes the catalogue went from 90 to 285, and **the things that
+changed the answer most were not the finds:**
+
+| | |
+|---|---|
+| **Entries removed or corrected after being scored** | Wairterang, Mata Jitu, Mulut Seribu, Sorendiweri, Talokan, Papaliseran *(a duplicate)*, Ora, Tolandono, Haji Buang's flag, Maobu's flag |
+| **My own errors caught** | The whale-shark category *(pass 24→27)*, counting a drive at Pantai Abadi *(19→27)*, the audit called empty *(33→34)*, three mis-placed regions *(35→39)*, prose counted as evidence by my own script *(35)*, a marine-lake count carried wrong from pass 3 to 49 |
+| **Rules earned, not assumed** | The trunk road · the provincial capital · the official flagship · population-not-sighting · a managed lake self-reports · opening hours are Build · *pasir timbul* is structurally safe · biological richness predicts optical poverty |
+
+**The scale did not change once in fifty passes. The evidence rules changed
+constantly.** That is the file working as `CLAUDE.md` says it should: *"the
+fix for a soft score is better evidence, never a harder-sounding column."*
+
+**The count stays at 285.**
