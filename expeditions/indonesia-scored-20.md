@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **262** |
+| **At 15+** | **263** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **262** |
+| **At 15+** | **263** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -3281,3 +3281,112 @@ Ta'a — are all off the road network entirely**, reached by boat or on foot.
 
 **Still open in Manggarai Timur:** **Pantai Toka** at two hours from Borong
 is worth one colour search before the regency is called empty.
+
+## Pass 34 — Pulau Sagori 17, and pass 33 was wrong about the audit
+
+### ✅ Pulau Sagori *(Kabaena Barat, Bombana)* — 17, and it works in August
+
+**Discovery 8.5 · Colour 8.5.** A **crescent-shaped atoll** off Kabaena, SE
+Sulawesi.
+
+> **Fine, clean white sand**, water ***"sangat jernih dan bersih"***, and
+> *"wisatawan bisa melihat ikan-ikan berwarna-warni yang berenang di antara
+> karang-karang"* — **you can see the coloured fish among the corals.**
+
+**Colour 8.5** on the **Olele/Patokan class of evidence** — an explicit
+statement of what you can see through the water column, which is the best
+reading short of a figure in metres.
+
+**Discovery 8.5.** ***"Tidak ada penginapan di Pulau Sagori"*** — no
+accommodation on the island; you sleep on Kabaena or back in Bombana.
+**Build 0–1.** And the access is a genuine throttle: the sources disagree on
+the route but **all of them agree it is two legs and the first is 5–6 hours
+by sea** — 5 h from Bombana's capital, or 6 h from Rumbia, to Kabaena, then
+**15–20 minutes** by speedboat or fishing boat from **Sikeli**. Some sources
+offer Baubau or Kendari instead. **Crowd 1.**
+
+🗓️ **Season April–October, so August works** — which matters more than the
+score. Most of the catalogue's best water is October–April, and route ①
+*Classic Sulawesi* is the August product. **Sagori is a candidate addition
+to it**, on the Kendari leg beside Labengki.
+
+### 🔴 Pass 33 called the /30 audit "empty". That was wrong.
+
+**One pass ago I audited the old /30 file's un-re-scored entries, found
+Sauwandarek, Yenbuba and Sawinggrai all below the bar, and concluded the
+reservoir yields "approximately zero."**
+
+**I had audited one cluster — Raja Ampat — and generalised from it.** Sagori
+was sitting in the /30 file the whole time, in a list of 24 Sulawesi places,
+and it scores **17**.
+
+**Checked properly, that one Sulawesi list alone is missing ten entries from
+the /20:**
+
+| Missing from the /20 | Likely outcome |
+|---|---|
+| **Sagori** *(Bombana)* | ✅ **17 — scored above** |
+| **Gua Susundeng** · **Pantai Poganda** *(Banggai)* | Unknown — Banggai has produced |
+| **Liukang Loe** *(Pangkep/Bira)* | Unknown |
+| **Selayar** | Unknown — a large island |
+| **Wangi-Wangi** *(Wakatobi)* | **Low** — Wakatobi's main island, with the airport and town |
+| **Siuri** *(Poso)* | **Low** — Lake Poso is already cut at 13 |
+| **Danau Towuti** · **Danau Mahalona** | **Low** — Malili lakes, deep; **Matano is 13.5** on the same system |
+| **Rammang-Rammang** *(Maros)* | See the proposal note below |
+
+**And the /30 file carries lists in the same format for Kalimantan,
+Sumatra/Riau/Belitung and the Komodo group**, none of which has been
+cross-checked. **The audit is a real reservoir after all.**
+
+> **My estimate of how much search is left has now moved twice, in both
+> directions, and both moves were my own guesses rather than measurements.**
+> Pass 32 put the audit at 10–20 entries on a hunch; pass 33 cut it to zero
+> on one cluster; this pass finds ten missing names in one list. **The lesson
+> is the file's own: do not infer, check. I will not give a third number
+> until the remaining lists are actually cross-checked** — which is a
+> mechanical job, not a search, and it should be done before any more
+> regions are swept.
+
+### 🔴 The proposal cites a place the catalogue does not hold
+
+`wild-frontiers-indonesia.md` route ① day 2 reads:
+
+> *"**Maros-Pangkep karst** — Rammang-Rammang by boat through limestone
+> towers; **Salukang Kallang**, a 12 km cave system with an underground
+> river — **16**"*
+
+**Salukang Kallang is in the catalogue. Rammang-Rammang is not — and neither
+is Maros or Pangkep.** The 16 belongs to the cave system; the row presents it
+as covering both.
+
+**That is not a scoring error, it is a sourcing error in a document meant for
+somebody else to read**, and it is exactly the kind of thing a product
+manager checks. **Fix: attribute the 16 to Salukang Kallang alone and present
+Rammang-Rammang as an unscored cultural-landscape stop**, which is what it
+is — a UNESCO-tentative karst site reached by village boat, and a good
+morning regardless of whether it ever gets a number.
+
+### ❌ Pantai Toka 14.5 — cut, and a 40× discrepancy resolved by a village name
+
+**Colour 8**: *"berpasir putih dan sangat bersih"* with clear sea, per
+**Kompas**, and *"hampir tidak ada sampah plastik di sepanjang hamparan pasir
+putih"* — almost no plastic on the sand, which is a real and unusual
+observation.
+
+**The distance was reported two ways: ~3 km from Borong, or ~2 hours.**
+Those cannot both be right, and the **village name settles it**: Toka is at
+**Kampung Toka, Desa Nanga Labang** — **the same desa as Pantai Cepi Watu**,
+which pass 33 cut at **3 km from Borong with complete tourist facilities.**
+
+> **Triangulating on the administrative village resolved a forty-fold
+> discrepancy in a travel source.** Add it to the district-and-province rule:
+> **the village name is not just an identifier, it is a cross-check on every
+> other number in the article.**
+
+**Discovery 6.5. 14.5, cut.** **Manggarai Timur closes at zero**, as pass 33
+expected.
+
+Also surfaced there and unscored: **Pantai Mbolata** *("destinasi gratis")*,
+**Pantai Liang Mbala** *(Borong)*, **Pantai Tanjung Bendera.**
+
+**This takes the catalogue to 263 at 15 or above.**
