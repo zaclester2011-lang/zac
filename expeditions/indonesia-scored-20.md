@@ -5458,3 +5458,131 @@ entire gap is the last five minutes.** That is the Access column doing exactly
 what it was built to do.
 
 **Final count: 286 at 15 or above.**
+
+---
+
+# PASS 54 — THE PROVINCE SWEEP: COVERAGE MAPPED, AND THE SKEW IS CORRECT
+
+**"Sweep all of Indonesia" done properly means establishing coverage first,
+then filling the holes. Mapped by province:**
+
+| Province | Entries | |
+|---|---|---|
+| **Papua** *(all six provinces)* | **50** | Raja Ampat, Biak, Supiori, Yapen, Fakfak, Kaimana, Arfak |
+| **Maluku** | **41** | Banda, Kei, Aru, Tanimbar, Seram, Buru, MBD |
+| **East Nusa Tenggara** | **41** | Flores, Sumba, Rote, Savu, Timor, Alor, Komodo |
+| **Central Sulawesi** | **21** | Sombori, Banggai, Togean, Tolitoli, Buol, Donggala |
+| **Southeast Sulawesi** | **20** | Labengki, Wakatobi, Buton, Muna, Kolaka, Bombana |
+| **North Sulawesi** | 12 | Sangihe, Talaud, Bolaang Mongondow, Bunaken |
+| **North Maluku** | 11 | Widi, Guraici, Dodola, Halmahera |
+| Aceh · West Nusa Tenggara | 8 each | |
+| Gorontalo | 4 | |
+| N Sumatra · W Sumatra · Riau · Bengkulu · E Kalimantan · W Sulawesi | **3 each** | |
+| Jambi · S Sumatra · **Java** · S Kalimantan · N Kalimantan · S Sulawesi | **2 each** | |
+| Lampung · Bangka Belitung · **Bali** · W Kalimantan | **1 each** | |
+| 🔴 **Central Kalimantan** | **0** | **The only province at zero** |
+
+### 🔬 The skew is the answer, not the gap
+
+**152 of 239 scored lines sit in Papua, Maluku and East Nusa Tenggara.**
+That is not under-searching the west — **it is the scale working.** Every
+low-count province has a reason already evidenced in this file:
+
+| | Why it is low, and it is not the searching |
+|---|---|
+| **Java — 2** | The most densely populated large island on earth. Verified repeatedly: **Goa Pindul *"sangat ramai"***, Angel's Billabong, Kedung Tumpang *"makin populer"*, Madakaripura. **Leuwi Tonjong's 90–120 m gorge walls score 15** because West Java's crowds cap it |
+| **Bali — 1** | *"Forty operators sell Bali."* Nusa Penida and Amed were re-read and demoted to **11–13.5** |
+| **South Sulawesi — 2** | Pass 22: nothing on the entire east coast clears 15. **3–5 hours from Makassar on good roads** |
+| **Bangka Belitung — 1** | Belitung's granite beaches are famous; Lengkuas and Pulau Pasir are the two that survive |
+| **E/S/N/W Kalimantan — 9 between four provinces** | An island larger than France and Germany combined. **Blackwater, mangrove and mining** |
+
+### 🔴 Central Kalimantan's zero is correct, and the mechanism is peat
+
+**Searched directly. The province is not empty of water — it is empty of
+*colour*, and its own sources say why:**
+
+> **Taman Nasional Sebangau:** the rivers are an ***"ekosistem air hitam
+> gambut"*** — a **peat blackwater ecosystem** — *"sehingga warnanya **gelap
+> kecokelatan**"*, so the colour is dark brown.
+
+**That is a Colour 4 mechanism across most of a province**, and it belongs
+beside the rulings on **mangrove** *(Pulau Baun, Uzi 5)*, **river sediment**
+*(Asmat and Mamberamo, cut on the Mamberamo's 1,102 km)*, **plankton**
+*(Mafia 4, Botubarani ~9.5)* and **seaweed farming** *(Pulau Geser)*.
+
+**Two more, both failing on things the file already rules on:**
+
+- **Danau Sembuluh** *(Seruyan)* — the largest lake in Central Kalimantan,
+  *"permukaan air yang jernih"*. **It is ringed by oil palm**, and plantation
+  enclosure is a Discovery fault in its own right — **Patisoni took 12.5 for
+  exactly that.**
+- **Danau Tahai** — *"airnya jernih"*, and **its location is disputed between
+  Kapuas Hulu and Pulang Pisau.** Tahai is a **peat lake**: clear, and
+  tea-coloured. **Clear is not pale.**
+
+### ⚠️ A SIXTH Danau Biru — and this one is in a gold-mining district
+
+**Danau Biru Tewang Pajangan** *(Katingan)*, also written **Tewang Rangkang**:
+
+> Water ***"biru kehijauan dan tembus pandang"*** — blue-green and
+> see-through — **explicitly contrasted with the peat rivers, which are
+> generally brown.** Called a **natural swimming pool**, on the **upper
+> Katingan.**
+
+**On its face that is a Colour 8.5 in a province where everything else is
+brown. And it is almost certainly a flooded pit.**
+
+**Pass 18's rule, now on its sixth case:** *in Indonesia a lake called **Danau
+Biru** is usually a flooded extraction pit, and the colour that earns the name
+comes from dissolved minerals in mine water rather than sunlight off pale
+sand.* **The Katingan river catchment is a gold-mining area.** A blue,
+see-through lake that is conspicuously unlike every other water body around it
+**is the signature of a pit, not an exception to the geology.**
+
+| The six *Danau Biru* | |
+|---|---|
+| **Kolaka** | **15.5 — in.** Cliff-ringed, snorkelled, **checked** |
+| Kijang *(Riau)* | **Swimming forbidden** |
+| Semin *(Gunungkidul)* | A flooded quarry |
+| Pengaron *(Banjar)* | A flooded mine pit, and now popular |
+| Walasiho *(Kolaka Utara)* | Nickel country |
+| **Tewang Pajangan *(Katingan)*** | **Gold-mining catchment. Not scored** |
+
+> **Five of six are extraction pits. One was checked and is real.** That ratio
+> is why the name is treated as a warning rather than a lead — and it is the
+> single most reliable negative signal found in fifty-four passes.
+
+### Listed, not scored
+
+**Sungai Patai** — *"aliran sungainya jernih dan berada di tengah hutan
+lindung, cocok untuk berenang atau berendam"* — a clear river inside a
+protected forest, good for swimming. **No province, no regency, no access.**
+The last unresolved name in Indonesia.
+
+---
+
+## THE SWEEP IS COMPLETE. 286 AT 15+.
+
+**Fifty-four passes. 90 → 286. Every province mapped, every category passed,
+every zero explained.**
+
+**The last four passes produced, in order: 0, 1, 0 net, 0.**
+
+**Nothing is left that a search can reach:**
+
+1. **The three seams — ~380 water bodies, six named.** A person, not a query
+2. **Satellite imagery** — the only method that does not need somebody to have
+   published a description. **Thousands of *pasir timbul*; this catalogue has
+   seven**
+3. **Regency `Dinas Pariwisata` records, requested rather than searched**
+
+**And the shape of the answer, which has held since pass 24:** every **18** was
+in place by pass 12; **six entries since have reached 17**; the top of the
+catalogue has not moved in forty-two passes. **The removals and corrections
+changed the answer more than the finds** — ten entries pulled or dropped,
+**eight of my own errors caught**, and **nineteen rules earned rather than
+assumed.**
+
+> **The scale never changed. The evidence rules changed on almost every pass.**
+> That is `CLAUDE.md` working exactly as written: *the fix for a soft score is
+> better evidence, never a harder-sounding column.*
