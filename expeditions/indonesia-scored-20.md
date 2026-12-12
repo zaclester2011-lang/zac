@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **283** |
+| **At 15+** | **284** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **283** |
+| **At 15+** | **284** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -4816,3 +4816,107 @@ Pulau-Pulau Terselatan*, Maluku Barat Daya** — which locates Pantai Oirata
 *(16.5)* and the Romang seam administratively for the first time.
 
 **This takes the catalogue to 283 at 15 or above.**
+
+## Pass 48 — Nias Selatan opens, Nangaroro closes on the trunk road
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* | 7 | 8 | **15** | ✅ Both columns closed |
+| **Pantai Nangaroro** *(Nagekeo)* | 6 | 8 | **14** | ❌ **300 m from the trunk road** |
+
+**283 → 284.**
+
+### ❌ Nangaroro — 300 metres from the Ende–Nagekeo highway
+
+Pass 22 recorded it as *"Colour is the proven column here — clear, calm, good
+snorkelling — and access is unknown"*, with a guess that the shared name with
+the district town *"usually means roadside."* **The guess was right and the
+margin is smaller than expected:**
+
+> ***"Jaraknya dari jalan raya lintas Flores Ende-Nagekeo hanya sekitar 300
+> meter lebih"*** — just over **300 metres** from the trans-Flores main road.
+> 45 minutes to an hour from Mbay.
+
+**And it is a *kelurahan*, not a *desa*** — the urban administrative unit,
+which is itself a built signal. **Discovery 6. Cut at 14.**
+
+> **Fifth place cut on the trunk-road rule**, after Enabara *(14.5)*, Danau
+> Ranamese, Pantai Kairatu and Air Terjun Talokan *(13.5, last pass)*. **The
+> rule from pass 33 keeps earning its place: the road does not have to come
+> *to* a place, only *past* it.**
+
+### ✅ Pantai Moale 15 — the longest beach in Nias
+
+**Colour 8** was already established — white sand and ***"air laut biru
+kehijauan"***, blue-green. **Access now closed too:**
+
+**53.4 km and about 1½ hours from Teluk Dalam**, reachable by motorbike or
+car, with ***"kondisi jalan masih perlu pembenahan di beberapa titik"*** —
+the road still needs work in places. *"Belum ramai dikunjungi wisatawan."*
+**Discovery 7.** ⚠️ District disputed: **O'ou in most sources, Lolowau in
+one.**
+
+🗓️ ⚠️ **And the season is the binding constraint, not the score.** Nias
+Selatan faces the **open Indian Ocean**, which is the mechanism that cut
+Mentawai: **August is peak swell and the busiest surf month.** Moale joins
+the **shoulder group — April–May and October–November** — with Simeulue,
+Enggano, Takabonerate, Anano, Moromaho, Rondo, Mursala and Samber Gelap.
+
+### Pantai Ladeha — access closed, colour still open
+
+The inverse of Moale, and now the inverse of its own earlier state. **Access
+is now well documented:**
+
+- **50.9 km and ~86 minutes from Teluk Dalam** via Nanowa *(or 49 km / 1 h 24
+  via Manlamoloraya)*; **2 h 50 from Gunungsitoli** via Lolowau
+- ***"Tidak ada warung di sekitar pantai, pengunjung disarankan membawa bekal
+  dari Teluk Dalam"*** — **no stall at the beach; bring food and water from
+  town.** That is an admission against interest and the best line in the batch
+- *"Cukup tersembunyi"*, calm, *"terasa seperti pantai pribadi"*
+
+**Discovery ~7.5 — and no source describes the water in either of two
+searches.** ⚠️ Also: **Desa Lolomoyo is a registered *Desa Wisata* on
+Jadesta**, the ministry platform, which is the Panca Saneo and Tanggedu
+pattern. **Listed, not scored.**
+
+### Retired after two attempts each
+
+**Pantai Sambolo** *(Bima)* — colour proven *("sangat jernih")*, **two
+searches found no location, village or district at all.** **Pantai Muidau**
+*(Kisar)* — clear water, **two searches found nothing else.** Both go on the
+Dai Dewa rule.
+
+### Also found, unresolved
+
+**Pantai Alawasa** *(Botohili Salo'o, Nias Selatan)* — ***"akses menuju pantai
+ini sangat minim"*** and you walk **a footpath between the trees.** Excellent
+Access evidence — **but it is a surf destination beside Sorake**, Nias's
+famous break, so big waves and surf-season crowds. **Colour unproven.**
+
+**Pantai Tebing Po Teumeureuhom** *(Aceh Jaya)* — *"relatif tersembunyi"* and
+*"jarang dikunjungi masyarakat"*. A cliff beach. **Colour unproven.**
+
+**Pantai Batu Putih** *(Nangaroro)* and **Pantai Nagelewa** — new names,
+no detail.
+
+🗝️ **One placement worth keeping:** **Pantai Nangadhero** *(Desa Nangadhero,
+Aesesa)* is 30 minutes from Mbay and *"cocok untuk wisata keluarga"* — **cut
+as a destination.** But **Marapokot dock, at Nangadhero, is where the boats
+to Ri'i Ta'a leave from**, and Ri'i Ta'a is a 17. **The departure point for
+one of the best entries in the catalogue is itself a family beach half an
+hour from the regency capital.**
+
+### 🔬 The floor, arriving
+
+**Every remaining name in the unproven list now has one column and not the
+other, and second searches are closing them one at a time rather than in
+batches.** This pass: two closed *(Moale, Nangaroro)*, two retired
+*(Sambolo, Muidau)*, **four more added to the list** *(Alawasa, Po
+Teumeureuhom, Batu Putih, Nagelewa)*.
+
+> **The list is not shrinking, because every search that closes two names
+> finds two more.** That is what the floor looks like from the inside — not an
+> empty web, but a web where the half you need is never the half that is
+> written down.
+
+**This takes the catalogue to 284 at 15 or above.**
