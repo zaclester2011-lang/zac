@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **264** |
+| **At 15+** | **267** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **264** |
+| **At 15+** | **267** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -3625,3 +3625,105 @@ three were caught because the real place was already in the catalogue**, and
 all three came from commercial listing sites rather than local news.
 
 **This takes the catalogue to 264 at 15 or above.**
+
+## Pass 37 — the audit list, batch two
+
+| Audit name | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* | 7.5 | 8.5 | **16** | ✅ Explicit toska |
+| **Air Terjun Tanggedu** *(Sumba Timur)* | 8 | 8 | **16** | ✅ Nov–Mar for flow |
+| **Pulau Pangabatang** *(Teluk Maumere, Sikka)* | 7.5 | 8 | **15.5** | ✅ |
+| **Pulau Malenge** *(Togean)* | 6 | 8.5 | **~14.5** | ❌ Cottages and village homestays |
+| **Nusa Kutu** *(Magepanda, Sikka)* | 6.5 | — | **~14** | ❌ Retired — colour unproven |
+
+### ✅ Pantai Mandorak 16
+
+> ***"Airnya biru toska, diapit tebing batu"*** — turquoise-blue water,
+> **flanked by rock cliffs** — with white sand and calm water *"ideal untuk
+> berenang."*
+
+**Colour 8.5** on an explicit toska reading. **Discovery 7.5**: the cove is
+enclosed by cliffs on both sides, which answers Access question 2 the way
+Seitan Limania's cleft does, and sources agree it is quiet. Held at 7.5
+rather than higher because **it sits beside Weekuri Lagoon**, already in the
+catalogue and one of Sumba's best-known stops — **Mandorak is on the same
+circuit whether it is quiet today or not.**
+
+### ✅ Air Terjun Tanggedu 16 — minimal facilities, stated
+
+Water *"hampir berwarna toska"* with a **blue pool**, *"masih sangat alami
+dan terjaga kebersihannya."* **Colour 8** — *hampir* means almost, so it does
+not earn the 8.5 that a full toska claim does.
+
+**Discovery 8.** **46 km from Waingapu**, with road sections *"baru sekadar
+dikeraskan, belum diaspal"* — hardened but not asphalted — then **about 30
+minutes trekking.** And the facilities line is an admission against interest:
+
+> ***"Tidak tersedia warung atau sumber air bersih di area air terjun"*** —
+> no stall and no clean water at the falls. Bring your own.
+
+⚠️ **Two things pull against it, both recorded:** it is listed on **Jadesta**,
+the ministry's tourism-village platform *(the Panca Saneo pattern)*, and the
+**entry fee is Rp 5,000 in one source and Rp 10,000 in Jadesta's own data** —
+a fee that exists and is rising. Also **a district-name dispute: Kanatang or
+Kenatang.**
+
+🗓️ **Nov–Mar for flow**, with all twenty-two other waterfalls in the
+catalogue.
+
+### ✅ Pulau Pangabatang 15.5 — the island a tsunami took away
+
+**Colour 8** on consistent white sand and clear water across several sources,
+with the useful mechanical detail that *"the coral reefs keep the waters
+around the island calm and clear"* — a reef acting as a breakwater, which is
+the self-sheltering mechanism applied at island scale.
+
+**Discovery 7.5.** Boat only: **about an hour by motorboat from Lorens Say
+port in Maumere**, or **45 minutes from Nangahale.** No accommodation found
+on it. Held at 7.5 by one headline that is a crowd figure in disguise:
+
+> ***"Jangan ngaku pernah ke Maumere kalau kamu belum ke Pulau
+> Pangabatang"*** — don't claim you've been to Maumere if you haven't been
+> to Pangabatang.
+
+**That is a place being described as compulsory.** Not a number, but the
+strongest possible statement that everybody who comes to the city goes there.
+
+🌊 **And the fact worth keeping:** Pangabatang is *"pulau eksotis di Maumere
+yang pernah hilang tersapu tsunami"* — **the island was once swept away by a
+tsunami**, the 1992 Flores event that killed around 2,500 people in this bay.
+**It came back.** That belongs in the description, not the score.
+
+### ❌ Pulau Malenge ~14.5 — the 1,800 m walkway is a village causeway
+
+The old /30 carried it for *"a 1,800 m wooden walkway over water"*, and the
+walkway is real — **but it is not an arrival, it is a street.**
+
+It connects **Pulau Papan**, inhabited by the **Bajo**, to **Pulau Kadoda**,
+which holds **cottages of eight rooms**. And: *"terdapat juga fasilitas
+cottage di pantai berpasir putih dan **penginapan disekitarnya yang juga
+banyak dibangun warga**"* — cottages on the white sand, **plus many
+guesthouses built by residents.**
+
+**Build 3** — *"a hotel or several"*. **Discovery 6.** Colour 8.5 on *"air
+laut sebening kristal."* **~14.5, cut**, and it is the same ruling as Arborek
+13 and Sauwandarek ~12.5: **a Togean or Raja Ampat homestay hub is a place
+where people stay, and that is the opposite of what Discovery measures.**
+
+⚠️ Two discrepancies: the bridge is **1 km in one source and 1,800 m in
+others**, and it connects **Papan–Kadoda** in one and **Malenge–Papan** in
+another.
+
+### ❌ Nusa Kutu — retired, colour unproven
+
+A small island **about 100 m off the north coast of Flores**, with **fine
+sand beneath stone cliffs**, at Desa Kolisia, Magepanda. **20–25 minutes
+by road west of Maumere**, then a footpath or a walk along the shoreline —
+**and the /30 file lists it among tide-dependent entries**, which fits a
+100 m wade.
+
+**No source describes the water**, and **you pass a white-sand beach with
+rental huts on the way.** At **Discovery 6.5** it would need Colour 8.5 to
+clear the bar. **Retired on the Dai Dewa rule.**
+
+**This takes the catalogue to 267 at 15 or above.**
