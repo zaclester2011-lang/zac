@@ -37,7 +37,7 @@
 | **Telo (Batu) Islands** | Sumatra | No rivers, no towns — clearer than anywhere on Nias |
 | **Jaco Island** | Timor-Leste | Uninhabited, sacred, nobody stays overnight |
 | **Wayag** | Raja Ampat | ⛔ **Kawei blockade since July 2025** |
-| **Ayau** | Raja Ampat | Far-north island group, **nine kampung**. August-closed. ⚠️ **18 → 16.5, pass 55** |
+| **Ayau / Ayu / Ajoe** | Raja Ampat | **Two coral atolls**, nine kampung, pop. 1,092. Ferry every ~2 weeks. August-closed. ⚠️ **18 → 16.5 → 17, passes 55–56** |
 | **Widi** | Maluku | Crossings dangerous May–Sep |
 
 ---
@@ -394,7 +394,7 @@ cannot be done in a UK summer holiday.
 | | /20 | |
 |---|---|---|
 | **Wayag** | 18 | ⛔ **Also blockaded by the Kawei community since July 2025** — a land dispute, not a season |
-| **Ayau** | ~~18~~ **16.5** | ⚠️ **Revised in pass 55.** **Nine kampung across two districts** *(Kepulauan Ayau: Boiseran, Dorehkar, Runi, Yenkanfan, Yenkawir; Ayau: four more incl. Rutum)*. **No source calls them atolls**, and the only colour claim is a promotional article nine years old |
+| **Ayau / Ayu / Ajoe** | ~~18~~ **17** | **Two coral atolls** north of Waigeo across the Bougainville Strait, south of the Asia Islands. **Population 1,092**, seat at Abidon. **A *kapal perintis* ferry every ~2 weeks, two ships only**, or a speedboat charter from Kabare. ⚠️ **18 → 16.5 in pass 55, then 16.5 → 17 in pass 56 when the atoll source was found under the "Ayu" spelling** |
 | **Widi** *(Maluku)* | 18 | **Crossings dangerous May–September** |
 | **Misool · Karawapop · Balbulol** | 17.5 | Southern Raja Ampat karst |
 | **Hatta** *(Banda)* | 17.5 | |
@@ -5679,3 +5679,82 @@ a separate Indonesian outermost group north of Papua, near **Mapia 17.5** —
 that was two island names running together.)*
 
 **Final count: 286 at 15 or above — with three 18s, not four.**
+
+## PASS 56 — AYU IS AYAU, AND ZAC'S SPELLING FOUND THE SOURCE I MISSED
+
+**He asked me to rate "the Ayu islands, not Pulau Ayu" — drawing a
+distinction the old /30 file supports, since it has a region heading *"West
+Papua & Ayu"* separate from the Raja Ampat list holding *"Ayau 28"*.**
+
+**They are one group under three spellings — and asking the question produced
+the evidence that pass 55 could not find.**
+
+| | Was | Now |
+|---|---|---|
+| **Ayau / Ayu / Ajoe** | **16.5** *(pass 55)* | **17** ⬆ |
+
+### 🔴 I said the atoll claim was unsourced. It is sourced, under the spelling I did not search.
+
+**Pass 55, one pass ago:** *"🔴 **No source mentions atolls, and none mentions
+white sand.** The word was never sourced."*
+
+**English Wikipedia's article is titled *Ayu Islands*, and it says the group
+forms *two coral atolls*.**
+
+> **I searched `Ayau` and `Kepulauan Ayau` in Indonesian and concluded the
+> description was invented. The source was filed under `Ayu` — the spelling
+> Zac used in the question.**
+
+**This file has caught the spelling problem eight times** — Sembunyi/Sambunyi/
+Asutubun, Lintea/Lentea, Masriv/Mazrib, Sorbal/Sorbay, Rii Taa/Ri'i Ta'a,
+Sorendiweri/Sorendidori, Buol/Butol, and two Pulau Panjang. **This is the
+ninth, and the first where it caused me to delete a true fact rather than
+duplicate a place.**
+
+> **The lesson is sharper than "search every variant".** It is: **when you
+> cannot find a source for a claim already in the file, suspect the spelling
+> before you suspect the claim.** Pass 55 reached for *"it was never sourced"*
+> when the honest reading was *"I have not found the source"* — and those are
+> the two statements this whole file is built on keeping apart.
+
+### The score, re-read on the full evidence
+
+| | |
+|---|---|
+| **Geography** | **Two coral atolls**, north of Waigeo across the **Bougainville Strait**, **south of the Asia Islands.** Older maps: the Dutch **Ajoe-eilanden** |
+| **Administration** | Raja Ampat Regency. A **second district, *Ayau*, was split off in 2010**, which is why nine kampung sit across two districts. **Population 1,092**, seat at **Abidon** |
+| **Access** | Small boat or speedboat — **or a government-subsidised *kapal perintis* ferry. Only two ships serve the area, roughly once every two weeks** |
+| **The water** | A recognised **snorkelling and scuba** site; *"biru, jernih"* |
+
+**Discovery 8.5 stands.** The ferry every two weeks is a **hard capacity
+throttle** of the Pulau Kisar kind *(a weekly flight)* — **the most reliable
+crowd evidence there is.** Access 4 and Build 1 because 1,092 people live
+across nine villages, so a settlement is in the frame at any inhabited island.
+Crowd 1.
+
+**Colour goes 8 → 8.5, and the reason is a precedent I set two passes before
+I needed it.** Pass 46 scored **Kepulauan Mapia's Colour 8.5 on atoll
+geomorphology alone** — *"a reef lagoon is shallow water over white carbonate
+sand, which is the textbook turquoise condition"* — **flagged, because no
+source described Mapia's water.** Ayu has **the same geomorphology, now
+sourced**, *plus* a blue-and-clear reading *plus* a recognised dive site.
+**It cannot sit below Mapia on the thing they share.**
+
+**17. And Mapia at 17.5 stays above it, correctly** — Mapia is **17–18 hours
+of open sea through a tide-gated reef passage** against a fortnightly ferry.
+
+> **The number went 18 → 16.5 → 17 in two passes, and both moves were right
+> on the evidence available at the time.** The 18 was never earned. The 16.5
+> was honest and incomplete. **17 is where it belongs, and it took Zac's
+> spelling to get there.**
+
+### ⚠️ And the Asia Islands are now confirmed as a separate group
+
+**Wikipedia gives *Asia Islands* their own article, and places them *north of
+the Ayu Islands*.** They are **Indonesia's northernmost territory**, and
+**this catalogue has never searched them.**
+
+**With Mapia 17.5 and Ayu 17 either side of them, they are the single
+highest-prospect unsearched place left in Indonesia** — and the last one.
+
+**Final count: 286 at 15 or above.**
