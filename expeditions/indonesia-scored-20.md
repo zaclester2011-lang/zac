@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **282** |
+| **At 15+** | **283** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **282** |
+| **At 15+** | **283** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -4709,3 +4709,110 @@ by motorboat from Desa Ketong or Manimbaya.** No colour description.
 asphalt road.** Cut.
 
 **This takes the catalogue to 282 at 15 or above.**
+
+## Pass 47 — two in, and Talokan comes out on the roadside rule
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Kelapa** *(Nggelu, Lambu, Bima)* | 8 | 8 | **16** | ✅ Colour resolved |
+| **Pasir Timbul Pulau Nain** *(Wori, Bunaken)* | 7.5 | 8 | **15.5** | ✅ **Third tidal sandbar** |
+| **Air Terjun Talokan** *(Paleleh, Buol)* | ~~8~~ **6** | 7.5 | ~~15.5~~ **13.5** | 🔴 **CUT — it is roadside** |
+
+**282 → 283.**
+
+### 🔴 Talokan was scored at 15.5 in pass 20, and it is beside a highway
+
+Pass 20 gave it **Discovery 8** on *"40 km from Buol town"* and lush forest.
+What that pass missed:
+
+> ***"Terletak di pinggir jalan, sehingga pengendara di jalur Trans Sulawesi
+> bisa menikmati pemandangannya"*** — it sits **right beside the road**, so
+> drivers on the **Trans-Sulawesi route** can enjoy it **without a hike.**
+
+**That is the Enabara and Ranamese pattern, and this file cut a place for it
+one pass later.** **Air Terjun Masriv** was cut at 14.5 in pass 21 on exactly
+the same words — *"di pinggir jalan."*
+
+> **Same rule, same month, opposite outcomes — and the only difference was
+> that I had the sentence for one and not the other.** Talokan's 40 km from
+> town looked like Discovery 8 and was a measurement of the drive, which
+> `CLAUDE.md` says in bold **does not count.** The 40 km was never evidence;
+> only the last part is, and the last part is a car window.
+
+**Discovery 6, Colour 7.5. 13.5 — out of the catalogue.**
+
+**Also in Buol, both cut on the same ground:** **Air Terjun Tertaria** —
+***"cuma 10 menit dari pusat kota Buol"***, reachable by private car. **Air
+Terjun Bodi** — pass 20 recorded it as *"the inverse of Pantai Abadi"*, with a
+swimmable clear pool and no access information. Now established:
+***"Desa Talokan bersebelahan dengan Desa Bodi"*** — **Bodi is the village
+next to Talokan's**, in the same roadside stretch of Paleleh. **Retired**
+after two searches, with the neighbourhood now known to be roadside.
+
+### ✅ Pulau Kelapa 16
+
+**Desa Nggelu, Kecamatan Lambu, Bima** — reached by boat from **Pelabuhan
+Sape.** White sand, and:
+
+> ***"Air lautnya tampak kebiruan dan dasar lautnya terlihat jelas dari
+> tepi"*** — bluish, with **the seabed clearly visible from the shore.**
+
+**Colour 8** on the see-through-the-water class; bluish, not toska.
+**Discovery 8**, discounted from 8.5 twice over: it is billed ***"Raja Ampat
+mini"* and *"replika Raja Ampat"*** across several sources, **and one of
+those sources is `kawanusa.ntbprov.go.id` — the NTB provincial government's
+own promotion site.**
+
+⚠️ **An honest caveat from the sources themselves, which is worth keeping:**
+*"air lautnya bisa tidak sejernih itu saat cuaca mendung atau gelombang
+tinggi"* — **the water is not that clear under cloud or in high swell.**
+
+> **That is a travel article volunteering the condition under which its own
+> photograph fails**, and it is the single most useful sentence in the batch.
+> `CLAUDE.md` scores **Colour as the place in good light** and puts the hour
+> in the itinerary instead — Seitan's 8.5 was read under cloud and is
+> understated for exactly this reason. **A source that names its own cloud
+> caveat is doing the file's job for it.**
+
+### ✅ Pasir Timbul Pulau Nain 15.5 — the third sandbar, and the lowest
+
+> **A *pasir timbul* southeast of Pulau Nain that only appears at low tide and
+> vanishes when the tide comes in.** Water *"biru jernih"*. **From a large
+> boat you transfer to a small one to reach it.**
+
+**Discovery 7.5**, and the sandbar mechanism is perfect — **Build 0 and
+unbuildable**, Access 5 on paper. What pulls it down: it is **inside Bunaken
+National Park** *(Bunaken itself is already cut at 14, "sells out months
+ahead")*, **about 2 hours by longboat from Manado** — a city of nearly half a
+million — and **under an hour from Pulau Bunaken**. Sources call it a
+***"daya tarik wisata baru"***, a new attraction.
+
+**This is pass 32's finding holding exactly:** the three documented sandbars
+rank by how close they are to people, not by the quality of the sand.
+
+| | | |
+|---|---|---|
+| **Ri'i Ta'a** *(Nagekeo)* | **17** | Fisherman's charter, bring your own food |
+| **Urbinasi** *(Supiori)* | **16.5** | 30 min from Korido, one village |
+| **Pasir Timbul Nain** *(Bunaken)* | **15.5** | 2 h from Manado, inside a national park |
+
+⏰ **Two timing facts, and they conflict:** one source says come **in the
+morning before the sun is high**; another says **the sandbar only surfaces
+around 11:00–12:00.** Both cannot be right, and it matters — **a sandbar you
+arrive at on the wrong tide is open sea.** Boat charter about **Rp 1 million
+for the day.**
+
+### Still open after this batch
+
+**Pantai Nangaroro** *(Nagekeo)* and **Pantai Sambolo** *(Bima)* — **not
+covered by this query**, still colour-proven and access-unknown.
+**Pulau Pasoso** *(Donggala)* — one attempt, nothing. **Pantai Muidau**
+*(Kisar)* — **two attempts, nothing. Retired.** **Pulau Busak** *(Buol)* and
+**Pantai Nangateke** *(Flores)* — **not covered.** **Air Terjun Pinamula**
+*(Buol)* — a new name with no detail.
+
+**Useful placement gained:** **Kisar and Romang are both in *Kecamatan
+Pulau-Pulau Terselatan*, Maluku Barat Daya** — which locates Pantai Oirata
+*(16.5)* and the Romang seam administratively for the first time.
+
+**This takes the catalogue to 283 at 15 or above.**
