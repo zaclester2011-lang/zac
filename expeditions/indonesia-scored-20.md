@@ -3198,3 +3198,86 @@ whole of the evidence.** Nain is an inhabited island inside **Bunaken
 National Park**, which cuts both ways. Needs its own search.
 
 **This takes the catalogue to 262 at 15 or above.**
+
+## Pass 33 — the /30 audit closes empty, and a correction to my own estimate
+
+**Count unchanged at 262.** No new entries, three findings.
+
+### 📋 The audit reservoir is empty — I overestimated it
+
+Pass 32 flagged the un-re-scored entries of the old /30 file as a reservoir
+of *"possibly 10–20 entries."* **Audited, and it yields approximately zero.**
+
+**Most of it had already been done.** The /20 file's own *"what the re-score
+changed"* section records **Kri 13.5 · Arborek 13 · Piaynemo 14.5** — the
+Raja Ampat entries that sat at 26–27 on the /30 were re-read and **demoted
+below the bar** at the time. Only three were never carried across, and all
+three fail on the same ground:
+
+| Never re-scored | /30 | /20 | Why |
+|---|---|---|---|
+| **Sauwandarek** *(Mansuar)* | 27 | **~12.5** | **At least four homestays** — Sawedi, Napoleon Sawandarek, Imuri, Erens — with beachfront bungalows and dive centres. **Build 3** |
+| **Yenbuba** *(Mansuar)* | — | **~13** | A village with a jetty that is itself a snorkelling site. White sand, shallow coral gardens off the beach. ⚠️ *"Currents were a bit strong"* |
+| **Sawinggrai** | 26 | **~13** | The bird-of-paradise village, same homestay pattern |
+
+> **The old /30 scored Raja Ampat's villages highly for their water, and the
+> /20 destroys them on Build.** That is the system working as designed, and
+> it means the audit was never a reservoir — it was a list of places the
+> re-score had already correctly rejected.
+
+**The correction matters for the estimate I gave on how much search is
+left.** Taking the audit from ~15 entries to ~0 cuts the remaining total from
+roughly 34 entries to **roughly 19, across about nine passes.** Said plainly:
+**I was too optimistic by about a third, and the gap was my own
+un-checked guess.**
+
+### ⚠️ Two non-scoring findings from Sauwandarek worth more than its score
+
+**1. The Sabbath.** *"Sauwandarek is a Seventh Day Adventist community, and
+the village strictly observes the Sabbath on **Saturdays** — no diving is
+available on Saturdays at the homestay dive centers."*
+
+**That is a hard itinerary constraint, not a cultural note.** It belongs
+beside **Danau Rana** *(a spiritual centre for the Rana people)*, **Gua
+Keramat Tomolol** *(women who are menstruating may not enter the grave
+area)*, **Jaco** *(held sacred, nobody stays overnight)*, **Tumbatu**
+*(entry needs the village elders' blessing)* and **Romang–Damer**
+*(customary sasi closure)*. **Six entries in this catalogue now carry an
+access restriction that no amount of money or planning overrides.**
+
+**2. *"The villages are homes, not attractions, and access is by arrangement
+only."***
+
+A charter operator's own words, and **they are the best single statement of
+the ethics this scale implies without ever saying so.** The DNA wants places
+that feel undiscovered — and Raja Ampat's villages feel that way **because
+people live there and are not selling it.** Turning up unannounced is the
+thing that destroys what the score is measuring. **Recorded as a standing
+rule for any village-adjacent entry**, which includes Pulau Rani, Desa Tifu,
+Pulau Kinde's departure village and Tumbatu.
+
+### ❌ Manggarai Timur — zero, and it refines the capital rule
+
+| | Why not |
+|---|---|
+| **Pantai Cepi Watu** *(Nanga Labang)* | **3 km from Borong town**, and ***"fasilitas wisata yang lengkap dan nyaman"*** — complete facilities, stated. Also a **surf** beach |
+| **Pantai Borong** | **In the town centre** |
+| **Danau Ranamese** *(Golo Loni)* | ⚠️ ***"Terletak di tepi jalan Trans Flores"*** — on the edge of the Trans-Flores highway |
+| **Pantai Bondei** | 20–30 min from Borong, no colour evidence |
+| **Pantai Toka** | **~2 hours from Borong** and called hidden — **the one real candidate, and no colour evidence** |
+| **Savana Mausui** | Savanna, not water, and *"wisatawan mulai banyak membicarakannya di media sosial"* |
+| **Cunca Rede · Cunca Ncuar · Wae Lekot · Gua Liang Lokat** | Named with locations and **nothing about the water** |
+
+> **New refinement: a trunk road through a regency does what proximity to a
+> capital does.** Four cases now, and they all failed the same way —
+> **Pantai Enabara** on the Flores north-coast trunk road *(14.5)*, **Danau
+> Ranamese** on the Trans-Flores, **Pantai Kairatu** beside the Trans Seram,
+> and **Mandeh** 3–4 hours down a good road from Padang. **The road does not
+> have to come *to* the place; it only has to come *past* it.**
+
+That is why Nagekeo produced five entries and Manggarai Timur produced none,
+despite sharing an island. **Nagekeo's scorers — Ena Bhala, Kinde, Ri'i
+Ta'a — are all off the road network entirely**, reached by boat or on foot.
+
+**Still open in Manggarai Timur:** **Pantai Toka** at two hours from Borong
+is worth one colour search before the regency is called empty.
