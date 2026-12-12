@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **267** |
+| **At 15+** | **268** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **267** |
+| **At 15+** | **268** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -3727,3 +3727,116 @@ rental huts on the way.** At **Discovery 6.5** it would need Colour 8.5 to
 clear the bar. **Retired on the Dai Dewa rule.**
 
 **This takes the catalogue to 267 at 15 or above.**
+
+## Pass 38 — audit list, batch three: one in, four retired
+
+| Audit name | Outcome |
+|---|---|
+| **Pantai Watotena** *(Adonara)* | ✅ **15.5** |
+| **Met Bal Sorbay** *(Kei Kecil)* | **Not scored** — a mirror, not water |
+| **Pulau Semau** *(off Kupang)* | ❌ **~14.5** |
+| **Rebi-Rebi · Ngiawarat · Do'o Reef · Pantai Oeseli** | **Retired — no results at all** |
+
+### ✅ Pantai Watotena 15.5 *(Desa Nelerereng, Ile Boleng, Adonara Timur)*
+
+**Colour 8.5**, on two of the strongest evidence types together:
+
+> Water of ***"gradasi hijau tosca"*** and clean — **and clear enough that
+> *"pengunjung bisa melihat ikan dan terumbu tanpa menyelam"***, you can see
+> the fish and the coral without diving. **About 1 km of white sand.**
+
+**Discovery 7, and the reason it is not higher is a list of small built
+things rather than one big one:**
+
+- **The road to it is asphalted**; 6 km and ~30 minutes from **Waiwerang**
+  port, with motorbikes for rent
+- **An entry fee** — Rp 5,000 in one source, Rp 15,000 in another's headline
+- **Opening hours: 08:00–18:00**
+- **Posted rules: no alcohol, no littering**
+
+> **Opening hours are a Build signal and a good one.** A place with a closing
+> time has a gate, a keeper and a fee — it is managed. **Nothing in the DNA
+> is managed.** It is a softer version of what cut Erari *(pondok, toilets,
+> homestays)* and what dropped Mulut Seribu *(four government cottages)*.
+
+⚠️ **Water-gate note: *"ombak Watotena cukup besar, sehingga pengunjung
+diminta berhati-hati saat bermain air."*** The waves are big enough that
+visitors are told to be careful. **Not disqualifying — but with four and a
+bit years between James and Jacob, it is the kind of thing that decides
+whether the youngest actually gets in.**
+
+### 🪞 Met Bal Sorbay — the celebrated feature is a reflection
+
+**Spelling first: the /30 file has "Met Bal Sorbal". Every source says
+*Sorbay*.** Added to the list with Lintea/Lentea and Sembunyi/Sambunyi.
+
+White sand on Kei Kecil, fringed with coconut palms, and then:
+
+> **At low tide in the late afternoon the beach surface reflects the sky like
+> a mirror.** The retreat itself is the ***Meti*** — Kei's extreme low tide,
+> which uncovers enormous flats *("ingin melihat pantai pasir putih yang
+> luas? ayo ke Tual saat Meti Kei")*.
+
+**No source describes the water, and the thing being celebrated is not
+water** — it is wet sand with the sky in it. **At the hour the place is
+famous for, there is nothing to swim in.**
+
+> **That is the Kelimutu problem, and the DNA is explicit: *never something
+> you can only look at from above.*** A mirror beach is a photograph.
+> **Not scored**, and recorded so the next pass does not mistake a striking
+> image for a swim.
+
+**The *Meti* mechanism itself is worth keeping**, because it governs
+**Ngurtafur** *(already in — a 2 km sandbar)* and every other Kei entry:
+**Kei's tides move further than almost anywhere in the catalogue**, which
+makes the hour as important as the month there.
+
+### ❌ Pulau Semau ~14.5 — the capital rule's clearest case
+
+Four named beaches with real colour evidence: **Otan** *("blue-graded")*,
+**Letbaun** *("very blue")*, **Liman** *(the most popular, west-facing for
+sunset)*, **Uinian/Kelapa** *(white sand with coral rock, **less crowded**)*.
+**Colour 8** — blue, consistently, and nobody says toska.
+
+**And it is 15–45 minutes by boat from Kupang**, the provincial capital of
+NTT — ferries from **Bolok**, motorboats from **Tenau**, both to
+**Pelabuhan Hansisi.** An entry fee of about **Rp 75,000** appears in one
+source. Lodging is homestays only, which helps, and the roads near Liman are
+*"fair enough for motorbikes and cars"*, which does not.
+
+**Discovery 6.5. ~14.5, cut.**
+
+> **This is the sharpest version of the rule yet.** Semau is a genuine
+> island, boat-only, with limited lodging and four beaches people call
+> beautiful — **and it is the city's day trip.** Compare **Pulau Lutungan**,
+> cut at 14 for being *"tidak jauh dari pusat kota"*, and **Pulau Dolangan**
+> at 16.5 in the same regency. **Boat-only is not enough. Boat-only *and far
+> from the capital* is the thing.**
+
+### ❌ Four audit names retired on zero results
+
+**Rebi-Rebi** *(Aru)*, **Ngiawarat** *(Raja Ampat)*, **Do'o Reef** and
+**Pantai Oeseli** *(Rote)* returned **nothing at all** across two searches
+each — not thin evidence, **no evidence.** The /30 file itself already marks
+Oeseli as unscored.
+
+**Retired on the Dai Dewa rule**, with one note: these four are the first
+audit names to fail for being **unfindable** rather than for being built on
+or crowded. **A name in a list in a file is not a place until a second
+source says it is.**
+
+### Audit list standing after three batches
+
+| | |
+|---|---|
+| **Searched** | **15 of 22** |
+| **Entries** | **6** — Sagori 17 · Mahumalalang 17 · Mandorak 16 · Tanggedu 16 · Pangabatang 15.5 · Watotena 15.5 |
+| **Cut or retired** | **8** — Tolandono, Malenge, Nusa Kutu, Semau, Rebi-Rebi, Ngiawarat, Do'o Reef, Oeseli |
+| **Not water** | **1** — Mbokita *(a village)* |
+| **Still to search** | **7** — N & S Lintea · Tokobao · Kampenaune · Akrema · Goa Berlian · Pantai Metro · Dollar Beach |
+
+**Two 17s and two 16s from fifteen names is a far better rate than new-region
+sweeping**, and it is holding up: the /30 had already filtered these for
+quality once.
+
+**This takes the catalogue to 268 at 15 or above.**
