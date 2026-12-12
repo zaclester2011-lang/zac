@@ -4174,3 +4174,41 @@ offshore sandbar.
 **Added to the open list as its own job**, above the remaining colour
 searches, because it can remove an entry rather than add one — and pass 27
 established that corrections change the itinerary more than discoveries do.
+
+## Pass 42 — Morowali Utara gives zero, and a rule that inverts the instinct
+
+**Nothing in Morowali Utara clears 15**, despite it bordering the Sombori
+cluster that holds three 18s.
+
+| | Why not |
+|---|---|
+| **Teluk Tomori** | **The regional government's designated flagship marine destination**, *"the most admired destination by both locals and visitors from outside the region"*, **20 minutes by motorboat from Kolonodale** at Rp 500,000 a boat. Water described only as *"calm enough that locals compare them to lake water"* — **no colour claim at all** |
+| **Pantai Ungkea** | A local family beach where **children collect snails and shellfish at low tide** |
+| **Batu Payung** | *"A relatively new attraction, and its development is still ongoing"* — Build rising, stated |
+| **Koya mangrove forest** | **Mangrove.** Colour fails on mechanism |
+| **Teletubbies hill · Raja's handprint** | Not water |
+| **Mataruntung waterfall** | A name and nothing else |
+
+### 🔄 The rule: a regency's official flagship is the worst place in it to look
+
+**Three cases now, all the same shape:**
+
+| | |
+|---|---|
+| **Teluk Tomori** *(Morowali Utara)* | Government-designated **flagship marine destination**. **Cut** |
+| **Mulut Seribu** *(Rote Ndao)* | Declared an **international tourist destination** by the NTT government, which then **built four cottages on it**. **16 → 15** |
+| **Kawasan Mandeh** *(Pesisir Selatan)* | A national **priority tourism zone**, billed *"Raja Ampat-nya Sumatera Barat"*. **Cut at ~14** |
+
+> **Designation is the mechanism, not a coincidence.** A government that names
+> a flagship then funds a road to it, a jetty, a fee booth and cottages —
+> because that is what designation is *for*. **So the officially promoted
+> place in a regency is reliably the one that has already lost what this scale
+> measures**, and the entries that score sit in the same regency with no
+> promotion at all: **Pulau Dolangan 16.5 beside Lutungan 14; Nagekeo's Ena
+> Bhala 16.5 beside Manggarai Timur's designated Cepi Watu.**
+>
+> **Practically: when a regency search returns its flagship first, that is the
+> signal to search past it, not to score it.** Every productive pass in this
+> file found its entries on the second or third screen.
+
+**The count stays at 272.**
