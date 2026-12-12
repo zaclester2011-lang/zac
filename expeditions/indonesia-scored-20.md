@@ -3390,3 +3390,116 @@ Also surfaced there and unscored: **Pantai Mbolata** *("destinasi gratis")*,
 **Pantai Liang Mbala** *(Borong)*, **Pantai Tanjung Bendera.**
 
 **This takes the catalogue to 263 at 15 or above.**
+
+---
+
+# PASS 35 — THE FULL AUDIT, RUN PROPERLY
+
+**Three passes ago I guessed the audit reservoir at 10–20 entries. Two passes
+ago I guessed zero. Last pass I found ten missing names in one list and said
+I would not give a third number until it was actually checked.**
+
+**It is now checked, by a script rather than by eye:** `tools/audit_catalogue.py`.
+
+| | |
+|---|---|
+| Place names in the old /30 file | **251** |
+| **Have no /20 score and are never mentioned anywhere in it** | **36** |
+
+### 🔴 The trap the first version of the script fell into
+
+**Version one reported 39 missing — and counted my own prose as evidence.**
+`Rammang-Rammang` came back as *found*, because **pass 34's write-up
+discusses it four times while explaining that it is missing.**
+
+**A name search cannot tell the difference between a score and a sentence
+about the absence of a score.** The fix is in the tool: a name counts as
+scored only if it appears **on a line that also carries a /20 number** —
+`**16**`, `**18 · 18 · 18**`, `| 15.5 |`, `17 → 16`, `16/20`. Prose does not
+qualify.
+
+> **This is the Carpinteria error in a new medium.** That was a place scored
+> 10 off a photograph of a hedge — proximity mistaken for identity. This was
+> a place marked present because I had written about it being absent.
+> **Both are the same mistake: treating a match as a measurement.**
+
+**Honest limitation, stated:** the tool's *second* category — names mentioned
+somewhere but on no scored line — returns **91 entries and is unreliable**,
+because score formats in this file vary too widely for a regex. Sombori,
+Padaido and Jaco all appear in it and all are scored 18. **Only the first
+list is a finding.** The second is a to-do list for a human eye.
+
+## The 36, triaged
+
+### ❌ Expect to fail (13) — famous, built, or already ruled out
+
+**Bali and the Nusas:** Blue Lagoon Ceningan · Diamond Beach · Gamat Bay ·
+Jemeluk Bay. **Java:** Madakaripura · Jogan · Peucang. **Komodo
+resort islands:** Kanawa · Seraya · Sebayur. **Also:** Iboih *(the
+backpacker hub on Weh)* · Sipiso-piso *(a roadside viewpoint onto North
+Sumatra's most photographed waterfall)* · Kolbano *(Timor's famous coloured
+stones, on the south-coast road)*.
+
+### ❌ Botubarani — fails on a rule already in the file
+
+Gorontalo's **whale shark** site. **Whale sharks are where the plankton is**,
+and plankton-rich water is grey-green by definition — Mafia scores Colour 4
+for exactly this. **Expect 12–14.** *(Note the contrast with **Pantai Sowa**,
+which pass 27 scored 15: Sowa's sharks gather at fishermen's bagan rather
+than in a bloom. Botubarani's also feed at a village shoreline, so it needs
+the same check rather than the same assumption.)*
+
+### ✅ Worth searching (22) — remote, and in regions that have produced
+
+| Region | Missing names |
+|---|---|
+| **Labengki** | **Laguna Mahumalalang** — see below |
+| **Sombori / Morowali** *(the 18 cluster)* | **Mbokita · Tokobao · Kampenaune** |
+| **Wakatobi** | **North & South Lintea · Tolandono** |
+| **Togean** | **Malenge** — the **1,800 m wooden walkway over water** |
+| **Raja Ampat** | **Ngiawarat** |
+| **Aru** | **Rebi-Rebi** |
+| **Kei** | **Met Bal Sorbal** |
+| **Flores** | **Nusa Kutu · Pangabatang** |
+| **Sumba** | **Mandorak · Tanggedu** |
+| **Timor / Rote / Savu** | **Semau · Do'o Reef · Pantai Oeseli** *(the /30 itself marks Oeseli unscored)* |
+| **Adonara** | **Watotena** |
+| **Unplaced** | **Akrema · Goa Berlian · Pantai Metro · Dollar Beach** |
+
+> **A measured number at last: about 22 names worth searching, of which
+> perhaps 10–14 will clear 15.** Added to the ~19 already estimated from the
+> colour list and the unsearched regencies, **the desk search has roughly
+> 30 entries left in it, across maybe ten passes** — and that figure now
+> rests on a count rather than on a feeling.
+
+## 🔴 The proposal's second unbacked citation
+
+Route ① days 10–11 reads:
+
+> *"**LABENGKI** — **Laguna Tobelo**, enterable only through a cave at full
+> low tide; **Laguna Mahumalalang**; the Swimming Pool Cave — **17.5 · 17 ·
+> 17**"*
+
+**Three scores are given for three places. Laguna Tobelo and the Swimming
+Pool Cave are in the catalogue. Laguna Mahumalalang is not** — it exists only
+in the old /30 file.
+
+**That is the second such error**, after Rammang-Rammang in day 2 of the same
+route. **Both are in route ①, the flagship, and both are in a document
+written for somebody else to check.**
+
+**Both fixes are one line each**, and neither changes the route:
+- **Day 2:** attribute the **16** to Salukang Kallang alone; Rammang-Rammang
+  is an unscored cultural-landscape morning.
+- **Days 10–11:** cite **17.5 · 17** for Tobelo and the Swimming Pool Cave,
+  and either score Mahumalalang first or drop the third number.
+
+**Mahumalalang is the single highest-value name on the audit list** for
+exactly this reason: it is already in the itinerary.
+
+## The tool
+
+`tools/audit_catalogue.py` — run with `python3 -I tools/audit_catalogue.py`
+from the repo root. It is reusable on any future catalogue split, and the
+reason it exists is that **three consecutive estimates made by eye were
+wrong in two directions.**

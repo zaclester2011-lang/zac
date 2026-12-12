@@ -701,6 +701,7 @@ measured since.
 |---|---|
 | `data/index.db` | 20,332 adventures, 44 destinations, 43.3M geotagged Commons rows |
 | `tools/rate.py` | `discovery()` and `colour()` — the scale itself |
+| `tools/audit_catalogue.py` | Cross-checks the old /30 catalogue against the /20 one and lists places that were never re-scored. Written after three estimates made by eye came out wrong in two directions. **A name counts as scored only on a line carrying a /20 number** — prose discussing a place does not qualify, which is how its first version counted its own write-up as evidence |
 | `tools/score_la.py` | Scores an arbitrary region. **Kept for its shared machinery** — `measure()`, `km()`, the subject filters and the foliage guard — which `score_place.py` imports. The name is historical; it is not about Los Angeles |
 | `site/app.js` | `SCORED` holds the six hand-rated Crete anchors |
 | `expeditions/` | Hand-built itineraries, scored on the same scale |
