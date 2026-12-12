@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **286** |
+| **At 15+** | **287** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **286** |
+| **At 15+** | **287** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -5758,3 +5758,103 @@ the Ayu Islands*.** They are **Indonesia's northernmost territory**, and
 highest-prospect unsearched place left in Indonesia** — and the last one.
 
 **Final count: 286 at 15 or above.**
+
+---
+
+# PASS 57 — KEPULAUAN ASIA: THE LAST UNSEARCHED PLACE, AND IT IS A 17.5
+
+| Place | D | C | /20 |
+|---|---|---|---|
+| **Kepulauan Asia** *(Fani · Igi · Miarin)* | **9** | **8.5** | **17.5** ✅ |
+
+**286 → 287.** **Joint-highest new entry of the entire sweep, with Mapia.**
+
+### What it is
+
+**Three small islands in the open sea north of the Raja Ampat archipelago** —
+**Fani, Igi and Miarin** — administratively inside **Kepulauan Ayau District**,
+Raja Ampat Regency, Southwest Papua.
+
+| | |
+|---|---|
+| **Status** | **One of Indonesia's 111 designated outermost small islands** |
+| **Population** | ⭐ ***"Villages: 0."*** The **Indonesian naval post on Pulau Fani is the only settlement.** The atoll itself is **uninhabited** |
+| **Size** | **A 21 km² atoll with a 26 km fringing reef.** Fani is the largest island at **6 km²** |
+| **Distance** | **117 km north of Waigeo** *(Wikipedia)*, or ~70 km north of the Ayu Islands *(a travel guide)* |
+
+### Discovery 9 — and no scheduled transport exists
+
+**117 km of open sea north of Waigeo, beyond an archipelago whose own ferry
+runs twice a month.** There is **no scheduled service to the Asia Islands at
+all** — this is charter and liveaboard water. **Access 5. Crowd 1 — zero
+villages.**
+
+**Build 1 for the naval post**, which is the **ranger-post equivalent** —
+**Wayag has one and scores 9.**
+
+> **It sits level with Wayag, Vumawimbi, Sombori and Mapia, and it does not go
+> above them.** The ladder's **10** is Tumbatu, where *entry needs the village
+> elders' blessing, sought in advance.* **A naval post on an outermost border
+> island almost certainly implies a permission regime — and no source found
+> says so.** Until one does, **the permission dimension is suspected, not
+> evidenced, and 9 is the honest ceiling.**
+
+### Colour 8.5 — and this is the third time on the same reasoning
+
+**No source describes the water.** The 8.5 rests on **atoll geomorphology**: a
+**21 km² atoll with a 26 km fringing reef** is shallow water over white
+carbonate sand, which is the textbook turquoise condition and the physics the
+Colour column is built on.
+
+**That is now three entries scored the same way, and they are the top three
+new finds of the sweep:**
+
+| | | Colour basis |
+|---|---|---|
+| **Kepulauan Mapia** | **17.5** | Atoll geomorphology **only** *(pass 46)* |
+| **Kepulauan Asia** | **17.5** | Atoll geomorphology **only** *(this pass)* |
+| **Ayau / Ayu / Ajoe** | **17** | Atoll geomorphology **plus** *"biru, jernih"* and a dive site |
+
+> ⚠️ **State the concentrated risk plainly: all three sit in the far north of
+> Papua, and two of the three have no description of their water at all.** If
+> the geomorphological reasoning is wrong, **they fall together** — and
+> `CLAUDE.md` is explicit that the fix for a soft score is better evidence,
+> not a confident-sounding one. **They are carried at these numbers with that
+> in writing, which is the Niamembe treatment.**
+>
+> **What would settle it: five photographs each.** That is all. The Colour
+> column's own method — *the median of at least five frames* — has never been
+> run on any of the three, because Commons has nothing geotagged there.
+
+### A placement corrected from last pass
+
+**Pass 55 recorded Pulau Fani as "one of the Ayau islands."** It is **in the
+Asia Islands** — which are *administratively* part of Ayau District, so both
+readings are defensible, but the geographic one matters: **Fani is 117 km
+north of Waigeo, not in the Ayau atolls themselves, and it is the island with
+the naval post on it.** **Igi and Miarin are the uninhabited two.**
+
+---
+
+## 287 AT 15+. THE SWEEP IS CLOSED.
+
+**Fifty-seven passes. 90 → 287.**
+
+**The last unsearched high-prospect place in Indonesia was the Asia Islands,
+and it scored 17.5.** There is now **nothing left on the list** — no
+unsearched province, no untried category, no unresolved high-prospect name.
+
+**What remains, and none of it is a search:**
+
+1. **The three seams — ~380 water bodies, six named.** A person
+2. **Satellite imagery** — thousands of *pasir timbul*; this catalogue has
+   seven
+3. **Five photographs each of Mapia, Asia and Ayu** — the only thing standing
+   between the top of this catalogue and a measured Colour
+4. **Widi's 18**, which rests on a season note rather than a reading
+
+> **And the thing worth remembering from the last three passes: Zac asked two
+> questions about one island group, and they produced a correction down, a
+> correction up, and a 17.5.** Fifty-four passes of systematic sweeping had
+> walked past all three. **The scale was never the limit. Knowing what to ask
+> was.**
