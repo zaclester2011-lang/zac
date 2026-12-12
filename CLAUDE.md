@@ -27,6 +27,23 @@ the FCDO advisory, the season, and whether you can get there. These rule a
 destination in or out. They say nothing about a water body and never enter its
 score.
 
+**And one more, added December 2026: does the water have crocodiles?** It is a
+gate question, not a column — the gate is *enough water to swim in*, and that
+presumes you can safely get in. The catalogue scored lakes across Kalimantan,
+Papua, Maluku and Sumatra for forty passes without asking once. Then one search
+found a fatality at **Maratua in July 2026** *(crocodiles recorded on the island
+since 2025)*, where `Danau Haji Buang` sits at 16.5; **sixty victims in six
+years** at Danau Tuadale, Kupang; and a **twelve-year-old killed bathing in
+Danau Kabau, Kepulauan Sula, in December 2026** — Jacob's age, which is what
+makes this the clearest case of *who is going* in the file.
+
+The pattern is consistent: **all four were lakes, and three involved wading,
+bathing or fishing in the shallows.** None was on a reef or an offshore
+sandbar. So it is reassuring for most of the scale and pointed at one part of
+it — **ask it of every freshwater and brackish lake, and of any mangrove-edged
+bay or river mouth.** Northern Australia, Palawan, Borneo and the Solomons
+carry the same question.
+
 **Trip shape: as many as we can.** Fit in every water body the days allow.
 Rest days are what flights and ferries force on you, not a target.
 

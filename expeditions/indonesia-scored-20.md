@@ -4088,3 +4088,89 @@ tried** — `CLAUDE.md`'s language table has no row for Timor-Leste, which is
 itself the gap.
 
 **This takes the catalogue to 272 at 15 or above.**
+
+## Pass 41 — the crocodile question, asked of what is already in the catalogue
+
+**Pass 40 added "ask whether the water has crocodiles" as a standing
+instruction. Asked of Indonesia, it lands on an entry already in the
+catalogue at 16.5.**
+
+### 🔴 MARATUA — crocodiles established, with a fatality in July 2026
+
+> **Danau Kuku, Berau — July 2026.** A fisherman diving for shellfish was
+> taken by a large crocodile on his third dive. **A BPBD Berau official
+> described it as the first crocodile fatality at Maratua**, and noted that
+> **crocodile presence on the island has been recorded since 2025** — one
+> appeared at **Pantai Lumantang** and was secured by a joint team.
+
+**`Danau Haji Buang` sits at 16.5 in this catalogue, and it is a marine lake
+on Maratua.** It was scored as *"karst marine lake, stingless jellyfish.
+Mongabay calls its biodiversity unexplored. August."*
+
+**What this does and does not establish:**
+
+- **It is not established that Haji Buang itself holds crocodiles.** Danau
+  Kuku is a different lake on the same island.
+- **It is established that crocodiles are on Maratua**, in its lakes and on
+  its beaches, since at least 2025, and that one has killed somebody there
+  this year.
+- **Kakaban is in the same archipelago** and is the catalogue's other famous
+  jellyfish lake. **The question now has to be asked of it too.**
+
+> ⚠️ **Haji Buang keeps its 16.5 and carries this flag in writing.** The score
+> measures water and arrival; **this is a gate question, and the gate is
+> "enough water to swim in" — which presumes you can safely get in.** Until
+> somebody local says Haji Buang is clear, **it is not a lake to put an
+> eleven-year-old in**, and that is a planning decision rather than a scoring
+> one. **Verify on the ground, not from a desk.**
+
+### The other three findings, and one of them is about Jacob
+
+| Where | What |
+|---|---|
+| **Danau Tuadale** *(Kupang Barat, NTT)* | A **wildlife sanctuary** where a man spearfishing in shallow water in **February 2025** became ***the sixtieth victim in six years*** |
+| **Danau Kabau** *(Kepulauan Sula, North Maluku)* | **December 2026 — this month.** A **twelve-year-old** was killed while bathing in the lake with friends. A companion felt the tail strike his thigh first |
+| **Bangka** *(Aug 2025)* · **Bungo, Jambi** *(Dec 2025)* | Two more, both people fishing in lakes |
+
+**Sixty victims in six years at one lake** is not an anecdote, and **Tuadale
+is in Kupang Barat** — the same district the ferries to **Pulau Semau** leave
+from. Semau was cut last pass at ~14.5 on capital proximity. **It would have
+been cut on this regardless.**
+
+> **The twelve-year-old at Danau Kabau is Jacob's age.** `CLAUDE.md` says to
+> weigh **who is going** — *"something the youngest cannot do, or the oldest
+> will not, is worth less than its number says."* **This is the clearest case
+> of that rule in the whole file, and it is not about capability.** It is the
+> reason the question is now permanent rather than a note on one pass.
+
+### What this does to the method
+
+**The catalogue has never asked this question once in 40 passes**, and it has
+been scoring lakes, mangrove-fringed bays and river mouths across Kalimantan,
+Papua, Maluku and Sumatra the whole time. **The pattern in these four cases
+is consistent and useful:**
+
+| Higher risk | Lower risk |
+|---|---|
+| **Lakes and lagoons**, especially with **mangrove** at the edge | **Offshore islands and reef flats** away from any river |
+| **River mouths and brackish water** | **Karst coves** with no freshwater input |
+| **Shallow water people wade or fish in** | Deep, clear water you reach by boat |
+
+**Every one of the four incidents was in a lake, and three involved someone
+wading, bathing or fishing in the shallows.** None was on a reef or an
+offshore sandbar.
+
+> **That is reassuring for most of the catalogue and pointed at one part of
+> it.** The 17s and 18s — Sombori, Nailaka, Padaido, Jaco, Sagori, Oyama,
+> Ri'i Ta'a, Mahumalalang — are **offshore karst, reef and sandbar with no
+> river anywhere near.** The entries that need the question asked are the
+> **freshwater and brackish lakes**: Haji Buang, Kakaban, Paisu Pok, Maobu,
+> Napabale, Danau Rana, the Jikumerasa tidal lake, Danau Framu, Danau
+> Ayamaru, Telaga Samares, Danau Kaco, Danau Malutu, Danau Biru Kolaka, and
+> every Misool marine lake.
+>
+> **That is 15 or so entries, and the question is one sentence each.**
+
+**Added to the open list as its own job**, above the remaining colour
+searches, because it can remove an entry rather than add one — and pass 27
+established that corrections change the itinerary more than discoveries do.
