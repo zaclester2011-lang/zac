@@ -32,7 +32,7 @@
 |---|---|---|
 | **Sombori** | C Sulawesi | No accommodation, shop or fee. ~20 visitors a day |
 | **The Five Lagoons** | Sombori | |
-| **Gua Allo** | Sombori | Turquoise pool inside a cave |
+| **Gua Allo** | Sombori | A **brackish** lake 30 m across inside a cave with a large, high mouth. ⚠️ **Revised 18 → 17 in pass 53: the sources say *payau*, not turquoise** |
 | **Padaido** | Biak, Papua | 54 islets, no hotels |
 | **Telo (Batu) Islands** | Sumatra | No rivers, no towns — clearer than anywhere on Nias |
 | **Jaco Island** | Timor-Leste | Uninhabited, sacred, nobody stays overnight |
@@ -699,7 +699,7 @@ season *and* the shoulder places, and it is a UK half-term.
 development potential**, which is why the district is nicknamed the **"land of
 a thousand caves"**. Buton is coral limestone — the exact geology that makes
 turquoise — and this catalogue already rates cave pools at the very top:
-**Gua Allo 18**, Swimming Pool Cave 17, Gua Kontamale, Goa Hawang, Gua Rangko.
+**Gua Allo 18 → 17**, Swimming Pool Cave 17 → **15** *(both revised in pass 53)*, Gua Kontamale, Goa Hawang, Gua Rangko.
 
 **Three are named in anything reachable from a desk.**
 
@@ -5343,5 +5343,118 @@ Six entries since have reached 17.** The top has not moved in forty passes.
 > Sorendiweri, Talokan, Ora, Tolandono, Goa Berlian, and a duplicate; **plus
 > seven of my own errors caught.** The useful work from here is **ranking the
 > 286 and verifying the top 40**, not finding the 287th.
+
+**Final count: 286 at 15 or above.**
+
+---
+
+# PASS 53 — DANAU AIR ASIN RESOLVED, AND TWO SCORES COME DOWN
+
+**Zac asked whether Gua Allo and the Swimming Pool Cave go higher. They go
+lower, and the evidence is specific.**
+
+| | Was | Now | |
+|---|---|---|---|
+| **Danau Air Asin** *(Sombori)* | candidate 16.5 | **not an entry** | **It is Gua Allo's lake** |
+| **Gua Allo** *(Sombori)* | **18** | **17** ⬇ | The sources say *brackish*, not turquoise |
+| **Swimming Pool Cave** *(Labengki Kecil)* | **17** | **15** ⬇ | **It is behind a villager's house** |
+
+**Count unchanged at 286** — no additions, no removals, two downgrades.
+
+### ✅ Danau Air Asin is Gua Allo. Duplicate confirmed.
+
+**Pass 52 refused to add it on duplicate risk. The risk was real:**
+
+> **Gua Allo** *"berisi **danau air payau** dengan ornamen gua"* — contains a
+> **brackish lake** with cave formations — and is ***30 metres in diameter***
+> *(detikTravel)*.
+
+**That is the "Danau Air Asin" the Central Sulawesi tourism office lists: a
+saltwater lake in a cave at Sombori.** It is Gua Allo's, already scored.
+**Not added.**
+
+> **And the name confusion is worse than suspected: one source calls Gua Allo
+> itself *"Goa Kolam Renang"*** — the Swimming Pool Cave's name. **So three
+> labels circulate for two caves**, and *Danau Air Asin* is a fourth,
+> descriptive one. **Refusing it in pass 52 on the Papaliseran precedent was
+> the right call, and this is the confirmation.**
+
+### ⬇️ Gua Allo 18 → 17 — the sources say *payau*, not turquoise
+
+The catalogue's own summary line read *"turquoise pool inside a cave."* **No
+source found says turquoise.** What they say:
+
+- **A large, high cave mouth**, and it is ***more open*** than the Swimming
+  Pool Cave
+- ***At low tide you can walk in without swimming***, and there is a **dry
+  sand mound** inside
+- **A brackish lake — *danau air payau* — 30 m in diameter**
+- One first-hand blog: the interior is **not very large**, and the pool at the
+  entrance **looks like a natural swimming pool**
+
+**Discovery 9 stands.** Two boat legs to Sombori, nothing built, Crowd 1 —
+the same rung as Sombori itself.
+
+**Colour comes down from 9 to 8, on pass 40's own light rule.** That rule
+places a cave by how much sunlight reaches the water: **Kuza 10** *(open
+roof)*, **Seitan 8.5** *(open cleft)*, **Tomolol 7.5** *(a lit cave mouth)*,
+**Goa Berlian 6.5** *(dark)*. **Gua Allo's large high mouth puts it above
+Tomolol** — but **Colour 9 requires several independent sources saying
+turquoise consistently, and the sources say brackish.** **8.**
+
+> **17, and it is still one of the best things in the country.** The
+> correction is not that Gua Allo got worse; it is that *"turquoise pool"* was
+> never sourced, and this file's whole method is that an unsourced adjective
+> is not a score.
+
+### ⬇️ Swimming Pool Cave 17 → 15 — it is five minutes from a house
+
+**This is the larger correction, and it comes from one sentence:**
+
+> ***"Lokasinya di belakang rumah warga, sekitar 5 menit jalan kaki ke arah
+> mercusuar"*** — it is **behind a villager's house**, a **five-minute walk**
+> toward the **lighthouse.**
+
+**`CLAUDE.md` is explicit that the boat to the island does not count — *only
+the last part counts.* The last part is five minutes from somebody's back
+door, with a lighthouse in view.** That is **Access 3**: a settlement reaches
+it, nothing is sold, few people come. ⚠️ And a **November 2025** headline
+reads *"Pesona Gua Kolam Renang Labengki, **Wisatawan Berdatangan**"* —
+visitors arriving.
+
+**Discovery 7.** Access 3, Crowd 1–2, Build 1–2 *(a village)*.
+
+**Colour 8** — and this is the well-evidenced half: **water *"jernih dan
+dingin"***, clear and cold, **depth varying up to about 2 m**, **stalactites
+and stalagmites**, **two chambers**, brackish from seawater seeping in. ⚠️
+**It follows the tide**, so the hour decides whether you walk in or swim.
+
+**15. Still in, and barely.**
+
+### 🔴 What this does to route ①
+
+The proposal's days 10–11 read **"17.5 · 17 · 17"** for Laguna Tobelo, Laguna
+Mahumalalang and the Swimming Pool Cave. **Corrected it is 17.5 · 17 · 15** —
+and pass 36 already established that Mahumalalang's 17 was cited with no
+catalogue entry behind it *(and happened to be right)*.
+
+> **Three numbers on one line of the flagship route: one unsourced, one now
+> wrong by two points.** The Labengki day is still a good day — **Laguna
+> Tobelo 17.5, enterable only through a cave at full low tide, carries it** —
+> but the line needs rewriting before anybody reads it.
+
+### The two caves, side by side, which is the useful output
+
+| | Gua Allo *(Sombori)* | Swimming Pool Cave *(Labengki Kecil)* |
+|---|---|---|
+| **The water** | Brackish lake, **30 m across** | Brackish pool, **up to ~2 m deep**, two chambers |
+| **Light** | **Large, high mouth** — more open | Enclosed, stalactites and stalagmites |
+| **Getting in** | **Walk in at low tide**, dry sand inside | **Tide decides** — walk or swim |
+| **The arrival** | Two boat legs, nothing built | **Five minutes from a house**, lighthouse in view |
+| **Score** | **17** | **15** |
+
+**Same island group, same brackish cave water, two points apart — and the
+entire gap is the last five minutes.** That is the Access column doing exactly
+what it was built to do.
 
 **Final count: 286 at 15 or above.**
