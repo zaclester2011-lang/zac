@@ -5215,3 +5215,133 @@ structural and it shows in every result above:
 > thirty-minute limit.
 
 **This takes the catalogue to 286 at 15 or above.**
+
+---
+
+# PASS 52 — THE FINAL SWEEP. NET: ZERO.
+
+**One in, one out, one refused. 286 → 286.** That is the clearest possible
+answer to whether the desk search is finished.
+
+| | |
+|---|---|
+| ✅ **Danau Gunung Tujuh** *(Kerinci Seblat)* | **16** — in |
+| ❌ **Goa Berlian** *(Sombori)* | **Out.** The condition pass 40 set has failed |
+| ⏸️ **Danau Air Asin** *(Sombori)* | **Refused — duplicate risk** |
+
+### ✅ Danau Gunung Tujuh 16 — no vehicle reaches it
+
+**The highest caldera lake in Southeast Asia**, ~**1,950 m**, ~960 ha, inside
+**Kerinci Seblat National Park**, **ringed by seven mountains.** One source
+calls it ***"danau tertinggi dan tersepi di Sumatra"*** — the highest and
+quietest lake in Sumatra.
+
+**Discovery 8.5.** ***"Tidak ada kendaraan yang bisa langsung mencapai
+danau"*** — **no vehicle can reach the lake.** It is **2–3 hours of climbing
+from Desa Pelompek**, on a trail sources call slippery, and the lake is
+concealed behind the caldera rim until you are over it. **420 km from Jambi
+city, 270 km from Padang.** Access 4–5, Crowd 1, Build 0–1.
+
+**Colour 7.5, and the reason is the Matano rule.** The water is *"sangat
+jernih"* and ⭐ **a 2019 study called it among the best raw water in Southeast
+Asia** — it supplies the Kerinci regional water utility. **That is the
+hardest water-quality statement in the catalogue.** And **clarity is not
+colour**: 960 hectares of highland caldera at 1,950 m reads dark, **nobody
+describes it as blue or turquoise**, and Lake Matano holds a measured 23 m
+Secchi depth at Colour 7.5 for exactly this reason.
+
+⚠️ ***"Sangat jernih dan dingin"*** at 1,950 m. **The fifth cold-water flag**,
+with Anggi Gida *(1,800 m, 8–20 °C)*, Habema *(3,200 m, near 0 °C)*, Kali Biru
+*(10–20 °C)* and Panca Saneo. **Jacob is eleven.**
+
+### ❌ Goa Berlian — removed. The condition failed.
+
+**Pass 40 scored it 15.5 and said so in terms:** *"If there is no pool, Goa
+Berlian fails the gate outright and leaves the catalogue. The 15.5 is
+conditional on the pool existing."* **Two further searches have tested that
+and the pool is not there:**
+
+- Goa Berlian is named for **stalactites glittering from quartz** in large
+  rocks inside. It is **large, dark, and needs a headlamp**
+- **The saltwater pool is attributed elsewhere by every source that places
+  it:** one puts it **inside a different cave**; one puts a *"Danau Air Asin"*
+  on **Gunung Sombori**; one puts the pool in ***Gua Allo*** — **already
+  scored 18**; and a brackish cave pool also appears in articles about the
+  **Swimming Pool Cave at Labengki — already scored 17**
+
+> **So the water that gave Goa Berlian its gate belongs to features already in
+> the catalogue.** It stays in the file as a **Discovery 9 arrival** — a 70°
+> cliff of bare rock and tree roots after two boat legs — **with no
+> established water. It is out of the count.**
+>
+> **This is the conditional score working exactly as intended.** It was
+> admitted with the condition written down, the condition was tested, and it
+> failed. **Third provisional entry to fail its own check**, after Wairterang
+> and Sorendiweri — and **all three were scored provisionally with the check
+> named, which is the only reason they were ever re-examined.**
+
+### ⏸️ Danau Air Asin — a real place, refused on duplicate risk
+
+The Central Sulawesi **Dinas Pariwisata** lists *"Danau air asin"* as a
+Sombori attraction, and the description is good:
+
+> **You pass through a crevice in the karst**, and inside is ***"kolam alami
+> dengan air tenang dan jernih"*** — a natural pool, calm and clear.
+
+**On its face that is Discovery 9 and Colour 7.5 — a 16.5.** Access: two boat
+legs *(3 hours by kantinting from Tanda Oleo, or 25 minutes by speedboat from
+Molore)*, then a squeeze through rock.
+
+**It is not being added, and the reason is pass 46.** That pass found
+**Papaliseran and Belakang Wamar were one beach entered twice**, in the same
+pass, in two categories. **Sombori already holds Gua Allo at 18, the Five
+Lagoons at 18 and the Swimming Pool Cave at 17** — and *"Danau Air Asin"* is a
+**descriptive** name, not a proper one. **It may well be one of those three
+under a description.**
+
+> **A descriptive name in a cluster that already holds three scored water
+> bodies is a duplicate until somebody proves otherwise.** Recorded as the
+> strongest single remaining candidate in Indonesia, and **left out of the
+> count.**
+
+*(Also resolved: the earlier reading that this lake sits **on top of** Gunung
+Sombori was wrong — no source supports it. It is a cave pool.)*
+
+---
+
+## THE VERDICT: the desk search is finished
+
+**286 at 15 or above.** Fifty-two passes, 90 → 286.
+
+**Every category has now had its own pass**, and the last three produced
+**one entry, one entry and zero:**
+
+| Final passes | Yield |
+|---|---|
+| **50** — two predictions tested | **0** *(both confirmed as failures)* |
+| **51** — rivers, gorges, springs *(the last untouched category)* | **1** |
+| **52** — highland lakes, and the open checks | **0 net** |
+
+**What is left is not searchable:**
+
+1. **The three seams — ~380 water bodies, six named.** Buton Tengah's 300+
+   caves *(and now crocodile-flagged)*, Lahat's 75 waterfalls, Pulau Banyak's
+   lagoons. **A person, not a query.**
+2. **Satellite imagery.** The only method that does not require somebody to
+   have published a description. **Indonesia has thousands of *pasir timbul*
+   and this catalogue has seven** — and pass 32 established why: a sandbar is
+   documented *because boats go there.*
+3. **Regency `Dinas Pariwisata` records, requested rather than searched.**
+   Sombori's 7,234 was found by accident; nobody has asked for the rest.
+
+**And the honest frame, which has not changed since pass 24:** the catalogue
+outgrew the trip by a factor of seven. **Every 18 was in place by pass 12.
+Six entries since have reached 17.** The top has not moved in forty passes.
+
+> **Across fifty-two passes the removals and the corrections changed the
+> answer more than the finds did** — Wairterang, Mata Jitu, Mulut Seribu,
+> Sorendiweri, Talokan, Ora, Tolandono, Goa Berlian, and a duplicate; **plus
+> seven of my own errors caught.** The useful work from here is **ranking the
+> 286 and verifying the top 40**, not finding the 287th.
+
+**Final count: 286 at 15 or above.**
