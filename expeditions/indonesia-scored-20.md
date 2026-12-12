@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **276** |
+| **At 15+** | **282** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **276** |
+| **At 15+** | **282** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -4583,3 +4583,129 @@ Utara)* — *"gazebo dan warung mulai dibangun warga"*, facilities going up,
 and no colour evidence.
 
 **This takes the catalogue to 276 at 15 or above.**
+
+## Pass 46 — five more searches: a 17.5, a 17, and a duplicate caught
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Kepulauan Mapia** *(Supiori, Papua)* | 9 | 8.5 | **17.5** | ✅ **The highest new entry of the sweep** |
+| **Pulau Koon** *(Seram Bagian Timur)* | 8.5 | 8.5 | **17** | ✅ Colour resolved |
+| **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* | 8.5 | 8 | **16.5** | ✅ |
+| **Pantai Diule** *(Tolitoli Utara)* | 8 | 8 | **16** | ✅ Colour resolved |
+| **Air Terjun Sianak** *(Sebatik)* | 8 | 7.5 | **15.5** | ✅ Colour resolved |
+| **Pantai Labuana** *(Teluk Balaesang, Donggala)* | 7 | 8 | **15** | ✅ |
+| **Pantai Papaliseran** *(Aru)* | 6.5 | 8 | **14.5** | ❌ **A duplicate, and cut** |
+
+**276 → 282.**
+
+### ✅ Kepulauan Mapia 17.5 — 17 hours of sea and a tide-gated reef passage
+
+**An atoll ~290 km north of Manokwari, administratively part of Supiori.**
+Three main islands — **Bras (Berasi), Pegun (Mapia), Fanildo** — plus Bras
+Kecil and Fanildo Kecil, sitting inside a **pool-like coral reef system.**
+
+**Discovery 9.** The access is the hardest in the catalogue:
+
+> **By sea only. A ship from Biak port takes 17–18 hours.** And ***ships must
+> wait for high tide to enter the hidden reef passage and need a local
+> guide*** — which the source gives as **the reason the islands stay largely
+> unspoiled.**
+
+**Access 5, Crowd 1, Build 1** *(villages, a health post, small schools;
+residents fish and farm copra)*. **It is an outermost border island facing the
+open Pacific, guarded by TNI-Polri** — so there is a permission question
+before anyone goes.
+
+> **Compare Wayag at 9: *"4–8 h of open sea, permits, periodic closure."***
+> **Mapia is 17–18 hours, a tide-gated passage and a compulsory guide** — a
+> harder arrival. It stays at 9 rather than going above it **because Wayag has
+> nothing built and Mapia has inhabited villages.**
+
+⚠️ **Colour 8.5, and the basis is flagged: no source describes the water.** It
+is scored on **atoll geomorphology** — a reef lagoon is shallow water over
+white carbonate sand, which is the textbook turquoise condition and the
+physics the Colour column rests on. **This is the cave method from pass 40
+applied in the opposite direction:** there the mechanism argued *against*
+colour and gave 6.5; here it argues *for* it. **Any source that describes the
+water beats this number.**
+
+### ✅ Pulau Koon 17 — turquoise, uninhabited, and a fish kitchen
+
+> **Uninhabited.** Known as ***"dapur ikan"* — the fish kitchen** — because
+> reef fish spawn and breed there. **White sand encircles the entire
+> shoreline**, and the sea is ***"bertingkat, dari pirus (turquoise) di area
+> dangkal hingga biru pekat di area palung"*** — graded from turquoise in the
+> shallows to deep blue over the drop-off.
+
+**Colour 8.5** on an explicit *pirus* reading plus sand all round.
+**Discovery 8.5**: **about 2 hours by motorboat from Pulau Geser or Bula**, or
+**60–90 minutes by wooden boat from Desa Wari or Desa Hulung**, weather
+permitting. Nothing built.
+
+⚠️ **One real constraint: the "Too Many Fish" dive site has very strong
+currents and is recommended for intermediate-to-advanced divers only** —
+divers get surrounded by so many fish that visibility drops. **Reef sharks
+and turtles are common, hammerheads occasional.** The beach is fine; **the
+dive is not a day for an eleven-year-old**, and the two should not be
+conflated.
+
+### ✅ Pantai Kekeo 16.5 — a cliff descent, from an eleven-year-old source
+
+> ***"Cukup tersembunyi, kita bisa turun dari tebing atau jalan memutar dari
+> balik batu di Pantai Walandano"*** — quite hidden; you climb **down from the
+> cliff**, or go **around behind the rocks** from Walandano. *"Banyak ikan
+> warna-warni dan bintang laut."*
+
+**Discovery 8.5** on the descent and the concealment. **Colour 8** — colourful
+fish and starfish visible is the see-through-the-water class, a rung below an
+explicit turquoise claim.
+
+⚠️ **Its only source is a travel blog from 2015 — eleven years old**, the same
+age as Pantai Tutu's. **The Bawe pattern**, flagged rather than discounted.
+
+### ✅ Diule 16 and Sianak 15.5 — two more colours closed
+
+**Pantai Diule** *(Diule village, north Tolitoli)*: **wide white sand**, sea
+**clear with marine life visible**, blue against green mountains — and
+***the road is hard to travel from central Tolitoli.*** Discovery 8.
+
+**Air Terjun Sianak** *(Bambangan, West Sebatik)*: ***four tiered pools***,
+water fresh and clear, used for swimming. **Access is a trek through forest
+and hills with a local guide recommended.** ⚠️ Height disputed — **10 m in
+one source, 50 m in another.** Colour 7.5, the waterfall rung. ⚠️ And
+**Sebatik is split between Indonesia and Malaysia**, which is a country-filter
+question before it is a scoring one.
+
+### ❌ Pantai Papaliseran is Pantai Belakang Wamar — one beach, two entries
+
+**Pass 21 recorded these as two separate things** — Papaliseran under *"Colour
+unproven, Discovery good"* for its **red orchids growing on the beach**, and
+**Pantai Belakang Wamar** under *"distrusted"* as ***where Dobo goes on
+Sundays.***
+
+**They are the same beach.** *"It is also called Pantai Belakang Wamar, since
+it lies on the south side of Wamar Island"* — **about 12 km from Dobo town.**
+
+**Merged, the evidence settles it:** white sand and clear blue-green water
+*(Colour 8)*, 12 km from the regency capital, and **it is where the town goes
+at the weekend.** **Discovery 6.5. 14.5, cut.**
+
+> **Seventh name problem in this file, and the first that was a duplicate
+> inside the catalogue's own working list rather than two different places
+> sharing a name.** Pass 27 found I had re-written Pink Lambu as new when it
+> was already in. **This is the inverse: one place entered twice under two
+> names, in the same pass, in two different categories — and one of those
+> categories would have scored it while the other distrusted it.**
+>
+> **The habit that caught it was asking a direct question about the water** —
+> which returned the alias in the first line of the answer.
+
+### Still open
+
+**Pulau Pasoso** *(Balaesang Tanjung)* — reached via Malei, then **1–1½ hours
+by motorboat from Desa Ketong or Manimbaya.** No colour description.
+**Pantai Walandano** *(Donggala)* — Kekeo's neighbour, and the way in.
+**Pantai Bonebula** *(Banawa Tengah)* — **already has basic facilities and an
+asphalt road.** Cut.
+
+**This takes the catalogue to 282 at 15 or above.**
