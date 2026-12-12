@@ -2699,3 +2699,128 @@ area and the only one of the four this catalogue still knows nothing about.
 **Flagged unsearched rather than empty.**
 
 **This takes the catalogue to 254 at 15 or above.**
+
+## Pass 29 — two more checks closed, and a search inversion that fails
+
+**Count unchanged at 254.** Two of the oldest open checks are closed, one new
+region is cleared, and one promising method is ruled out.
+
+### ❌ Pantai Ora — 26 on the old /30, about **12** on the /20
+
+The re-read ordered in pass 25. **It is the largest drop in the file, and the
+old score was wrong in a way this scale is built to catch.**
+
+| | |
+|---|---|
+| **Ora Beach Resort** | **Floating rooms built directly over the sea**, Rp 750k–2.5m a night depending on source |
+| **Kakatua Resort** | Also on site, Rp 700k–1.2m |
+| **Homestays** | Desa Saleman and Desa Sawai |
+| **Marketed as** | *"Little Maldives"*, *"cocok untuk honeymoon"* |
+| **Access** | Ambon → Tulehu → Seram, ~2 h by fast boat, then overland. A source says *"hampir 1 hari 1 malam"* from Ambon |
+| **Entry** | Free, or Rp 25,000 — disputed |
+
+**Access band 1: *"a town, hotels, restaurants or a resort in view. Somebody
+sells this place."*** The over-water rooms are not merely *in view* from the
+water — **they are in the water.** Discovery 3, Colour 9 *(it is genuinely
+spectacular)*. **≈12, and it never enters the catalogue.**
+
+> **The old /30 file carried Ora at 26, which implies a Discovery of about 7
+> for a beach with bungalows built over it.** That is the **Bawe error** —
+> the island described as uninhabited by sources predating its resort —
+> except nothing here predates anything. **The resort has always been the
+> reason people go.** It was simply never checked.
+
+**That is the clearest single case for why the re-score was worth doing.**
+The /20 did not demote Ora by a point or two; it found a place in the old
+top tier that **fails the DNA outright**, and it found it by asking one
+question — *what is built on it?*
+
+### ❌ Pantai Rantung — confirmed developed, ≈12, cut
+
+Pass 23 refused to score it on the grounds that the copy *("permata
+tersembunyi… tenang dan sepi")* and the geography disagreed. **The check
+confirms the geography.**
+
+- **Castaway Surf Retreat — a three-minute walk from Rantung Beach**
+- **Maluk Surf House**, **Balong Balong Surf Bungalows & Restaurant**
+  *(restaurant, swimming pool, billiards)*, **Maluk Resort** surf camp
+- A travel piece describes the regulars as *"world surfers"* who come
+  **specifically for Rantung's powerful waves**
+
+**Build 3, Access 1–2. Discovery ~4–5.** And a note for the Water gate:
+*powerful waves* is what the place is known for, which is the opposite of
+somewhere two boys of eleven and fifteen swim.
+
+> **The pass-23 rule holds: where the copy and the geography disagree, the
+> copy is the one selling something.** Worth keeping because it let a place
+> be refused *before* the evidence arrived, on nothing but the shape of the
+> claim — and the evidence then matched.
+
+### 🔬 A method ruled out: do not search on the Access evidence
+
+**The idea was good.** The best Access evidence in the catalogue is a phrase
+— Ena Bhala's ***"belum ada akses jalan"***, there is no road. So search the
+*phrase* nationally instead of searching regions, and the places with the
+best arrivals should surface by themselves.
+
+**It does not work, and the reason is specific.** The search returned two
+plausible-sounding island beaches:
+
+| | Source |
+|---|---|
+| Pantai Pasir Putih, **Pulau Malaudua** — *"wilayah terpencil dengan akses terbatas… kapal kecil dari pelabuhan terdekat"* | **`pafi-pulaumalaudua.org`** |
+| Pantai Pasir Putih, **Pulau Subikecil** — *"satu jam dari pusat kota, dilanjutkan perahu tradisional satu jam"* | **`pafi-pulausubikecil.org`** |
+
+**Both are `pafi-<place>.org` — the Indonesian Pharmacists' Association SEO
+farm identified in pass 25.** There is one subdomain per place name and they
+publish generated travel filler.
+
+> **The farms scrape and paraphrase exactly the phrases that make a place
+> good.** *Terpencil, akses terbatas, harus naik perahu, belum ada jalan* —
+> that vocabulary is the product. **So searching on the best Access evidence
+> returns the worst sources**, almost by construction. The signal and the
+> noise use the same words.
+
+**Nothing from that search is scored.** *(Pulau Subi Kecil is a real island
+in Natuna, which is already in the catalogue's season tables; whether
+"Malaudua" exists at all is not established.)* **The region-by-region and
+mechanism searches stay the method.**
+
+### ❌ Nunukan and Sebatik — zero
+
+| | Why not |
+|---|---|
+| **Air Terjun Sianak** *(Bambangan, Sebatik)* | ***"Harus melewati jalur yang cukup ekstrem"*** — an extreme route in, 3 km from the centre of Sebatik. **Discovery 8** and **no word on the water.** The best thing in the regency and unscorable |
+| **Pantai Firdaus** *(Sebatik)* | **The busiest beach on the island at year-end.** White sand, calm waves *"aman untuk anak-anak"* |
+| **Pantai Batu Lamampu** | The maritime tourism **icon** of Sebatik |
+| **Air Terjun Binusan** *(Nunukan)* | ***"Wisata alam terdekat dari pusat kota"*** — the nearest one to town |
+| **Pantai Kayu Angin · Pantai Ecing · Air Terjun Sajau** | *"Ketenangan alami"* and nothing else; Sajau has no location given |
+
+**Access for the record:** Nunukan is **3 hours by speedboat from Tarakan**,
+and Nunukan to Sebatik is **20–25 minutes** to Sungai Nyamuk.
+
+⚠️ **Sebatik is split between Indonesia and Malaysia**, and its *Tugu Nol
+Kilometer* border monument is itself a tourist draw. A land border on the
+island is a **country-filter** question before it is ever a scoring one, and
+the filters are decided before any water body is scored.
+
+### The open list after 29 passes
+
+**Colour unproven, Discovery good:** Gua Keramat Tomolol *(9)* · Pantai
+Oyama *(8.5)* · Panca Saneo *(8.5)* · Air Terjun Sianak *(8)* · Pantai Dai
+Dewa · Pantai Diule · Pantai Patokan · Pantai Dami · Pulau Insumbabi ·
+Pantai Sorendiweri · Pantai Papaliseran · Air Terjun Wabudori · Pulau
+Kelapa · Pulau Busak · Pulau Enu
+
+**Access unproven, Colour good:** Air Terjun Bodi · Pantai Nangaroro ·
+Pantai Sambolo
+
+**Identity or location unresolved:** Danau Keramat / Tomolol · Air Terjun
+Ogomojolo · Air Terjun Masriv
+
+**Unsearched, not empty:** Mdona Hiera · Muna Barat · Kolaka Utara ·
+Bombana · Seram Bagian Timur · Aceh Jaya · Nias Selatan · Morowali Utara ·
+Manggarai Timur · Mimika · Donggala
+
+**Seams needing a person:** Buton Tengah's 300+ caves *(3 named)* · Lahat's
+75 waterfalls · Pulau Banyak's lagoons *(2 named)*
