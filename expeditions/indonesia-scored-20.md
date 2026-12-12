@@ -4285,3 +4285,124 @@ means **opposite things** at the two, and this is the useful part:
 | **Confirmed habitat** | **River mouths**, by the Raja Ampat tourism department's own statement |
 
 **The count stays at 272.**
+
+## Pass 44 — the eleven lakes, and Zac's correction applied
+
+**Zac's instruction: remove only on a crocodile *population*, not an odd
+sighting. He is right, and applying it properly changes the outcome of pass
+41 — nothing is removed.**
+
+> **A crocodile caught on a beach and relocated is a sighting. Villagers
+> saying "they appear often", a police statement that habitat is nearby, and
+> an attack, together, are a population.** The first is a news story; the
+> second is a condition of the place.
+
+### 🔴 Danau Fotu, Buton Tengah — a population, and it must never be added
+
+**The one clear case found in the eleven.** *Permandian* Danau Fotu, Desa
+Kanapa-napa, Mawasangka.
+
+| | |
+|---|---|
+| **May 2021** | A visitor **filmed a crocodile swimming in the lake.** The village head said it was far from the swimming area and would not disturb anyone — **and that crocodiles had appeared often before; this was simply the first one caught on video** |
+| **Villagers** | Say they **appear often** and do not bother visitors |
+| **Police** | There is ***crocodile habitat not far from Danau Fotu*** |
+| **20 March 2022** | A **16-year-old girl from Muna** was bitten while swimming. **About 80–83 stitches** in her right thigh; she was **dragged toward the bottom** before friends pulled her out — one of them kicked the crocodile |
+| **After** | **The swimming spot was closed, with no reopening date.** Managers said they would *"sterilise"* the lake |
+
+**Repeated appearances over years, a stated habitat, a filmed animal and a
+near-fatal attack. That is a population on any reading.** Danau Fotu is not
+in the catalogue and **must not be added.**
+
+### ⚠️ Danau Maobu 16 — flag upgraded, score unchanged
+
+**Maobu is in Mawasangka, Buton Tengah — the same subdistrict as Fotu.** And
+its own entry already records what makes this worse:
+
+> *"Airnya sangat jernih dan **rasanya payau karena campuran air tawar dengan
+> air asin dari Laut Flores**"* — brackish, mixing with the Flores Sea.
+
+**Brackish and connected to the sea is the exact habitat type the Raja Ampat
+tourism department named.** Fotu's crocodiles are a few kilometres away, in
+the same subdistrict, and Maobu is the water type they live in.
+
+**It keeps its 16 and nothing is inferred.** No source places crocodiles at
+Maobu, and **removing it on its neighbour's evidence would be the Vundwe
+error exactly** — a place downgraded for the reputation of its island group
+rather than for anything checked about it. **But the flag is now evidential
+rather than precautionary, and it is a question for a guide at Mawasangka
+before anyone swims.**
+
+⚠️ **The same applies to Buton Tengah's 300-cave seam**, which this file has
+been treating as the richest unexplored ground in Indonesia.
+
+### ✅ Maratua recalibrated — Haji Buang's flag softens
+
+**Pass 41 was too strong, by Zac's standard.** What Maratua actually has:
+
+- **One crocodile at Pantai Lumantang, 2025 — secured and removed**
+- **One fatality at Danau Kuku, July 2026**, described by BPBD Berau as **the
+  first** on the island
+
+**Two incidents in eighteen months, the first of them ending with the animal
+removed, and officially the first death ever there. That is not a
+demonstrated population.** It is a serious pair of events on a large island.
+
+> **Haji Buang keeps 16.5 and its flag drops from severe to a note:** ask
+> locally, because the island has had crocodiles recently and that lake is
+> unmanaged. **Kakaban stays cleared.** Neither is removed, and pass 41's
+> wording — *"not a lake to put an eleven-year-old in"* — **overstated the
+> evidence and is corrected here.**
+
+### ⚠️ Buru — Jikumerasa flagged, Danau Rana light
+
+**Namlea, Buru's main town:** residents caught a **crocodile over two metres**
+that had **repeatedly appeared** in the town's coastal waters *(c. Nov 2024)*,
+and another was seen in **September 2024** near the fish cages at Namlea
+port. ***Residents were afraid to go into the sea.*** The animal was handed
+to the Maluku marine and fisheries office and relocated rather than killed.
+
+| | |
+|---|---|
+| **Jikumerasa tidal lake** *(route ③)* | ⚠️ **Flagged.** It is ***a lake that turns salty as the sea enters*** — brackish and sea-connected, the named habitat type — on the same coast as the Namlea sightings |
+| **Danau Rana 15.5** | **Light.** The largest natural lake in Maluku, **inland**, freshwater, no report of any kind. Inland freshwater is the lowest-risk profile in the pattern |
+
+### 🔴 Kepulauan Sula — Basarnas: the habitat is "very extensive"
+
+After the twelve-year-old's death at Danau Kabau this month, **Basarnas
+stated that crocodile habitat in Kepulauan Sula is *very extensive***, and
+officials urged alertness **on the lakes and at sea.**
+
+**That is a population statement about a whole island group.** **No catalogue
+entry is in Sula**, so nothing is removed — **but it is a region not to add
+from**, and that matters because Sula sits between Buru and Halmahera, both
+of which the catalogue draws on.
+
+### Still unanswered after two attempts
+
+**Paisu Pok · Napabale · Danau Biru Kolaka · Framu · Ayamaru · Telaga
+Samares · Danau Kaco · Danau Malutu** — **no crocodile information either
+way.** Two grouped searches returned other regions' incidents instead.
+
+**Four of those are the lowest-risk profile in the pattern** — Framu, Ayamaru
+and Samares are **inland highland lakes**, and Kaco sits inside Kerinci
+Seblat at altitude. **Paisu Pok and Napabale are the two to chase**: Paisu
+Pok is a karst lake near the coast, and **Napabale is explicitly connected to
+the sea by a natural tunnel**, which is the habitat type again.
+
+### Where this leaves the method
+
+**Nothing has been removed from the catalogue by the crocodile question** —
+which is the correct outcome of Zac's rule and the opposite of what pass 41
+implied. What the question has produced instead:
+
+| | |
+|---|---|
+| **One place that must never be added** | Danau Fotu *(population, attack, closed)* |
+| **One flag upgraded on evidence** | Danau Maobu *(same subdistrict, brackish)* |
+| **One flag downgraded on evidence** | Danau Haji Buang *(two incidents, not a population)* |
+| **One region not to add from** | Kepulauan Sula *(habitat "very extensive")* |
+| **One cost found for the proposal** | **Guides are compulsory in Raja Ampat** |
+| **The mechanism, stated by an authority** | **River mouths and brackish, sea-connected water.** Not reef, not offshore karst, not sandbar |
+
+**The count stays at 272.**

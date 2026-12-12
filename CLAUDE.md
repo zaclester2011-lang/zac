@@ -44,6 +44,23 @@ it — **ask it of every freshwater and brackish lake, and of any mangrove-edged
 bay or river mouth.** Northern Australia, Palawan, Borneo and the Solomons
 carry the same question.
 
+**Zac's calibration, and it is the part that stops this becoming a purge:
+remove only on a *population*, never on an odd sighting.** A crocodile caught
+on a beach and relocated is a news story. Villagers saying *"they appear
+often"*, a police statement that habitat is nearby, and an attack — together —
+are a condition of the place. Applied properly it removed **nothing** from a
+272-entry catalogue. What it did produce: **Danau Fotu**, Buton Tengah, which
+must never be added *(filmed sightings, "they appear often", a 16-year-old
+bitten with 80 stitches in 2022, the swimming spot closed with no reopening
+date)*; a flag **upgraded** on Danau Maobu, in Fotu's own subdistrict and
+brackish with the Flores Sea; a flag **downgraded** on Danau Haji Buang, where
+two incidents in eighteen months are not a population; **Kepulauan Sula** as a
+region not to add from, Basarnas having called its habitat *"very extensive"*;
+and the mechanism stated outright by the Raja Ampat tourism department — **the
+habitat is river mouths.** Raja Ampat also requires a guide for all snorkelling
+and diving, after a visitor who ignored that rule was killed at Pulau Manyaifun
+in 2016.
+
 **Trip shape: as many as we can.** Fit in every water body the days allow.
 Rest days are what flights and ferries force on you, not a target.
 
