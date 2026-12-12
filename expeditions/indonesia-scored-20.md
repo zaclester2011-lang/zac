@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **285** |
+| **At 15+** | **286** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **285** |
+| **At 15+** | **286** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -5122,3 +5122,96 @@ constantly.** That is the file working as `CLAUDE.md` says it should: *"the
 fix for a soft score is better evidence, never a harder-sounding column."*
 
 **The count stays at 285.**
+
+## Pass 51 — the river, gorge and spring sweep: the gap was real and it is thin
+
+**The category had 3 entries against 42 waterfalls, and had never been given
+its own pass. Run properly it yields one.**
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Leuwi Tonjong** *(Gunung Gong, West Java)* | 7 | 7.5 | **15** | ✅ A real gorge |
+| **Lubuak Biru** *(Padang)* | 6 | 7.5 | **13.5** | ❌ |
+| **Sungai Sari** *(TN Batang Gadis)* | — | 7.5 | — | Access unproven |
+
+**285 → 286.**
+
+### ✅ Leuwi Tonjong 15 — 90 to 120 metres of rock on both sides
+
+> **Rock walls 90–120 m high stand to left and right.** In the *lubuk* the
+> water is ***"jernih kebiruan"***, shallow with a gentle current, **safe to
+> swim in**, and visitors can hire a raft to run the river between the cliffs.
+
+**That is the Discovery 8.5–9 band on terrain alone** — *"a gorge, a ravine, a
+cliff descent… and it conceals the place until you arrive."* **It gets 7, and
+the reasons are both already rules in this file:**
+
+- ⚠️ **It took second place in the *Surga Tersembunyi* category at *Anugerah
+  Pesona Indonesia 2018*.** This file established that a national award is a
+  crowd signal, not an endorsement — **predicted, then confirmed at Pahawang
+  (13), Lakadao and Teluk Toran.**
+- **It is in West Java**, the most densely populated region in Indonesia, and
+  **raft hire is available** on site.
+
+> **The terrain here is better than anything else in the inland third of the
+> catalogue and the score is 15.** That gap between what the ground deserves
+> and what the crowd allows is the clearest single illustration of what the
+> Discovery column actually measures.
+
+### ✅ Kali Biru — already in at 16, and now it has its management facts
+
+**Already scored. What this sweep adds is three hard constraints that were
+not recorded:**
+
+| | |
+|---|---|
+| **Swimming** | **Allowed since 2016, with a 30-minute limit per visitor**, and **sunblock is banned** |
+| **The nearby spring** | **Swimming in it is prohibited outright** |
+| **Water temperature** | **10–20 °C** |
+
+**The 30-minute cap and the sunblock ban are Build in the Kakaban sense** —
+rules, a keeper and a limit — and **they do not change the 16**, because the
+score was set on the water and the arrival. **But 10–20 °C is a who-is-going
+fact**, and it puts Kali Biru alongside **Danau Anggi Gida** *(1,800 m,
+8–20 °C)* and **Danau Habema** *(3,200 m, near 0 °C, kept out of the count for
+it)*. **Jacob is eleven. Thirty minutes is plenty in water that cold.**
+
+### ❌ Lubuak Biru 13.5 — below a dam
+
+Clear blue river water, few rocks, gentle, *"jauh dari keramaian"* — **and 14
+km from the centre of Padang**, a provincial capital, **sitting below the
+outflow of the Patamuan dam.**
+
+> **A dam-regulated river is a new disqualifier for this file and worth
+> naming.** The flow is somebody's decision, not the season's. It is the
+> freshwater equivalent of a built frame: **the water is there because a gate
+> is open.**
+
+### Listed, not scored
+
+**Sungai Sari** *(Taman Nasional Batang Gadis, North Sumatra)* — ***"sungai
+tersembunyi yang belum banyak diketahui orang"***, clear water, large
+boulders along it, inside a national park. **Discovery would likely be 8 and
+there is no access information at all.** **Listed rather than scored, because
+Air Terjun Talokan looked exactly like this and turned out to be beside a
+highway.** **Sungai Singsing** — a waterfall with a clear natural pool,
+*"tidak terlalu ramai"*, **and no location given by any source.**
+
+### 🔬 Why the category is thin, and it is not a search failure
+
+**Three entries became four. The waterfall count is 42.** The reason is
+structural and it shows in every result above:
+
+| | |
+|---|---|
+| **Indonesia's swimmable clear rivers are mostly in Java** | Which is the most crowded island in the country, so they lose on Crowd before Colour is reached |
+| **Rivers are the stated crocodile habitat** | The Raja Ampat tourism department's own words: *the habitat is river mouths.* Asmat and Mamberamo were already cut on sediment; the rest carry the question |
+| **River water is rarely turquoise** | A river carries sediment by definition. **Kali Biru at Colour 8 is the exception in the catalogue, not the rule** — and it is spring-fed, which is why |
+| **Gorges fail Colour by construction** | `CLAUDE.md`'s known hole #1: *gorges, caves and peaks get a Discovery number and nothing else* |
+
+> **So the 42-to-4 ratio is not a hole in the searching. It is the scale
+> telling the truth about Indonesian rivers:** the terrain is often superb,
+> the water usually is not, and the best of them is a cold spring with a
+> thirty-minute limit.
+
+**This takes the catalogue to 286 at 15 or above.**
