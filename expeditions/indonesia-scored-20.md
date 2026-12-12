@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **257** |
+| **At 15+** | **260** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **257** |
+| **At 15+** | **260** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -2958,3 +2958,140 @@ Kinde** *(already scored 16.5)* and Pulau Palue — useful confirmation that
 Kinde is where the catalogue says it is.
 
 **This takes the catalogue to 257 at 15 or above.**
+
+## Pass 31 — two colours closed, one new sandbar, and a mechanism to hunt
+
+| Place | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Patokan** *(Desa Jiko, Nuangan, Boltim)* | 8 | 8.5 | **16.5** | ✅ Colour resolved |
+| **Urbinasi** *(Kepulauan Aruri, Supiori)* | 8.5 | 8 | **16.5** | ✅ **New — a tidal sandbar** |
+| **Pantai Sorendiweri** *(Supiori Timur)* | 7 | 8 | **15** | ✅ Colour resolved — **provisional, see flag** |
+
+### ✅ Pantai Patokan 16.5 — fish visible from the surface
+
+> **Very fine white sand, *"like powder"***, water **blue-green in places**,
+> and ***the water is so clear that reef fish and coral can be seen with the
+> naked eye from the surface.***
+
+**Colour 8.5.** That last clause is the **Olele class** — Olele holds 8.5 on
+*"wisatawan bisa melihat dasar lautan dari permukaan."* **An explicit
+statement about what you can see through the water column is the best Colour
+evidence short of a visibility figure in metres**, and far better than any
+adjective.
+
+**Discovery 8.** Access 5 — **local fishing boat only, about 15 minutes from
+Jiko port**, and the beach is **framed by two large cliffs**, so the view is
+enclosed and nothing is in the frame. Discounted from 8.5 because:
+
+⚠️ **It is being marketed as a new destination, and compared to Maya Bay.**
+Headlines run *"Destinasi Wisata Baru di Manado yang Menawan"* and *"Sensasi
+Berwisata di Pantai Patokan, Duplikasi May Bay di Phuket."* **The Maya Bay
+comparison is the "Raja Ampat of X" pattern with a sharper edge** — Maya Bay
+is the beach Thailand had to close outright for overtourism. Being sold as
+its duplicate is a trajectory warning, not a recommendation.
+
+### 🗺️ Patokan and Pantai Abadi are almost certainly one boat trip
+
+**Patokan: Desa Jiko, Kecamatan Nuangan — 15 minutes by boat from Jiko
+port.** **Pantai Abadi: 10–25 minutes by motorboat from Desa Jiko Port.**
+
+Pass 27 flagged a district discrepancy *(Nuangan vs Motongkad)* and it is
+still unresolved on paper — but **two beaches at 16.5 and 15.5, both
+reached by fishing boat from a port called Jiko, at 15 and 10–25 minutes, are
+a pair.** That is a **day**, not two separate logistics problems, and it is
+the first time this sweep has produced two scoring beaches off one departure
+point.
+
+### ✅ Urbinasi 16.5 — a sandbar that joins two islands at low tide
+
+**Found inside the search for the Aruri Islands**, which came out of
+Insumbabi's location.
+
+> ***"Pasir timbul di ujung barat pulau, yang disebut Urbinasi oleh warga"***
+> — an emerging sandbar off the west end of Pulau Rani, **which at low tide
+> can be seen connecting Pulau Rani to Pulau Insumbabi.**
+
+**Discovery 8.5.** Access 5: **boat only**, nearest route **18 km and 30
+minutes from Korido port**; Pulau Rani holds **one village, Kampung
+Yamnaisu**, and local transport is *"masih tergolong terbatas"*. **Build 0,
+and unbuildable** — it is a sandbar that floods.
+
+**Colour 8, held deliberately at 8.** The sources say *"air laut berwarna
+biru jernih"* — clear blue, which is the 8 rung, and **nobody says toska.**
+
+> **There is a real argument for 8.5 and it is being refused.** A *pasir
+> timbul* is shallow water over pure pale sand in **every** direction, which
+> is the exact physics the Colour rule describes. **But that is reasoning
+> from the mechanism to a reading nobody has reported**, and four places in
+> pass 19 were held at 8 on precisely the words used here. **Consistency with
+> those four matters more than being right about this one**, and if it is
+> wrong it is wrong by half a point in a known direction — the same +1.0
+> Colour bias this file already records and declines to correct.
+
+**It also confirms Pulau Rani's existing 16**: *"pasir putih yang membentang
+luas serta air laut berwarna biru jernih"* is exactly the Colour 8 it was
+given, and the access is now pinned at 30 minutes from Korido.
+
+### 🌊 The mechanism to hunt next: *pasir timbul*
+
+**Two tidal sandbars in two passes, both at 16.5 or 17**, and neither was
+found by looking for one:
+
+| | | |
+|---|---|---|
+| **Pulau Ri'i Ta'a** *(Nagekeo)* | **17** | 30 m² at high tide, 20–30 ha at low |
+| **Urbinasi** *(Supiori)* | **16.5** | Joins two islands at low tide |
+
+**They score well for a structural reason, not a lucky one.** A sandbar is
+**pale sand under shallow water on all sides** *(Colour)*, **unreachable
+except by boat** *(Access 5)*, **holds nobody and sells nothing** *(Crowd
+1)*, and — the part no other category offers — **cannot be built on, ever,
+because the sea covers it twice a day** *(Build 0, permanently)*.
+
+> **Every other high scorer in this catalogue is one permit away from
+> failing.** Vumawimbi has a permitted resort waiting; Wairterang has villas
+> going up without permission; Bawe already fell. **A tidal sandbar is the
+> only category in the file that is structurally safe**, and Indonesia has
+> thousands of them.
+
+**`pasir timbul`** is therefore the next mechanism search, and it has never
+been run. Known Indonesian examples to start from: **Ngurtafur** *(Kei,
+already in)*, **Pasir Timbul Mansuar** *(Raja Ampat)*, **Taka Makassar**
+*(Komodo)*, **Pasir Panjang** *(Pahawang)*, **Gusung** formations throughout
+Spermonde and Wakatobi.
+
+### ⚠️ Pantai Sorendiweri 15 — scored provisionally, with a name problem
+
+**Colour resolved:** *"pantai tenang dengan pasir putih dan laut jernih"*,
+and *"pasir putih yang lembut dan air laut yang jernih"* with calm waves you
+can swim in. **Colour 8.**
+
+**But the Discovery evidence contradicts itself.** Pass 21 recorded *"jauh
+dari pemukiman warga, sehingga kebersihannya tetap terjaga"* — far from any
+settlement. **And Sorendiweri is the capital of Supiori Regency.**
+
+**Both cannot be straightforwardly true**, and there is a candidate
+explanation in the names themselves: the beach is placed at **Sorendidori**
+in one source and **Sorendiweri** in another — **one letter apart**, which is
+the pass-17 spelling problem at its most dangerous.
+
+**Scored 7 and 15 provisionally, with the check named** — exactly as
+Wairterang was. **Wairterang then failed its check.** This one is listed as
+in, and it is the single weakest entry in the catalogue until somebody
+establishes whether that beach is at the capital or an hour from it.
+
+### ❌ Second targeted search failed — retiring three
+
+Per the **Dai Dewa rule** from pass 30 — *unproven after one search is a gap,
+unproven after two targeted searches is an answer*:
+
+| | |
+|---|---|
+| **Pulau Insumbabi** *(Supiori)* | Named only as *"salah satu wisata laut terindah di Supiori"*, twice. **No description of the water exists.** One useful fact gained: **it is west of Pulau Rani and you can walk to it over Urbinasi at low tide** |
+| **Air Terjun Wabudori** *(Supiori Barat)* | Appears in lists; **no source describes sand, water or colour.** A variant spelling found for its neighbour: **Masriv = Mazrib**, which may help settle that location dispute |
+| **Pantai Dami** *(Kombot, Pinolosian)* | **Zero results on a direct name search.** Not even the original listing came back |
+
+**All three moved off the active list.** Insumbabi is the one worth a third
+look, because **it is now reachable on foot** from a place that scores 16.5.
+
+**This takes the catalogue to 260 at 15 or above.**
