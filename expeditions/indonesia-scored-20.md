@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **263** |
+| **At 15+** | **264** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **263** |
+| **At 15+** | **264** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -3503,3 +3503,125 @@ exactly this reason: it is already in the itinerary.
 from the repo root. It is reusable on any future catalogue split, and the
 reason it exists is that **three consecutive estimates made by eye were
 wrong in two directions.**
+
+## Pass 36 — working the audit list: a 17, a resort, and an open risk closed
+
+| Audit name | Outcome |
+|---|---|
+| **Laguna Mahumalalang** *(Labengki)* | ✅ **17** — and the proposal's number was right |
+| **Pulau Tolandono** *(Wakatobi)* | ❌ **~12** — the Wakatobi Dive Resort is on it |
+| **Mbokita** *(Morowali)* | **Not a water body** — and it closes a risk in route ① |
+| **Pulau Lintea / Lentea** *(Tomia)* | Colour unproven — one useful season note |
+| **Tokobao · Kampenaune** | **No results at all** |
+
+### ✅ Laguna Mahumalalang 17 — the best colour evidence set in the catalogue
+
+Also called the **Blue Lagoon** or **Green Lagoon** of Pulau Labengki,
+Konawe Utara. **Discovery 8 · Colour 9.**
+
+**Four independent kinds of colour evidence, which no other entry has:**
+
+1. **Explicit turquoise** — *"airnya berwarna **hijau toska**"* (Telisik)
+2. **Fish visible from the surface** — *"ikan laut yang ada di sini terlihat
+   dari permukaan"*
+3. **A sand bottom visible at the shallow edges** — *"di bagian pinggirnya
+   yang dangkal dan jernih terlihat dasar laguna berupa pasir"*
+4. **A depth figure: 6–8 m, across a 150 m diameter** — shallow, which is
+   where turquoise comes from
+
+**That is the Colour 9 band properly earned** — *"several independent sources
+say turquoise, consistently"* — and it is the first entry to satisfy the
+mechanism, the reading **and** a measurement at once.
+
+**Discovery 8.** Access 5: **13 minutes by boat from Pulau Labengki Kecil**,
+the boat moored against a rocky shore, and then ***you climb sharp coral to
+reach the lagoon — strong footwear required.*** Labengki itself is 2½–3 hours
+by boat from Toli-Toli, or about 5 from Kendari. **Build 0.** Held at 8
+rather than 8.5 because **Labengki–Sombori is sold as a packaged open trip**
+and the Blue Lagoon is a named stop on it.
+
+**Two planning facts:**
+- ⏰ ***Best between 10:00 and 13:00.*** A source says so directly. This is
+  the **Ieranto rule** — colour is scored as the place in good light, and the
+  hour goes in the itinerary instead.
+- 🌊 **The lagoon follows the tide, so its depth changes.** Another tidal
+  entry, alongside Ri'i Ta'a, Urbinasi, Mulut Seribu, Laguna Tobelo and
+  Pantai Sembunyi.
+
+> **The proposal cited 17 for Mahumalalang with no catalogue entry behind it,
+> and 17 is the right answer.** That is luck, not method. **A number that
+> happens to be correct is still unsourced when you write it down**, and the
+> fix from pass 35 stands: the citation needed a score, and now it has one.
+
+### ❌ Pulau Tolandono ~12 — the audit's first Bawe catch
+
+> ***"Pengunjung yang ingin datang harus membayar tiket masuk di Wakatobi
+> Dive Resort. Bukan tamu resort harus berkoordinasi dengan pihak Wakatobi
+> Dive Resort sebelum berangkat."***
+>
+> Non-guests pay an entrance fee **at the resort**, and must **coordinate
+> with the resort before travelling.**
+
+**The Wakatobi Dive Resort occupies it and controls access to it.** Build 4,
+Access 1 — *"a resort occupying the place"*, the bottom rung. **Discovery ~3.**
+
+**This is exactly why the audit was worth running.** Tolandono sat at **26 in
+the old /30** — scored on its water, like Bawe and like Pantai Ora, with
+nobody having asked what was built there. **Three places now: Bawe 27 → 22,
+Ora 26 → ~12, Tolandono 26 → ~12.** All three are the same error and the /20
+catches all three on the same question.
+
+### ✅ Mbokita closes an open risk in route ①
+
+**Mbokita is not a water body — it is a village**, Desa Mbokita in
+**Kecamatan Menui Kepulauan**, Morowali, one of 24 villages in the district,
+on the **Teluk Matarape** karst islands. **Correctly absent from a catalogue
+of water bodies.**
+
+**But the proposal lists *"accommodation at Sombori unresolved"* as an open
+risk on its flagship route, and this is the answer.** Mbokita is the
+inhabited base for the Sombori islands, and the honest version of what
+staying there means:
+
+> ***"Air, listrik dan fasilitas pendidikan di desa masih cukup
+> terbatas"*** — water, electricity and schooling still fairly limited, with
+> **weak phone signal in places.**
+
+**Access to it:** by road from **Bungku Tengah** to **Lafeu** pier then an
+inter-island boat, or from **Kendari** to **Molore/Molawe** pier then about
+**3 hours** by chartered boat. **Season April–October**, calmer and clearer —
+**so August works**, which route ① needs.
+
+*(The turquoise lagoon described *"beside the house of Nenek Endong"* in
+Mbokita is almost certainly one of the **Five Lagoons** already scored 18 —
+not a separate entry.)*
+
+### Pulau Lintea — unproven, with a season note worth keeping
+
+South of Tomia near **Usuku** port, mostly coconut palm, known for **seabird
+watching**. **No source describes the sand or the water**, so Colour is
+unproven and it is not scored.
+
+🗓️ **The note that is worth keeping:** Kompas says it can be visited **at any
+time, including during the east monsoon**, because the **panorama on the
+island's west side stays enjoyable.** That is the self-sheltering mechanism
+this file already uses for the Banyak islands and West Sulawesi — **an island
+with a usable lee is a year-round island**, and almost nothing else in
+Wakatobi is.
+
+⚠️ **Spelling again: Lintea · Lentea · Lente'a**, and Wikipedia splits it into
+**North and South Lintea.** The /30 file's *"North & South Lintea"* is
+therefore two places, not one.
+
+### ⚠️ A third wrong-regency source error
+
+**One source places Danau Mahumalalang in *Desa Mahumalalang, Kabupaten
+Bima, NTB*** — about 1,000 km from Labengki. Every other source puts it in
+Konawe Utara consistently.
+
+**Third instance**, after **Pantai Liang** filed under Aru *(it is on Ambon)*
+and **Pulau Moa** filed under Seram *(it is in Maluku Barat Daya)*. **All
+three were caught because the real place was already in the catalogue**, and
+all three came from commercial listing sites rather than local news.
+
+**This takes the catalogue to 264 at 15 or above.**
