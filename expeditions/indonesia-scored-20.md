@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **284** |
+| **At 15+** | **285** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **284** |
+| **At 15+** | **285** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -4920,3 +4920,100 @@ Teumeureuhom, Batu Putih, Nagelewa)*.
 > written down.
 
 **This takes the catalogue to 284 at 15 or above.**
+
+## Pass 49 — Pulau Busak 15.5, and the Misool lakes get their science
+
+**284 → 285.**
+
+### ✅ Pulau Busak *(Desa Busak, Karamat, Buol)* — 15.5
+
+**Colour 8**: *"hamparan pasir putih halus dan laut biru jernih"* — fine white
+sand and clear blue sea, with a second source saying the water *"still looks
+clean blue."* **Coral reefs described as still natural.** Blue, not toska.
+
+**Discovery 7.5.** About **15 km from Buol town**, then ***10 minutes by
+katingting*** — the small outrigger local residents rent out — or 30–45
+minutes door to door. **Entry free, open 24 hours.** ⚠️ **Managed by the Buol
+Regency Youth, Sports and Tourism Office**, which is a Build signal of the
+Pokdarwis kind, though nothing is built and nothing is charged.
+
+**Pass 20 listed this under *"snorkelling is not a colour claim"*, holding it
+back because Olele's 8.5 rested on an explicit statement and Busak had
+nothing equivalent. It does now.**
+
+### 🔬 The Misool marine lakes — the peer-reviewed survey, and a count I had wrong
+
+**Pass 15 flagged a worry that Danau Keramat and Danau Tomolol might be the
+same water. Resolved, and the resolution corrects more than that.**
+
+> **Purba et al., *Biodiversitas* 19(1), 2018** — fieldwork October 2015 and
+> May 2016 — surveyed ***three*** Misool jellyfish lakes: **Lenmakana,
+> Karawapop and Keramat.**
+
+**Danau Keramat is a distinct, scientifically surveyed lake.** It is not
+Tomolol, and it keeps its **17** — now with hard figures behind it:
+
+| | |
+|---|---|
+| **Species** | All three hold ***Mastigias papua***. **Lenmakana and Keramat** also hold ***Aurelia* sp.** **Keramat alone has a third, *Cassiopea ornata*** |
+| **Area** | The three lakes range **0.5–3.2 ha** |
+| **Tides** | **Tidal delay 30–120 minutes, and amplitude dampened by 62%** against the open sea |
+
+**🔴 And the count I have been carrying is wrong.** Pass 3 said *"puluhan"* —
+dozens. Pass 15 corrected that to *"only five are named in any reachable
+source."* **The peer-reviewed survey names three.** **Lenkafal** and
+**Balbullol**, both in this catalogue, **are not in it** — they come from
+non-scientific sources only. **That does not unscore them, but it is a
+different evidence class and it should have been stated.**
+
+**And pass 15's Tomolol figures almost certainly describe one of the three.**
+Mongabay gave Danau Tomolol **3.23 ha and 7.3 m deep.** The survey's range
+tops out at **3.2 ha**. *"Danau Tomolol"* is therefore very likely **a local
+name for the largest of the three surveyed lakes**, not a fourth lake — which
+is what pass 15 suspected and could not prove.
+
+⚠️ **One naming trap to keep straight, because it has three parts:**
+
+| | |
+|---|---|
+| **Danau Keramat** | A jellyfish lake in the Purba survey. **17** |
+| **Gua Keramat Tomolol** | A **sacred sea cave** in Teluk Tomolol, entered by swimming. **16.5** |
+| **"Danau Tomolol"** | Most likely a local name for one of the three surveyed lakes |
+
+**Three different features, and "Keramat" and "Tomolol" each appear in two of
+them.** This is the eighth name problem in the file and the worst-tangled.
+
+### ⭐ The El Niño finding — a climate flag that is literally about colour
+
+> **Keramat's jellyfish changed colour during the 2015–2016 El Niño.**
+> **Brown *Mastigias* became white at Keramat by May 2016.**
+
+**This file already carries a climate flag on these lakes** — *"Lenmakana's
+and Karawapop's jellyfish have both vanished on rising temperatures;
+Karawapop's in the 2015 El Niño."* **This is the same event measured on a
+different axis, and it is the only case in the catalogue where a climate
+effect changes a *colour*.**
+
+**It does not move Keramat's Colour 8**, which is scored on the water, not
+the animals. **But it is the clearest statement in the file of what these
+lakes actually are: small, tidally throttled, and sensitive enough that one
+El Niño turned their jellyfish from brown to white.** Anybody planning a
+route around them should read that before promising what will be in them.
+
+### ✅ And it quietly helps the crocodile question
+
+**Tidal delay 30–120 minutes with amplitude dampened 62%** is a hard figure
+for how restricted the exchange with the sea is. **Pass 43 reasoned that
+Misool's anchialine lakes were "likely clear" of crocodiles because they are
+enclosed karst with no river input.** This is that reasoning with a number
+attached: **the lakes are connected enough to be marine and throttled enough
+not to be coastal water.** Flag stays light.
+
+### Retired after two attempts each
+
+**Pulau Pasoso** *(Balaesang Tanjung, Donggala)* — access was known from pass
+46 *(1–1½ hours by motorboat from Desa Ketong or Manimbaya)*, **and two
+searches found nothing about the water.** **Pantai Nangateke** *(Flores)* —
+**two searches, nothing beyond "white sand" from a 2015 Kompas line.**
+
+**This takes the catalogue to 285 at 15 or above.**
