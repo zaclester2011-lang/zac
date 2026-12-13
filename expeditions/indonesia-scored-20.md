@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **211 verifiable** *(was claimed as 291 — reconciled in pass 66)* |
+| **At 15+** | **213 verifiable** *(291 reconciled in pass 66; recovery of 62 owed scores running from pass 68)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **211 verifiable** *(was claimed as 291 — reconciled in pass 66)* |
+| **At 15+** | **213 verifiable** *(291 reconciled in pass 66; recovery of 62 owed scores running from pass 68)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7086,3 +7086,111 @@ nothing on that entire coast clears 15.**
 > score whatever the total comes to.**
 
 **Recovery starts with the ten that are absent from this file altogether.**
+
+---
+
+## PASS 68 — RECOVERY BEGINS. 3 OF 62 DONE, AND ONE OF THEM IS A 17
+
+**Starting with the ten absent from this file altogether, hardest-to-reach
+first.** 211 → **213**.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* | **8.5** | **8.5** | **17** | ✅ **IN** |
+| **Danau Ubur-Ubur Lohia** *(Lohia, Muna)* | **8.5** | **6.5** | **15** | ✅ **IN, at the bar** |
+| **Kepulauan Bokan** *(Banggai Laut)* | — | — | — | ⚠️ **A subdistrict, not a water body** |
+
+### ✅ Pulau Bair 17 — and it was not in this file at all
+
+**The best single recovery of the exercise so far.**
+
+| | |
+|---|---|
+| ⭐ **Colour 8.5** | ***"Airnya sangat tenang, dasarnya pasir putih, bukan karang, sehingga aman untuk direnangi"*** — very calm, **a white sand bottom, explicitly not coral**, safe to swim. **That is a statement about the bottom, not an adjective about the water**, and the file's own tiebreaker prefers exactly that: *the one with a hard figure from the place itself beats the one scored off an adjective* |
+| **Discovery 8.5** | **A boat is required** — ~1 h by speedboat from Dullah Darat or the Watdek jetty, after 30 min overland from Tual. ⭐ ***No retribution of any kind as of October 2019*** *(the Rp20,000/Rp5,000 found alongside it belongs to Pantai Ngurbloat, a different beach)*. **Karst cliffs on both sides and mangrove** — enclosed. Boat Rp50,000–75,000 pp, or Rp500,000–700,000 to charter |
+| **When** | **March–August**, when the sea is calmer |
+| **Depth** | Changes with the tide; non-swimmers are warned off the middle |
+
+🔴 **Two discounts applied, and they are why this is 8.5 and not 9.5:**
+
+> **It is nicknamed *"Raja Ampat kecil"*** — and `CLAUDE.md` is explicit: ***"A
+> place being marketed as 'the next Raja Ampat' is about to get busier, so
+> discount it now."*** **This is the first entry that rule has been applied to
+> by name.**
+>
+> **And a headline calls it *"Pulau Indah Tersembunyi Yang Sedang Naik
+> Daun"*** — a hidden island **rising in popularity.** That is the source
+> telling you the trajectory. **No visitor figure exists**, so the Crowd is
+> unproven and the 17 is carried with that stated.
+
+### ✅ Danau Ubur-Ubur Lohia 15 — the jellyfish lake that keeps its Discovery
+
+**Discovered in 2016.** Compare it with Mariona and the difference is the
+arrival, not the animal:
+
+| | |
+|---|---|
+| ⭐ **Discovery 8.5** | **Boat from Danau Napabale, then a trek** — one source says ***"berjalan sekitar 2 kilometer melewati hutan belantara dan tanjakan yang ekstrim"***, two kilometres through dense forest and an **extreme climb**; another says 600 m in 30–60 min. ⭐ ***"Tidak ada fasilitas memadai"*** — no adequate facilities. One report notes access was still difficult because it **had not been officially opened** |
+| **Fee** | ⚠️ Conflicting: **Rp10,000** in one source, and the **Muna tourism site itself lists Rp 0** |
+| **Colour 6.5** | *"Jernih dan berkilau"* — clear and glittering. But the water is ***payau*** — **brackish** — with a **minimum depth of 5 m** and a current strong enough that floats are advised. **No colour word in any source** |
+| **Rules** | No jumping in, no touching the jellyfish |
+
+> **Why 6.5 and not Mariona's 5.5: Lohia's sources say *clear and glittering*
+> and never mention mangrove or green, while Mariona's say *dark green*,
+> *mangrove-dominated* and *somewhat murky*.** The mechanism is still against
+> it — brackish, nutrient-dense enough to hold jellyfish, 5 m+ deep — so it
+> does not reach 7, and **Colour 6.5 is a weak-link flag carried with a
+> reason, not an automatic cut.**
+>
+> **15 exactly. Discovery is doing all the work**, and that is the right
+> outcome: two jellyfish lakes, the same animal, and **the one you have to
+> climb to scores a point higher than the one you motor up to.**
+
+⚠️ **The crocodile gate was asked.** Lohia is a **brackish lake**, and
+`CLAUDE.md` requires the question of every one. **No evidence found** — but note
+the geography: **Muna sits beside Buton Tengah, where Danau Fotu has a
+documented population and must never be added.** Different island, adjacent
+regency group. **Asked, not cleared.**
+
+### ⚠️ Kepulauan Bokan — unscorable, and it yields three new names
+
+**It is not a place. It is *Kecamatan Bokan Kepulauan*** — and Wikipedia
+records it as ⭐ **the subdistrict with the most small islands in Banggai
+Laut**, inhabited and uninhabited. **~120 minutes by sea from Banggai town**,
+with limited telecoms.
+
+**Scoring a subdistrict would be the Vundwe error**, so it takes the Kepulauan
+Sula treatment: **a region to search, not an entry.** What it produced:
+
+| New name | |
+|---|---|
+| ⭐ **Paisu Batongan Jellyfish Lake** *(Desa Mbuang-Mbuang)* | **A second jellyfish lake in Banggai Laut**, previously unknown to this file |
+| **Pantai Kejora Kawalu** *(Pulau Melilis)* | |
+| **Mbuang-Mbuang** | *"Banyak pantai indah"*, popular for snorkelling |
+
+### 🔴 Two new name collisions, and both are nasty
+
+| | |
+|---|---|
+| **Paisu Batongan** *(Mbuang-Mbuang, Banggai **Laut**)* vs **Paisu Batango** *(Luk Panenteng, Banggai **Kepulauan**)* | **One letter apart, two regencies, and one is a jellyfish lake while the other is a freshwater spring pool.** The worst collision in the file |
+| **Kejora Kawalu** *(Pulau Melilis, Bokan)* vs **Teluk Kawalu** *(Luk Panenteng)* | **Second Kawalu** |
+
+> **Both collisions are inside the Banggai group, and both pair a Banggai Laut
+> site with a Luk Panenteng one.** Anyone searching *"Paisu Batango"* will be
+> served results for both. **Record the regency with every Banggai name from
+> here on.**
+
+### Recovery scoreboard
+
+| | |
+|---|---|
+| Owed a score | **62** |
+| **Resolved this pass** | **3** |
+| **Added at 15+** | **2** *(Bair 17, Lohia 15)* |
+| Unscorable | 1 *(Bokan — a subdistrict)* |
+| **Remaining** | **59** |
+| New leads generated | **3** |
+
+**Note what is already happening: recovering 62 names is generating new ones.**
+Three names in, three leads out. **The catalogue is not converging, and pass 66
+was right that it will not.**
