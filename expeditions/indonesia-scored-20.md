@@ -37,7 +37,7 @@
 | **Telo (Batu) Islands** | Sumatra | No rivers, no towns — clearer than anywhere on Nias |
 | **Jaco Island** | Timor-Leste | Uninhabited, sacred, nobody stays overnight |
 | **Wayag** | Raja Ampat | ⛔ **Kawei blockade since July 2025** |
-| **Ayau / Ayu / Ajoe** | Raja Ampat | **Two coral atolls**, nine kampung, pop. 1,092. Ferry every ~2 weeks. August-closed. ⚠️ **18 → 16.5 → 17, passes 55–56** |
+| **Ayau / Ayu / Ajoe** | Raja Ampat | **Two coral atolls**, nine kampung, pop. 1,092. Ferry every ~2 weeks. August-closed. ⚠️ **18 → 16.5 → 17, passes 55–56.** ✅ **The only one of the three far-north atoll groups kept in the buildable set — pass 58** |
 | **Widi** | Maluku | Crossings dangerous May–Sep |
 
 ---
@@ -394,7 +394,7 @@ cannot be done in a UK summer holiday.
 | | /20 | |
 |---|---|---|
 | **Wayag** | 18 | ⛔ **Also blockaded by the Kawei community since July 2025** — a land dispute, not a season |
-| **Ayau / Ayu / Ajoe** | ~~18~~ **17** | **Two coral atolls** north of Waigeo across the Bougainville Strait, south of the Asia Islands. **Population 1,092**, seat at Abidon. **A *kapal perintis* ferry every ~2 weeks, two ships only**, or a speedboat charter from Kabare. ⚠️ **18 → 16.5 in pass 55, then 16.5 → 17 in pass 56 when the atoll source was found under the "Ayu" spelling** |
+| **Ayau / Ayu / Ajoe** | ~~18~~ **17** | **Two coral atolls** north of Waigeo across the Bougainville Strait, south of the Asia Islands. **Population 1,092**, seat at Abidon. **A *kapal perintis* ferry every ~2 weeks, two ships only**, or a speedboat charter from Kabare. ⚠️ **18 → 16.5 in pass 55, then 16.5 → 17 in pass 56 when the atoll source was found under the "Ayu" spelling.** ✅ **Kept in the buildable set in pass 58 — the ferry *"returns the same way as soon as it reaches the furthest island"*, so it strands you a fortnight; the realistic arrival is Susi Air to Kabare then a charter north** |
 | **Widi** *(Maluku)* | 18 | **Crossings dangerous May–September** |
 | **Misool · Karawapop · Balbulol** | 17.5 | Southern Raja Ampat karst |
 | **Hatta** *(Banda)* | 17.5 | |
@@ -4588,7 +4588,7 @@ and no colour evidence.
 
 | Place | D | C | /20 | |
 |---|---|---|---|---|
-| **Kepulauan Mapia** *(Supiori, Papua)* | 9 | 8.5 | **17.5** | ✅ **The highest new entry of the sweep** |
+| **Kepulauan Mapia** *(Supiori, Papua)* | 9 | 8.5 | **17.5** | ⛔ **NOT IN THE BUILDABLE SET — 17–18 h from Biak, pass 58.** Score stands |
 | **Pulau Koon** *(Seram Bagian Timur)* | 8.5 | 8.5 | **17** | ✅ Colour resolved |
 | **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* | 8.5 | 8 | **16.5** | ✅ |
 | **Pantai Diule** *(Tolitoli Utara)* | 8 | 8 | **16** | ✅ Colour resolved |
@@ -5765,7 +5765,7 @@ highest-prospect unsearched place left in Indonesia** — and the last one.
 
 | Place | D | C | /20 |
 |---|---|---|---|
-| **Kepulauan Asia** *(Fani · Igi · Miarin)* | **9** | **8.5** | **17.5** ✅ |
+| **Kepulauan Asia** *(Fani · Igi · Miarin)* | **9** | **8.5** | **17.5** ⛔ **NOT IN THE BUILDABLE SET — no scheduled service, pass 58.** Score stands |
 
 **286 → 287.** **Joint-highest new entry of the entire sweep, with Mapia.**
 
@@ -5858,3 +5858,85 @@ unsearched province, no untried category, no unresolved high-prospect name.
 > correction up, and a 17.5.** Fifty-four passes of systematic sweeping had
 > walked past all three. **The scale was never the limit. Knowing what to ask
 > was.**
+
+---
+
+## PASS 58 — REACHABILITY. THE TOP THREE ARE THREE DIFFERENT PROBLEMS
+
+**No score moves in this pass.** Mapia stays 17.5, Asia stays 17.5, Ayu stays
+17. `CLAUDE.md` is explicit that **cost and access remove regions and never
+enter a score**, and the precedent is named in the file: *"Takabonerate was the
+highest-scoring place in the country and was cut on fifteen hours of travel,
+not on its number."*
+
+**Zac's decision, and it is correct: only Ayu is carried into the buildable
+set.** Asia and Mapia come off on access.
+
+### What each of the three actually takes
+
+| | The route | Verdict |
+|---|---|---|
+| **Ayu** 17 | *Kapal perintis* **Sorong → Waisai → Kapadiri → Ayau**, **fortnightly, two ships only**. Or **Susi Air Sorong–Waisai–Kabare, Fridays**, then charter north | ⚠️ **Marginal — the only one with a route at all** |
+| **Asia** 17.5 | **No scheduled service of any kind.** Charter from Kabare or Ayu, 117 km north of Waigeo across open Pacific. **No operator sells it** | ⛔ **Charter only** |
+| **Mapia** 17.5 | **17–18 hours by ship from Biak** — a different province's gateway entirely — through a **tide-gated reef passage**, with a **compulsory guide** | ⛔ **Exceeds Takabonerate** |
+
+### The finding that settles Ayu, and it is not about tourists
+
+The ferry looks like a route until you read what it does: it **"returns back
+the same way as soon as it reaches the furthest island in Ayau,"** stopping
+**30–60 minutes per port**. So the scheduled service either **strands you for
+fourteen days or never lets you off.**
+
+Then the local-language source, which is the one that matters:
+
+> ⭐ **Residents of Waigeo Utara and Kepulauan Ayau are publicly demanding that
+> the regency provide a vessel fit for purpose**, because sea access to
+> northern Raja Ampat is ***terkendala*** — obstructed. They are **still
+> waiting on Dinas Perhubungan** for certainty on the service and the
+> schedule. *(Raja Ampat News)*
+
+**The people who live there cannot reliably get there.** No operator page
+would ever have said that, and no English-language search returned it.
+
+### Rule 20 — a route on paper is not access
+
+> **Ask who uses the route and whether they can rely on it.** A published
+> schedule proves a service was funded, not that it runs. **When the residents
+> of a place are petitioning for a usable boat, the tourist route is a
+> fiction** — and the petition is in the local press years before any travel
+> page notices.
+
+This is the twentieth rule and it is the same shape as the trunk-road rule and
+the flagship rule: **the thing being published about a place is written by
+whoever benefits from the publishing.** The *Dinas Perhubungan* complaint is
+the admission against interest.
+
+### The liveaboard market — a null result worth recording
+
+Searched directly. **No liveaboard itinerary covering Ayu, Asia or the
+northern atolls exists in anything searchable.** The Raja Ampat fleet runs the
+**central islands and Misool**, nothing north of Waigeo.
+
+| | |
+|---|---|
+| **Park permit** | **IDR 1,000,000** (~USD 65), 12 months — **but sources conflict**: one says IDR 700,000, one says **IDR 1,700,000 for international visitors**. Confirm with the authority, not a blog |
+| **Shared cabin** | **USD 350–500 pp per night** (budget tier) |
+| **Whole boat** | **USD 1,500–2,500+ pp per night** |
+| **Per voyage** | from **~USD 2,800 pp**, permit excluded |
+| **7-night standard** | **USD 3,000–4,500** |
+
+### Be honest about what Zac picked
+
+**He chose the best of three, not a good one.** Ayu's route is a fortnightly
+ferry that doesn't wait and a Friday flight evidenced only by a 2018 page,
+into a district whose own people say the boats are inadequate. It stays in
+because **a marginal route beats no route**, and because 17 with a possible
+arrival is worth more to an itinerary than 17.5 with none.
+
+### Still outstanding, and it is the same item as before
+
+**StayRajaAmpat carries a page written specifically about Ayau *and* the Asia
+Islands** — the only dedicated source on either, and an independent guide
+rather than an operator. **It has not been read.** The fetch died on a usage
+limit. It is the single best candidate to answer the question all three
+entries rest on: **nobody has described the water.**
