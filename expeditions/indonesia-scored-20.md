@@ -211,7 +211,7 @@ Cut: **Danau Sentarum** — a blackwater seasonal lake; tannin kills the colour.
 
 | | D | C | /20 | |
 |---|---|---|---|---|
-| **Pantai Batu Cincin** *(Ende)* | 8 | 8 | **16** | *"Akses jalannya lumayan sulit"* |
+| **Pantai Batu Cincin** · **Pulau Bair / Baer** *(Ende)* | 8 | 8 | **16** | *"Akses jalannya lumayan sulit"* |
 | **Air Terjun Sarang Walet** *(Lombok Timur)* | 8.5 | 7.5 | **16** | **Hidden directly behind a cave** and a line of boulders |
 | **Pantai Tanjung Bloam** *(Lombok Timur)* | 7.5 | 8.5 | **16** | Clear blue into turquoise over coral rock |
 | **Pantai Lepu** *(Sumbawa)* | 7.5 | 8 | **15.5** | *"Masih sepi pengunjung"* |
@@ -7350,15 +7350,15 @@ scores corrected by hand — all six stated below the table.
 
 **Karawapop** · **Kepulauan Asia** · **Kepulauan Mapia** · **Laguna Tobelo** · **Moromaho** · **Pulau Anano** · **Takabonerate** · **Telaga Nirwana** ⚠️
 
-### 17 — 21
+### 17 — 20
 
-**Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bair / Baer** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
+**Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
 ### 16.5 — 36
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
-### 16 — 44
+### 16 — 45
 
 **Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Ngurtafur** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
 
@@ -8168,3 +8168,90 @@ than for a contradiction that was mine.
 > is no longer a tendency to watch. **It is the most reliable finding in the
 > method, and the correct response to any borderline call is now to assume I
 > have scored it too low.**
+
+---
+
+## PASS 78 — THE ANTI-SWING RULE, AND THE FIRST ENTRY I STRESS-TESTED CAME DOWN
+
+**Zac: *"Don't be too soft either just make it perfect."*** **He is right, and
+pass 77 created exactly that risk.** Two restorations and a declaration that
+the file runs harsh is one step from a licence to inflate.
+
+### 🔴 Rule 23 — a bias statistic is grounds to re-examine, never grounds to move
+
+> **Every correction must name the evidence *about that place* that changed. A
+> correction whose only citation is "the file runs harsh" is not a correction —
+> it is the same error in the opposite direction.**
+>
+> `CLAUDE.md` already says this about the Colour bias: *"docking places on a
+> statistical adjustment rather than evidence about that place is the Elafonissi
+> error in a new coat."* ⭐ **Inflating them on one is the same coat, inside
+> out.**
+
+### 🔴 And pass 77's conclusion was itself overstated
+
+**It said: *"the correct response to any borderline call is now to assume I
+have scored it too low."*** **That does not follow, and here is why:**
+
+| | |
+|---|---|
+| **Where the 0-for-9 is measured** | **Six Crete places and two Sorrento places that Zac rated standing in them**, plus his two pushbacks in this session |
+| **Where it is being applied** | ⭐ **203 Indonesian entries, of which Zac has rated *zero* standing in the water** |
+
+> ⭐ **The bias is measured on Mediterranean places a person visited. Indonesia
+> has no ground truth at all.** Transferring an error rate from eight rated
+> places to two hundred unrated ones **is the same inference this file cut
+> Vundwe for** — reasoning from a group to a member without checking the member.
+> **The harshness finding is real where it was measured and unproven
+> everywhere else.**
+
+### 🔴 Pulau Bair 17 → 16. I was a point too generous, and I had not looked hard enough
+
+**Pass 68 scored it 8.5 on *"no retribution of any kind as of October 2019"* and
+noted that no visitor figure existed. Both halves were weak and I used them
+anyway.**
+
+| | |
+|---|---|
+| 🔴 **It went viral** | **Tempo's headline: *"Viral di Media Sosial, Begini Awalnya Pulau Baer Kei Kondang"*** — how Pulau Baer became **famous**, and the answer is **social media** |
+| 🔴 **Operators prioritise it** | Tempo: ***"jasa-jasa trip wisata memasukkan Pulau Baer ke daftar kunjungan prioritas"*** — tour services have put it on their **priority visit lists** |
+| 🔴 **2026 commercial packages** | **Kei open trips at Rp3,750,000 per person** from Karel Sadsuitubun airport, ***including entrance tickets*** |
+| 🔴 **There is now a ticket** | **From Rp10,000, "24 hours"** in one source — against another still saying free. **The 2019 "no retribution" line is six years stale** |
+| 🔴 **And a management structure** | **Boats are provided by *pengelola setempat* at Dermaga Dullah Barat** — local managers, not a fisherman you flag down |
+
+> ⭐ **`CLAUDE.md` wrote the instruction I skipped: *"Is it famous? If it is, and
+> you have found no crowds, you have not looked hard enough — go back to
+> question 1 and find out why the fame has not converted."*** **Pass 68 found
+> the fame — it applied a "Raja Ampat kecil" discount — and then did not go
+> back.** The discount treated the conversion as a **future risk**. ⭐ **It has
+> already happened: viral, priority-listed, packaged and ticketed.**
+>
+> **Discovery 8.5 → 7.5. Colour 8.5 holds** — *"dasarnya pasir putih, bukan
+> karang"* is a fact about the bottom and nothing has changed it. **17 → 16.**
+
+### Telaga Nirwana 17.5 — stress-tested, and it holds. But name it as the movable one
+
+**Tested against the band-5 anchors and the arrival rule, which pull in
+different directions:**
+
+| For 8.5 | Against |
+|---|---|
+| **Genuinely band 5** on all five Access questions — nothing in view, enclosed, **no vehicle can reach it**, no coach, mandatory boat. The table maps band 5 to **9–10** | **The arrival is trivial** — 200 m, ten minutes, in a hired boat. *"What counts is what the arrival entails: steep, committing, hands on rock, a boat you run yourself"* — and a ten-minute ferry is none of those |
+| **Build 0**, free, no official tariff, sources say *sepi* | **Nine national outlets.** Glyka Nera holds **7.5** for *"30 minutes along a coast path, or a boat"* |
+
+> **8.5 stands because it is already a point below its band**, discounted for
+> the media. ⭐ **But say it plainly: 17.5 is the most movable number in the top
+> ten, and if it moves it moves down** — toward 16.5 — **on the triviality of
+> the crossing, not on anything about the water.**
+
+### The symmetric audit this creates
+
+> **Every flagged entry must be tested in both directions, and the test is the
+> same: what does the evidence about *this place* say, ignoring what the file's
+> error history says.** Applied today: **Suwehan and Sorendiweri went up on
+> evidence. Bair went down on evidence. Telaga Nirwana held.** ⭐ **Four
+> borderline calls, three directions. That is what calibrated looks like — not
+> a bias correction applied to everything.**
+
+**Catalogue: 203 at 15+.** *(Bair's point moved between bands, not out of the
+count.)*
