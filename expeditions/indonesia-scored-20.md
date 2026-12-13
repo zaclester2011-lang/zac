@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **203 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **201 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -7354,9 +7354,9 @@ scores corrected by hand — all six stated below the table.
 
 **Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bair / Baer** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
-### 16.5 — 36
+### 16.5 — 35
 
-**Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan** ⚠️ · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
+**Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
 ### 16 — 44
 
@@ -7366,11 +7366,11 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
-### 15 — 40
+### 15 — 39
 
-**Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
+**Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 203**
+### **TOTAL: 201**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -7952,3 +7952,103 @@ after one targeted search — a gap, not an answer.**
 > the worklist at all**: Pantai Karina and Air Salobar, both found while
 > chasing names that turned out not to exist. **Searching for a place that is
 > not there is not a wasted search.**
+
+---
+
+## PASS 76 — THE HAZARDS, CHECKED. BOTH FAILED, AND BOTH FAILURES WERE PREDICTED IN WRITING
+
+**Zac said check the flagged ones. Two were checkable and both came out
+against the entry.** **203 → 201.**
+
+| | Was | Now | |
+|---|---|---|---|
+| 🔴 **Suwehan** *(Nusa Penida)* | **16.5** ⚠️ | **CUT** | Failed the water gate |
+| 🔴 **Pantai Sorendiweri** *(Supiori)* | **15** ⚠️ | **~14, CUT** | The beach is at the regency capital |
+
+> ⭐ **This is the flagging system working exactly as designed, twice in one
+> pass.** Suwehan was entered *"in, with the check named — and Wairterang then
+> failed its check."* **Suwehan has now failed its check.** Sorendiweri was
+> entered as *"the single weakest entry in the catalogue until somebody
+> establishes whether that beach is at the capital or an hour from it."*
+> **Somebody has. It is at the capital.**
+
+### 🔴 Suwehan — cut on the gate, five passes after being flagged for it
+
+**The question was whether one 2026 advisory could close a gate. It was not
+one.**
+
+| | |
+|---|---|
+| **Wayfar** | ***"Not considered a safe swimming beach for most visitors"*** |
+| **Travel Market News** | ***"Swimming is not advised at Suwehan"*** |
+| **Lifeguards** | ⭐ ***"There are no lifeguards present, so if you get in trouble, there won't be anyone to come to your aid"*** |
+| **The permissive source** | Even the one that says you *can* swim adds: ***"it's an open ocean beach with no lifeguard, and the waves and current can be strong. Stay close to shore, keep an eye on the sets, and avoid going in at high tide"*** |
+| ⭐ **The first-hand account** | ***"A wave that dumped me onto the sand, and I gained a little scar in the process after a rock landed on my big toe"*** — **and the writer was only knee-deep** |
+| **High tide** | A reviewer: ***"At high tide the beach almost completely disappears"*** |
+
+> **Three sources against, one permissive-with-four-caveats, and a dated
+> first-hand injury at knee depth.** That is **not** the Elafonissi situation —
+> Elafonissi was cut on *one undated sentence* and Zac swam. **This is four
+> sources and a scar.**
+>
+> ⭐ **And *who is going* decides it.** `CLAUDE.md`: *"Something the youngest
+> cannot do, or the oldest will not, is worth less than its number says."*
+> **An open-ocean beach with strong currents, no lifeguard and a wave that
+> knocks adults over in knee-deep water is not somewhere to take an
+> eleven-year-old.**
+>
+> **The DNA's central clause finishes it: *something to do when you get there
+> rather than something to look at.*** 340 steps and a rope down to water you
+> should stay out of is **Kelimutu with a staircase.** Its Discovery 8 was
+> real and it does not matter.
+
+### 🔴 Pantai Sorendiweri — the contradiction resolved, against the entry
+
+**The entry rested on one sentence: *"jauh dari pemukiman warga, sehingga
+kebersihannya tetap terjaga"* — far from any settlement. Against it stood the
+plain fact that Sorendiweri is the capital of Supiori Regency.**
+
+| | |
+|---|---|
+| **Confirmed** | ⭐ **Tribun Papua and Wikipedia both state Sorendiweri is the capital of Supiori Regency.** Wikidata lists **Sorendidori as a village in Distrik Supiori Timur** at ~0°44'S 135°44'E |
+| 🔴 **The contradiction, resolved** | ***Sandee describes the beach's proximity to local towns as part of its appeal.*** **That is the opposite of the claim the score was built on** |
+| **Whose claim was it** | ⚠️ ***"Far from settlements" comes from a single article on Visit Papua — the provincial tourism site*** |
+| **Access** | ~1 h by plane from Jayapura, then **1–2 h by road.** A road reaches it |
+
+> ⭐ **Rule 14 decides it: *where copy and geography disagree, the copy is the
+> one selling something.*** The tourism board said remote; the geography and an
+> independent listing both say it is by the towns. **Discovery 7 → ~6. 15 → ~14.
+> Cut.**
+>
+> **And note the spelling problem was a red herring.** Pass 32 suspected
+> *Sorendiweri* vs *Sorendidori* was hiding two places. **It is one place —
+> Sorendidori is the village, Sorendiweri the regency seat, and the beach is at
+> both.** The name was never the issue; **the tourism copy was.**
+
+### The flags still standing, and what each needs
+
+| | /20 | What would settle it |
+|---|---|---|
+| ⚠️ **Telaga Nirwana** | **17.5** | **Depth.** Waist-high is confirmed by several sources — this flag is on the *experience*, not the score. **It is a wade. Resolved as far as evidence can take it** |
+| ⚠️ **Air Salobar** | **15.5** | **A second search.** One search only, which the Dai Dewa rule calls a gap |
+| ⚠️ **Pulau Bair** | **17** | **A visitor figure.** None exists; *"sedang naik daun"* is the only trajectory evidence |
+| ⚠️ **Pulau Durai** | **16.5** | **Access rules.** A turtle hatchery may restrict entry and no fee or rule could be found |
+| ⚠️ **Mapia · Asia · Ayu · California · Karina** | 17.5 · 17.5 · 17 · 15 · 15.5 | ⭐ **Five photographs each.** Not one has a measured colour, and **nothing else in the catalogue is carried on reasoning alone at that height** |
+
+> 🔴 **The five unmeasured colours are now the largest unresolved risk in the
+> file, and two of them are in the top eight.** Suwehan and Sorendiweri took a
+> single search each to resolve. **These cannot be resolved by searching at
+> all** — Commons has nothing geotagged at any of the five.
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **19** |
+| **Added at 15+** | **8** — Bair 17, Telaga Nirwana 17.5 ⚠️, Karimata 16.5, Durai 16.5 ⚠️, Matayangu 16, Ngurtafur 16, Lapopu 15.5, Air Salobar 15.5 ⚠️, Lohia 15 |
+| **Cut** | **8** — *now including Suwehan and Sorendiweri* |
+| Unproven / one column | 4 |
+| **Remaining** | **34** |
+
+**Catalogue: 201 at 15+.**
