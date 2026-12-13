@@ -37,7 +37,7 @@
 | **Telo (Batu) Islands** | Sumatra | No rivers, no towns — clearer than anywhere on Nias |
 | **Jaco Island** | Timor-Leste | Uninhabited, sacred, nobody stays overnight |
 | **Wayag** | Raja Ampat | ⛔ **Kawei blockade since July 2025** |
-| **Ayau / Ayu / Ajoe** | Raja Ampat | **Two coral atolls**, nine kampung, pop. 1,092. Ferry every ~2 weeks. August-closed. ⚠️ **18 → 16.5 → 17, passes 55–56.** ✅ **The only one of the three far-north atoll groups kept in the buildable set — pass 58** |
+| **Ayau / Ayu / Ajoe** | Raja Ampat | **Two coral atolls**, nine kampung, pop. 1,092. Ferry every ~2 weeks. August-closed. ⚠️ **18 → 16.5 → 17, passes 55–56.** ⛔ **REMOVED from the buildable set in pass 59 — a fortnightly ferry and a charter is not worth a 17 when ~20 places score 17 and ~30 score 17+.** Score stands |
 | **Widi** | Maluku | Crossings dangerous May–Sep |
 
 ---
@@ -394,7 +394,7 @@ cannot be done in a UK summer holiday.
 | | /20 | |
 |---|---|---|
 | **Wayag** | 18 | ⛔ **Also blockaded by the Kawei community since July 2025** — a land dispute, not a season |
-| **Ayau / Ayu / Ajoe** | ~~18~~ **17** | **Two coral atolls** north of Waigeo across the Bougainville Strait, south of the Asia Islands. **Population 1,092**, seat at Abidon. **A *kapal perintis* ferry every ~2 weeks, two ships only**, or a speedboat charter from Kabare. ⚠️ **18 → 16.5 in pass 55, then 16.5 → 17 in pass 56 when the atoll source was found under the "Ayu" spelling.** ✅ **Kept in the buildable set in pass 58 — the ferry *"returns the same way as soon as it reaches the furthest island"*, so it strands you a fortnight; the realistic arrival is Susi Air to Kabare then a charter north** |
+| **Ayau / Ayu / Ajoe** | ~~18~~ **17** | **Two coral atolls** north of Waigeo across the Bougainville Strait, south of the Asia Islands. **Population 1,092**, seat at Abidon. **A *kapal perintis* ferry every ~2 weeks, two ships only**, or a speedboat charter from Kabare. ⚠️ **18 → 16.5 in pass 55, then 16.5 → 17 in pass 56 when the atoll source was found under the "Ayu" spelling.** ⛔ **REMOVED from the buildable set in pass 59.** The ferry *"returns the same way as soon as it reaches the furthest island"*, so it strands you a fortnight; the realistic arrival is Susi Air to Kabare then a charter north. **Zac's call, and it is right: ~20 places score 17 and ~30 score 17+, so a fortnightly ferry buys nothing the catalogue does not already have on a flight and a day boat** |
 | **Widi** *(Maluku)* | 18 | **Crossings dangerous May–September** |
 | **Misool · Karawapop · Balbulol** | 17.5 | Southern Raja Ampat karst |
 | **Hatta** *(Banda)* | 17.5 | |
@@ -5940,3 +5940,96 @@ Islands** — the only dedicated source on either, and an independent guide
 rather than an operator. **It has not been read.** The fetch died on a usage
 limit. It is the single best candidate to answer the question all three
 entries rest on: **nobody has described the water.**
+
+---
+
+## PASS 59 — AYU REMOVED, AND BANGGAI AUDITED
+
+### Ayu comes off too, and the reasoning is Zac's
+
+Pass 58 kept Ayu on the grounds that *a marginal route beats no route*. **Zac
+overruled it, and he is right:** a fortnightly ferry and a charter is not worth
+a 17 when the catalogue is full of 17s.
+
+**Counted rather than asserted:**
+
+| Score | Instances | |
+|---|---|---|
+| **18** | 3 | |
+| **17.5** | 7 | |
+| **17** | **30** | **~20 unique places** — *Keramat* and *Ri'i Ta'a* each appear three times across passes |
+
+**So ~30 places sit at 17 or above, and about twenty of them are at 17 exactly.**
+Ayu is not a scarce number. It is the **31st-equal** entry in the catalogue, and
+the only one of those thirty that costs a *kapal perintis* into a district whose
+own residents are petitioning for a usable boat.
+
+> **All three far-north atoll groups are now out of the buildable set — Mapia,
+> Asia and Ayu — and not one of them lost a point.** That is the access filter
+> working exactly as `CLAUDE.md` specifies: it **removes regions and never
+> enters a score.** The catalogue ranks. The itinerary builds. They are
+> different jobs and this is the clearest demonstration of it in 59 passes.
+
+### Banggai — it was already here, across three different regencies
+
+Worth stating because the name hides a split: **Banggai Kepulauan, Banggai Laut
+and Banggai** are *three separate regencies*, and the catalogue's entries are
+spread across all three.
+
+| | /20 | |
+|---|---|---|
+| **Pantai Oyama** *(Banggai **Laut**)* | **17** | 1½ h by boat from Banggai port, Colour resolved |
+| **Pulo Dua** *(Banggai)* | **15.5** | Discounted for a 2017 festival |
+| **Air Terjun Mokokawa** *(Banggai)* | **15.5** | |
+| **Danau Lemelu** *(Banggai **Kepulauan**)* | — | Named beside Paisu Pok, **no detail, still unscored** |
+| **Gua Susundeng** · **Pantai Poganda** *(Banggai)* | — | **Still unscored** |
+
+### 🔴 Danau Paisu Pok — six passes of discussion, never a score. Now 13, and cut
+
+**The audit failure first.** Paisu Pok appears in the season table, the
+crocodile-check list and a *"two to chase"* list, and one pass writes that its
+clarity figure ***"supports its score."*** **There was no score.** This is the
+Rammang-Rammang error exactly — `audit_catalogue.py` was written because *a
+name search cannot tell a score from a sentence about the absence of a score*,
+and here the sentence even referred to a score that did not exist.
+
+**Researched properly, it fails the bar.**
+
+| | |
+|---|---|
+| **Crowd** | 🔴 ***Nearly 2,000 visitors in a single day*** in early 2019, after which managers **capped time in the lake to one hour per group**. **1,001 visitors** over Eid 2023. Ordinary weekends are **capped at 100 per day** |
+| **Build** | **Village-government managed.** Entry ticket **Rp5,000–10,000**, camping *retribusi* **Rp35,000/day**, **toilets and changing rooms**. A **2026 OJK report** lists the village's income from entry *retribusi*, **equipment rental, land-owner profit shares, shops and MSMEs** |
+| **Status** | ⚠️ ***"Desa Wisata" Luk Panenteng*** — an officially designated tourism village |
+| **Access** | Fly Luwuk ~1.5 h, then **3.5–4 h by sea**, then **89 km by road** from Salakan |
+| **Clarity** | ***"Belasan meter"*** — a dozen metres and more. *"Bening seperti kaca"* |
+| ⚠️ **Colour conflict** | One source titles it ***"Pesona Danau Air Hitam"*** — a **blackwater** lake — against others calling it clear as glass and a mirror. **Clear over a dark bottom is not turquoise** |
+
+**Discovery 6.** Below Preveli's 7, which is *"steps from a car park, visible
+from the road above"* **with nothing sold**. Paisu Pok sells tickets, rents
+equipment, keeps shops and changing rooms and runs **one-hour slots** — which
+is the opening-hours rule in its purest form: *a place with a time limit has a
+gate, a keeper and a fee.* The four hours of sea are getting to the island, and
+**the drive does not count**; the last part of the arrival is a road to a
+managed village lake.
+
+**Colour 7.** The clarity figure is real and good, but clarity is not colour —
+`CLAUDE.md` is explicit on this, with Lake Matano at Colour 7.5 on a 23 m
+Secchi depth because depth reads navy. A mirror-clear lake over a dark,
+possibly blackwater bottom is **Santa Cruz Island's 7**: *clear, and nobody
+calls it turquoise.*
+
+### 🔴 **Danau Paisu Pok — 6 + 7 = 13. CUT.**
+
+**Even generously it does not clear** — 6.5 + 8 is 14.5. The chase was wrong,
+and three rules caught it together: **the flagship rule** (a designated *Desa
+Wisata* is the worst place in a regency to look), **the opening-hours rule**,
+and **clarity is not colour**.
+
+> **And note which failure mode this was *not*.** The documented harshness —
+> 0 for 6 before Crete — came from **single undated sentences**. This cut rests
+> on a 2019 visitor count, a 2023 Eid count, a 2024 ticket price and a
+> **2026** OJK report. **Four dated sources is not one adjective.**
+
+**No crocodile evidence was found**, so the gate is not what removed it — and
+per Zac's calibration, absence of evidence would not have removed it anyway.
+**287 stands.**
