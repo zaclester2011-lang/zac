@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **289** |
+| **At 15+** | **290** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **289** |
+| **At 15+** | **290** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -6442,3 +6442,120 @@ this method.
 the crowds: **what holds Paisu Pok down is the ticket booth, the changing rooms,
 the equipment rental, the MSMEs and the one-hour slots.** Build does not have a
 season. **13.5, and in the itinerary anyway.**
+
+---
+
+## PASS 63 — THE TOGEAN SWEEP. ONE ENTRY CLEARS, AND THE ARCHIPELAGO EXPLAINS ITSELF
+
+**The Togeans are a national park, one of Indonesia's famous dive destinations,
+and until this pass they held *zero* entries at 15+.** That looked like a gap.
+It is not — it is the structure of the place, and three regency-level facts
+account for all of it.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Karina** *(Pulau Carina)* | **7.5** | **8** | **15.5** | ✅ **IN — the only one** |
+| **Pulau Malenge** | 6 | 8.5 | **14.5** | ❌ Cut earlier — homestay hub, village causeway |
+| **Danau Mariona** *(Pulau Carina)* | 8.5 | 5.5 | **14** | ❌ Cut pass 62 — mangrove green |
+| **Pulau Kadidiri** | **~3.5** | — | **≤13.5** | ❌ **Cannot reach 15 arithmetically** |
+| **Kabalutan** | — | — | — | ⚠️ Unscorable — Bajo stilt village |
+
+**289 → 290.**
+
+### 🔴 Three regency-level facts, and the newest is three weeks old
+
+| | |
+|---|---|
+| ⭐ **A brand-new foreigner fee** | ***Perda No. 1 Tahun 2026*** — Tojo Una-Una now charges ***Rp 50,000 per foreign tourist***, archipelago-wide, and the tourism department head states it applies **for the whole time a foreign visitor is active in the Togeans, diving and snorkelling included.** Reported **25 November 2026** |
+| 🔴 **Nineteen designated islands** | The local government has designated ***19 islands as destinasi andalan*** — flagship destinations — **including Papan, Kadidiri, California, Carina and Una-Una** |
+| 🔴 **Reefs under attack** | ***"Wisata Bawah Laut Terancam."*** Dinas Pariwisata is pushing village governments **and resort managers** to pass village-level retribution rules specifically to protect the reefs from ***pengeboman ikan*** — **fish bombing** |
+
+> **The nineteen designations are the whole answer to why the Togeans score
+> badly.** `CLAUDE.md`'s flagship rule says *a regency's officially designated
+> flagship is the worst place in it to look* — **and here the regency has
+> designated nineteen islands.** There is almost nothing left that is not
+> designated. Add a resort-and-homestay economy to that and the archipelago
+> fails Build and Access almost everywhere at once, which is exactly what the
+> scores show.
+
+⚠️ **And ANTARA's own headline is the admission against interest:**
+***"Kepulauan Togean, destinasi wisata potensial yang kurang sentuhan"*** — a
+potential destination **lacking development**. A national news agency saying the
+infrastructure is thin is worth more than any operator saying it is pristine.
+
+*For the record: **~30 dive sites**, **262 coral species in 19 families**,
+**Jul–Aug peak at 25–30 m visibility**, Tomini Bay enclosed.*
+
+### ✅ Pantai Karina 15.5 — the first and only Togean entry
+
+| | |
+|---|---|
+| **Colour 8** | ⭐ ***"Air lautnya sangat jernih, dan dari tepi pantai terumbu karang pun bisa terlihat dengan sangat jelas"*** — **coral clearly visible from the beach edge.** That is a concrete observation, not an adjective. White sand; good for swimming and snorkelling. **No source uses *toska* or *pirus***, so it does not reach 8.5 |
+| **Discovery 7.5** | ***"Pantai perawan dan asri"*** — virgin and unspoilt. ***"Tidak terlalu ramai."*** **A boat is required** — ~10 minutes in a small boat. **Nothing built at the beach itself in any source** |
+
+**Why 7.5 and not the 8.5 the facts first suggested — and this is the pass's
+real correction:**
+
+> 🔴 **Pantai Karina and Danau Mariona are the same island.** The Dinas
+> Pariwisata narrative states the jellyfish lake is ***"di Pulau Carina"***, and
+> the Karina sources independently place the beach ***near Danau Mariona.***
+> Two sources, same conclusion.
+>
+> **So the beach that clears the bar sits on the island holding the regency's
+> single most promoted attraction** — the lake the tourism department calls
+> ***"daya tarik yang tidak dimiliki destinasi wisata manapun di Indonesia."***
+> Boats come to that island. **Karina cannot be scored as though nothing brings
+> people past it**, and reading it as empty would have been the Vundwe error in
+> reverse: inferring *emptiness* from a beach description while ignoring the
+> island it is on.
+
+⚠️ **Carried at 15.5 with the evidence weakness in writing, which is the
+Niamembe treatment:** the Karina sources are **roughly 2,200 days old — about
+six years** — and *"tidak terlalu ramai"* is **a comparative crowd claim, not a
+crowd figure**, which this file already rules does not count as one. **The 15.5
+is the thinnest entry added since pass 50 and the first thing to re-check.**
+
+### ❌ Pulau Kadidiri — cut arithmetically, without needing its Colour
+
+**Checked rather than assumed, because assuming is the Vundwe error.** What the
+check found:
+
+| | |
+|---|---|
+| **Kadidiri Paradise** | ⭐ ***The largest resort in the Togean Islands***, 30 min by boat from Wakai, **prominent jetty, on-site dive centre**, from Rp400,000 pp full board. **Most guests are foreign tourists** |
+| **Black Marlin Dive Resort** | **One of the oldest dive centres in the archipelago**, from Rp250,000 pp full board |
+| **Harmony Bay** | An upmarket resort **with its own private beach**, from **Rp750,000 a night** including Wakai transfers |
+| **Pondok Lestari** | Budget homestay, Rp150,000 pp, shared bathroom |
+
+**Build 4 — *"a resort occupying the place"*. Access 1 — *"hotels, restaurants
+or a resort in view. Somebody sells this place."*** That is **Discovery ~3.5**,
+the Bawe and Mnemba band.
+
+> ⭐ **And at Discovery 3.5 the Colour never needs measuring, because 3.5 + 10
+> is 13.5.** The place cannot reach the bar if its water were the best in
+> Indonesia. **That is the cleanest cut in the catalogue** — no judgement call,
+> no colour reading, no tiebreaker. **Mnemba totalled 24 and was cut on
+> Discovery 4; Kadidiri cannot total 15.**
+
+### Still unscored in the Togeans
+
+| | |
+|---|---|
+| **Pulau Una-Una** | Gunung Colo, and a dive site famous for a **barracuda parade**. A dive site is not yet a swimmable shore — needs checking as a water body |
+| **Pulau California** | A designated *andalan*; a reef, probably not a shore |
+| **Pantai Marina** *(Una-Una)* · **Pantai Karang Lestari** · **Pantai Tipae** · **Pantai Tanjung Capurang** | Named in official and travel listings, **no detail on any of the four** |
+| **Taman Uebone** · **Hutan Mangrove** · **Situs Kerajaan Togean** *(Desa Benteng)* | Not water bodies |
+
+⚠️ **One naming conflict left open.** The **provincial** tourism DTW register
+files the stingless jellyfish lake under ***"Pulau Tilupan / Desa Katupat"***,
+while the **regency** tourism department puts it on ***Pulau Carina.*** **Either
+there are two jellyfish lakes in the Togeans or there is one with two
+addresses**, and nothing found resolves it. Recorded rather than guessed.
+
+### What the Togeans actually are, in one line
+
+**A dive-and-homestay archipelago with nineteen officially designated islands, a
+brand-new per-head foreigner fee, and reefs being blast-fished.** One beach
+clears the bar, and it clears **because it is a beach rather than a hub** — the
+jellyfish lake next door scores 14 on mangrove green and the main island cannot
+mathematically reach 15. **This is not a gap in the search. It is the place.**
