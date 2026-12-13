@@ -10358,3 +10358,72 @@ dicari di Flores Timur"*.
 > **38. Contradictory sources are worse than thin ones.** A single weak source
 > can be weighed. Two sources that disagree about whether a resort exists
 > cannot — that entry is unproven, and saying so is the only honest score.
+
+---
+
+## PASS 102 — ✅ ANGGI GIDA CONFIRMED AT 17. 🔴 AND THE INDEX DOES NOT KNOW WHERE ANYTHING IS
+
+### ✅ The last loose end at the top of the catalogue is closed
+
+**Danau Anggi Gida has carried a 17 since pass 46 and was flagged for re-check
+in pass 99 when its twin, Anggi Giji, was removed on an unproven Colour. It
+holds — and on the best kind of source in the file.**
+
+| | |
+|---|---|
+| **Colour** | ***"Airnya berwarna gradasi biru muda dan toska"*** — light blue and teal — and *"jernih kebiruan"*. ⭐ **And a UNIPA assessment classifies Anggi Gida as OLIGOTROPHIC**, reading the blue as a sign of low algae. **That is a measured classification, not an adjective** |
+| **Discovery** | ~1,800 m, about 160 km from Manokwari |
+| | **8.5 + 8.5 = 17. Unchanged.** |
+
+> ⭐ **And it vindicates the Anggi Giji removal with positive evidence, not
+> absence.** Giji is *"lebih hitam dikarenakan adanya **plankton** yang hidup di
+> danau"* and *"dari dekat agak kehitaman karena **dasar danaunya adalah
+> lumpur**"* — darker from plankton, over **a mud bottom**. Pass 99 removed it
+> for having no Colour evidence. It turns out the evidence exists and is bad.
+>
+> **Two lakes in sight of each other, 2,241 m and 1,800 m, and one is turquoise
+> over clean water while the other is black over mud.** Nothing about the region
+> predicted that. It had to be looked up.
+
+### 🔴 The blocker before any itinerary: the index records a score and a name, and nothing else
+
+| | |
+|---|---|
+| Entries in the master index | **177** |
+| ⭐ **Entries carrying a region** | 🔴 **8** |
+
+> **You cannot sort 177 places into regional trips from a list that does not say
+> where they are.** The region for each one exists — it is in the pass narrative
+> that scored it, somewhere across ten thousand lines — but it is not on the
+> row, so nothing can group, filter or route by it.
+>
+> ⭐ **This is the same structural fault as pass 97's**, where the index recorded
+> a score and nothing else and so listed four places nobody can go to. **A
+> catalogue that answers "what scored 15+" cannot answer "what could we do in
+> three weeks in Sulawesi."**
+
+**The season scaffolding, by contrast, is already there:** 34 regional rows
+covering Timor-Leste, Berau, SE/N/S/W Sulawesi, Buton & Muna, Banggai, Sangihe
+& Talaud, Wakatobi inner and outer, Komodo & Flores, Sumba/Rote/Savu/Timor/Alor
+/Lembata, Raja Ampat & Misool, Papua south, Maluku and the rest — with the
+Apr–Nov and Oct–Apr halves already separated. ⭐ **That split is what makes
+"multiple regional holidays" the right shape: the two halves of Indonesia have
+opposite seasons, so no single trip can take both.**
+
+### Is the finding phase over? ⭐ The numbers say yes
+
+| Pass | Found | Removed |
+|---|---|---|
+| 99 | 0 new | **52** |
+| 100 | 0 new *(3 recovered)* | 0 |
+| 101 | **4 new** | 0 *(5 recovered, 5 re-failed)* |
+
+> ⭐ **Three passes of hard searching produced four genuinely new places and
+> removed fifty-two.** The phase has flipped from additive to subtractive, and
+> that — not a judgement about whether Indonesia holds more water — is the
+> signal to stop looking. **What is left is not exhaustion of the map. It is
+> diminishing returns on the search.**
+
+> **39. The index needs a region on every row before anything can be routed.**
+> It is the second time the same fault has cost a pass: a list built to answer
+> one question cannot answer the next one.
