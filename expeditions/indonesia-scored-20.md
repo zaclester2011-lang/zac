@@ -10016,3 +10016,69 @@ score.** Same for **Ndana** *(Discovery 9, Colour unproven)* and
 > **31. When a fix and a recovery produce the same number, that is not
 > corroboration.** Check that they name the same things. Pass 96 did not, and
 > the error survived into a commit message.
+
+---
+
+## PASS 98 — 🔴 NO. THEY ARE NOT ALL SCORED CORRECTLY, AND THE FILE CANNOT CLAIM IT
+
+**Zac asked for a final confirmation that all 221 are scored correctly and
+perfectly. It is not true, and the standing instruction is to say so.**
+
+### 🔴 Seventy-five of the 225 rest on two mentions or fewer
+
+**Counted under each place's *shortest* distinctive name**, so that Menjangan
+and Misool are not counted as thin merely because the catalogue calls them
+"Menjangan" and "Misool":
+
+| Band | Entries | ≤2 mentions |
+|---|---|---|
+| 18 | 7 | 2 |
+| 17.5 | 12 | 2 |
+| 17 | 22 | 5 |
+| 16.5 | 42 | 9 |
+| **16** | **46** | ⭐ **24** |
+| **15.5** | **56** | ⭐ **22** |
+| 15 | 40 | 11 |
+| | **225** | **75** |
+
+> ⭐ **57 of the 75 sit at 16 or below** — which is precisely the part of the
+> catalogue a *"fit in as many as the days allow"* itinerary reaches for as
+> fillers. **The entries most likely to be used are the ones least examined.**
+>
+> *(A first count said 139. It was wrong — it matched full names like "Pulau
+> Menjangan" against a body that says "Menjangan". 75 is the figure.)*
+
+### 🔴 Eight sampled, and three should not stand as written
+
+| | What the entry's own line actually contains |
+|---|---|
+| 🔴 **Pantai Rae Mea 16** *(Savu)* | ***"3 km from Rae Nalai traditional village"*** — **and that is the whole entry.** Colour 8 with **no statement about the water at all** |
+| 🔴 **Pantai Tampan Amma 16** *(Talaud)* | *"Tersembunyi di balik bukit"* — hidden behind a hill. Good Discovery evidence. ⭐ **Colour 8 off nothing** |
+| 🔴 **Pulau Laga 16** *(Boltim)* | *"Laut jernih dengan warna **kebiruan**"* — ⭐ ***kebiruan* is bluish, not turquoise.** The Colour ladder puts *"several independent sources say turquoise"* at 9 and the pipeline gives blue +0.3 against turquoise's +1.0. **An 8 off the word *bluish* is the Colour bias in its purest form** |
+| ⚠️ **Pantai Kucing 15.5** | Colour 8.5 inferred from **being on Teluk Tomini** — a regional inference, not a reading of the place |
+| ⚠️ **Air Terjun Siluman 15.5** | Colour 7.5 off two words, *"jernih kehijauan"* |
+| ✅ **Air Terjun Matei 16** | *"Forms a lake 5–7 m deep"* — **a figure from the place itself** |
+| ✅ **Danau Dua Rasa 16** | Salt over fresh, the Labuan Cermin mechanism — **a stated physical cause** |
+| ✅ **Pulau Boki 16** | Clear water, white sand named explicitly |
+
+### What is actually true, stated precisely
+
+| | |
+|---|---|
+| ✅ **The ranking is sound** | The bias is uniform, so the order holds — and ⭐ **order is what the scale is for** |
+| ✅ **The top has been worked hard** | Wayag, Sombori, Widi, Misool, Banda, Telaga Nirwana, Menjangan and Bair have each been through multiple passes, local-language sources and at least one correction |
+| 🔴 **Colour runs +1.0** | **Measured, known, and uncorrected by Zac's own decision.** That is the file's own finding and it applies to all 225 |
+| 🔴 **Indonesia has zero ground truth** | Five places have ever been rated standing in the water. ⭐ **All five are Mediterranean.** Not one Indonesian entry has been checked against reality |
+| 🔴 **Ten rules postdate most entries** | Rules 19–31 were written during the recovery. **24, 26, 27 and 30 have been swept. 19, 20, 22, 25, 28, 29 and 31 have not** |
+
+### ⭐ The one thing worth doing before building — and it is not re-scoring 221
+
+**The trip will touch somewhere between twenty and thirty water bodies.** Those
+are the ones that need to be right, and **a day of verification spent on the
+specific entries a route actually reaches is worth more than a month spent on
+the other two hundred.**
+
+> **32. Verify the itinerary, not the catalogue.** A score only has to be right
+> if somebody is standing in it. **Build the route first, then audit the
+> twenty-five names it lands on** — against dated, local-language sources, with
+> the Colour claim checked word by word *(bluish is not turquoise)*.
