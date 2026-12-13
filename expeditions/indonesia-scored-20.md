@@ -8746,3 +8746,95 @@ after.**
 
 **Catalogue: 206 at 15+.** **Still to do: Natuna, Liukang Loe, Panambungan, and
 the Bali, Wakatobi, Komodo, Bunaken, Weh, Java and Ceningan clusters.**
+
+---
+
+## PASS 84 — KOMODO AND WAKATOBI. FOUR CUT, AND THREE KEPT OPEN ON PRINCIPLE
+
+**206 stands.**
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Padar / Pink Beach** *(Komodo NP)* | ~4 | ~9 | **~13** | ❌ Cut |
+| **Pulau Kanawa** *(off Labuan Bajo)* | **~3.5** | — | **≤13.5** | ❌ Cut arithmetically |
+| **Pulau Seraya** *(off Labuan Bajo)* | **~3** | — | **≤13** | ❌ Cut arithmetically |
+| **Wangi-Wangi** *(Wakatobi)* | **~4** | — | **≤14** | ❌ Cut arithmetically |
+| **Sebayur** · **Tomia** · **Hoga** | — | — | — | ⚠️ **Open — no island-specific evidence** |
+
+### 🔴 Komodo: a 1,000-a-day quota that fills
+
+| | |
+|---|---|
+| ⭐ **The quota** | **From 1 April 2026, visitors are capped at 1,000 per day — about 365,000 a year.** Booking via the **SiORA app**, and buying at the gate is **strongly discouraged because the 1,000 fills quickly** |
+| ⭐ **Padar specifically** | ***Pulau Padar Selatan is limited to 1,000 a day, split into three sessions of roughly 330 each*** |
+| **Fees** | **WNI Rp50,000 weekdays / Rp75,000 weekends; WNA Rp250,000 per person per day** — with a **BTNK proposal to raise these to Rp75,000 and Rp350,000** |
+
+> 🔴 **A cap is only protection if it caps at a low number.** `CLAUDE.md` credits
+> **Sipadan at 176 a day** because that *"cannot get worse."* **Komodo's cap is
+> 1,000 — nearly six times Sipadan's, and the Crowd band 4 threshold is 500.**
+> ⭐ **A cap set above the top band, which demonstrably fills, is not a
+> protection — it is a measurement.** It tells you the number is 1,000, not that
+> it might be.
+>
+> **And timed entry in three sessions of 330 is a queue.** Pink Beach's ~9
+> colour is real and cannot carry a Discovery of 4. **~13.**
+
+### 🔴 But the park verdict stops at the park boundary
+
+⭐ **Kanawa, Sebayur and Seraya sit *between* Labuan Bajo and the park, outside
+its boundary, so the quota has no jurisdiction over them.** Checked separately
+rather than assumed — the Kapoposang discipline.
+
+| | |
+|---|---|
+| 🔴 **Kanawa** | **Kanawa Resort** — a bungalow resort with a ***private beach***, restaurant, diving and snorkelling, at **USD 300–600 a night**, with day trips at **USD 150–250 per person.** 10–15 km from Labuan Bajo, 10 min by speedboat. Its house reef is *"consistently rated among the best shore-access snorkelling near Labuan Bajo"* — **which is exactly the problem** |
+| 🔴 **Seraya** | **The Seraya Resort Komodo — 9 beachfront bungalows, 2 family bungalows and 6 canopy bungalows: 17 units on a small island.** That is **Build 4, *"a resort occupying the place."*** Packages include a private day tour into the park. ⚠️ *(And the island reportedly has no water source)* |
+
+> **Discovery ~3.5 and ~3. Neither can reach 15 at any Colour, so neither needs
+> one.** **Sebayur returned nothing and stays open** — I know of a resort there
+> but **knowing is not evidence**, and asserting it would be the Vundwe error.
+
+### 🔴 Wakatobi: 84,000 visitors, an airport, and a new direct Bali route
+
+| | |
+|---|---|
+| ⭐ **The figure** | ***More than 84,000 tourists January–August 2026*** — **about 350 a day across the regency. Crowd band 3** |
+| 🔴 **National designation** | **One of Indonesia's ten *Destinasi Pariwisata Prioritas***, and the only one of the ten to **fall** in Q1 2026 (−8.68% yoy) — which is why it is being pushed |
+| 🔴 **Air access** | **Matahora Airport, 11 km from Wangi-Wangi town**, FlyJaya from Kendari — and ⭐ **TransNusa opened a Wakatobi–Denpasar route in July 2026.** **A direct Bali link is the strongest trajectory signal available** |
+| **Inter-island** | Wangi-Wangi → Hoga/Kaledupa daily, 09:00–10:00 and 13:00–14:00; Wangi-Wangi → Tomia **Rp100,000–150,000** |
+
+> **Wangi-Wangi is the regency capital island and it holds the airport.
+> Discovery ~4, so ≤14 at any Colour. Cut.**
+>
+> ⚠️ **Tomia and Hoga stay open.** The regency-level facts are strong, **but
+> Hoga is a former research station with basic homestays and Tomia is a
+> separate island with its own airstrip** — and the file already holds
+> **Tolandono ~12** in this group, cut specifically because *Wakatobi Dive
+> Resort controls access*. **That is a per-island mechanism, not a regency one.**
+> ⭐ **Three names in this cluster, three different situations — exactly why the
+> cluster shortcut has to stop where the evidence does.**
+
+### The principle this pass is really about
+
+> ⭐ **Seven names, one cluster verdict each, and three refusals to apply them.**
+> Komodo's quota stops at the park boundary; Wakatobi's airport sits on one of
+> its four islands; Spermonde's turbidity was measured on the inner shelf.
+> **Cluster searching is efficient precisely because the deciding fact is
+> shared — and it becomes the Vundwe error the moment the fact is not shared.**
+> **Suwehan is the standing reminder and it has now been applied four times
+> before it could cost anything.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **40** |
+| **Added at 15+** | **11** |
+| Cut | **22** |
+| **Unproven / open** | **10** |
+| **Remaining** | **13** |
+
+**Still to do: Natuna · Liukang Loe · Panambungan · Sebayur · Tomia · Hoga ·
+Menjangan · Jemeluk Bay · Siladen · Lihaga & Gangga · Iboih · Rubiah · Jogan ·
+Peucang · Blue Lagoon Ceningan.**
