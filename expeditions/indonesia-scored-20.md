@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **207 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -5130,7 +5130,7 @@ its own pass. Run properly it yields one.**
 
 | Place | D | C | /20 | |
 |---|---|---|---|---|
-| **Leuwi Tonjong** *(Gunung Gong, West Java)* | 7 | 7.5 | **15** | ✅ A real gorge |
+| **Leuwi Tonjong** · **Pulau Lihaga** *(Gunung Gong, West Java)* | 7 | 7.5 | **15** | ✅ A real gorge |
 | **Lubuak Biru** *(Padang)* | 6 | 7.5 | **13.5** | ❌ |
 | **Sungai Sari** *(TN Batang Gadis)* | — | 7.5 | — | Access unproven |
 
@@ -7366,11 +7366,11 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
-### 15 — 41
+### 15 — 42
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 207**
+### **TOTAL: 208**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -8998,4 +8998,89 @@ evidence.**
 
 **Catalogue: 207 at 15+.** **Still to do: Natuna · Liukang Loe · Panambungan ·
 Sebayur · Tomia · Hoga · Jemeluk Bay · Lihaga & Gangga · Iboih · Rubiah · Jogan ·
+Peucang · Blue Lagoon Ceningan.**
+
+---
+
+## PASS 87 — THE MIX-UP SORTED: IT IS A NAME COLLISION. AND PULAU LIHAGA SCORES 15
+
+**207 → 208.**
+
+### 🔴 The mix-up, resolved — *Lihaga* and *Lihunu* are two letters apart
+
+**Pass 86 found a listing placing "Siladen Resort & Spa" at *"Pulau Bangka, Desa
+Lihunu, 95375 Kec. Likupang Timur, Minahasa Utara"* while every other source
+puts it on Pulau Siladen in Bunaken National Marine Park, ~70 km away. Here is
+what is actually going on:**
+
+| Name | What it is | Where |
+|---|---|---|
+| ⭐ **Lihaga** | **An uninhabited island of ~8 hectares** | Kecamatan Likupang **Barat**, Minahasa Utara |
+| 🔴 **Lihunu** | **A *village* — on Pulau Bangka** | Kecamatan Likupang **Timur**, Minahasa Utara |
+| **Gangga** · **Bangka** · **Talise** · **Kinabuhutan** | **Separate inhabited islands** on the same island-hopping route | Likupang |
+| **Siladen** | A resort island inside **Bunaken NP** | ~70 km south-west |
+
+> ⭐ **So the collision is *Lihaga* against *Lihunu* — same regency, adjacent
+> subdistricts, two letters apart, and one is an island while the other is a
+> village on a different island.** The aggregator compounded it by attaching a
+> **Pulau Bangka** address to a **Bunaken** resort — the search even returned a
+> page headed *"Siladen Resort & Spa — Coral Eye"*, and **Coral Eye is the
+> outpost at Desa Lihunu on Pulau Bangka.** Two resorts, two islands, one page.
+>
+> **This is the sixth administrative mix-up in this file's sources** — after
+> Pantai Liang under Aru, Pulau Moa under Seram, Mahumalalang under Bima, Marina
+> and Karang Lestari under the Togeans, and Daftel under Tanimbar. ⭐ **And it is
+> the first caused by two real places having near-identical names in the same
+> regency**, rather than by a source filing one place in the wrong unit.
+
+### ✅ Pulau Lihaga 15 — and a new Crowd mechanism
+
+| | |
+|---|---|
+| ⭐ **Uninhabited** | **~8 hectares, no residents** |
+| **Colour 8** | ***"Hamparan pasir putih pantainya sangat kontras dengan warna hijau dari pepohonan rindang"*** — white sand against the green of shady trees, with **coral reef and calm water** as the stated draws. **No colour word, no clarity figure** |
+| **Access** | **40–45 minutes by sea.** ⭐ ***"Semua perahu wisata yang akan menuju ke Lihaga diwajibkan melalui Pelabuhan Likupang"*** — all tourist boats are **required to depart from one port**. 1.5–2 h overland from Manado to that port |
+| **Build** | **1** — a **Rp20,000–25,000** retribution *"to keep the island clean"*, no structures described |
+
+🔴 **Discovery 7, and two things hold it there:**
+
+> **It is viral — *"Viral! Pulau Lihaga Diminati Banyak Orang"*** — and then the
+> mechanism that matters:
+>
+> ⭐ ***The state vessel KM Gandha Nusantara 13 sails FREE on Saturdays and
+> Sundays*** from Pelabuhan Munte to **Lihaga, Gangga, Talise, Kinabuhutan and
+> Bangka** *(2023 source)*.
+
+> ⭐ **Rule 27 — a free state ferry is an anti-throttle, and price is a Crowd
+> variable in both directions.**
+>
+> **Five passes ago Binangalom earned its 15.5 partly because *"harga sewa kapal
+> yang tinggi… membuat tempat ini lebih sering didatangi wisatawan
+> mancanegara"* — the boat price keeps people away.** **Lihaga is the exact
+> inverse: a government boat removes the cost barrier entirely, on precisely the
+> two days people are free to go.**
+>
+> **So the same variable that protects one place exposes another**, and this
+> file has now seen both ends of it. **Set against Pulau Temawan 15 — a 2.14 ha
+> island with a BUMDes, a ticket and documented Eid crowds — Lihaga is better on
+> habitation and worse on access economics. Level at 15.**
+
+⚠️ **Gangga and Bangka stay open.** They are **inhabited** islands on the same
+free-ferry route, and **Gangga Island Resort exists** — but no source in two
+searches has described either island's water or facilities directly. **They are
+not Lihaga and must not inherit its score, in either direction.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **43** |
+| **Added at 15+** | **13** |
+| Cut | **23** |
+| Unproven / open | **11** |
+| **Remaining** | **10** |
+
+**Catalogue: 208 at 15+.** **Still to do: Natuna · Liukang Loe · Panambungan ·
+Sebayur · Tomia · Hoga · Jemeluk Bay · Gangga · Iboih · Rubiah · Jogan ·
 Peucang · Blue Lagoon Ceningan.**
