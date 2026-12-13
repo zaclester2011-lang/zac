@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **196 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **197 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **196 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **197 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7354,9 +7354,9 @@ scores corrected by hand — all six stated below the table.
 
 **Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bair / Baer** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
-### 16.5 — 33
+### 16.5 — 34
 
-**Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Pulau Dolangan / Panjang** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
+**Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Pulau Dolangan / Panjang** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan** ⚠️ · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
 ### 16 — 43
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 196**
+### **TOTAL: 197**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -7409,3 +7409,92 @@ scores corrected by hand — all six stated below the table.
 > corrections above are listed so the next person can tell a fix from a bug.
 
 **197 at 15+. Seven at 18, and one of those is blockaded.**
+
+---
+
+## PASS 71 — SCORING THE 56 BEGINS. NUSA PENIDA, AND A 16.5 NOBODY EXPECTED
+
+**Zac said score all of them. 56 names, and they will take roughly forty
+searches — the cluster ones can be batched because the deciding fact is
+island-level, but anything that might clear needs its own search.** Starting
+with Nusa Penida's four, which this file had already written off at 11–13.5.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| ⭐ **Suwehan** | **8** | **8.5** | **16.5** | ⚠️ **IN — with a red gate flag** |
+| **Diamond Beach** | ~4.5 | ~9 | **~13.5** | ❌ Cut |
+| **Gamat Bay** | 4 | ~8 | **~12** | ❌ Cut |
+| **Blue Lagoon Ceningan** | — | — | — | Still to search |
+
+**196 → 197.**
+
+### 🔴 The 2026 fee regime, which settles Nusa Penida at island level
+
+| | |
+|---|---|
+| **Island levy** | ***IDR 25,000 per adult*** (15,000 child), **paid online since April 2026** |
+| **Kelingking** | Its own gate, **IDR 25,000, new from 1 September 2026** |
+| **Diamond Beach** | ⚠️ **Contested.** A private operator was ***barred from charging on 10 September 2026 while its permits are reviewed***; the regency plans IDR 25,000. Other guides say **Rp60,000** for Diamond + Atuh from 1 September, and another says free until 30 November then Rp60,000/40,000 from **December 2026** |
+
+> **Three different fee stories for one beach inside four months, all dated
+> 2026.** That is not a pricing problem — **it is the signature of a place
+> being actively monetised**, and it is Build 3–4 before you look at anything
+> else. **Diamond Beach's ~9 colour cannot rescue a Discovery of 4.5.**
+
+### ⭐ Suwehan 16.5 — and this is why the Vundwe rule exists
+
+**I nearly dispatched all four of these on the island's reputation. Suwehan
+would have been the Vundwe error exactly.**
+
+| | |
+|---|---|
+| **Discovery 8** | ⭐ ***~340 steps carved into the cliffside***, 15–20 min down and 20–30 up; a 300 m stone-step path, and some accounts describe ***a rope climb*** on the final approach. The access road is *"very steep and at times very sketchy."* ⭐ ***No facilities nearby.*** Entry reportedly **free** |
+| ⭐ **Crowd** | **A September 2026 report states that Kelingking, Diamond Beach, Manta Bay and Angel's Billabong *absorb most day-trip crowds*, and lists Suwehan among the alternatives** — *"the same dramatic scenery as Diamond Beach, but without the crowds or the tour bus chaos."* **A dated, mechanism-bearing crowd statement, which is the best kind** |
+| **Colour 8.5** | White sand under cliffs, consistently described as dramatic. No visibility figure |
+
+> 🔴 **THE GATE FLAG, and it is the reason this is not simply a 16.5.** A 2026
+> source states ***swimming or paddling is not advised at Suwehan, due to steep
+> hazardous access and strong currents***, and **the beach completely
+> disappears at high tide.**
+>
+> **Two independent mechanisms against getting in the water**, and the DNA's
+> central clause is *"something to do when you get there rather than something
+> to look at."* **A beach you descend 340 steps to look at is Kelimutu with
+> stairs.**
+>
+> **But it is listed, not cut, and the precedent is explicit: Elafonissi was
+> cut on *"Water 6 — look, do not swim"* and Zac swam.** One advisory does not
+> close a gate. **So it takes the Wairterang treatment — in, with the check
+> named in writing. Wairterang then failed its check.** And on *who is going*,
+> "strong currents, not advised" reads differently with an eleven-year-old
+> than with three adults.
+
+### ❌ Gamat Bay ~12 — fifteen minutes on a sold circuit
+
+**It is stop two of four** on the standard Nusa Penida snorkel run — Manta Bay
+→ **Gamat** → Wall → Crystal Bay — ***20 minutes by boat from Manta Bay and
+about fifteen minutes in the water.*** Sold by **GetYourGuide and TripAdvisor**,
+and there is **a restaurant named after it.**
+
+Coral and turtles, *"3 to 8 turtles in a day"*, and the hazard is **current**:
+*"not suitable for non-swimmers or beginner swimmers."*
+
+> ⚠️ **Every source was commercial, carrying a 2026 label with no fresh
+> observation** — and *"quieter than Crystal Bay"* is **a comparative crowd
+> claim, which this file's rule 10 says is not a crowd figure.** **Discovery 4.
+> Fifteen minutes in the water on a package is the opposite of the DNA.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed a score at pass 67 | **62** |
+| **Resolved** | **9** |
+| **Added at 15+** | **4** — Bair 17, Matayangu 16, Suwehan 16.5 ⚠️, Lohia 15 |
+| Cut | 4 — Ohoidertawun, Daftel, Diamond Beach, Gamat Bay |
+| Unscorable | 1 — Bokan |
+| **Remaining** | **53** |
+
+> ⭐ **Four of nine resolved names have cleared the bar, including a 16.5 and a
+> 17 from a list I projected would mostly fail.** The projection of 230 may be
+> low.
