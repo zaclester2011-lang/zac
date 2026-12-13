@@ -9766,3 +9766,85 @@ language, not Indonesian:**
 
 **Saved and verified: `expeditions/INDONESIA-15PLUS.md`, `data/indonesia-15plus.csv`
 — 208 names, no cross-band duplicates, all band counts agreeing.**
+
+---
+
+## PASS 95 — THE LANGUAGE SWEEP, RUN ACROSS FAMILIES. AND IT HAS A CEILING
+
+**208 stands. Two more language families searched: *curug* (Sundanese/Javanese)
+and *aek* (Batak). Eight candidates, no new entries — and the reason is
+structural rather than disappointing.**
+
+### ⭐ Rule 29 — a regional-language place name can be Colour evidence, not just a search key
+
+**Three instances now, and they run both ways:**
+
+| Name | Language | Means | What it did |
+|---|---|---|---|
+| **Ena Bhala** | **Keo** | ***white sand*** | ⭐ **Confirmed Colour 8 — the name settled a question no photograph could** |
+| ⭐ **Aek Sijorni** | **Batak** | ***clear water*** | **Confirmed the clarity**, and sources add it stays clear in the dry season **because the flow runs over bedrock and carries no mud** |
+| **Tiga Warna** | Indonesian | *three colours* | 🔴 **Cut a 16 to 12.5** |
+
+> **So the dictionary is not only a way to find places. In a country where water
+> places are named by the people who swim in them, *the name is often a direct
+> statement about the water* — and it predates every blog, tourism board and
+> drone shot.** ⭐ **Check the etymology before trusting a photograph.**
+
+### What `curug` found — Sundanese and Javanese for waterfall
+
+| | |
+|---|---|
+| ⭐ **Curug Cikotak** *(Serang, Banten)* | ***"Hidden gem yang belum dikomersialkan"*** — **not yet commercialised** — *"masih mempertahankan aura keasriannya"*. Clear flow, blue-green pool. **The strongest lead** |
+| ⭐ **Curug Ciajeng** *(Lebak, Banten)* | **Bluish and very clear pool**, and ⭐ ***"belum ada fasilitas modern dan warung di sekitar lokasi"*** — no modern facilities and no warungs |
+| **Curug Pasir Reungit** *(Bogor)* | *"Hijau toska"*, *"belum begitu ramai"*, on the slopes of **Gunung Salak** |
+| **Curug Koleangkak / Curug Biru** *(Subang)* | Blue-turquoise pool, *"belum terlalu ramai"* — ⚠️ but **ticket Rp10,000–15,000** |
+| **Curug Cikaso** *(Sukabumi)* | Three tiers into clear blue-green pools |
+| ❌ **Curug Leuwi Mangrod** *(Serang)* | 🔴 **Managed by villagers since 2021 and already busy** |
+
+### ❌ Aek Sijorni ~14 — the name was right and the place is a waterpark
+
+**Desa Aek Libung, Sayur Matinggi, Tapanuli Selatan. Stepped falls whose water
+stays clear year-round over bedrock.**
+
+| | |
+|---|---|
+| 🔴 **What is built** | ⭐ **An artificial swimming pool and a *waterpark*** fed from the mountain spring, plus a shallow children's pool with **floats for hire** |
+| 🔴 **Crowds** | ***"Sangat ramai dikunjungi pada hari libur, terutama saat hari lebaran"*** — very busy on holidays, especially Eid |
+| 🔴 **Access** | ⭐ **It sits on the *jalur lintas barat Sumatera*** — the Trans-Sumatra west route. **The trunk-road rule, and the seventh cut on it** |
+
+> **Discovery ~4, so ≤14 at any Colour. The clearest water in the pass, inside
+> the most built frame in it.**
+
+### 🔴 The ceiling this sweep has, and it is the honest finding
+
+> ⭐ **The regional-language angle works — but it opens the *populated west*,
+> where the Discovery ceiling is low.**
+>
+> | | |
+> |---|---|
+> | ***wae* · *tiwu* · *cunca*** | **Flores and Sumba** — **empty.** Produced **Waekuli 16** and six live leads |
+> | ***curug*** | **Java and Banten** — ⭐ **the most densely populated large island on earth.** Produced six candidates, **two promising and four with tickets, crowds or management** |
+> | ***aek*** | **North Sumatra** — produced a **waterpark on a trunk road** |
+>
+> **This is not the search failing. It is the same finding the file already
+> verified at province level, arriving by a new route: *"Java — 2. The most
+> densely populated large island on earth."*** ⭐ **Regional-language words find
+> real water in the west. The west cannot clear the Discovery bar, because 150
+> million people live there.**
+>
+> **So the angle's remaining value is concentrated in the *east* — Dawan,
+> Rotenese, Biak, Ambonese, Ternatean, Butonese, Bimanese and Sasak — and in
+> Dayak for Kalimantan's interior.** *(And note three of those are already
+> proven: **oe** gave Oehala and Oeseli, **riam** gave Riam Bedawan, **salu**
+> gave Saluopa and Salukang Kallang.)*
+
+### Where it stands
+
+| | |
+|---|---|
+| **At 15+** | **208** · Above 15: **168** · At 17+: **36** |
+| **Open leads** | ⭐ **20** — nine from the recovery, six from the *wae* sweep, five from *curug* |
+| **Languages swept** | **4 of ~700** — Keo/Manggarai/Lio, Sundanese/Javanese, Batak, plus Indonesian |
+
+**The 5 new leads: Curug Cikotak · Curug Ciajeng · Curug Pasir Reungit · Curug
+Koleangkak · Curug Cikaso.**
