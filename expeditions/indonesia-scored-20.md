@@ -7498,3 +7498,65 @@ Coral and turtles, *"3 to 8 turtles in a day"*, and the hazard is **current**:
 > ⭐ **Four of nine resolved names have cleared the bar, including a 16.5 and a
 > 17 from a list I projected would mostly fail.** The projection of 230 may be
 > low.
+
+---
+
+## 📝 THE WORKLIST — 44 names still owed a score
+
+**Derived mechanically, not from memory:** every name in the /30 catalogue with
+no line anywhere in this file pairing it with a number, minus the nine resolved
+in passes 68–71 and the six already resolved elsewhere.
+
+**Six came off the list without a search, because the file had already answered
+them:**
+
+| | |
+|---|---|
+| **Jaco Island** | **Already 18.** It only ever looked unscored because of the headed-table defect |
+| **Do'o Reef** · **Ngiawarat** · **Rebi-Rebi** · **Pantai Oeseli** | ***"Retired — no results at all"*** |
+| **North & South Lintea** | ***"UNSCORABLE, not cut"*** — the /30 says so outright |
+
+### Group A — 23 names where the deciding fact is cluster-level
+
+**These can be batched honestly**, because what will decide them is island or
+regency crowding, fees and resort density, not what one cove's water looks
+like. **Each cluster still gets its own search** — and Suwehan is the standing
+warning that a cluster verdict must never be assumed onto a member of it.
+
+| Cluster | Names |
+|---|---|
+| **Nusa Penida / Ceningan** | Blue Lagoon Ceningan |
+| **Bali** | Menjangan · Jemeluk Bay |
+| **Wakatobi** | Hoga · Tomia · Wangi-Wangi |
+| **Komodo** | Padar / Pink Beach · Kanawa · Sebayur · Seraya |
+| **Lombok gilis** | Gili Asahan · Gili Layar |
+| **Bunaken / N Sulawesi** | Siladen · Lihaga & Gangga |
+| **Pulau Weh** | Iboih · Rubiah Sea Garden |
+| **Spermonde / S Sulawesi** | Kapoposang · Liukang Loe · Panambungan · Cangke · Selayar |
+| **Java** | Jogan · Peucang |
+
+### Group B — 21 names that need a search each
+
+**Remote, obscure, or with no cluster to inherit from.** These are where the
+entries will come from, on the evidence of passes 68–71.
+
+**Batek** · **Danau Napabale** · **Durai** · **Karimata** · **Kolbano** ·
+**Lapopu** · **Met Bal Sorbal** · **Miangas** · **Natuna** · **Ndana** ·
+**Ngurtafur** · **Pantai Kertasari** · **Pantai Metro** · **Pantai Namong** ·
+**Saluopa** · **Sangalaki** · **Satonda** · **Sipiso-piso** · **Telaga
+Nirwana** · **Temawan** · **Weekuri Lagoon**
+
+### Plus 8 leads generated during the recovery, not in the 44
+
+**Paisu Batongan** *(Banggai Laut)* · **Pantai Kejora Kawalu** *(Pulau
+Melilis)* · **Mbuang-Mbuang** · **Pulau Matakus** *(Tanimbar)* · **Pulau
+Seira** · **Pantai Sangliat Dol** · **Pulau Larat** · **Pantai Weluan**
+
+> **Running cost: nine names resolved has taken thirteen searches and produced
+> four entries.** At that rate the 44 need **roughly 35 more searches** and
+> should yield **15–20 entries**, putting the catalogue near **215**.
+>
+> ⭐ **But the rate is better than projected.** Pass 67 predicted ~25 of the 62
+> would fail on already-established cluster grounds. **Four of the first nine
+> cleared, including a 17 and a 16.5** — so Group B is likely to run richer
+> than the projection, and **Group A is where the projection will hold.**
