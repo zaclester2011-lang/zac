@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **207 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **207 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7358,9 +7358,9 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Kepulauan Karimata** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Metro / Madwaer** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan ⚠️** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
-### 16 — 44
+### 16 — 45
 
-**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo**
+**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Air Terjun Waekuli** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo**
 
 ### 15.5 — 50
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri ⚠️** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pulau Temawan** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 207**
+### **TOTAL: 208**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -9683,3 +9683,86 @@ because nobody has written about them.**
 >
 > **It is not perfect. It is correct as far as it has been checked, honest about
 > where it has not, and ten times larger than the trip needs.**
+
+---
+
+## PASS 94 — 🔴 THE SWEEP WAS CONDUCTED IN ONE LANGUAGE OUT OF SEVEN HUNDRED
+
+**Zac asked for a final sweep. Repeating the method would have been theatre —
+it has declared itself closed three times. So I tried an angle the file's own
+evidence points at and has never used.** **207 → 208.**
+
+### The observation that set it up
+
+**Every local water word already in this catalogue came from a *regional*
+language, not Indonesian:**
+
+| Word | Language | Means | Already in the file |
+|---|---|---|---|
+| **Ena** · **Bhala** | **Keo** *(Flores)* | sand · white | **Ena Bhala 16.5** — the name decided its Colour |
+| **Paisu** | **Banggai** | water | Paisu Pok, Paisu Batango, Paisu Batongan |
+| **Ngur** · **Bloat** · **Meti** | **Kei** | sand · long · the tidal recession | Ngurbloat, Ngurtafur 16, Ohoidertawun's *meti* |
+| **Wae** · **Wee** · **Wai** | **Manggarai, Sumba** | water | Waekacura, Waimarang, Waeroa, Waeremat |
+| **Cunca** | **Manggarai** | **waterfall** | **Cunca Rami 15** |
+| ⭐ **Tiwu** | **Lio / Ende** | **lake** | ⭐ **Kelimutu's three craters are *Tiwu Ata Bupu*, *Tiwu Nua Muri* and *Tiwu Ata Polo*** |
+| **Salu** | **Toraja / Luwu** | river | Saluopa, Salukang Kallang |
+| **Oe** | **Timor** | water | Oehala, Oeseli |
+
+> 🔴 ⭐ **The entire 93-pass sweep searched *air terjun*, *danau*, *pantai*,
+> *pulau* and *teluk* — Indonesian.** **A lake called *Tiwu* is never returned by
+> a search for *danau*. A waterfall called *Cunca* is never returned by a search
+> for *air terjun*.**
+>
+> **`CLAUDE.md`'s highest-yield rule is *"always search in the language of the
+> place."* I applied it as "search in Indonesian", and Indonesian is the national
+> language — not the language of the place.** **Indonesia has over 700.**
+
+### What two searches produced
+
+| | |
+|---|---|
+| ⭐ **Air Terjun Waekuli** *(Desa Toe / Wontong, Reok Barat, Manggarai)* | **7.5 + 8.5 = 16** ✅ **IN** |
+| **Air Terjun Wae Tesem-Lelak** *(Manggarai)* | Three falls on one river; *"air kolam yang masih jernih menggoda kami untuk berenang"* **(2017)**. **Lead** |
+| **Tiwu Tara** *(Manggarai)* | *"Kolam alami dengan tiga tingkat air terjun di balik bukit"* — a natural pool behind a hill. **Lead** |
+| **Air Terjun Cunca Siwa** *(Manggarai)* | *"Alam tersembunyi"*. **Lead** |
+| **Air Terjun Nderu Wulang** *(Manggarai)* | *"Hidden gems… cocok untuk petualangan"*. **Lead** |
+| **Air Terjun Tengku Siwa** | ⚠️ A **Jadesta-designated** *Desa Wisata*, and Tribun frames Waekuli as the alternative to it. **Lead, probably a cut** |
+| ❌ **Waikelo Sawah** *(SBD)* | 🔴 **Clear pool, but *"pengunjung tidak diperbolehkan berenang dikarenakan terdapatnya arus besar"* — swimming prohibited on account of strong currents. FAILS THE GATE** |
+| 🔴 **Air Terjun Tiwu Pai** | ⚠️ ***"Memakan Korban, Pelajar Tenggelam dan Belum Ditemukan"*** — **it has taken a life; a student drowned and had not been found.** **Never add it** |
+
+### ✅ Air Terjun Waekuli 16
+
+| | |
+|---|---|
+| ⭐ **Colour 8.5** | ***"Warna air terjun ini hijau tosca dan bersih tak berkeruh"*** — **turquoise-green, clean, and explicitly NOT turbid.** Colour and clarity answered in one sentence, which almost nothing in this catalogue gets |
+| **The falls** | **Stepped like a staircase**, with ⭐ **five natural pools, one at each tier** *(from the viral video, so the count is unverified)* |
+| **Discovery 7.5** | **Ruteng → Reo 2–3 h, then Reok Barat → the falls ~1 hour**, partly on village roads. ⭐ **No retribution, no entry fee and no official manager found anywhere.** *"Surga tersembunyi, belum ramai"* |
+| ⚠️ **Held at 7.5, not 8** | **No walk is evidenced at the end** — the sources describe a drive, so Access band 3 rather than 4. **And it went viral on TikTok**, which is how the media found it |
+
+### 🔴 So the honest answer to "is the sweep finished"
+
+> **No — and for a reason better than "more searching might help."** ⭐ **The
+> sweep is complete in Indonesian and has barely begun in the regional
+> languages**, which is where Indonesia's water places are actually named.
+>
+> **Two searches in one language family produced one entry and six leads.** **The
+> same angle is untried for Buginese, Makassarese, Butonese, Sasak, Bimanese,
+> Dawan, Rotenese, Biak, Ambonese Malay, Ternatean, Dayak, Minangkabau,
+> Batak, Acehnese and Javanese** — and this file already holds proof the
+> vocabulary differs, because *tiwu*, *cunca*, *paisu*, *ngur* and *ena* are all
+> in it already.
+>
+> ⭐ **Pass 66 said the limit was never the scale or the coverage — *it was
+> knowing what to ask*. This is the sharpest instance yet: the limit was the
+> dictionary.**
+
+### Where that leaves things
+
+| | |
+|---|---|
+| **At 15+** | **208** · **Above 15: 168** · **At 17+: 36** |
+| **Open leads** | **15** — nine from the recovery plus six from this pass |
+| **Next search angle** | ⭐ **Regional-language water words, language by language** |
+
+**Saved and verified: `expeditions/INDONESIA-15PLUS.md`, `data/indonesia-15plus.csv`
+— 208 names, no cross-band duplicates, all band counts agreeing.**

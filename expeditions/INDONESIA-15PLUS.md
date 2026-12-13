@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**207 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
+**208 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -17,10 +17,10 @@ catalogue carry a flag, and are marked below and in the CSV's
 | **17.5** | 8 |
 | **17** | 21 |
 | **16.5** | 37 |
-| **16** | 44 |
+| **16** | 45 |
 | **15.5** | 50 |
 | **15** | 40 |
-| **TOTAL** | **207** |
+| **TOTAL** | **208** |
 
 ---
 
@@ -109,7 +109,7 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Teluk Sebakor
 - Urbinasi
 
-## 16 — 44
+## 16 — 45
 
 - Air Jodoh Ninifala
 - Air Terjun Karawawi
@@ -120,6 +120,7 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Air Terjun Sarang Walet
 - Air Terjun Sengkuang
 - Air Terjun Tanggedu
+- Air Terjun Waekuli
 - Batu Tilam
 - Danau Ayamaru
 - Danau Dua Rasa
