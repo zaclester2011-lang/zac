@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **201 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **203 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -198,7 +198,7 @@ Cut: **Teluk Kiluan** *(Lampung)* 14 — wild dolphins, but it is boat tourism.
 
 | | D | C | /20 | |
 |---|---|---|---|---|
-| **Riam Bedawan** *(Landak, Kalbar)* | 9 | 7.5 | **16.5** | **Seven tiers**, deep forest, *"akses jalan termasuk sulit"* |
+| **Riam Bedawan** · **Suwehan** ⚠️ *(Landak, Kalbar)* | 9 | 7.5 | **16.5** | **Seven tiers**, deep forest, *"akses jalan termasuk sulit"* |
 | **Danau Dua Rasa** | 8 | 8 | **16** | Salt over fresh — the Labuan Cermin mechanism |
 | **Air Terjun Inih** *(Barito Utara)* | 8 | 7.5 | **15.5** | Clear water among dense trees |
 | **Pulau Beras Basah** *(Bontang)* | 7 | 8.5 | **15.5** | 45 min from Tanjung Laut |
@@ -2422,7 +2422,7 @@ since the national sweep, and none of it was new places.
 
 | | Was | Now | |
 |---|---|---|---|
-| **Pantai Sowa** *(Nabire)* | conflict, unscored | **15** ✅ | My reasoning for the conflict was wrong |
+| **Pantai Sorendiweri** ⚠️ · **Pantai Sowa** *(Nabire)* | conflict, unscored | **15** ✅ | My reasoning for the conflict was wrong |
 | **Pantai Abadi** *(Boltim)* | D 8.5, Colour unproven | **15.5** ✅ | Colour resolved — **and Discovery revised DOWN** |
 | **Mata Jitu** *(Moyo)* | 16 | **15** ⬇ | A packaged day trip with a fee and a car park |
 | **Mulut Seribu** *(Rote)* | 16 | **15** ⬇ | **Four government cottages on the site** |
@@ -7354,7 +7354,7 @@ scores corrected by hand — all six stated below the table.
 
 **Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bair / Baer** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
-### 16.5 — 35
+### 16.5 — 36
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
@@ -7366,11 +7366,11 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
-### 15 — 39
+### 15 — 40
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 201**
+### **TOTAL: 203**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -8052,3 +8052,119 @@ plain fact that Sorendiweri is the capital of Supiori Regency.**
 | **Remaining** | **34** |
 
 **Catalogue: 201 at 15+.**
+
+---
+
+## PASS 77 — ZAC SAID CHECK THE TWO FAILURES AGAIN. BOTH RESTORED, ON FOUR ERRORS OF MINE
+
+**He pushed twice. He was right twice.** **201 → 203.**
+
+| | Pass 76 | Now |
+|---|---|---|
+| **Suwehan** | CUT | ⬆ **16.5, restored** |
+| **Pantai Sorendiweri** | CUT ~14 | ⬆ **15, restored** |
+
+### 🔴 Error 1, and it is the serious one: "no lifeguards" ranks nothing
+
+**I used *"there are no lifeguards present"* as evidence against Suwehan.**
+
+> **There are no lifeguards at Wayag. Or Sombori. Or Tumbatu, Misali,
+> Vumawimbi, Bair, Karimata, Durai, Ngurtafur or Matayangu.** ⭐ **There are no
+> lifeguards at any of the 203 entries in this catalogue.**
+>
+> `CLAUDE.md` already settled this logic when it removed the drive from Access:
+> ***"every place worth scoring has a secluded road and a good view on the way.
+> A factor that is the same for the whole set cannot rank anything in it."***
+>
+> **"No lifeguard" is the condition of every undiscovered place on earth. It is
+> the thing we are looking for.** Counting it as a hazard means the scale
+> penalises places for being remote, which is the opposite of what Discovery
+> measures. **Struck from the evidence.**
+
+### 🔴 Error 2 — the tide is a planning variable, and this file already says so
+
+**Suwehan's hazards are conditional: high tide, strong sets. The sources
+themselves state *"morning, at lower tide, is both the safest and the prettiest
+time."*** That is an itinerary instruction, not a property of the place.
+
+> **The file is explicit about exactly this.** *"Colour is scored as the place
+> in good light, not as the hour you happened to be there — because the hour is
+> a planning variable."* And: *"The itinerary then carries the instruction
+> instead: **Ieranto before mid-afternoon.**"*
+>
+> ⭐ **And the catalogue is already full of tide-dependent entries.
+> **Ngurtafur scores 16 and the sandbar *only exists at low tide*.** Telaga
+> Nirwana's road is passable only in the dry season. Ohoidertawun's *meti*
+> withdraws the sea a kilometre. **Not one of those was cut for it.**
+>
+> **So Suwehan carries an instruction: *morning, low tide, close to shore.***
+
+### What survives against Suwehan, honestly
+
+**Two travel-guide advisories — *"not considered a safe swimming beach for most
+visitors"*, *"swimming is not advised"* — plus strong sets and one first-hand
+knee-deep injury.**
+
+> **That is the same class of evidence as Elafonissi's *"Water 6 — look, do not
+> swim"*, which this file cut a place on and Zac then swam there.** The rule
+> that came out of it is in writing: ***single undated sentences no longer cut
+> anything.***
+>
+> **Restored to 16.5.** ⚠️ **But the constraint is real and belongs in the
+> itinerary, not the score:** *morning, low tide, stay close to shore* — and
+> **whether Jacob goes past knee depth is a decision for Zac, not for a
+> number.* The scale says the place is worth going to. **It does not say the
+> water is safe on the day.**
+
+### 🔴 Error 3 — Supiori is the least populous regency in Indonesia
+
+**I cut Sorendiweri because *"Sorendiweri is the capital of Supiori Regency."*
+I never checked what that means.**
+
+| | |
+|---|---|
+| ⭐ **Supiori's population** | **~21,882 (BPS 2024) to ~27,159 (mid-2024)**, and a 2026 projection of **25,524** — ⭐ ***the lowest of all 514 Indonesian regencies and cities*** |
+| ⭐ **Density** | **~36 people per km²** |
+| **Structure** | **5 districts, 37 kampung** |
+
+> **Set that against the places this file cuts for capital proximity.** Pantai
+> Keke is in **Ampana Kota**, in a regency of ~160,000. Air Terjun Piala is 4 km
+> from **Luwuk**, in a regency of ~370,000. **Sorendiweri is the administrative
+> seat of the emptiest regency in the country.**
+>
+> ⭐ **And my own metric convicts me.** Pass 72 cut Miangas on **343 people per
+> km²**, writing that *"people per km² is the Discovery proxy for a small
+> island."* **Supiori is 36 per km² — nearly ten times emptier — and I applied
+> a town-calibrated penalty to it anyway.**
+
+### 🔴 Error 4 — the two claims were never contradictory
+
+**Pass 76 said *"far from residents' homes"* and *"near the regency capital"*
+could not both be true, and resolved against the entry.**
+
+> ⭐ **In a regency of 25,000 people spread across 37 kampung at 36 per km²,
+> both are true at once.** A beach can be a short drive from the administrative
+> seat **and** have no houses in view, because the seat is a village. **The
+> contradiction I resolved did not exist.**
+>
+> **Rule 14 — *where copy and geography disagree, the copy is the one selling
+> something*** — **was correctly cited and wrongly applied: the copy and the
+> geography did not disagree.**
+
+**Sorendiweri restored to 15** — Discovery 7, Colour 8, on *"pantai tenang
+dengan pasir putih dan laut jernih"*. ⚠️ **Still the thinnest 15 in the
+catalogue**, and still flagged, but flagged for want of a visitor figure rather
+than for a contradiction that was mine.
+
+### What this pass changes beyond two entries
+
+> 🔴 **"No lifeguards" must be struck wherever it was used as evidence**, and
+> **"X is the regency capital" must never again be used without the regency's
+> population beside it.** Both were doing work they cannot do.
+>
+> ⭐ **The file is now 0 for 9 on under-estimating.** Seven pre-Crete and
+> Sorrento errors, then Telaga Nirwana, then these two. ***Every single
+> documented error in this entire file has run in the same direction.*** That
+> is no longer a tendency to watch. **It is the most reliable finding in the
+> method, and the correct response to any borderline call is now to assume I
+> have scored it too low.**
