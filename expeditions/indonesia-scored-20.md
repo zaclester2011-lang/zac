@@ -728,7 +728,7 @@ primary forest, but no water established. Unresolved.
 
 | | D | C | /20 | Season |
 |---|---|---|---|---|
-| **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️ *(E Kalimantan)* | 8 | 8 | **16** | Renowned for clarity, in the middle of forest. Mar–Oct ✅ |
+| **Telaga Biru Tulung Ni' Lenggo** *(E Kalimantan)* | 8 | 8 | **16** | Renowned for clarity, in the middle of forest. Mar–Oct ✅ |
 
 Cut: **Telaga Biru Cisoka** *(Tangerang)* — a flooded sand quarry, like Danau
 Biru Semin. Not karst, not natural.
@@ -7346,9 +7346,9 @@ scores corrected by hand — all six stated below the table.
 
 **Jaco Island** · **Padaido** · **Sombori** · **Telo Islands** · **The Five Lagoons** · **Wayag** · **Widi**
 
-### 17.5 — 7
+### 17.5 — 8
 
-**Karawapop** · **Kepulauan Asia** · **Kepulauan Mapia** · **Laguna Tobelo** · **Moromaho** · **Pulau Anano** · **Takabonerate**
+**Karawapop** · **Kepulauan Asia** · **Kepulauan Mapia** · **Laguna Tobelo** · **Moromaho** · **Pulau Anano** · **Takabonerate** · **Telaga Nirwana** ⚠️
 
 ### 17 — 21
 
@@ -7358,7 +7358,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan** ⚠️ · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
-### 16 — 45
+### 16 — 44
 
 **Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Ngurtafur** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
 
@@ -7756,3 +7756,105 @@ their hopes.** **14.5. Cut by half a point, on physics.**
 > Pass 67 predicted the catalogue would land near 230 and that **~25 of the 62
 > would fail on cluster grounds.** **The cluster half may still do that. Group B
 > is running at one entry for every two names.**
+
+---
+
+## PASS 74 — ZAC QUESTIONED TELAGA NIRWANA'S 16. HE WAS RIGHT: IT IS 17.5
+
+**He asked whether 16 was correct or whether it was higher. It is higher by a
+point and a half, and the reason is two errors of mine in pass 73 — one of them
+a rule this file states in bold.**
+
+| | Pass 73 | Corrected |
+|---|---|---|
+| Discovery | 7.5 | ⬆ **8.5** |
+| Colour | 8.5 | ⬆ **9** |
+| **/20** | **16** | ⭐ **17.5** |
+
+**It is now joint-sixth in the catalogue**, with Mapia, Asia, Karawapop,
+Takabonerate, Laguna Tobelo, Anano and Moromaho.
+
+### 🔴 Error 1 — I put the drive in the Discovery reasoning
+
+**Pass 73's Discovery read: *"~30 km from Ba'a on a partly damaged road, then a
+fisherman's boat."*** `CLAUDE.md` says, in bold: ***the drive does not count.***
+
+> *"It was in here and it has been taken out, for the reason that settles it:
+> every place worth scoring has a secluded road and a good view on the way. A
+> factor that is the same for the whole set cannot rank anything in it. **Only
+> the last part counts** — leaving the vehicle, and what you find when you get
+> there."*
+>
+> **This is the Pantai Abadi error in reverse.** Pass 19 *inflated* Abadi with a
+> four-hour drive and pass 27 caught it. **Pass 73 let a 30 km road sit in the
+> reasoning as though it were the arrival.** It is not the arrival. **The boat
+> is.**
+
+### 🔴 Error 2 — I wrote "warungs limited" when the source says there is nothing
+
+**What GNFI actually says:** ***"Belum ada fasilitas yang tersedia di sana, jadi
+pengunjung perlu membawa makanan dan minuman sendiri"*** — **no facilities are
+available at all**, so bring your own food and water. **And no source mentions
+a warung.** Pass 73 softened "no facilities" into "limited warungs", which
+moved Build from **0 to 2** on a misreading.
+
+> ⭐ **And that sentence is an admission against interest inside a promotional
+> piece** — which this file ranks as the most valuable thing such a source can
+> contain. **I had the best evidence available and downgraded it.**
+
+### Discovery 8.5 — the five Access questions, answered properly
+
+| | |
+|---|---|
+| **1. Any building, road or car park in view from the water?** | ⭐ **None. No facilities of any kind** |
+| **2. Enclosed or open horizon?** | ⭐ **Enclosed** — at the foot of a cliff, ringed by trees, with *"sedikit trekking menembus pepohonan"* around it |
+| **3. How far is the nearest vehicle?** | ⭐ ***"Telaga Nirwana berada di ujung tebing yang tidak bisa dilalui kendaraan darat"*** — **at the end of a cliff that land vehicles cannot pass.** No vehicle reaches it at all |
+| **4. Can a coach get there?** | **No** — and ***"belum ada transportasi umum yang langsung menuju lokasi"***, no public transport goes there |
+| **5. Is a boat required?** | ⭐ **Yes, mandatory.** 200 m / ~10 min from Pantai Buedale |
+
+**That is Access band 5 — *"nothing in view, and a boat or permission is
+required"*** — which the file maps to **9–10**. **Build 0.** And on Crowd,
+***"sumber menggambarkan lokasi yang sepi, bukan ramai"*** — the sources
+describe it as quiet, not busy. **Free, with no official regional tariff**; you
+pay a fisherman Rp10,000–20,000, or Rp250,000 for a speedboat. **Paying a
+boatman for a crossing is not infrastructure.**
+
+🔴 **Why 8.5 and not 9.5, and the discount is stated rather than hidden:**
+
+> **Nine national outlets have covered it** — detik, CNN Indonesia, RRI,
+> Liputan6, Okezone, Pos Kupang, GNFI, MyTrip, Tribun — **every one of them
+> framing it as hidden.** `CLAUDE.md`: *"Is it famous? If it is, and you have
+> found no crowds, you have not looked hard enough."* **That volume of coverage
+> is a rising-popularity signal and it costs a full point.** The 200 m crossing
+> is also mandatory but trivial, and *length is not a variable* cuts both ways.
+
+### Colour 9 — and the depth that hurts the swim helps the colour
+
+| | |
+|---|---|
+| ⭐ **Turquoise, from several independent sources** | ***"Air biru-toska"***, ***"hijau-toska"***, ***"super jernih"*** *(MyTrip)*, and **CNN Indonesia's headline is literally *"Terpana Birunya"*** — stunned by its blueness |
+| **The mechanism** | **White sand bottom, visible through the water**, with a **heart-shaped rock on the bottom** you can see from the surface |
+| ⭐ **The depth** | **Waist-deep.** *"Shallow, clear, over a pale bottom"* is **the single best turquoise condition in physics** — the Colour column is built on exactly that sentence |
+
+> **The ladder's 9 is *"several independent sources say turquoise,
+> consistently"*, and that is precisely what exists here.** Pass 73 gave 8.5
+> having counted the toska claims as one source rather than several.
+
+### ⚠️ The depth flag stands, unchanged
+
+**Waist-high on an adult is still a wade, not a dive**, and that is still what
+the itinerary must say. **But it is a flag on the experience, not on the score**
+— and it is now clear that *the same shallowness is what makes the colour a 9.*
+
+### What this correction says about the method
+
+> ⭐ **Two of the three errors in the whole worklist so far have been mine
+> reading sources too harshly, and `CLAUDE.md` predicted exactly that:** *"Every
+> pre-trip error was the same error, and they all ran the same way: too harsh,
+> on one undated sentence."* **The file is 0 for 6 on under-estimating against
+> Zac's own ratings.** This makes it **0 for 7.**
+>
+> **The habit to break is softening a source's strongest claim.** "No facilities
+> at all" became "warungs limited". "Several sources say toska" became one. Both
+> moves were downward, neither was evidenced, and **Zac caught it by asking a
+> one-line question.**
