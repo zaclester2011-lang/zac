@@ -6559,3 +6559,134 @@ brand-new per-head foreigner fee, and reefs being blast-fished.** One beach
 clears the bar, and it clears **because it is a beach rather than a hub** — the
 jellyfish lake next door scores 14 on mangrove green and the main island cannot
 mathematically reach 15. **This is not a gap in the search. It is the place.**
+
+---
+
+## PASS 64 — UNA-UNA AND THE FOUR BEACHES. NOTHING ADDED, AND TWO OF PASS 63'S OWN NOTES WERE WRONG
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Una-Una** | ~5.75 | **5.5** | **~11** | ❌ Cut — **black sand and 8,395 residents** |
+| **Pantai Karang Lestari** | 5.5 | unproven | **≤13.5** | ❌ Cut — 🔴 **and it is not in the Togeans** |
+| **Pantai Marina** | — | — | — | 🔴 **MIS-PLACED BY PASS 63** |
+| **Pantai Tipae** | — | ~8 | — | ⚠️ **UNPROVEN** |
+| **Pantai Tanjung Capurang** | — | — | — | ⚠️ **UNPROVEN** |
+
+**290 stands.** Three of the five cannot be scored at all, and that is the
+finding rather than a failure of the search.
+
+### ❌ Pulau Una-Una ~11 — black sand ends it, and the volcano is not a water body
+
+| | |
+|---|---|
+| 🔴 **Colour 5.5** | ***"Most Togean beaches are white sand, while Una-Una's beaches are black"*** — volcanic, from Gunung Colo. One source says black mixed with volcanic lava, another a black-and-white mix. **And no source describes the water's colour or clarity at Una-Una at all** |
+| 🔴 **Discovery ~5.75** | ***Population 8,395 across 11 villages*** (mid-2024). A **copra and clove** producer, a **designated *destinasi andalan***, and a **scuba destination since the 1990s** |
+| **Gunung Colo** | An active volcano that **created the island**; last erupted **23 July 1983**, which **devastated most of it**. A **2–3 hour climb** |
+| **Heights** | ⚠️ Sources give **508 m, 238 m and 2,509 m**. Not one of them is reliable |
+
+> **The Colour column's physics decides this before any judgement does.**
+> `CLAUDE.md`: *"White sand or pale limestone in the shallows is what makes
+> turquoise. Dark rock, mud, weed, kelp or seaweed farming kills it."* **Black
+> volcanic sand is the darkest bottom there is.** It is not scored lower than
+> Santa Cruz Island's 7 out of harshness — **Santa Cruz has independent
+> first-hand descriptions calling it clear blue-green, and Una-Una has no water
+> description whatsoever.** 5.5 with that stated is the honest position.
+
+**And the volcano is not a route back in.** Discovery is *led by the terrain*
+and a 2–3 hour climb up an active volcano is real terrain — **but there is
+nothing to swim in at the top.** `CLAUDE.md`: *"Viewpoints and waterfalls you
+cannot get into are out, which is why Kelimutu went."* **Gunung Colo is a hike
+on an inhabited island, and this file scores water.**
+
+### 🔴 Pantai Karang Lestari — pass 63 filed it as a Togean beach. It is on the mainland
+
+**Desa Malei, Kecamatan *Tojo Barat*** — and the access gives it away:
+***"about 3 hours from the regency capital by public transport, motorbike or car
+via the Trans Sulawesi road."***
+
+> ⭐ **The trunk-road rule, stated in this file as *"the road doesn't have to
+> come to a place, only past it"*, and here the road is the Trans-Sulawesi
+> highway.** Five entries have already been cut on it — Enabara, Ranamese,
+> Kairatu, Talokan, Nangaroro. **This is the sixth**, and it is the first where
+> the place was also **in the wrong archipelago in my own notes.**
+
+| | |
+|---|---|
+| **Build** | **Changing rooms and toilets, food stalls, a gazebo, 4G coverage** |
+| **Management** | 🔴 ***Run by the BUMDes*** — the village-owned **enterprise** |
+| **Programme** | A **2018 village tourism innovation programme** covers it |
+| **Colour** | 🔴 **White sand, and *no source describes the water as clear.*** Unproven |
+
+**Discovery 5.5**, and even at a generous Colour 8 it reaches **13.5**. **Cut.**
+
+### 🔴 Pantai Marina — pass 63 placed it on Una-Una. It appears to be a town esplanade
+
+**Pass 63 recorded *"Pantai Marina (Una-Una)"*, and that came from a listing
+that grouped it with *Hutan Mangrove* and *Taman Uebone* — a mangrove stand and
+a park.** That grouping should have been the warning.
+
+**What the targeted search found:** a government listing that names it **with no
+description of its sand or water at all**, and one local article describing the
+area as ***a coastal strip with a city park and cafés near the DPRD housing
+complex*** — **the DPRD is the regional parliament.**
+
+> **That is an urban waterfront in Ampana, not a Togean beach.** On the
+> Discovery ladder it is the **Santa Monica** end — *"a town… 13,575 mapped
+> features within 2 km"* — and it is **removed from the Togean list entirely**
+> rather than scored, because it was never in the Togeans.
+>
+> ⚠️ **This is the Pantai Liang error again** — a real place filed under the
+> wrong administrative unit by a source, and carried forward by me. It is the
+> fourth instance: Liang under Aru, Pulau Moa under Seram, Mahumalalang under
+> Bima, **and now Marina and Karang Lestari under the Togeans.**
+
+### ⚠️ Tipae and Tanjung Capurang — unproven, and that is the answer
+
+**Both searched directly, both targeted, both came back with a register entry
+and nothing else.**
+
+| | What exists |
+|---|---|
+| **Pantai Tipae** | *"Pasir putih yang bersih dan indah serta air laut yang jernih, cocok untuk berjemur dan berenang"* — which is **Colour ~8 if true**. But the sources are **2014–2016, about a decade old**; there is **nothing on crowd, build, fee or facilities**; and ⚠️ **the sources disagree on where it even is** — one places it in *Desa Bomba, Kecamatan Una-Una*, though **Bomba is a homestay village on Batudaka** |
+| **Pantai Tanjung Capurang** | ⭐ ***One single mention, in one 2016 article***, listing it among white-sand beaches. **No access, no facilities, no condition, no water description** |
+
+> **Rule 21 — a name in an official register is a name, not a lead.** Tojo
+> Una-Una has ***34 beach tourism objects per BPS 2023***, and the tourism
+> registers list them the way an inventory lists assets: a name, a district, no
+> description. **Two targeted searches that return only the register mean the
+> place has no published substance to score** — which is the **Dai Dewa rule**
+> (*unproven after one search is a gap; after two it is an answer*) applied to
+> registers.
+>
+> ⭐ **And note what this does *not* say.** Pantai Karina came out of a register
+> too, and scored **15.5** — because a **travel narrative** then described its
+> coral visible from the shore. **The register gives you the name to search. The
+> narrative is what you score.** Where no narrative exists, the honest output is
+> *unproven*, not a number.
+
+### Six more register names, recorded not scored
+
+**Pantai Pasir Putih Matako · Pantai Keke · Pantai Lindo · Pantai Tampo ·
+Pantai Bambu**, all given as *"one hour by motorboat from Tojo Una-Una"*, plus
+**Pulau California**. **Every one is a register entry with no description**, so
+on rule 21 they are logged and not searched further.
+
+### Where the Togeans finish
+
+**Seven things scored across two passes, and the archipelago yields exactly
+one entry:**
+
+| | /20 |
+|---|---|
+| **Pantai Karina** | **15.5** ✅ |
+| **Pulau Malenge** | 14.5 ❌ |
+| **Danau Mariona** | 14 ❌ |
+| **Pulau Kadidiri** | ≤13.5 ❌ |
+| **Pulau Una-Una** | ~11 ❌ |
+| **Kabalutan** | unscorable |
+| **Karang Lestari · Marina** | ❌ **not in the Togeans at all** |
+
+**A national park, nineteen designated islands, ~30 dive sites, 262 coral
+species, 34 registered beaches — and one beach over the bar, carried on
+six-year-old sources.** The Togeans are a place people *stay*, and this scale
+measures places you *find*.
