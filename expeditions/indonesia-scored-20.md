@@ -6134,7 +6134,7 @@ cave cost Susundeng its colour, and sinkhole drainage may yet empty Lemelu.
 | **Pantai Mandel** *(Totikum, Banggai Kepulauan)* | 6.5 | 8 | **14.5** | ❌ Cut, borderline |
 | **Teluk Kawalu** *(Luk Panenteng, Banggai Kepulauan)* | 6 | 8 | **14** | ❌ Cut |
 | **Air Terjun Kamumu** *(Luwuk Utara, Banggai)* | 6.5 | 7 | **13.5** | ❌ Cut, **and it may fail the gate** |
-| **Danau Paisu Pok** | — | — | **13** | ❌ Already cut in pass 60 |
+| **Danau Paisu Pok** | 6.5 | 7 | **13.5** | 📌 **Corrected in pass 62 and INCLUDED on Zac's call** |
 
 **288 → 289.** *(Paisupok was the fifth name and was scored last pass.)*
 
@@ -6170,7 +6170,7 @@ Kecamatan Bulagi Utara* — the designated ***Desa Wisata***.
 
 | | /20 | What the designation bought |
 |---|---|---|
-| **Danau Paisu Pok** | **13** | Ticket booth, toilets, changing rooms, equipment rental, MSMEs, one-hour slots |
+| **Danau Paisu Pok** | **13.5** | Ticket booth, toilets, changing rooms, equipment rental, MSMEs, one-hour slots |
 | **Pantai Poganda** | **14.5** | Restrooms, car park, **a restaurant**, bamboo shelters, **swings for photographs** |
 | **Teluk Kawalu** | **14** | ⭐ ***SUP hire on the beach*** |
 
@@ -6246,3 +6246,199 @@ re-check: even clearing the gate at Colour 8 it reaches 14.5.
 searching in one island group**, and it is the sign the columns are
 discriminating rather than drifting. **The two that cleared had no fee booth.
 The six that did not, all had one.**
+
+---
+
+## PASS 62 — FIVE MORE NAMES. TWO WERE SPELLINGS, AND LUK PANENTENG REACHES FOUR
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Oyama** *(Banggai Laut)* | 8.5 | 8.5 | **17** | ✅ **Already scored — no change** |
+| **Danau Mariona** *(Togean, the jellyfish lake)* | **8.5** | **5.5** | **14** | ❌ Cut on the water |
+| **Mata Air Paisu Batango** *(Luk Panenteng)* | 6.5 | 7.5 | **14** | ❌ Cut |
+| **Air Terjun Piala** *(Luwuk, Banggai)* | **5** | 7.5 | **12.5** | ❌ Cut — the worst Discovery in Banggai |
+| **Kabalutan** *(Togean)* | — | — | — | ⚠️ **UNSCORABLE, not cut** |
+
+**289 stands. Nothing cleared.**
+
+### Two names were spellings, and rule 19 now has three instances
+
+| Asked as | Actually | What it changed |
+|---|---|---|
+| **"Kabulatan"** | ***Kabalutan*** | From an unknown island to **a Bajo stilt village** — a different category entirely |
+| **"Paila" waterfall** | ***Air Terjun Piala*** | From unfindable to **the single most visited attraction in Luwuk** |
+
+> **Rule 19 — *suspect the spelling before you suspect the claim* — has now
+> fired at Ayau/Ayu, and twice in one message here.** It is the cheapest rule in
+> the file and the highest-yield: **both of these returned nothing at all on the
+> name as given, and full dossiers one letter away.**
+
+### ❌ Danau Mariona 14 — the jellyfish lake, and it is the Adventure ruling's test case
+
+**Discovery 8.5 is fully earned**, and nothing in the research argues it down:
+
+| | |
+|---|---|
+| **The arrival** | **45 minutes by *katinting*** — a small outboard — from Pelabuhan Wakai, Desa Katupat or Pulau Kadidiri. **Weather-dependent** |
+| ⭐ **Getting in** | **Two ways: swim and scramble over rocks, or walk 150–200 m over a hill through the trees.** *Getting into the water is part of the feeling* |
+| **Build** | **Fee Rp35,000.** And the official provincial tourism record, updated 2021, lists the jetty as ***"rusak berat"*** — **severely damaged** |
+| **Rules** | ⭐ **No sunscreen, no fins.** An ecosystem restriction, which is a hard constraint on numbers |
+| **The animals** | **Two stingless species — *Mastigias papua* and *Aurelia aurita*** — reddish, orange, purple-tinged and transparent white |
+
+**Colour 5.5 is what cuts it, and the sources are unambiguous once asked
+directly:**
+
+- ***"Airnya berwarna hijau tua"*** — **dark green**
+- ***"Hijau kebiruan, tenang, dan tampak tertutup rapat oleh dinding pepohonan"***
+- ⭐ ***"Di sekeliling Danau Mariona ditumbuhi pepohonan mangrove, membuat warna hijau menjadi sangat dominan"*** — **ringed by mangrove, making green overwhelmingly dominant**
+- ***"Air payau cenderung agak keruh"*** — **brackish, tending somewhat murky** — against one source claiming *"sangat jernih"*
+
+⚠️ **And a measurement trap avoided: the 30–40 m visibility figure that turns up
+beside this lake is for the Togean *sea*, not the lake.** Quoting it here would
+have been the Wayag error — a number pinned to the wrong place.
+
+> **This is the Colour ladder landing exactly where it already says it does.**
+> **Uzi sits at 5 on *"mangrove and seaweed farming"*,** and the rule is in the
+> file: ***biological richness predicts optical poverty.*** A lake that holds
+> millions of jellyfish holds them **because** it is nutrient-dense and
+> mangrove-fringed. The DNA's own words are *"not blue, not green"* — emerald
+> qualifies, **dull mangrove green does not.**
+
+> ⭐ **And this is the test case for the ruling against an Adventure column, so
+> state it plainly.** Swimming in a lake full of stingless jellyfish is one of
+> the best things you could do in Indonesia, and **the scale gives it 14.** That
+> is not the scale failing — `CLAUDE.md` forbids an Adventure column precisely
+> because *"any countable version of it rewards places with a dive centre"* and
+> *"would fight Discovery on every place worth having."* **The jellyfish are a
+> fact in the description. They are not a number.** The water is dark green, and
+> Colour is a column.
+
+⚠️ **The crocodile gate applies and was asked.** Mariona is **brackish *and*
+mangrove-fringed** — both categories `CLAUDE.md` names. **No evidence of
+crocodiles was found**, and per Zac's calibration absence of evidence removes
+nothing. **Recorded as asked, not as cleared.**
+
+### 🔴 Luk Panenteng reaches FOUR water bodies, and all four are cut
+
+**Mata Air Paisu Batango is in Desa Lukpanenteng, Kecamatan Bulagi Utara** —
+the same village as Paisu Pok, Poganda and Kawalu.
+
+| Luk Panenteng, one village | /20 | |
+|---|---|---|
+| **Danau Paisu Pok** | **13** | Ticket booth, changing rooms, rental, MSMEs, one-hour slots |
+| **Pantai Poganda** | **14.5** | Restaurant, car park, photo swings |
+| **Teluk Kawalu** | **14** | SUP hire on the beach |
+| **Mata Air Paisu Batango** | **14** | Jetty, footpath, huts, bathrooms |
+
+**Four water bodies. One village. Not one of them clears 15.** And **Lemelu 16**
+sits in the next subdistrict with none of it.
+
+> **A designated *Desa Wisata* has now produced four consecutive sub-bar
+> scores.** This is no longer a rule with an example; it is a rule with a
+> controlled experiment — **same island, same limestone, same water chemistry,
+> and the only variable is whether the village was funded to build on it.**
+
+### ❌ Mata Air Paisu Batango 14 — and the one thing in its favour is real
+
+**Colour 7.5.** ***"Kejernihan air Paisu Batango membuat warnanya tampak biru
+dari permukaan"*** — the clarity makes it read **blue** from the surface, and the
+blue shifts with light and weather. **Depth 2–5 m**, which clears the swim gate
+comfortably. The water rises ***from crevices in giant rocks***, spring-fed out
+of dense forest. **Blue, though — not turquoise**, and nobody uses *toska* or
+*pirus* of it.
+
+**Discovery 6.5.** ⭐ ***No entry fee at all*** — *"tidak dikenakan biaya
+apapun"* — which in this village is remarkable and is why it is not lower. But
+the facilities list is **a jetty, a footpath, huts and bathrooms**, it is
+marketed as a ***"wisata pemandian"*** — a bathing place — and the distance is
+**unresolved**: one source says *3.5 km* from Salakan and another *3.5 hours*.
+
+⚠️ **The gate was asked here too.** One source states the water at this site is
+***a mix of sea, brackish and fresh*** — so it is a brackish site by its own
+description. **No crocodile evidence found.**
+
+### ❌ Air Terjun Piala 12.5 — the worst Discovery score in Banggai, and it is the favourite
+
+**Colour 7.5 is decent:** ***"kolam alami berwarna biru kehijauan jernih"*** — a
+natural pool, clear blue-green, ***"bersumber langsung dari mata air di dalam
+hutan belantara."*** Stepped like a staircase.
+
+🔴 **Discovery 5, and every fact pushes the same way:**
+
+| | |
+|---|---|
+| **Distance** | ***4 km from central Luwuk. Under 20 minutes.*** The regency capital |
+| **Status** | ***"Wisata favorit di Luwuk Banggai"*** — the **favourite** |
+| **Fame** | ⭐ ***"Bikin artis hingga menteri terkesima"*** — it has astonished celebrities **and a government minister** |
+| **Trajectory** | ⭐ ***"Kian diminati wisatawan"*** — **increasingly in demand**, stated by the source itself |
+| **Build** | **Ticket Rp5,000** and ⚠️ **opening hours 07:30–17:00 daily.** Listed on AllTrails and trip.com |
+
+> **Three rules converge and none of them disagrees.** *Distance from the
+> provincial capital predicts failure better than any other single fact* — 4 km
+> is the shortest in the catalogue. *A place with a closing time has a gate, a
+> keeper and a fee.* And **a national award is a crowd signal, not an
+> endorsement** — a ministerial visit is that signal in its purest form.
+> **12.5.** It is a genuinely pretty waterfall and it is the town's park.
+
+### ⚠️ Kabalutan — UNSCORABLE, not cut
+
+The one source describes ***"pemukiman orang Bajo di Kabalutan"*** offered as
+***wisata budaya*** — a **Bajo sea-nomad stilt settlement**, visited as cultural
+tourism. **No source describes a beach, a water colour, clarity or swimming.**
+
+**It is a village, not a water body**, so it takes the Tokobao / Kampenaune /
+Lintea treatment: ***unscorable, not cut.*** Scoring it would be the Vundwe
+error run forwards — inventing a water body from an island group's reputation.
+
+### Three new Togean leads, found while looking for Kabalutan
+
+| | Why |
+|---|---|
+| ⭐ **Pantai Karina** | ***"Pantai yang sangat sepi pengunjung"*** — very few visitors — **with coral visible from the shore.** The best unscored lead in the Togeans |
+| **Pantai Tipae** | White sand, no detail |
+| **Pantai Tanjung Capurang** | White sand, no detail |
+
+*Togean fees for context: Kadidiri Rp50,000–150,000, Una-Una Rp20,000–50,000.*
+
+### 📌 Paisu Pok — Zac wants it in. It goes in, and the score does not move
+
+**His words: *"I want to include paisupok it's so cool I feel obliged to."***
+
+**It goes in the itinerary. The score stays 13.5, and those two facts do not
+conflict** — `CLAUDE.md` separates them explicitly, and there is a precedent
+with its own name: **Nakupenda sits at Discovery 6 and stayed on the Zanzibar
+itinerary, cut to thirty minutes rather than dropped.** *The catalogue ranks.
+The itinerary builds.*
+
+**And the better precedent is Elafonissi.** It scores **14** — under the bar —
+and Zac **rated it standing in it**, and the file already admits what is going
+on there:
+
+> *"Something in his judgement is carrying that place which no input in this
+> file asks about, and the best candidate is the one he named himself — how big
+> and how beautiful the world around the water is. It is not scored. It is
+> real."*
+
+**A place can be worth going to and score under 15.** That is the honest
+position, it is already written down, and Paisu Pok is now its second instance.
+
+### 🔄 And one correction in Paisu Pok's favour, on Zac's own rule
+
+**Pass 60 scored its Crowd on the wrong dates.** The numbers used were **~2,000
+in a day (2019)** and **1,001 over Eid 2023** — *both holidays.* But
+`CLAUDE.md` is explicit that **Crowd is scored on the dates being planned**, and
+counting the crowd per day in the holiday month was **Zac's own correction** to
+this method.
+
+**On an ordinary weekday the cap is 100 people per day — Crowd band 1.**
+
+| | Pass 60 | Corrected |
+|---|---|---|
+| Discovery | 6 | **6.5** |
+| Colour | 7 | 7 |
+| **/20** | **13** | **13.5** |
+
+**It still does not clear**, and the reason is worth stating because it is not
+the crowds: **what holds Paisu Pok down is the ticket booth, the changing rooms,
+the equipment rental, the MSMEs and the one-hour slots.** Build does not have a
+season. **13.5, and in the itinerary anyway.**
