@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **288** |
+| **At 15+** | **289** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **288** |
+| **At 15+** | **289** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -6123,3 +6123,126 @@ on the swings and the restaurant rather than on the water, which is the
 four:** pale carbonate gave Lemelu and Poganda their blue-green, a roofed karst
 cave cost Susundeng its colour, and sinkhole drainage may yet empty Lemelu.
 **Read the geology first and the three scores follow.**
+
+---
+
+## PASS 61 — FIVE NAMES FROM ZAC. ONE IN AT 17, AND A RULE PROVEN AT VILLAGE SCALE
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Tanjung Gundul** *(Banggai **Laut**)* | **8.5** | **8.5** | **17** | ✅ **IN** |
+| **Pantai Mandel** *(Totikum, Banggai Kepulauan)* | 6.5 | 8 | **14.5** | ❌ Cut, borderline |
+| **Teluk Kawalu** *(Luk Panenteng, Banggai Kepulauan)* | 6 | 8 | **14** | ❌ Cut |
+| **Air Terjun Kamumu** *(Luwuk Utara, Banggai)* | 6.5 | 7 | **13.5** | ❌ Cut, **and it may fail the gate** |
+| **Danau Paisu Pok** | — | — | **13** | ❌ Already cut in pass 60 |
+
+**288 → 289.** *(Paisupok was the fifth name and was scored last pass.)*
+
+### ✅ Pantai Tanjung Gundul 17 — and it has the thing the DNA asks for
+
+| | |
+|---|---|
+| **Colour 8.5** | ⭐ ***"Airnya sangat jernih dengan gradasi biru dan toska"*** — very clear, with a gradation of blue and **turquoise**. ***Toska* is the word**, used by an independent source and not an operator |
+| **The bottom** | ⚠️ ***White gravel, not fine sand*** — *"kerikil putih"*. Several sources say sand; the better ones say gravel. **It does not matter optically**: gravel is the same pale carbonate returning the same light, and the arch and reef are what you swim over |
+| **Discovery 8.5** | A **karst headland**, nothing built found in any source, no fee, *"pesona sunyi"*. **A boat is required** — the final crossing from Desa Pasir Putih is **~15 minutes at Rp50,000 a head**, or Rp500,000–1,000,000 for a day boat shared |
+| **Getting to Banggai Laut at all** | **8 hours by ferry from Luwuk**, or a few hours by speedboat. This is not a casual add-on |
+| ⭐ **What there is to do** | ***A rock arch big enough to swim through at the right tide.*** Plus snorkelling and diving over live reef |
+| **When** | **Morning, at low tide**, in the **dry season May–September** |
+
+> ⭐ **The arch is why this scores where it does, and it is not a Colour or a
+> Discovery input.** `CLAUDE.md` forbids an Adventure column and says the
+> adventure *"gets written down, as a fact in the description rather than a
+> number"* — the cave walk at Niamembe, the rock at Seitan *"high enough to
+> jump from"*. **A limestone arch you swim through at the right tide is that
+> fact for Tanjung Gundul**, and it is the DNA's *"something to do when you get
+> there rather than something to look at"* in its purest form.
+
+⚠️ **One standing discount, and it is why this is 8.5 and not 9.** A **new
+airport in Banggai Laut** was reported as due for inauguration. *Where it is
+heading, not only where it is* — an 8-hour ferry is most of what protects this
+place, and an airport removes it. **Re-check before building an itinerary
+around it.**
+
+### 🔴 The Luk Panenteng finding — the flagship rule at village resolution
+
+**Three of these water bodies are in one village.** *Desa Lukpanenteng,
+Kecamatan Bulagi Utara* — the designated ***Desa Wisata***.
+
+| | /20 | What the designation bought |
+|---|---|---|
+| **Danau Paisu Pok** | **13** | Ticket booth, toilets, changing rooms, equipment rental, MSMEs, one-hour slots |
+| **Pantai Poganda** | **14.5** | Restrooms, car park, **a restaurant**, bamboo shelters, **swings for photographs** |
+| **Teluk Kawalu** | **14** | ⭐ ***SUP hire on the beach*** |
+
+**All three are cut. Every one of them.** And the two that scored — **Lemelu 16**
+in the next subdistrict and **Tanjung Gundul 17** in the next regency — have a
+ticket booth between them of **nothing**.
+
+> **This is the strongest evidence in the file for the rule that a regency's
+> officially designated flagship is the worst place in it to look** — because
+> here it resolves to a **single village**. One *Desa Wisata* designation put a
+> ticket booth on the lake, a restaurant and photo swings on the beach and
+> paddleboard rental in the bay, **and all three of its water bodies fell below
+> the bar while the unfunded ones cleared it.**
+>
+> **Sharpen the rule accordingly: look at the subdistrict next door.** Not the
+> next province, not the next island — the next *kecamatan*. Development money
+> lands at village granularity, and so does its absence.
+
+### ❌ Teluk Kawalu 14 — turquoise, and a paddleboard concession
+
+**Colour 8.** ***"Air berwarna pirus"*** — *pirus* is turquoise, stated plainly.
+**Discounted to 8 rather than 8.5** because the source is a booking platform,
+and `CLAUDE.md` is explicit: *all of them say turquoise.* A social post
+independently calls the water clear with attractive reef, which is the
+corroboration, not the claim.
+
+**Discovery 6.** ***SUP hire directly on the beach*** is the Access band 2
+definition — *"loungers for hire"* — and it is the clearest "somebody sells
+this place" signal of the five. **No official source on fees, management or
+facilities exists at all**, so the Discovery is thin in both directions; the
+rental is the one hard fact and it points down.
+
+### ❌ Pantai Mandel 14.5 — borderline, and being planned
+
+White clean sand, **clear water**, live reef, snorkelling, *"tenang dan
+damai"*, simple facilities and a **Rp10,000 ticket**. **Colour 8** on the white
+sand and clarity. Best **June–September**.
+
+**Discovery 6.5.** The ladder entry is exact: ***"6 — Car park on a beach."***
+Several sources have it reachable **by car and motorbike, ~40 km from the
+regency centre**; one claims sea access only, and that conflict is unresolved —
+*where copy and geography disagree, the copy is the one selling something*, and
+here both readings come from promotional pages, so neither wins.
+
+⚠️ **And its trajectory is explicit in a way no other entry's is:** there is an
+academic thesis titled ***"Penataan Pantai Mandel di Banggai Kepulauan sebagai
+Objek Wisata"*** — *the spatial development of Pantai Mandel as a tourism
+object.* **Somebody is drawing the plans.** A thesis is not a permit, so it
+does not move the score — but it is the same class of fact as Vumawimbi's
+permitted-but-unbuilt resort, and it is recorded here for when that changes.
+
+### ❌ Air Terjun Kamumu 13.5 — and 🔴 it may not clear the Water gate at all
+
+| | |
+|---|---|
+| **The gate problem** | 🔴 ***"Setiap undakan batu membentuk kolam kecil dengan kedalaman yang relatif dangkal"*** — each rock step forms a small pool of **relatively shallow depth**, suited to **wading**. **The gate is *enough water to swim in*, and the DNA says *deep enough to swim in*.** No source says you can swim |
+| **Why it is flagged and not failed** | **Elafonissi was cut on exactly this** — *"Water 6 — look, do not swim"* — **and Zac swam.** `CLAUDE.md`: *single undated sentences no longer cut anything.* **One depth claim does not close a gate.** A tiered fall usually has one deeper plunge pool; nothing found either confirms or denies one |
+| **Discovery 6.5** | **26.5 km and ~40 minutes from Luwuk**, the regency capital, on mostly **asphalt** road. Then a **15–20 minute footpath** — ⚠️ one that ***"membelah perkebunan warga"***, splits villagers' plantations. **Ticket Rp5,000**, funding **parking and toilets** |
+| **Colour 7** | Spring-fed, *"terlihat jernih dan segar"* — clear and fresh, and **that is the only colour word any source offers.** Stepped rock pools in pine forest |
+
+**Two established rules land on it together.** **Plantation enclosure is a
+Discovery fault** — Patisoni 12.5, Weekacura 14, Ena Gera 15, and now this.
+And on Colour, a clear stepped forest waterfall with **no colour claim beyond
+*"jernih"*** is the family the DNA cuts by name: ***not
+clear-but-grey*** — which is what removed Restonica, Krka, Plitvice and the
+Soča. **13.5, cut**, and the gate flag is the reason it is not worth a
+re-check: even clearing the gate at Colour 8 it reaches 14.5.
+
+### The spread, which is the point
+
+**Seven Banggai water bodies now scored across three regencies: 17, 16, 14.5,
+14.5, 14.5, 14, 13.5, 13.** That is a **four-point spread off one week's
+searching in one island group**, and it is the sign the columns are
+discriminating rather than drifting. **The two that cleared had no fee booth.
+The six that did not, all had one.**
