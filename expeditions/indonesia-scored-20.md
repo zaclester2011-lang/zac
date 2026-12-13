@@ -9412,3 +9412,165 @@ brackish lake inside a cave)*
 | Owed at pass 67 | 62 · **Resolved 52** · **Remaining 4** |
 
 **Left: Natuna · Panambungan · Jogan · Blue Lagoon Ceningan.**
+
+---
+
+## PASS 92 — ⭐ THE WORKLIST IS FINISHED, 62 OF 62. THE BLACK-SAND BAND SET, AND BOTH CUTS RE-EXAMINED
+
+**208 at 15+. The last four resolved, none cleared.**
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pantai Jogan** *(Gunungkidul, Java)* | ~5.5 | ~6 | **~11.5** | ❌ Cut |
+| **Blue Lagoon Ceningan** | **~4** | — | **≤14** | ❌ Cut arithmetically |
+| **Pulau Panambungan** *(Pangkep)* | **~3.5** | — | **≤13.5** | ❌ Cut arithmetically |
+| **Natuna** | — | — | — | ⚠️ **A regency, not a water body** |
+
+### The last four
+
+#### ❌ Pantai Jogan ~11.5 — and it has a conflict this file has not seen before
+
+**A waterfall that drops straight into the sea.** 🔴 **No sand at all — rock and
+coral.** Swimming possible when calm, but sources advise against going out
+because of **sharp coral and large southern-coast waves.** Fee Rp5,000–15,000,
+inside the **Pantai Siung gate group.**
+
+> ⭐ **The structural problem: the waterfall and the swim want opposite seasons.**
+> **It runs dry in the dry season and flows strongly in the rains — but the
+> southern Java coast in the rains means big swell and turbid water.** **You
+> cannot have the fall and the water on the same day.**
+>
+> **That is a new category of fault — not Build, not Crowd, not Colour, but an
+> internal contradiction in the place itself.** Record it: ***where a place's two
+> attractions require opposite conditions, it has no good season.***
+
+#### ❌ Blue Lagoon Ceningan — you pay per jump to get into the water
+
+| | |
+|---|---|
+| 🔴 **The water access is a transaction** | **Jumps at Mahana Point are paid per jump: IDR 25,000 for the low platform, IDR 50,000 for the high** *(checked Nov 2026)* |
+| 🔴 **And the gate is contested** | One source states flatly ***"the lagoon is free to visit but no place to swim"***; another says admission grants swimming access |
+| **Fees** | Entry free, **but Klungkung's area fee for Lembongan and Ceningan is IDR 25,000 adult / 15,000 child, cashless** *(Oct 2026)*. **Hours 06:00–17:00** |
+
+> ⭐ **Paying per jump is the purest "somebody sells this place" in the entire
+> catalogue.** Not a ticket to the place — **a price per entry into the water.**
+> **Discovery ~4, so ≤14 at any Colour.**
+
+#### ❌ Pulau Panambungan ~3.5 — a hotel group has run the island since 2000
+
+**White sand and water clear enough to see coral, 1.5 h by boat from Paotere.**
+🔴 **And: *"rows of villas prepared by the island's managers"*, with ⭐ *Hotel
+Aryaduta Makassar, part of the Bosowa group, managing the island since 2000.***
+⚠️ One source even says it is **not open to the public**, against another saying
+open 24 hours.
+
+> **Build 4 — a resort occupying the place. And it sits on the inner Spermonde
+> shelf in the same district as Cangke, so the measured turbidity applies too.
+> Two independent cuts, either sufficient.**
+
+#### ⚠️ Natuna — a regency, and it yields one cut and one lead
+
+**It is a regency of the Natuna Sea, not a water body — the Bokan ruling.** What
+it produced:
+
+| | |
+|---|---|
+| ❌ **Alif Stone Park** ~13 | White sand, clear water and **giant granite boulders** — the Belitung condition — but ⭐ **7 km and 15 minutes from Ranai**, the regency capital, and it is on the **Dinas Pariwisata Natuna** site as a *"spot foto wajib."* **Cut** |
+| ⭐ **Pulau Senua** | **White *quartz* sand**, clean, Bunguran Timur, opposite Desa Sepempang. **No access or crowd data. A genuine lead, logged not scored** |
+| **Flights** | **Batam → Natuna daily except Sunday**, 1h–1h20, to **Bandara Ranai / Raden Sadjad** |
+
+---
+
+## ⭐ THE BLACK-SAND BAND, SET PROPERLY
+
+**Five black-sand cases have now been scored ad hoc between 5 and 6.5. Here is
+the rung, with the physics behind it.**
+
+> ⭐ **Black basaltic sand has an albedo of roughly 0.05–0.10. White carbonate
+> sand is roughly 0.5–0.7.** **A black bottom returns something like an order of
+> magnitude less light than a white one.** The Colour column is built on
+> *"sunlight returning off a pale bottom through a shallow, clear column"* —
+> **black sand removes the first term almost entirely**, and no amount of
+> clarity substitutes for it. **This is why clear water over black sand reads
+> dark grey-green, not turquoise.**
+
+| Colour | Condition | Case |
+|---|---|---|
+| **6–6.5** | **Black sand with genuinely clear water and live reef** | **Jemeluk ~6** *(reef, shrine, clear — and still only 6)* · **Ena Gera 6.5** |
+| **5.5** | **Black sand, water not described either way** | **Pulau Una-Una 5.5** |
+| **4.5–5** | **Black sand plus turbidity, sulphur or sediment input** | **Pantai Tiga Warna 5** |
+| **vs 8.5** | ⭐ ***White* gravel — same grain size, opposite albedo** | **Tanjung Gundul 8.5** |
+| **vs 7** | **Coloured gravel — pale enough to return some light** | **Kolbano 7** |
+
+> **So the ceiling for black sand is 6.5, and it is reached only with clear water
+> and reef.** ⭐ **A black-sand beach cannot clear the bar on Colour alone — it
+> needs Discovery 8.5+, which means uninhabited and boat-only.** **No black-sand
+> place in this catalogue has that combination, and that is why all five are
+> cut rather than merely low.**
+
+---
+
+## 🔴 RE-EXAMINING BOTH CUTS — ZAC HANDED ME THE CALL
+
+### Pantai Tiga Warna 12.5 — the cut stands, and confidently
+
+**Three independent negatives, and crucially *two of them are about the water,
+not the sand*:**
+
+1. **Black centre band** *(three sources, with the colour count varying from three to four)*
+2. ⭐ **"Milky water offshore"** — a **turbidity** statement, which is Colour question 2 answered directly
+3. ⭐ **Sulphur-tinged streams running into the sea** — a continuous chemical input at the foot of an active volcano
+
+> **Even if the sand reading were wrong, the milky water and the sulphur would
+> cut it.** **I am confident. The cut stands.**
+
+### Pantai Ena Gera 13.5 — the cut stands, and I am *more* confident than when I made it
+
+**Re-reading the evidence found something I had mis-filed. I treated *"butiran
+emas yang berkilau"* — glittering golden grains — as a *third* conflicting
+colour. It is not a third option.**
+
+> ⭐ **Glittering gold is what volcanic mineral sand looks like.** Mica and
+> olivine in basaltic sand glitter; **coral carbonate sand does not.** Nobody
+> describes a white coral beach as *"glittering gold."*
+>
+> **So the tally is not 3 black against 3 white. It is four sources indicating
+> volcanic sand — Metro TV *("Pantai Berpasir Hitam")*, Tribun Flores, Viva *("a
+> glossy black expanse")* and Jurnal Flores *("butiran emas")* — against two
+> travel pieces saying white.**
+
+🔴 **And the one way I could still be wrong, stated plainly:** **if the beach has
+distinct sections and the swimmable part is the white one, Colour 8 could be
+right for that section.** **No source says that.** Until one does, a beach whose
+colour four sources call volcanic is not a pale bottom. **13.5 stands.**
+
+---
+
+### ⭐ THE RECOVERY IS COMPLETE
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | ⭐ **62 — all of them** |
+| **Added at 15+** | **14** |
+| Cut | **35** |
+| Unproven / one column / unscorable | **13** |
+| **Remaining** | ⭐ **0** |
+
+**Catalogue: 208 at 15+, 168 above 15**, enumerated in
+`expeditions/INDONESIA-15PLUS.md` and `data/indonesia-15plus.csv`.
+
+**The 14 recovered entries:** Telaga Nirwana 17.5 · Menjangan 17 · Karimata 16.5
+· Durai 16.5 · Pantai Metro 16.5 · Suwehan 16.5 ⚠️ · Bair 16 · Matayangu 16 ·
+Ngurtafur 16 · Air Salobar 15.5 ⚠️ · Binangalom 15.5 · Lapopu 15.5 · Lihaga 15.5
+· Peucang 15.5 · Temawan 15 · Lohia 15 · Sorendiweri 15 ⚠️ · California 15.
+
+> ⭐ **Pass 67 projected the catalogue would land near 230 and that ~25 of the 62
+> would fail on cluster grounds. It landed at 208, and 35 were cut — but the
+> reason the projection was wrong is not pessimism.** **Fourteen entries came
+> out of a list I had already written off, and three of them came from names
+> that turned out not to exist.**
+
+**New leads generated by the recovery, not yet scored: Paisu Batongan · Kejora
+Kawalu · Mbuang-Mbuang · Matakus · Seira · Sangliat Dol · Larat · Weluan ·
+Pulau Senua.**
