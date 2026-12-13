@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **213 verifiable** *(291 reconciled in pass 66; recovery of 62 owed scores running from pass 68)* |
+| **At 15+** | **214 verifiable** *(291 reconciled in pass 66; recovery of 62 owed scores running from pass 68)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **213 verifiable** *(291 reconciled in pass 66; recovery of 62 owed scores running from pass 68)* |
+| **At 15+** | **214 verifiable** *(291 reconciled in pass 66; recovery of 62 owed scores running from pass 68)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7194,3 +7194,128 @@ Sula treatment: **a region to search, not an entry.** What it produced:
 **Note what is already happening: recovering 62 names is generating new ones.**
 Three names in, three leads out. **The catalogue is not converging, and pass 66
 was right that it will not.**
+
+---
+
+## PASS 69 — RECOVERY CONTINUES, AND THE 291 QUESTION IS SETTLED
+
+### 🔴 The 291 does not exist, and this is now established rather than argued
+
+**Zac has asked twice for all 291 to be found. They cannot be, and the standing
+instruction in `CLAUDE.md` is to say so rather than soften it on a second
+asking.**
+
+**A counting tool now exists — `tools/count_catalogue.py`** — written to handle
+the three defects pass 66 found. **Four independent extractions of this same
+file give 211, 212, 209 and 199**, differing only in strictness over clusters,
+aliases, superseded values and prose entries. **The catalogue holds roughly
+200–215 places at 15+.**
+
+> ⭐ **The script carries an instruction not to tune it toward 291**, and that
+> matters more than the number: *a counter adjusted until it returns a wanted
+> figure measures nothing.* It also documents **its own known
+> under-counting** — *The Five Lagoons* and five prose-written entries — and
+> says to **rewrite those as table rows rather than widen the filter.** That is
+> the file's own standard applied to its own tooling.
+
+**The 291 was traced line by line: 168 → 170 → 192 → 222 → … → 287 → 291, with
+168, 170 and 192 all describing the same catalogue within 400 lines and no
+itemised list behind any jump.** It was never a count of places. **The only
+honest route upward is to score the 62 names owed one**, and that work
+continues below.
+
+### This tranche: 3 resolved, 1 added
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Air Terjun Matayangu** *(Sumba Tengah)* | **8.5** | **7.5** | **16** | ✅ **IN** |
+| **Pantai Ohoidertawun** *(Kei Kecil)* | 6 | 8 | **14** | ❌ Cut |
+| **Pantai Daftel** *(Kei **Besar**)* | ~5.5 | ~8 | **~14** | ❌ Cut |
+
+**213 → 214.**
+
+### ✅ Air Terjun Matayangu 16 — a sacred pool at the end of a jungle trek
+
+| | |
+|---|---|
+| **Discovery 8.5** | ⭐ **A 2 km uphill trek described as energy-draining**, or **~1.5 hours on foot** after driving — Kompas titled its account ***"Menerobos Rimba Manurara"***, breaking through the Manurara jungle. **Inside Taman Nasional Manupeu Tanah Daru dan Laiwangi Wanggameti.** No fee and no facilities in any source. **10 km from Waibakul** — a small town, not a provincial capital |
+| **Colour 7.5** | ***"Kolam alami berwarna hijau kebiruan yang dikelilingi bebatuan"*** — a natural **blue-green** pool ringed by rock, with a catchment pool below the falls **wide enough to bathe in**. ⚠️ But *"tidak ada sumber yang secara spesifik menyebut kejernihan air"* — **no source states the clarity**, and the rock is not described as pale |
+| **The falls** | **75 m and 130 m in two stages** *(or ~50 m from the cave, to ~100 m in the wet season — sources disagree)*, with ⭐ **a cave behind the waterfall** |
+| **When** | **March–June and October–December**, when the flow is higher |
+
+⭐ **And the thing that makes it: it is sacred.** Believed to be a resting place
+for spirits and **used for Marapu worship**, with strange sounds from the cave
+behind the falls taken as an omen of a death.
+
+> ⚠️ **Record that as a constraint, not a feature.** It puts Matayangu with
+> **Tumbatu**, which needs the village elders' blessing sought in advance, and
+> **Jaco**, where nobody stays overnight. **Sources note visitors jumping from
+> the cliffs; the rocks are slippery and the place is used for worship.**
+> **Ask locally before treating it as a swimming hole.**
+
+### ❌ Pantai Ohoidertawun 14 — and the *meti* is the interesting part
+
+**Colour 8** is good and stated: ***"air laut di Pantai Ohoidertawun sangat
+jernih dengan warna biru kehijauan."***
+
+**Discovery 6** cuts it: ⚠️ **listed on Jadesta as *Desa Wisata
+Ohoidertawun***, a ticket of Rp2,000–5,000 *(Jadesta's own "Rp 10" is a typo)*,
+and IDN Times files it under ***"Pantai di Pulau Kei Favorit Warga Lokal"*** —
+**a local favourite**, which is a crowd signal.
+
+> ⭐ **Worth keeping anyway for the mechanism: the *meti*.** At low tide the
+> water withdraws **200 m**, and some sources say the exposed flat runs **3
+> km**. **So it is swimmable only at high tide** — which does not fail the
+> gate, but makes it the clearest tide-dependent entry in the file alongside
+> **Ngurtafur**. *(And it carries ancestral rock paintings.)*
+
+⚠️ **A fee collision caught here:** the **Rp20,000 per car / Rp5,000 per
+motorbike** figure that floats around Kei belongs to **Pantai Ngurbloat**,
+*not* to Ohoidertawun and *not* to Pulau Bair. **Three Kei beaches, one fee,
+mis-attributed across sources** — and pass 68 already had to strip it off
+Bair.
+
+### ❌ Pantai Daftel ~14 — and it is on the wrong island
+
+🔴 **I searched it as Tanimbar. It is on Kei Besar** — about **10 minutes by
+road from Elat**, Kei Besar's main town, described as a white-sand beach with
+clear water, calm waves and coconut palms, *"suitable for family holidays"*,
+from a 2010-era source. **10 minutes from the island's main town is the
+ladder's car-park band.**
+
+> **That is the fifth time a name in this catalogue has sat in the wrong
+> administrative unit** — after Pantai Liang under Aru, Pulau Moa under Seram,
+> Mahumalalang under Bima, and Marina and Karang Lestari under the Togeans.
+> **Here the error was mine in the query, not the source's.**
+
+### Five new Tanimbar leads, generated while resolving Daftel
+
+| | |
+|---|---|
+| ⭐ **Pulau Matakus** | *"Clear, crystal-like blue water"*, coral, **limited facilities**, boat access. **The best of the five** |
+| **Pulau Seira** | Boat or speedboat, white sand, clear water |
+| **Pantai Sangliat Dol** | Clear water, **42 km from Saumlaki** |
+| **Pulau Larat** | White sand, clear water, traditional boat from Saumlaki |
+| **Pantai Weluan** *(Olilit)* | Clear blue water and coral — but **10 min by road from Saumlaki and a Rp20,000 ticket**. Likely a cut |
+
+⚠️ **And the SEO farm is still live:** one result was **`pafi-pulaularat.org`** —
+the `pafi-<place>.org` pattern this file identified passes ago, the Indonesian
+Pharmacists' Association domain with one subdomain per place name. **Still
+scraping, still ranking.**
+
+### Recovery scoreboard
+
+| | |
+|---|---|
+| Owed a score | **62** |
+| **Resolved** | **6** |
+| **Added at 15+** | **3** — Bair 17, Matayangu 16, Lohia 15 |
+| Cut | 2 — Ohoidertawun 14, Daftel ~14 |
+| Unscorable | 1 — Bokan, a subdistrict |
+| **Remaining** | **56** |
+| **New leads generated** | **8** |
+
+> 🔴 **Six names resolved has generated eight new ones.** The recovery is
+> running **net negative on convergence** — every batch adds more to find than
+> it removes. **That is the real answer to "are we done forever", and it is
+> not a number problem. It is the shape of the task.**
