@@ -9198,3 +9198,93 @@ branches at several locations in Tomia** — a national budget chain.
 
 **Catalogue: 208 at 15+.** **Left: Natuna · Liukang Loe · Panambungan · Sebayur ·
 Jemeluk Bay · Gangga · Jogan · Blue Lagoon Ceningan — plus Peucang's colour.**
+
+---
+
+## PASS 90 — A GROUP OF FOUR, ALL CUT. AND LIKUPANG TURNS OUT TO BE A SUPER-PRIORITY DESTINATION
+
+**210 stands.** *(Confirmed three ways before this pass: the script's own count, the CSV's 210 data rows, and the index TOTAL line — all agreeing, with Peucang included.)*
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Gangga** *(Likupang Barat)* | **~4** | — | **≤14** | ❌ Cut arithmetically |
+| **Pulau Sebayur** *(Komodo)* | **~3** | — | **≤13** | ❌ Cut arithmetically |
+| **Jemeluk Bay** *(Amed, Bali)* | **~3.5** | **~6** | **~9.5** | ❌ Cut decisively |
+| **Pulau Liukang Loe** *(Bira, Bulukumba)* | 6 | 8 | **14** | ❌ Cut |
+
+### 🔴 The finding that matters beyond these four: Likupang is a *Destinasi Wisata Super Prioritas*
+
+**Searching Pulau Gangga returned a headline I should have found three passes
+ago: *"5 Hotel dan Resort Mewah di Destinasi Wisata **Super Prioritas**
+Likupang"*** — and a second piece listing ⭐ **eight luxury hotels and resorts in
+Likupang, one with a golf course overlooking the sea.**
+
+> ⭐ **Likupang is one of Indonesia's five *Destinasi Super Prioritas* — the top
+> tier of national tourism development, with Borobudur, Mandalika, Labuan Bajo
+> and Lake Toba.** This file has cut places for being a *regency* flagship and a
+> *provincial* designation. **This is the national tier, with state budget
+> behind it.**
+
+⚠️ **And it bears directly on Pulau Lihaga 15.5, which is inside it.** The score
+is **not moved**, and the reason is the distinction pass 80 drew at Matako:
+
+> **Access question 1 asks what is in view *from the water*. Nothing is built on
+> Lihaga — the eight luxury hotels and the golf course are on the mainland,
+> across a 40-minute crossing.** The present fault is nil.
+>
+> 🔴 **But record it plainly: Lihaga is now the most development-exposed entry in
+> this catalogue.** Viral, inside a national super-priority zone with hotels
+> already built, and served by a free weekend ferry. **It is a capacity-capped
+> 15.5 today and the capacity is the only thing holding it there.**
+
+### ❌ Gangga ~4 and Sebayur ~3 — both resort islands
+
+| | |
+|---|---|
+| **Gangga** | 🔴 **Populated** — a village, **Stasi Stella Maris church** and **Gangga Pier** — with **Gangga Island Resort & Spa**, a 4-star property on the southern tip *(also branded Lotus Gangga Island)*. Most other stays are in residents' homes. *Pantai Panjang Gangga* has white sand and clear water, and it cannot matter at Discovery 4 |
+| **Sebayur** | 🔴 **Komodo Resort & Diving Club** — private beach, **pool, spa and beach bar**, 1.5 h by boat from Labuan Bajo. ⭐ **And the house reef is *"controlled and regulated by Komodo Resort's management and staff"*, with a resort-enforced no-diving rule.** That is **Tolandono exactly**, which went 26 → ~12 because a dive resort controls access |
+| ⚠️ **Sebayur's trajectory** | ***"Hilltop Komodo Resort, our second property on the island, opening in April 2027"*** — **a second resort, dated** |
+
+### ❌ Jemeluk Bay ~9.5 — the lowest score in the entire recovery
+
+**Warungs on the beach, dive shops clustered round the bay including *"Ecodive
+Bali at Jemeluk, the area's oldest dive center (1997)"*, gear rental at IDR
+30,000–100,000 a day, and one guide referring to *"the crowded beach below."***
+
+🔴 **And the Colour mechanism finishes it: Amed is black sand.** A source title
+reads ***"Amed Bali: Snorkeling, Diving & Black Sand Beaches"***, and Jemeluk's
+shoreline is described as **pebbled**. ⭐ **That is the Una-Una mechanism — a dark
+bottom cannot return turquoise** — and it is why this scores below everything
+else resolved in the recovery. *(The underwater shrine marked by a white PVC
+tube is a genuine curiosity and changes nothing.)*
+
+### ❌ Pulau Liukang Loe 14 — the closest of the four
+
+⭐ **Wonderful Indonesia's headline is the best thing about it: *"Snorkeling
+Jernih yang Sering Luput dari Keramaian Bira"*** — clear snorkelling that often
+escapes Bira's crowds. **White sand described as clean and soft**, clear water,
+and **turtles** *(MyTrip: "Yuk Berenang Bareng Penyu")*. **Colour 8.**
+
+🔴 **Discovery 6:** **15–20 minutes by *katinting* or speedboat from Pantai
+Tanjung Bira** — one of South Sulawesi's busiest beach towns — and ⭐ **on the
+island itself there are several locally-run homestays and warungs serving fresh
+seafood**, with **Ocean Holiday Liukang** and **Anda Bungalows** named.
+
+> ⚠️ *"Sering luput dari keramaian Bira"* **is a comparative crowd claim, which
+> rule 10 says is not a crowd figure** — and it is comparative against a place
+> four to five hours from Makassar that fills with Makassar's weekend traffic.
+> **Escaping Bira's crowds is not the same as having none.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **52** |
+| **Added at 15+** | **14** |
+| Cut | **31** |
+| Unproven / open | **12** |
+| **Remaining** | **4** — **Natuna · Panambungan · Jogan · Blue Lagoon Ceningan** |
+
+**Catalogue: 210 at 15+**, saved to `expeditions/INDONESIA-15PLUS.md` and
+`data/indonesia-15plus.csv`.
