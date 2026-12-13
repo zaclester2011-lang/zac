@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**169 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
+**172 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -16,12 +16,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 |---|---|
 | **18** | 5 |
 | **17.5** | 12 |
-| **17** | 20 |
+| **17** | 21 |
 | **16.5** | 38 |
 | **16** | 24 |
-| **15.5** | 38 |
-| **15** | 32 |
-| **TOTAL** | **169** |
+| **15.5** | 39 |
+| **15** | 33 |
+| **TOTAL** | **172** |
 
 ---
 
@@ -48,7 +48,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Takabonerate  ⛔ **scored but not in the buildable set**
 - Telaga Nirwana  ⚠️ **flagged — see the pass that scored it**
 
-## 17 — 20
+## 17 — 21
 
 - Danau Anggi Gida
 - Danau Balbullol
@@ -63,6 +63,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Oyama
 - Pantai Tanjung Gundul
 - Pulau Ai
+- Pulau Bitila (Boalemo, Gorontalo)  ⚠️ **flagged — see the pass that scored it**
 - Pulau Koon
 - Pulau Menjangan  ⚠️ **flagged — see the pass that scored it**
 - Pulau Ri'i Ta'a
@@ -139,7 +140,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Liwo  ⚠️ **flagged — see the pass that scored it**
 - Pulau Rani
 
-## 15.5 — 38
+## 15.5 — 39
 
 - Air Terjun Inih
 - Air Terjun Jeruk Manis
@@ -167,6 +168,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Tolundadu
 - Pantai Tonweru
 - Pantai Watotena
+- Pantai Watu Bella (Lamboya, Sumba Barat)
 - Pasir Timbul Nain
 - Pulau Busak
 - Pulau Karampuang
@@ -180,7 +182,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango
 - Teluk Sarawandori
 
-## 15 — 32
+## 15 — 33
 
 - Air Terjun Cunca Rami
 - Air Terjun Haratai
@@ -200,6 +202,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Leuwi Tonjong
 - Mata Jitu
 - Mulut Seribu
+- Pantai Bean (Buyasuri, Lembata)
 - Pantai Moale
 - Pantai Rae Mea
 - Pantai Sorendiweri  ⚠️ **flagged — see the pass that scored it**

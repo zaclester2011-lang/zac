@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **169 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **172 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **169 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **172 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7350,9 +7350,9 @@ scores corrected by hand — all six stated below the table.
 
 **Balbulol** · **Karawapop** · **Kepulauan Asia** ⛔ · **Kepulauan Mapia** ⛔ · **Laguna Tobelo** · **Misool** · **Moromaho** · **Pulau Anano** · **Pulau Meko** · **Pulau Salando** · **Takabonerate** ⛔ · **Telaga Nirwana** ⚠️
 
-### 17 — 20
+### 17 — 21
 
-**Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Gua Allo** · **Kiti Kiti** · **Laguna Mahumalalang** · **Lenmakana** · **Pantai Lingal** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pulau Ai** · **Pulau Koon** · **Pulau Menjangan ⚠️** · **Pulau Ri'i Ta'a** · **Pulau Venu** · **Rondo** · **Teluk Toran** · **Yeben** ⚠️
+**Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Gua Allo** · **Kiti Kiti** · **Laguna Mahumalalang** · **Lenmakana** · **Pantai Lingal** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pulau Ai** · **Pulau Bitila** *(Boalemo, Gorontalo)* ⚠️ · **Pulau Koon** · **Pulau Menjangan ⚠️** · **Pulau Ri'i Ta'a** · **Pulau Venu** · **Rondo** · **Teluk Toran** · **Yeben** ⚠️
 
 ### 16.5 — 38
 
@@ -7362,15 +7362,15 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Sarang Walet** · **Air Terjun Tanggedu** · **Danau Ayamaru** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kali Biru** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Mandorak** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bunta** · **Pulau Kelapa** · **Pulau Liwo** ⚠️ · **Pulau Rani**
 
-### 15.5 — 38
+### 15.5 — 39
 
-**Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Lapopu** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Wafsarak** · **Akrema** · **Atecru** · **Batu Dinding** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Friwen Wall** · **Goa Berlian** · **Mursala** · **Pantai Abadi** · **Pantai Karina** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lambu / Pink Lambu** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pantai Watotena** · **Pasir Timbul Nain** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Lihaga** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Peucang** · **Pulau Tabailenge** · **Pulo Dua** · **Taman Laut Olele** · **Tanjung Gorango** · **Teluk Sarawandori**
+**Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Lapopu** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Wafsarak** · **Akrema** · **Atecru** · **Batu Dinding** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Friwen Wall** · **Goa Berlian** · **Mursala** · **Pantai Abadi** · **Pantai Karina** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lambu / Pink Lambu** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pantai Watotena** · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Lihaga** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Peucang** · **Pulau Tabailenge** · **Pulo Dua** · **Taman Laut Olele** · **Tanjung Gorango** · **Teluk Sarawandori**
 
-### 15 — 32
+### 15 — 33
 
-**Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Panca Saneo** · **Air Terjun Tamasapi** · **Air Terjun Weekacura** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Moale** · **Pantai Rae Mea** · **Pantai Sorendiweri ⚠️** · **Pantai Sowa** · **Pantai Syota** · **Pantai Ternate** · **Pasir Timbul Rangko** · **Pulau Boki** ⚠️ · **Pulau California** · **Pulau Indo** · **Pulau Temawan** · **Pusentasi** · **Swimming Pool Cave** · **Valu Beach**
+**Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Panca Saneo** · **Air Terjun Tamasapi** · **Air Terjun Weekacura** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** · **Pantai Rae Mea** · **Pantai Sorendiweri ⚠️** · **Pantai Sowa** · **Pantai Syota** · **Pantai Ternate** · **Pasir Timbul Rangko** · **Pulau Boki** ⚠️ · **Pulau California** · **Pulau Indo** · **Pulau Temawan** · **Pusentasi** · **Swimming Pool Cave** · **Valu Beach**
 
-### **TOTAL: 169**
+### **TOTAL: 172**
 
 ## PASS 71 — SCORING THE 56 BEGINS. NUSA PENIDA, AND A 16.5 NOBODY EXPECTED
 
@@ -10170,3 +10170,87 @@ clear and cold, straight from a mountain spring")* · **Air Terjun Waeura**
 > **35. Before a name enters the index, confirm there is water you can get
 > into.** Telo is a surf resort chain, the Five Lagoons is a staircase to a
 > platform, and Laut Tinggal is pH 2 — and all three outranked Preveli.
+
+---
+
+## PASS 100 — THE 17 WITHDRAWN, SEARCHED LOCALLY. ⭐ NINE WERE REAL, AND NOT ONE WAS WHERE THE CATALOGUE SAID
+
+**Pass 99 withdrew 17 names that returned nothing and said plainly they were
+withdrawn, not disproved, because every search had been run in Indonesian
+rather than the language of the place. Zac said to search them locally. Nine
+came back.**
+
+### ⭐ What the local search actually did
+
+**It was not vocabulary that cracked them.** It was **spelling variants plus
+the regency's own name** — *Ngurlawo* for *Nguralawo*, *Batila* for *Bitila*,
+*Leppu* for *Lepu*, *Wae Ora* for *Waeroa* — and in every single case the
+catalogue had the **wrong island**.
+
+| | Catalogued as | ⭐ Actually |
+|---|---|---|
+| **Pulau Bitila** | Banggai Laut | **Boalemo, GORONTALO** — Teluk Tomini |
+| **Pantai Bean** | Tanimbar | **Buyasuri, LEMBATA** |
+| **Pantai Watu Bella** | Buru Selatan | **Lamboya, SUMBA BARAT** |
+| **Pantai Losarley** | Maluku Barat Daya | **Desa Analutur, PULAU BABAR TIMUR** |
+| **Pantai Lepu** | Maluku | **Desa Suka Mulya, Labangka, SUMBAWA** |
+| **Pulau Mandena** | Halmahera Selatan | **Pantai MANDAONG, Bacan Selatan** |
+| **Air Terjun Waeroa** · **Waeremat** | — | ⭐ **Both are AIR TERJUN WAEURA, Buru** — one place, counted twice |
+| **Air Jodoh Ninifala** | Raja Ampat / Waigeo | ⭐ **Desa Piliana, Tehoru, MALUKU TENGAH — at the foot of GUNUNG BINAYA** |
+
+> 🔴 **Nine for nine on the province being wrong.** Pass 99 found fourteen
+> relocations and called it systemic. **It is worse than that: the names that
+> returned nothing returned nothing *because they were being searched in the
+> wrong place.*** Rule 33 was right and understated.
+
+### ✅ Three go back into the index
+
+| | | |
+|---|---|---|
+| ⭐ **Pulau Bitila** ⚠️ | **17** | **Uninhabited**, designated by Boalemo regency as a marine tourism object. **White sand *"menyerupai tepung"*** — like flour — with clear bluish water and reef *"masih sangat terjaga"*. Boat 20–30 min. ***"Fasilitas belum memadai dan tidak ada penginapan di pulau."*** ⚠️ Flagged: the sources are blogs that copy each other, and they disagree on whether it sits off Desa Kramat (Mananggu) or Desa Panca (Paguat) |
+| **Pantai Watu Bella** | **15.5** | **Flanked by two large limestone cliffs**, and ⭐ **a natural cave under the cliff you can only enter at low tide** — that is something to *do*. 1.5 h from Waikabubak, part rocky road, *"serasa milik pribadi"*. Tempered: one source calls the white sand *sempit* (narrow) and another says golden |
+| **Pantai Bean** | **15** | **4 hours by road from Lewoleba** on a road *"not yet in good condition"*, vendors scarce, **quiet precisely because the access is hard** — Kompasiana calls it *"Surga yang **Terbengkalai**"*. White crystal-grained sand, clear water. Held at 15, not higher: it runs 3–5 km with an open horizon and **surfing is its most-cited draw** — rule 24 |
+
+### 🔴 Six came back real and still failed
+
+| | |
+|---|---|
+| **Pantai Losarley — 14** | ⭐ **The national tourism database settles it: operating since 2015, open daily 06.00–22.00 WIT, two public toilets.** White sand and a colour gradation, 12 km from the district centre. **A managed beach with opening hours is not a discovery** |
+| **Pantai Lepu / Leppu — 13.5** | ⭐ **Rule 28, decisively.** *"Selain pasir merica, di pantai ini juga bisa ditemukan **pasir besi (pasir hitam)**"* — pepper sand, **iron sand** and ordinary sand on one beach. The turquoise condition needs one pale bottom. A source also warns the underwater conditions around Labangka are **dangerous without preparation** |
+| **Pulau Mandena / Pantai Mandaong** | ⭐ **One kilometre south of the Tugu Zero Point in Labuha** — a town beach, known for *wisata malam* with traders selling drinks and snacks. **And pass 99's Bacan search had already found villagers digging sand there to sell as building material at Rp350,000 a cubic metre** |
+| **Waeroa + Waeremat → Waeura** | ⭐ **Two index entries for one waterfall.** Several sources put it **1 km from the centre of Namlea** with *"access very easy"*; others say an hour, or 120 km. There is a natural pool, and **no source gives the water a colour** |
+| **Air Jodoh Ninifala** | ⭐ **A spring at the foot of Gunung Binaya**, in the trailhead village for Seram's highest mountain. Kompas.id: **no visitor records and no entry fee** — genuinely untouched. But **two trees stand in the water** and **not one source describes its colour or clarity.** Discovery ~8.5, Colour unproven. One column |
+
+### ⚠️ Eight returned nothing even locally
+
+**Tolanamon · Aiwai · Nirun · Liukety · Nguralawo · Mantembu · Mincau · Mandiki.**
+
+> Each was searched twice, the second time with local spellings and the
+> regency's own name. ⭐ **Given that nine of seventeen turned out to be real
+> places filed under the wrong island, the honest reading of these eight is
+> that the catalogued location is wrong too and I have not found the right
+> one.** They stay out. They are not disproved.
+
+### ⭐ And the search kept handing over better places than the ones it was chasing
+
+| | |
+|---|---|
+| **Air Terjun Harangur** *(Kei Besar)* | **Falls into the sea, with a natural *"jacuzi"***, in a village of the same name |
+| **Air Terjun Evu** *(Langgur, Kei)* | Runs straight into the sea and is **fresh, not brackish** |
+| **Pulau Tanjung Kunyit** *(Kotabaru)* | **White sand, very clear water, turtle nesting**, 2 h by speedboat from Pelabuhan Panjang |
+| **Pulau Bandang Besar** · **Curup Perigi** · **Air Terjun Waeura** · **Pulau Mala** · **Neren Watotena** · **Weekacura** | Carried over from pass 99 |
+
+**Seven candidates, none scored.** That is the next pass, not this one.
+
+### Where it stands
+
+| | |
+|---|---|
+| **At 15+** | **172** *(169 + 3 recovered)* |
+| **Above 15** | **144** |
+| Verified | No cross-band duplicates · all band counts match · total agrees |
+
+> **36. When a name returns nothing, doubt the location before the name.**
+> Nine of seventeen "non-existent" places were real and every one was filed
+> under the wrong island. **A failed search is evidence about the catalogue,
+> not about the world.**
