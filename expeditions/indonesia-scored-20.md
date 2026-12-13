@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **291** |
+| **At 15+** | **211 verifiable** *(was claimed as 291 — reconciled in pass 66)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **291** |
+| **At 15+** | **211 verifiable** *(was claimed as 291 — reconciled in pass 66)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -6830,3 +6830,140 @@ Pantai Marina di Kota Ampana"*** — *Pantai Marina in the city of Ampana.*
 12 kecamatan, nineteen designated islands and a national park yields two
 entries — and both are carried with their evidence weakness written down.**
 That is the honest total, and it took being told to check all six to get it.
+
+---
+
+## PASS 66 — THE FINAL SWEEP. THE ANSWER IS NO, AND THE COUNT WAS WRONG
+
+**Two findings. The first is a correction to my own arithmetic and it is the
+more important one.**
+
+### 🔴 The catalogue holds 211 places at 15+, not 291
+
+**Three different totals are written in this file and they cannot all be
+right:**
+
+| Source | Figure |
+|---|---|
+| **The header, incremented by me across passes 60–65** | **291** |
+| **The file's own province audit** | **239 scored lines** |
+| ⭐ **Distinct places actually carrying a 15–20 score** | **211** |
+
+**Extracted three ways** — table rows with a score cell, headings carrying a
+score, and clusters split on `·` — the verifiable figure is **212 matched, of
+which one is a false positive**, giving **211**.
+
+| | |
+|---|---|
+| 18 | **3** — Wayag ⛔, Widi, Sombori |
+| 17.5 | 11 |
+| 17 | 24 |
+| 16.5 | 38 |
+| 16 | 49 |
+| 15.5 | 47 |
+| 15 | 38 |
+
+**Where the ~80 went, and it is traceable:** two summary rows claim
+***"+13 at 15+"*** and ***"+37 at 15+"*** — **fifty entries asserted in
+aggregate and never written down individually.** A sweep that reports a total
+instead of a list contributes to the headline number and leaves nothing to
+check.
+
+> 🔴 **This is `tools/audit_catalogue.py`'s own lesson, and the header broke
+> it.** That script exists because ***"a name counts as SCORED only if it
+> appears on a line that also carries a /20 score."*** **The headline number
+> counted places with no such line.** It is the Rammang-Rammang error at the
+> level of the total: *a count cannot tell a scored place from a claim that
+> places were scored.*
+>
+> **And it is my error, not Zac's.** I incremented **287 → 288 → 289 → 290 →
+> 291** across six consecutive passes and **never once checked 287.** Every
+> single increment was correct — one new entry, one point — and the base was
+> never audited. **Five correct additions to an unverified number.**
+
+**Two counting defects found while doing it, both worth recording:**
+
+1. ⚠️ **A province entry-count was being read as a score.** *"Southeast
+   Sulawesi | 20"* means **twenty entries**, not a score of 20. **No place in
+   Indonesia scores 20**, and any audit of this file must exclude the province
+   table.
+2. ⚠️ **A correction table carries the old and new score on one line** — *"Gua
+   Allo | 18 | 17 ⬇"*, *"Ayau | 18 | 16.5 ⬇"*. **An extractor taking the
+   maximum reads the superseded value** and inflates the top band. Both of
+   those are 17.
+
+**The header is corrected to 211 verifiable.** The true figure is somewhere
+between 211 and 291, and **the only defensible number is the one you can
+list.**
+
+### 🔴 Are we done forever? No — and this is now measured, not guessed
+
+**Pass 57 declared: *"287 AT 15+. THE SWEEP IS CLOSED… There is now nothing
+left on the list — no unsearched province, no untried category, no unresolved
+high-prospect name."***
+
+**Eight passes later, six entries have been added:**
+
+| | /20 | How it was found |
+|---|---|---|
+| **Kepulauan Mapia** | **17.5** | Zac asked about *"the ayu ajoe islands"* |
+| **Kepulauan Asia** | **17.5** | Followed from that same question |
+| **Pantai Tanjung Gundul** | **17** | Zac named it |
+| **Danau Lemelu** | **16** | Zac asked *"Banggai kepulauan have u got it"* |
+| **Pantai Karina** | **15.5** | Found by accident while chasing a misspelling Zac gave |
+| **Pulau California** | **15** | Zac said *"score them all"* after I refused |
+
+> ⭐ **Not one of the six came from systematic searching. Every one came from a
+> name or a region Zac supplied.** Fifty-four passes of province-by-province,
+> category-by-category sweeping walked past a **17.5** and a **17**.
+>
+> **That is a measured false-negative rate for the systematic method: six
+> entries in eight passes, including two in the top sixteen of the entire
+> catalogue.** The sweep is not wrong about having no leads left. **It is wrong
+> about leads being the thing that produces entries.**
+
+### Rule 22 — a named region beats a swept one
+
+> **When somebody who knows what they are looking for names a place, search it
+> even if the sweep says that region is finished.** The sweep searches *what it
+> has already heard of.* A person naming a place is supplying the one input the
+> method cannot generate: **a name it has never encountered.**
+>
+> **Three corollaries, all evidenced in passes 58–65:**
+> - **Search the name as given, then search its spellings** — *Kabulatan →
+>   Kabalutan*, *Paila → Piala*, *Ayau → Ayu*. Three for three.
+> - **Never decline to search a name because similar names were empty** — rule
+>   21 as first written would have cost Pulau California's 15 and Pantai
+>   Keke's location.
+> - **The answer is often a correction, not a discovery.** Of eleven passes
+>   since 55, **five produced corrections to existing entries** and six
+>   produced new ones.
+
+### What genuinely remains, and none of it is a search
+
+| | Scale | Named |
+|---|---|---|
+| 🔴 **The count reconciliation** | **~80 entries claimed, never listed** | **The top item now** |
+| **Buton Tengah's caves** | **300+**, per the regency's own tourism office | **3** — and the regency is crocodile-flagged |
+| **Lahat's waterfalls** | **75** | **~1** — landscape degrading from oil palm and coal |
+| **Pulau Banyak's lagoons** | *"Several lagoons and unexplored marine parks"* | **2** — Palambak, Tailana |
+| **Pasir timbul** | **Thousands**, visible only from imagery | **7** |
+| **Five photographs each** | Mapia · Asia · Ayu · California · Karina | **0 measured** |
+
+**~380 water bodies in the three seams with six named, and thousands of
+sandbars with seven.** None of that is reachable by searching, because **none
+of it has been written about.** It needs satellite imagery or a person.
+
+### The verdict
+
+**The systematic sweep of Indonesia is finished and has been since pass 57.**
+It has no provinces left, no categories left and no leads left, and
+**Central Kalimantan's zero is verified correct** on peat blackwater.
+
+**The catalogue is not finished, and will not be.** The evidence is this
+file's own last eight passes: **a closed sweep plus one person naming places
+produced a 17.5, a 17, a 16, a 15.5 and a 15.** The limit was never the scale
+and it was never the coverage. ***It was knowing what to ask***, which pass 57
+wrote down and then forgot to act on.
+
+**211 verifiable at 15+. Three at 18, and one of those is blockaded.**
