@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **203 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **204 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -782,7 +782,7 @@ to the whole country.
 **Mulut Seribu (16) and Teluk Toran (17) both need crowd evidence before
 either number is trusted.** Neither has a visitor figure.
 
-**API 2019** top three: **Tansaran Bidin** *(Bener Meriah)* · **Pulau
+**API 2019** top three: **Pulau Temawan** · **Tansaran Bidin** *(Bener Meriah)* · **Pulau
 Mursala** *(already in at 15.5)* · **Gulamo** *(Kampar)*.
 **API 2016** nominees included **Pulau Anambas** *(in, 17.5)*, **Pulau
 Karampuang** *(in, 15.5)* and **Pulau Maratua** *(in, 14.5)* — three more
@@ -7366,11 +7366,11 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
-### 15 — 40
+### 15 — 41
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 203**
+### **TOTAL: 204**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -8255,3 +8255,101 @@ different directions:**
 
 **Catalogue: 203 at 15+.** *(Bair's point moved between bands, not out of the
 count.)*
+
+---
+
+## PASS 79 — TEMAWAN 15 IN, AND A NEW MECHANISM: THE SURF BREAK
+
+### 📌 Telaga Nirwana stays at 17.5 — Zac's decision, recorded
+
+**Pass 78 named it the most movable number in the top ten and said that if it
+moved it would move down.** ⭐ **Zac decided it stays.** That is a legitimate
+call — 8.5 already sits a point below its Access band — and it is **recorded as
+decided rather than left open**, so no future pass reopens it without new
+evidence about the place itself.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| ⭐ **Pulau Temawan** *(Siantan Timur, Anambas)* | **6.5** | **8.5** | **15** | ✅ **IN, marginal** |
+| **Danau Napabale** *(Desa Lohia, Muna)* | 6.5 | 7.5 | **14** | ❌ Cut |
+| **Pantai Kertasari** *(Taliwang, W Sumbawa)* | **5.5** | 7.5 | **13** | ❌ Cut |
+
+**203 → 204.**
+
+### ✅ Pulau Temawan 15 — clears on the clarity, held down by a BUMDes
+
+| | |
+|---|---|
+| ⭐ **Colour 8.5** | ***"Lautnya yang jernih… kita tak perlu menyelam untuk menyaksikan beragam biota laut"*** — so clear you **do not need to dive** to see the marine life, and ***"cukup berdiri di tepi pantai sudah dapat melihat jelas keindahan alam bawah laut."*** **Standing on the shore you can see the reef** — the same class of concrete observation that earned Pantai Karina its Colour, not an adjective |
+| **The island** | **2.14 hectares**, ~300 m of coastline, **soft white sand on a gentle slope** |
+| **Access** | ⭐ ***"Cukup jauh lantaran rentang kendali antar pulau"*** — a fair way from Tarempa because of the inter-island distances |
+| 🔴 **Discovery 6.5** | **Run by BUMDes Batu Belah** — the village-owned **enterprise**. **Ticket Rp5,000, plus Rp2,000 to use the toilet or shower** — so there are toilets and showers. ⚠️ **Designated a provincial tourist attraction under Kepri Governor's Decree No. 1263/2022**, and Tribun Batam reported ***Anambas residents enjoying it on the second day of the Eid holiday*** |
+
+> **Calibrated against Poganda 14.5, which is the nearest comparable:** Poganda
+> has a **restaurant, a car park and photo swings**; Temawan has **toilets, a
+> shower and a Rp5,000 ticket** — **less built.** But Temawan carries a
+> **governor's decree** and **documented Eid crowds**, which Poganda does not.
+> **Net: level on Discovery, better on Colour. 15, and it clears by the
+> margin.**
+
+### ❌ Danau Napabale 14 — and it turns out to be the car park for Lohia
+
+| | |
+|---|---|
+| ⭐ **The feature** | **A saltwater lake joined to the sea by a natural tunnel ~30 m long and 9 m wide**, which you can pass through **by small boat at low tide.** At high tide the water rises ~0.5 m above the tunnel and **swimming through becomes dangerous** |
+| **Colour 7.5** | ***"Air sangat jernih, sehingga dasar danau yang berbatu dapat dilihat dengan jelas"*** — very clear, with the bottom visible. 🔴 **But the bottom is *berbatu* — rock, not sand.** Clear over dark rock is Santa Cruz Island's band; Napabale is clearer, so 7.5 and no higher |
+| 🔴 **Discovery 6.5** | **Desa Lohia, ~15 km from Raha, the Muna regency capital**, reachable **by car or motorbike**, then boats for hire. **Managed by the Muna regional government** |
+
+> ⭐ **The internal comparison is the valuable part, and it validates both
+> scores. Napabale and Danau Ubur-Ubur Lohia are in the same village — Desa
+> Lohia — and Napabale is where you get the boat for Lohia.**
+>
+> | | /20 | Why |
+> |---|---|---|
+> | **Danau Ubur-Ubur Lohia** | **15** | Boat **plus** a 600 m–2 km trek through forest with *"tanjakan yang ekstrim"*, and **no adequate facilities** |
+> | **Danau Napabale** | **14** | **A road reaches it.** Government-managed, boats for hire |
+>
+> **Two points of Discovery apart in one village, and the whole difference is
+> the climb.** That is the Discovery column doing precisely the job it is for —
+> and it is the same finding as Lemelu against Paisu Pok, and Matayangu against
+> Lapopu. **Three times now: the one you have to walk to beats the one you drive
+> to, in the same place, by the same margin.**
+
+### ❌ Pantai Kertasari 13 — and it establishes a mechanism worth keeping
+
+**White sand *"similar to Kuta Lombok"*, clean water, nearly a kilometre of
+coastline. 17–20 km and 20–60 minutes from Taliwang** on a narrow winding road.
+Fees have gone from **free in 2018 with a planned Rp5,000** to **Rp5,000 a
+motorbike and Rp10,000 a car, open 24 hours.** Facilities reported as
+**warungs, public toilets and a large parking area.** Designated ***Desa Wisata
+Kertasari*** and headlined as ***"Surga Tersembunyi Viral."***
+
+> 🔴 **Rule 24 — a named surf break is a double negative, and this file has not
+> stated it before.**
+>
+> **Kompas, 2016: *"Belajar Surfing di Pantai Perawan Kertasari Hanya Rp
+> 20.000."* Kompas, 2018: *"Menanti Bisikan Ombak Kertasari."*** **It is a surf
+> beach with a surf school.**
+>
+> - **On Discovery:** surf schools sell lessons, and a break that works draws a
+>   crowd that stays. **Somebody is selling this place, by the hour.**
+> - **On Colour:** ⭐ **breaking waves aerate the water and lift sediment off
+>   the bottom.** The turquoise condition is *sunlight returning off a pale
+>   bottom through a shallow, clear column* — **surf destroys the third term.**
+>   A working break and a turquoise cove are close to mutually exclusive.
+>
+> **So a surf name is a signal to check Colour hard, not a point in a place's
+> favour.** 5.5 + 7.5 = **13.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **22** |
+| **Added at 15+** | **9** |
+| Cut | **10** |
+| Unproven / one column | 4 |
+| **Remaining** | **31** |
+
+**Catalogue: 204 at 15+.**
