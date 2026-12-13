@@ -164,7 +164,7 @@ Cut: **Danau Sombano** *(Kaledupa)* 13.5 — brackish, blood-red shrimp habitat.
 |---|---|---|---|---|
 | **Teluk Toran** *(Fakfak)* | 8.5 | 8.5 | **17** | Karst islands hung with Papuan orchids |
 | **Pulau Venu** *(Kaimana)* | 8.5 | 8.5 | **17** | Lagoon and fine sand |
-| **Pulau Liwo** *(Halmahera Tengah)* | 8.5 | 8.5 | **17** | *"Masih jarang terekspos"* |
+| **Pulau Liwo** · **Pulau Menjangan** ⚠️ *(Halmahera Tengah)* | 8.5 | 8.5 | **17** | *"Masih jarang terekspos"* |
 | **Teluk Sebakor** *(Fakfak)* | 9 | 7.5 | **16.5** | A limestone cave **whose roof has collapsed**; thousands of bats |
 | **Namatota lagoon** *(Kaimana)* | 8.5 | 8 | **16.5** | *"Laguna tersembunyi"*, mangrove and karst wall paintings |
 | **Pulau Kokoya** *(Morotai)* | 8 | 8.5 | **16.5** | Small, uninhabited |
@@ -489,7 +489,7 @@ sits in the August trip.
 | | D | C | /20 | |
 |---|---|---|---|---|
 | **Pantai Tinakareng** *(Sangihe)* | 8.5 | 8.5 | **17** | Boat from Tahuna's Petta. Water *"sejernih kaca"* |
-| **Pulau Mendaku** · **Pulau Menjangan** *(Sangihe)* | 8 | 8.5 | **16.5** | |
+| **Pulau Mendaku** *(Sangihe)* | 8 | 8.5 | **16.5** | |
 | **Air Terjun Matei** *(Sangihe)* | 8.5 | 7.5 | **16** | 30 m, untouched forest, **forms a lake 5–7 m deep** |
 | **Ngurtafur** · **Pantai Tampan Amma** *(Karakelong, Talaud)* | 8 | 8 | **16** | *"Tersembunyi di balik bukit"* |
 | **Air Salobar / Wear Ahar** ⚠️ · **Air Terjun Kadadima** · **Air Terjun Lapopu** *(Manganitu Selatan)* | 8 | 7.5 | **15.5** | Three falls; the lake at Nahepese is swum |
@@ -7350,11 +7350,11 @@ scores corrected by hand — all six stated below the table.
 
 **Karawapop** · **Kepulauan Asia** · **Kepulauan Mapia** · **Laguna Tobelo** · **Moromaho** · **Pulau Anano** · **Takabonerate** · **Telaga Nirwana** ⚠️
 
-### 17 — 20
+### 17 — 21
 
 **Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
-### 16.5 — 38
+### 16.5 — 37
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
@@ -8910,3 +8910,92 @@ Peucang · Blue Lagoon Ceningan.**
 **Catalogue: 207 at 15+.** **Still to do: Natuna · Liukang Loe · Panambungan ·
 Sebayur · Tomia · Hoga · Jemeluk Bay · Siladen · Lihaga & Gangga · Iboih ·
 Rubiah · Jogan · Peucang · Blue Lagoon Ceningan.**
+
+---
+
+## PASS 86 — MENJANGAN'S DISCOVERY CHECKED: 8 → 8.5. AND I ALMOST REPEATED THE BAIR ERROR
+
+**Zac asked me to check Menjangan's Discovery. He was right to: pass 85 noted
+the fame, applied a discount, and did not go and look — which is the exact
+sequence that cost Pulau Bair a point two passes earlier.**
+
+| | Pass 85 | Now |
+|---|---|---|
+| Discovery | 8 | ⬆ **8.5** |
+| Colour | 8.5 | 8.5 |
+| **/20** | **16.5** | ⭐ **17** |
+
+### ⭐ What the check found: the mandatory ranger is double-sourced
+
+**Pass 85 carried this on one blog and flagged it as such. A second,
+independent source now states it:**
+
+> ⭐ ***"Setiap pengunjung wajib memiliki izin masuk dan didampingi oleh pemandu
+> resmi atau ranger yang berwenang selama berada di pulau"*** — **every visitor
+> must hold an entry permit *and* be accompanied by an official guide or ranger
+> for the whole time on the island.**
+>
+> **And the source itself frames it as a throttle: *"ini bisa menjadi salah satu
+> faktor pembatasan"*** — this may be one of the limiting factors.
+
+> **That is Access band 5 satisfied twice over — *"a boat **or** permission is
+> required"* — and Menjangan requires both, like Ndana.** ⭐ **Misali, the anchor
+> I matched it to, has no mandatory ranger escort.** So the comparison inverts:
+> **the stricter access regime offsets the larger dive industry, and Menjangan
+> sits level with Misali at 8.5 rather than below it.**
+
+⚠️ **A fee conflict worth recording:** one source gives **Rp200,000 weekdays and
+Rp400,000 weekends**, against the park's own **Rp525,000 per 10-person boat.**
+**If the first figures are per person they are a real cost barrier; if they are
+per boat they contradict the official tariff.** Unresolved.
+
+### 🔴 And the honest limit on this correction
+
+**No visitor figure for Menjangan exists after two targeted searches — and I am
+not crediting that as low.**
+
+> ⭐ **This is a distinction the Dai Dewa rule does not cover and should.** That
+> rule says *unproven after two targeted searches is an answer* — **but it was
+> written about whether a *place* has published substance.** Menjangan has
+> plenty of substance; **what is missing is specifically the visitor count.**
+> Those are different absences. **Wayag has a qualitative claim — *"almost no
+> tourists"*. Menjangan has nothing either way.**
+>
+> **So the crowd is *unknown*, not *low*, and the half-point rests entirely on
+> the permit-and-ranger requirement, not on silence about numbers.** 🔴 **The
+> crowd remains the one input that could bring this back down**, and if
+> Menjangan turns out to take 300 divers a day it drops below Misali again.
+
+### ❌ Pulau Siladen ~3.5 — cut arithmetically
+
+| | |
+|---|---|
+| 🔴 **Siladen Resort & Spa** | **20–23 villas** *(sources differ: "23 villas — 3 Luxury, 6 Beach View, 12 Garden View and 2 two-bedroom" against "20")*, air-conditioned with en-suite bathrooms, a **dive base with "more than 50 dive sites nearby"** |
+| 🔴 **And it is not alone** | ⭐ **A booking aggregator lists *"244 penginapan dan hotel di area Pulau Siladen"***, including **Kuda Laut Boutique Dive Resort** |
+| **Access** | **~90 minutes by car and boat from Manado's Sam Ratulangi Airport** — an international airport |
+| **The beach** | White sand with a fringing reef off it; **lengths given as 300 m, 600 m and 900 ft — all three, unreconciled** |
+
+> **Build 4, Access 1. Discovery ~3.5, so ≤13.5 at any Colour.** Cut the clean
+> way, like Kadidiri, Gili Asahan, Kanawa and Seraya. **Reviewers call the water
+> clear and it does not matter.**
+
+⚠️ **Lihaga and Gangga returned nothing and stay open.** One listing even
+confused Siladen Resort with **Pulau Bangka, Desa Lihunu, Likupang Timur** — a
+different island entirely — which is the fifth administrative mix-up in this
+file's sources. **I know there is a Gangga Island Resort. Knowing is not
+evidence.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **42** |
+| **Added at 15+** | **12** |
+| Cut | **23** |
+| Unproven / open | **11** |
+| **Remaining** | **11** |
+
+**Catalogue: 207 at 15+.** **Still to do: Natuna · Liukang Loe · Panambungan ·
+Sebayur · Tomia · Hoga · Jemeluk Bay · Lihaga & Gangga · Iboih · Rubiah · Jogan ·
+Peucang · Blue Lagoon Ceningan.**
