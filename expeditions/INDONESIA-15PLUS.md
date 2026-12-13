@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**208 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
+**226 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -14,13 +14,13 @@ catalogue carry a flag, and are marked below and in the CSV's
 | Score | Count |
 |---|---|
 | **18** | 7 |
-| **17.5** | 8 |
-| **17** | 21 |
-| **16.5** | 37 |
-| **16** | 45 |
-| **15.5** | 50 |
+| **17.5** | 12 |
+| **17** | 23 |
+| **16.5** | 42 |
+| **16** | 46 |
+| **15.5** | 56 |
 | **15** | 40 |
-| **TOTAL** | **208** |
+| **TOTAL** | **226** |
 
 ---
 
@@ -34,18 +34,22 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Wayag
 - Widi
 
-## 17.5 — 8
+## 17.5 — 12
 
+- Balbulol
+- Hatta
 - Karawapop
 - Kepulauan Asia
 - Kepulauan Mapia
+- Kiti Kiti
 - Laguna Tobelo
+- Misool
 - Moromaho
 - Pulau Anano
 - Takabonerate
 - Telaga Nirwana  ⚠️ **flagged — see the pass that scored it**
 
-## 17 — 21
+## 17 — 23
 
 - Ayau / Ayu / Ajoe
 - Danau Anggi Gida
@@ -55,10 +59,12 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Danau Keramat
 - Desa Tifu
 - Gua Allo
+- Laguna Mahumalalang
 - Lenmakana
 - Pantai Oyama
 - Pantai Tanjung Gundul
 - Pantai Tinakareng
+- Pulau Ai
 - Pulau Bunta
 - Pulau Koon
 - Pulau Liwo
@@ -69,17 +75,20 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Rondo
 - Teluk Toran
 
-## 16.5 — 37
+## 16.5 — 42
 
 - Air Terjun Krayan
+- Atauro
 - Danau Haji Buang
 - Danau Lenkafal
 - Dollar Beach
 - Gua Keramat Tomolol
 - Gua Lakasa
+- Guraici
 - Kepulauan Karimata
 - Lubuk Kula
 - Namatota lagoon
+- Nirun
 - Palambak
 - Pantai Ena Bhala
 - Pantai Kekeo
@@ -100,6 +109,7 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Pulau Mendaku
 - Pulau Nisa Pudu
 - Pulau Pisang
+- Pulau Run
 - Pulau Samber Gelap
 - Riam Bedawan
 - Suwehan  ⚠️ **flagged — see the pass that scored it**
@@ -107,9 +117,10 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Telaga Samares
 - Teluk Mioka
 - Teluk Sebakor
+- Triton Bay
 - Urbinasi
 
-## 16 — 45
+## 16 — 46
 
 - Air Jodoh Ninifala
 - Air Terjun Karawawi
@@ -128,6 +139,7 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Danau Lemelu
 - Danau Maobu
 - Dodola
+- Kali Biru
 - Kolam Sisir
 - Ngurtafur
 - Pantai Batu Cincin
@@ -157,7 +169,7 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Tanjung Gorango
 - Telaga Biru Tulung Ni' Lenggo
 
-## 15.5 — 50
+## 15.5 — 56
 
 - Air Salobar / Wear Ahar  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Binangalom / Situmurun  ⚠️ **flagged — see the pass that scored it**
@@ -174,14 +186,17 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Air Terjun Waeroa
 - Air Terjun Wafsarak
 - Akrema
+- Atecru
 - Curup Buluh
 - Curup Maung
 - Danau Anggi Giji
 - Danau Biru Kolaka
 - Danau Rana
 - Danau Tebing Makariki
+- Friwen Wall
 - Goa Berlian
 - Gua Kristal
+- Kabui
 - Mursala
 - Pantai Abadi
 - Pantai Dunu
@@ -190,11 +205,13 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Pantai Kucing
 - Pantai Labobo
 - Pantai Lakadao
+- Pantai Lambu / Pink Lambu
 - Pantai Lepu
 - Pantai Liukety
 - Pantai Losarley
 - Pantai Tolundadu
 - Pantai Tonweru
+- Pantai Watotena
 - Pasir Timbul Nain
 - Pulau Beras Basah
 - Pulau Busak
@@ -209,6 +226,7 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Taman Laut Olele
 - Teluk Sarawandori
 - Watu Bella
+- Yeben
 
 ## 15 — 40
 

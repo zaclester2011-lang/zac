@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **226 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **226 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7346,31 +7346,31 @@ scores corrected by hand — all six stated below the table.
 
 **Jaco Island** · **Padaido** · **Sombori** · **Telo Islands** · **The Five Lagoons** · **Wayag** · **Widi**
 
-### 17.5 — 8
+### 17.5 — 12
 
-**Karawapop** · **Kepulauan Asia** · **Kepulauan Mapia** · **Laguna Tobelo** · **Moromaho** · **Pulau Anano** · **Takabonerate** · **Telaga Nirwana** ⚠️
+**Balbulol** · **Hatta** · **Karawapop** · **Kepulauan Asia** · **Kepulauan Mapia** · **Kiti Kiti** · **Laguna Tobelo** · **Misool** · **Moromaho** · **Pulau Anano** · **Takabonerate** · **Telaga Nirwana** ⚠️
 
-### 17 — 21
+### 17 — 23
 
-**Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Menjangan ⚠️** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
+**Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Laguna Mahumalalang** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Ai** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Menjangan ⚠️** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
-### 16.5 — 37
+### 16.5 — 42
 
-**Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Kepulauan Karimata** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Metro / Madwaer** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan ⚠️** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
+**Air Terjun Krayan** · **Atauro** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Guraici** · **Kepulauan Karimata** · **Lubuk Kula** · **Namatota lagoon** · **Nirun** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Metro / Madwaer** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Run** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan ⚠️** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Triton Bay** · **Urbinasi**
 
-### 16 — 45
+### 16 — 46
 
-**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Air Terjun Waekuli** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo**
+**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Air Terjun Waekuli** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kali Biru** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo**
 
-### 15.5 — 50
+### 15.5 — 56
 
-**Air Salobar / Wear Ahar ⚠️** · **Air Terjun Binangalom / Situmurun ⚠️** · **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Lapopu** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Lihaga** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Peucang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
+**Air Salobar / Wear Ahar ⚠️** · **Air Terjun Binangalom / Situmurun ⚠️** · **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Lapopu** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Atecru** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Friwen Wall** · **Goa Berlian** · **Gua Kristal** · **Kabui** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lambu / Pink Lambu** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pantai Watotena** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Lihaga** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Peucang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella** · **Yeben**
 
 ### 15 — 40
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri ⚠️** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pulau Temawan** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 208**
+### **TOTAL: 226**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -9848,3 +9848,92 @@ stays clear year-round over bedrock.**
 
 **The 5 new leads: Curug Cikotak · Curug Ciajeng · Curug Pasir Reungit · Curug
 Koleangkak · Curug Cikaso.**
+
+---
+
+## PASS 96 — 🔴 EIGHTEEN PLACES WERE LOST. 208 → 226. AND THE ONE CUT I RE-CHECKED WAS CUT TOO *HIGH*
+
+**Zac asked two things: sweep the 208 for mis-ratings, and ask whether 208 is
+everything ever found. The second question is the one with the big answer.**
+
+### 🔴 No. Eighteen places scored 15+ were missing from the index
+
+**The master index was built by extraction, and `tools/count_catalogue.py`
+carried a `SKIP_SECTION` filter excluding any heading matching
+`seasons|every season`. ⭐ The season tables are not commentary — they hold
+scored entries.** Combined with cluster rows splitting badly, that lost
+eighteen places:
+
+| | Lost |
+|---|---|
+| **17.5** | ⭐ **Misool · Balbulol · Hatta** *(Banda)* · **Kiti Kiti** *(a waterfall straight into the sea)* |
+| **17** | **Pulau Ai** *(Banda)* · **Laguna Mahumalalang** |
+| **16.5** | **Atauro** · **Guraici** · **Nirun** · **Pulau Run** *(Banda)* · **Triton Bay** |
+| **16** | **Kali Biru** |
+| **15.5** | **Atecru** · **Friwen Wall** · **Kabui** · **Pantai Lambu / Pink Lambu** · **Pantai Watotena** · **Yeben** |
+
+> ⭐ **Four of the eighteen are 17.5s — joint-eighth in the whole catalogue —
+> and the Banda archipelago lost three entries at once: Hatta, Ai and Run.**
+>
+> **Two causes, both mine:**
+> 1. **The skip-filter.** It was written to exclude the province table *(where
+>    "Southeast Sulawesi | 20" means twenty entries)* and over-reached into the
+>    season tables, which are full of real scores.
+> 2. ⭐ **Cluster rows.** `| Misool · Karawapop · Balbulol | 17.5 |` and
+>    `| Lenmakana · Ai | 17 |` — **only the first name of each survived.** The
+>    same fault that lost Misool lost Balbulol, Ai, Run and Yeben.
+>
+> **And Kali Biru was lost to an ambiguity I wrote myself:** a season table says
+> *"Cut on light, not sea"*, which means **its season is governed by light, not
+> sea conditions** — but it reads like a cut. ⭐ **Another line says outright
+> *"✅ Kali Biru — already in at 16."*** **Never write "cut" in a note that is
+> not about a cut.**
+
+**Correctly absent, and verified so:** Pantai Napae *(16.5 → ~13)*, Pantai
+Maimol Bai Usman *(16 → ~14)*, Pantai Mingar *(16 → 14.5)*, Wairterang,
+Talokan, Tiga Warna, Ena Gera, Pasir Timbul Pulau Nain *(duplicate)*.
+
+### ✅ The mistakes sweep — three rules checked, all clean
+
+**Ten rules were created *during* the recovery, so every entry scored before
+them is untested against them. Checked:**
+
+| Rule | Result |
+|---|---|
+| **24 — a named surf break** | ⭐ **Clean.** The only surf mention is **Rantung**, already handled |
+| **26 — concrete built *into* the feature** | ⭐ **Clean.** Only **Saluopa**, already cut for exactly that |
+| **27 — a scheduled vessel is a capacity cap** | ⭐ **Clean.** No entry is penalised for a ferry |
+| **"No lifeguards" struck** | ⭐ **Clean — all nine mentions sit inside the pass 76/77 ruling. It was never used against another entry** |
+
+### 🔴 And the cut I re-checked went the other way
+
+**Zac asked whether anything cut was cut too low. I took the best candidate:
+Gua Susundeng 14.5, cut on Colour 6.5 — which was an *inference* from the word
+*stalactites*, not evidence.**
+
+**The inference survives: no source mentions light at the mouth.** But the
+search found two facts that make the *Discovery* wrong in the other direction:
+
+| | |
+|---|---|
+| 🔴 **The road** | ⭐ ***"Jaraknya sekitar 500 meter dari jalan Trans Peling Desa Pandaluk"*** — **500 metres from the Trans-Peling road.** Pass 60 gave it Discovery 8 for *"a footpath several hundred metres down a mountainside"* — **and that footpath starts at a trunk road.** The eighth cut on the trunk-road rule |
+| 🔴 **Development** | ***"Wisata Goa Susundeng baru dikembangkan pada tahun 2024"*** by **Pokdarwis Teluk Biru**, plus the concrete access road the village was reported building |
+| 🔴 **And a crowd event** | **A *Perkemahan Wirakarya Pramuka* — a Scout jamboree — was held there**, per the regency government's own site |
+
+> ⭐ **Discovery 8 → 6.5. Susundeng is 13, not 14.5.** **The answer to "was
+> anything cut too low" is: the one I checked was cut too *high*.** The cut was
+> right and the number behind it was generous — ⭐ **and that is the more likely
+> error in this file, because a cut stops being examined the moment it is
+> made.**
+
+### Where it stands
+
+| | |
+|---|---|
+| **At 15+** | ⭐ **226** *(was 208)* |
+| **Above 15** | **186** |
+| At 17+ | **42** |
+| Verified | **No cross-band duplicates · all band counts match · total agrees** |
+
+**`tools/count_catalogue.py` must no longer skip season tables, and cluster rows
+must be split on `·` before extraction. Both faults cost four 17.5s.**
