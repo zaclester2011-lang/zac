@@ -1195,7 +1195,7 @@ nothing but the ride itself. Recorded as he set them.
 |---|---|---|---|---|
 | **Pantai Metro / Madwaer** · **Pantai Oirata** *(Pulau Kisar)* | 8.5 | 8 | **16.5** | White sand, clear water, reef with turtles and rays |
 | **Pantai Tonweru** *(Pulau Moa)* | 8 | 7.5 | **15.5** | *"Belum banyak wisatawan"* — blue, not turquoise, rock along the shore |
-| **Pantai Liukety** *(Pulau Moa)* | 7.5 | 8 | **15.5** | Fine white sand, *"gradasi warna air laut yang indah"*, 21 km from Moa town |
+| **Pulau Lihaga** · **Pantai Liukety** *(Pulau Moa)* | 7.5 | 8 | **15.5** | Fine white sand, *"gradasi warna air laut yang indah"*, 21 km from Moa town |
 | **Pantai Syota** *(Pulau Moa)* | 7 | 8 | **15** | 1.2 km of white sand, calm, explicitly safe to swim and snorkel |
 
 **Pulau Kisar leads on access, and it is the access that earns it.** Pioneer
@@ -5130,7 +5130,7 @@ its own pass. Run properly it yields one.**
 
 | Place | D | C | /20 | |
 |---|---|---|---|---|
-| **Leuwi Tonjong** · **Pulau Lihaga** *(Gunung Gong, West Java)* | 7 | 7.5 | **15** | ✅ A real gorge |
+| **Leuwi Tonjong** *(Gunung Gong, West Java)* | 7 | 7.5 | **15** | ✅ A real gorge |
 | **Lubuak Biru** *(Padang)* | 6 | 7.5 | **13.5** | ❌ |
 | **Sungai Sari** *(TN Batang Gadis)* | — | 7.5 | — | Access unproven |
 
@@ -7362,11 +7362,11 @@ scores corrected by hand — all six stated below the table.
 
 **Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Ngurtafur** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
 
-### 15.5 — 48
+### 15.5 — 49
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
-### 15 — 42
+### 15 — 41
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
@@ -9084,3 +9084,117 @@ not Lihaga and must not inherit its score, in either direction.**
 **Catalogue: 208 at 15+.** **Still to do: Natuna · Liukang Loe · Panambungan ·
 Sebayur · Tomia · Hoga · Jemeluk Bay · Gangga · Iboih · Rubiah · Jogan ·
 Peucang · Blue Lagoon Ceningan.**
+
+---
+
+## PASS 88 — RULE 27 WAS BACKWARDS. AND A GROUP OF FOUR: FOUR CUT, ONE OPEN
+
+### 🔴 Zac corrected rule 27, and he is right
+
+**Pass 87 treated the free weekend state ferry to Lihaga as an *anti-throttle* —
+something that floods the island. It is the opposite, and `CLAUDE.md` already
+says so:**
+
+> ⭐ ***"Turning an annual count into a peak day… then cap it by capacity, which
+> is the more reliable number of the two. A place can only hold as many people
+> as can physically get to it, so count boat seats × sailings per day, campground
+> pitches, permit caps, car park spaces."***
+
+**One vessel. Two days a week. Five destinations — Lihaga, Gangga, Talise,
+Kinabuhutan and Bangka — sharing it.** ⭐ **That is a capacity cap, not a flood.
+A scheduled boat is the hardest crowd ceiling there is, because the number of
+seats is a fact and the number of visitors is a guess.**
+
+| | Pass 87 | Now |
+|---|---|---|
+| **Pulau Lihaga** — Discovery | 7 | ⬆ **7.5** |
+| **/20** | **15** | ⬆ **15.5** |
+
+> **Rule 27, restated correctly: price is a Crowd variable in both directions,
+> *but a scheduled vessel is a capacity cap first.*** **Count the seats and the
+> sailings before calling a ferry a crowd.** Binangalom's expensive charter and
+> Lihaga's free weekend sailing are **both throttles** — one by price, one by
+> capacity. **Only an unlimited, on-demand, cheap crossing is an anti-throttle**,
+> and that describes Gamat Bay and Kanawa, not these.
+
+### The group of four — Wakatobi's last two, Weh, and Ujung Kulon
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau Hoga** *(Kaledupa, Wakatobi)* | **~4** | — | **≤14** | ❌ Cut arithmetically |
+| **Tomia / Pantai Hu'untete** | ~6.5 | ~8 | **~14.5** | ❌ Cut, marginal |
+| **Iboih** *(Pulau Weh)* | **~3** | — | **≤13** | ❌ Cut arithmetically |
+| **Pulau Rubiah** *(Pulau Weh)* | ~5 | ~8.5 | **~13.5** | ❌ Cut |
+| ⭐ **Pulau Peucang** *(Ujung Kulon)* | **7.5** | **unproven** | — | ⚠️ **OPEN — and it is the best of them** |
+
+#### ❌ Hoga — the Malenge ruling, in Wakatobi
+
+⭐ ***"Ada sekitar 150 homestay yang siap menampung wisatawan di Pulau Hoga.
+Setiap homestay tersedia dua kamar tidur"*** — **150 homestays, two bedrooms
+each, roughly 300 rooms** — and ⭐ ***"seringkali penuh"***, often full, book
+well ahead. Many run through **Operation Wallacea**; Wakatobi Hoga Diving charges
+Rp600,000 a night with meals. ⚠️ *Fresh water and electricity are limited.*
+
+> **This file already decided this case: *"a Togean or Raja Ampat homestay hub is
+> a place people stay, not a place you find"*** — the Malenge ruling. **Hoga is
+> its Wakatobi equivalent. Discovery ~4, so ≤14.**
+
+#### ❌ Iboih and Rubiah — 500 rooms and the island 350 m off them
+
+| | |
+|---|---|
+| 🔴 **Iboih** | ⭐ ***"Jumlah kamar mencapai 500 unit"*** — **500 rooms** of bungalows and guesthouses along the beach, Rp100,000–550,000. *"Pusat wisata karena di sinilah spot snorkeling yang paling bagus."* ⚠️ **Desa Wisata Iboih reached the top 75 of ADWI 2023** — *a national award is a crowd signal, not an endorsement* |
+| **Rubiah** | ⭐ **Nothing on it** — *"kalau di Rubiah ini enggak ada penginapan."* Calm, clear water, **350 m and 5–7 minutes from Iboih** |
+
+> ⭐ **Rubiah is the instructive one: Build 0 on the island itself, and it still
+> fails.** It is **350 metres from a 500-room strip and is the snorkel
+> destination for all of it** — so the development is not on it, it is *in view
+> across the channel*, and the entire traffic lands there. **Access band 2.
+> ~13.5.** **An empty island beside a full one is not an empty place.**
+
+#### ❌ Tomia ~14.5 — cut, and it is the thinnest cut in the cluster
+
+**Pantai Hu'untete** at the eastern tip: **white sand and clear seawater**,
+sunrise, whales *"if lucky"*. ⚠️ But one visitor describes the sand as
+***"bertekstur kasar seperti buliran wijen"*** — coarse as sesame grains — and
+the beach long enough that the waves break in sections.
+
+🔴 **The island:** ⭐ **Bandara Maranggo is managed by Wakatobi Dive Resort**
+(small aircraft only, no regular national flights), and there are **RedDoorz
+branches at several locations in Tomia** — a national budget chain.
+
+> ⚠️ **Hu'untete itself rests on one visitor account**, which is why this is the
+> thinnest cut here. **A chain hotel on the island and a resort-run airstrip are
+> what decide it**, and the file already cut **Tolandono ~12** in this same group
+> because *Wakatobi Dive Resort controls access.*
+
+#### ⭐ Pulau Peucang — OPEN, Discovery 7.5, and Java's best remaining prospect
+
+| | |
+|---|---|
+| ⭐ **Permission, a guide, and a boat** | **A TNUK ticket including insurance, a *SIMAKSI* permit, and visitors *"didampingi petugas atau pemandu berizin"*** — accompanied by an authorised officer or licensed guide. ⭐ **Reachable only by boat, from Sumur or Tamanjaya.** Tickets 07:30–16:00 |
+| ⭐ **A hard capacity cap** | ***Camping is prohibited*** and ⭐ ***"pemerintah juga membatasi jumlah bangunan yang dapat didirikan di Pulau Peucang"*** — **the government limits how many buildings may be erected.** So the bed count is the ceiling **and the ceiling cannot rise** |
+| **Build 2–3** | **Barracks** — four front bedrooms at **8–10 people per room** — plus **Villa Batik NIKKI Peucang Resort** from **Rp1,600,000 a night** for two |
+| 🔴 **Colour unproven** | **White sand and four snorkel spots** *(in front of Villa Batik, Ciapus, Citerjun, Sumino)*, **and no clarity data in any source** |
+
+> ⭐ **This is the Sipadan mechanism written into planning law: a capped building
+> count means the crowd *cannot get worse*.** `CLAUDE.md` says that *"is worth
+> something"* — and here it is worth more than at Sipadan, because it caps the
+> beds rather than the day-trippers.
+>
+> **Java holds 2 entries. At Colour 8, Peucang is 15.5 and would be the third.**
+> **It stays open and needs one targeted search on its water.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **47** |
+| **Added at 15+** | **13** |
+| Cut | **27** |
+| Unproven / open | **12** |
+| **Remaining** | **6** |
+
+**Catalogue: 208 at 15+.** **Left: Natuna · Liukang Loe · Panambungan · Sebayur ·
+Jemeluk Bay · Gangga · Jogan · Blue Lagoon Ceningan — plus Peucang's colour.**
