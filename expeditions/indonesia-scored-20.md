@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **204 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **205 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -576,7 +576,7 @@ Cut: **Paniai** 14.5 *(boat hire, fishing trips)* · **Sentani** 12 *(9,360 ha,
 | **Palambak** *(Pulau Banyak)* | 8 | 8.5 | **16.5** | Aug — the Banyaks are dry Mar–Oct and shelter each other |
 | **Tailana** *(Pulau Banyak)* | 8 | 8.5 | **16.5** | Aug |
 | **Pantai Pasir Tinggi** *(Simeulue)* | 7.5 | 8.5 | **16** | ⚠️ **West-facing Indian Ocean. August is peak swell** — the mechanism that cut Mentawai |
-| **Pantai Mincau** *(Simeulue)* | 7 | 8 | **15** | ⚠️ Same |
+| **Pantai Metro** ⚠️ · **Pantai Mincau** *(Simeulue)* | 7 | 8 | **15** | ⚠️ Same |
 
 **Bangkaru's 17.5 is confirmed and strengthened:** a turtle conservation zone
 with **strictly controlled access** — Access band 5, *"nothing in view, and a
@@ -7366,11 +7366,11 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
-### 15 — 41
+### 15 — 42
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 204**
+### **TOTAL: 205**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -8353,3 +8353,93 @@ Kertasari*** and headlined as ***"Surga Tersembunyi Viral."***
 | **Remaining** | **31** |
 
 **Catalogue: 204 at 15+.**
+
+---
+
+## PASS 80 — PANTAI METRO 15, AND THE BEST SELF-CONTRADICTION IN THE FILE
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| ⭐ **Pantai Metro / Madwaer** *(Kei Kecil)* | **7** | **8** | **15** | ⚠️ **IN — provisional** |
+| **Laguna Weekuri** *(Sumba Barat Daya)* | **5** | **9** | **14** | ❌ Cut |
+| **Pulau Sangalaki** *(Berau)* | **6** | ~6 | **~12** | ❌ Cut |
+
+**204 → 205.**
+
+### ⚠️ Pantai Metro 15 — thin, and carried as thin
+
+**Ohoi Matwaer / Madwaer, Kei Kecil** — ~35 km from Tual, ~30 km from Langgur.
+**White fine sand and clear seawater**, and a 2019 travel blog says ⭐ ***"pantai
+tersebut sangat sepi"*** — very quiet.
+
+| | |
+|---|---|
+| **Colour 8** | White fine sand, clear. **No colour word beyond *jernih*** |
+| **Discovery 7** | Quiet, no facilities described anywhere. ⚠️ But **listed on Jadesta as *Desa Wisata Matwaer***, and a university journal has formally assessed its *"kelayakan daya tarik wisata alam"* at **~70%** |
+
+> ⚠️ **The evidence is one travel blog, a ministry listing and a journal
+> abstract. That is the Niamembe situation and it is flagged as such.** The
+> *Desa Wisata* designation would normally bite hard — it cut four entries in
+> Luk Panenteng — **but at Matwaer the designation is aspirational rather than
+> built**: a feasibility study, not a ticket booth and changing rooms.
+> **Designation without infrastructure is a trajectory risk, not a present
+> fault.** ⭐ **That distinction is new and it matters: a *Desa Wisata* label
+> means "somebody intends to sell this", which only becomes a Discovery
+> penalty once they have.**
+
+### ❌ Laguna Weekuri 14 — and its own tourism office contradicts itself on one page
+
+**Colour 9 is not in doubt** — it is a genuinely spectacular turquoise lagoon.
+**Discovery 5 is what cuts it, and the list is long.**
+
+| | |
+|---|---|
+| 🔴 **A full fee schedule under a 2024 regional regulation** | **Rp5,000 Indonesian adults, Rp20,000 foreign adults, Rp10,000 for toilets**, parking Rp3,000/Rp5,000 — and ⭐ **a large shelter rents for Rp30,000 per two hours** |
+| 🔴 **Built** | A **wooden bridge** over the lagoon, **a high platform for jumping in**, a **concrete access road**, shelters, **changing rooms**, a caretaker's house, gazebo, toilets, stalls and **photo spots**. Vendors sell snacks and instant noodles |
+| 🔴 **Opening hours** | **08:00–17:00 WITA** — the opening-hours rule |
+| **History** | In 2018 there was **no fixed fee, only voluntary donations.** **The 2024 regulation is what changed** |
+
+> ⭐ **And this is the single best instance of rule 14 in the whole file.** The
+> **Sumba Barat Daya tourism office's own page** describes Weekuri as **"a
+> destination for travellers who want to enjoy the *still-untouched nature* of
+> Sumba Barat Daya"** — ***directly above its own price list, which includes
+> renting a shelter by the hour.***
+>
+> **Where copy and geography disagree, the copy is the one selling something —
+> and here the copy is contradicted by its own author, in the same document, a
+> few lines down.** *"Still-untouched"* and *"Rp30,000 per two hours"* cannot
+> both describe a place.
+>
+> **Shelters for hire is the Access band 2 definition verbatim: *"a car park and
+> a crowd, or loungers for hire."*** **14. Cut, and the 9 colour cannot save
+> it.**
+
+### ❌ Pulau Sangalaki ~12 — and the cut is robust to the Colour uncertainty
+
+| | |
+|---|---|
+| ⭐ **The one genuinely good fact** | **A hard quota.** On **30 June 2021** the Berau regent reopened visits at **50% capacity — 30 people per day.** `CLAUDE.md`: *"A hard permit cap — Sipadan at 176 a day — means it* **cannot** *get worse, which is worth something."* **30 a day is six times stricter than Sipadan** |
+| **Protection** | A **Taman Wisata Alam under BKSDA Kalimantan Timur**, inside the **KKP3K Kepulauan Derawan.** No touching turtles or mantas, no standing on coral, ⭐ **no torches** during nesting |
+| **Access** | Kalimarau airport → **~2 h overland** to Tanjung Batu → **45 min speedboat**; or **15–25 min from Derawan.** Ticket Rp10,000 |
+| 🔴 **What kills it** | **Resorts on the island.** One confirmed under PT Sangalaki Manta Paradise **since August 2013**, and a 2024 source says **several.** That is Access band 1–2 and Build 3 — ***Tolandono's situation***, which went **26 → ~12** when a dive resort was found controlling access |
+| 🔴 **And the Colour mechanism** | **It is a manta aggregation site.** `CLAUDE.md`: *"Mafia's whale sharks score 4 on colour precisely because plankton-rich water is grey-green by definition."* **Mantas are filter feeders and they aggregate where plankton is dense** — and unlike Cenderawasih's *bagan*-fed whale sharks, **these are a natural feeding aggregation.** ⚠️ **No source describes the water, so the Colour is reasoned, not read** |
+
+> ⭐ **State why the cut does not depend on that reasoning: Discovery 6 caps it
+> at 16 even with a perfect Colour, and at a generous Colour 8 it reaches 14.**
+> **The resorts cut it, not the plankton.** The plankton is why it is ~12
+> instead of ~14, and that distinction is worth keeping because **an unproven
+> input should never be the load-bearing one.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **25** |
+| **Added at 15+** | **10** |
+| Cut | **13** |
+| Unproven / one column | 4 |
+| **Remaining** | **28** |
+
+**Catalogue: 205 at 15+.** **Group B is nearly finished — five names left in it,
+then the 23 cluster names.**
