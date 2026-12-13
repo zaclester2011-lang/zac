@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **290** |
+| **At 15+** | **291** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **290** |
+| **At 15+** | **291** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -6690,3 +6690,143 @@ one entry:**
 species, 34 registered beaches — and one beach over the bar, carried on
 six-year-old sources.** The Togeans are a place people *stay*, and this scale
 measures places you *find*.
+
+---
+
+## PASS 65 — ALL SIX SCORED. ZAC WAS RIGHT, AND RULE 21 WAS WRONG AS WRITTEN
+
+**Zac overruled pass 64's rule 21 and told me to score all six. He was right,
+and the reason is in this file already: Vundwe was given 27 because it is a
+Menai Bay island, and researched it is 20.** Pass 64 declared six names
+unscorable **having searched two of them.** That is inferring from the group —
+the exact error the file logs as its third-worst.
+
+**Searching all six found two real, locatable places and proved three hollow.
+Those are different answers, and rule 21 as written could not tell them
+apart.**
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Pulau California** *("Hotel California")* | **7.5** | **7.5** | **15** | ✅ **IN — exactly at the bar** |
+| **Pantai Matako** *(Tojo Barat)* | 5.5 | ~7.5 | **13** | ❌ Cut — **mainland, 20 km from Poso** |
+| **Pantai Keke** *(Ampana Kota)* | **4** | ~7.5 | **11.5** | ❌ Cut — **in the regency capital** |
+| **Pantai Lindo** | — | — | — | ⚠️ **One sentence, one article** |
+| **Pantai Tampo** | — | — | — | ⚠️ **One sentence, one article** |
+| **Pantai Bambu** | — | — | — | ⚠️ **One sentence, one article** |
+
+**290 → 291.**
+
+### 🔴 The finding: six names were one sentence, about twelve years old
+
+Three separate targeted searches — **Lindo, Tampo and Bambu, one each** —
+returned **the same single source every time.** It is one sentence in one
+Sindonews article:
+
+> ***"Tojo Una-una menyuguhkan Pantai Pasir Putih Matako, Pantai Keke, Pantai
+> Lindo, Pantai Tampo, Pantai Tipae, dan Pantai Bambu… dapat dijangkau dengan
+> menggunakan motorboat yang memakan waktu satu jam dari Kabupaten Tojo
+> Una-Una."***
+
+**That sentence is the sole origin of all six names — including Tipae, which
+pass 64 logged separately as if it were an independent lead.** It is roughly
+**twelve years old.**
+
+> ⭐ **And the sentence's own access claim is demonstrably false for the two
+> names that can be independently located.** It says *one hour by motorboat*.
+> **Matako is 100 km by road from Ampana and 20 km from Poso. Keke is inside
+> Ampana city.** Neither is an hour by boat from anywhere. **The one checkable
+> detail in the origin sentence is wrong for both members of its list that can
+> be checked** — which is the strongest possible reason to distrust it for the
+> other four.
+
+**Rule 21, restated properly:**
+
+> **Trace a list of names back to its source before treating it as a list of
+> places — then search each name anyway.** Six names looked like six leads and
+> were one paragraph. But searching them individually was still correct: it
+> located Matako and Keke, and it established that Lindo, Tampo and Bambu have
+> **no independent existence in anything searchable.** *"I checked and there is
+> nothing"* and *"I did not check"* are different findings, and only the search
+> distinguishes them. **That is the Dai Dewa rule, and pass 64 broke it.**
+
+### ✅ Pulau California 15 — not an island, and exactly at the bar
+
+🔴 **It is not an island at all.** Two names, one place: blogs call it
+***California Reef*** and admit nobody knows where the name came from; the
+resort calls it ***"Hotel California"*** and describes it as ***a lone
+fisherman's hut in the middle of the sea, beside a large coral wall.***
+
+| | |
+|---|---|
+| **Discovery 7.5** | **~1 hour by boat from Kadidiri. 🔴 *"Tidak bisa dijangkau dari pantai"* — it cannot be reached from any shore.** Nothing built but **one fisherman's hut**. But it is booked as a **snorkelling trip at Rp900,000–1,200,000** split between participants (petrol, fresh water and lunch included), from **the largest resort in the archipelago** — and it is one of its best-known stops. A private charter was **USD 250** in an older source |
+| **Colour 7.5** | ⚠️ **No source describes the water.** Reasoned from two facts already in this file: **depth 3–20 m** beside a wall, and **Tomini Bay's 25–30 m visibility at the Jul–Aug peak**. Clear, and **blue rather than turquoise** — which the DNA caps by name: *"not blue"* |
+| **What there is** | *"Terumbu karangnya cantik dan banyak sponge corals"* — among the best diving and snorkelling in the area |
+
+> **15 exactly, and the half-point either way decides it**, so the flag is the
+> entry: **the Colour is reasoned, not described.** That puts it in the same
+> class as Mapia, Asia and Ayu — *carried with the weakness in writing.* It is
+> the **second-thinnest entry in the catalogue** after Pantai Karina's 15.5.
+>
+> **Why not higher:** an offshore wall has **open horizon**, which Access
+> question 2 counts against, and the arrival is **a product on a resort's trip
+> menu** — the Poganda problem, not the Misali one. Misali holds 8.5 as an
+> uninhabited *protected island* despite its standard day trip; California is a
+> snorkel stop with a hut on it.
+
+### ❌ Pantai Matako 13 — mainland, and the third Tojo Barat cut
+
+**Desa Matako, Kecamatan *Tojo Barat*** — the **same subdistrict as Karang
+Lestari**. ***100 km from Ampana Kota and 20 km from Poso***, then 15 minutes by
+car or motorbike. **1 km of white sand**, and swimming in sea described only as
+*"masih alami dan bersih"* — still natural and clean, **with no colour word at
+all.**
+
+⚠️ **And it is designated twice over:** listed on **Jadesta**, the tourism
+ministry's village database, as ***Desa Wisata Taman Indah Matako***, with a
+separate attraction page for ***Pantai Taman Impian Matako Indah (TIMI).***
+
+**Discovery 5.5. 13, cut.**
+
+### ❌ Pantai Keke 11.5 — it is a city beach in the regency capital
+
+🔴 ***Kelurahan Malotong, Kecamatan Ampana Kota*** — a *kelurahan* is an **urban**
+unit and Ampana Kota is **the capital**. Calm waves, safe swimming, *"air
+lautnya jernih kebiruan"*, a wide beach with coconut palms for shade, and a 2011
+source describing transport by ***bendi*** — a horse cart.
+
+⚠️ **And at low tide you can walk a kilometre out from the shoreline**, which is
+a vast tidal flat and its own Colour problem.
+
+**Discovery 4** — the Santa Monica end of the ladder, a town in view.
+**11.5, cut.**
+
+### A placement independently confirmed
+
+⭐ **Pass 64 corrected Pantai Marina off Una-Una and onto the Ampana waterfront
+on one local article. This pass found RRI's own headline:** ***"Keindahan Wisata
+Pantai Marina di Kota Ampana"*** — *Pantai Marina in the city of Ampana.*
+**Confirmed. It was never a Togean beach.**
+
+### The Togean and Tojo Una-Una ledger, closed
+
+**Twelve things scored across three passes. Two entries.**
+
+| | /20 | |
+|---|---|---|
+| **Pantai Karina** | **15.5** | ✅ Six-year-old sources |
+| **Pulau California** | **15** | ✅ Colour reasoned, not described |
+| Pulau Malenge | 14.5 | ❌ |
+| Danau Mariona | 14 | ❌ |
+| Pulau Kadidiri | ≤13.5 | ❌ |
+| Pantai Karang Lestari | ≤13.5 | ❌ Mainland |
+| Pantai Matako | 13 | ❌ Mainland |
+| Pantai Keke | 11.5 | ❌ The capital |
+| Pulau Una-Una | ~11 | ❌ Black sand |
+| Kabalutan | — | Unscorable |
+| Pantai Marina | — | Not Togean |
+| Lindo · Tampo · Bambu · Tipae | — | **One sentence between them** |
+
+**A regency with 34 registered beaches (BPS 2023), 36 beach attractions across
+12 kecamatan, nineteen designated islands and a national park yields two
+entries — and both are carried with their evidence weakness written down.**
+That is the honest total, and it took being told to check all six to get it.
