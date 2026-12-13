@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **205 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **206 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -200,7 +200,7 @@ Cut: **Teluk Kiluan** *(Lampung)* 14 — wild dolphins, but it is boat tourism.
 |---|---|---|---|---|
 | **Riam Bedawan** · **Suwehan** ⚠️ *(Landak, Kalbar)* | 9 | 7.5 | **16.5** | **Seven tiers**, deep forest, *"akses jalan termasuk sulit"* |
 | **Danau Dua Rasa** | 8 | 8 | **16** | Salt over fresh — the Labuan Cermin mechanism |
-| **Air Terjun Inih** *(Barito Utara)* | 8 | 7.5 | **15.5** | Clear water among dense trees |
+| **Air Terjun Binangalom / Situmurun** ⚠️ · **Air Terjun Inih** *(Barito Utara)* | 8 | 7.5 | **15.5** | Clear water among dense trees |
 | **Pulau Beras Basah** *(Bontang)* | 7 | 8.5 | **15.5** | 45 min from Tanjung Laut |
 | **Pulau Temajo** *(Mempawah)* | 7.5 | 8 | **15.5** | |
 | **Air Terjun Haratai** *(Loksado, Meratus)* | 7.5 | 7.5 | **15** | |
@@ -7362,7 +7362,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Ngurtafur** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
 
-### 15.5 — 47
+### 15.5 — 48
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 205**
+### **TOTAL: 206**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -8537,3 +8537,115 @@ Un**, a rock you can climb for the view.
 | **Remaining** | **26** |
 
 **Group B has three names left — Natuna, Ndana, Saluopa — then the 23 clusters.**
+
+---
+
+## PASS 82 — BINANGALOM 15.5 BREAKS TOBA OPEN, AND NDANA IS THE BEST UNPROVEN PLACE IN THE FILE
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| ⭐ **Air Terjun Binangalom / Situmurun** *(Lumban Julu, Toba)* | **8** | **7.5** | **15.5** | ⚠️ **IN** |
+| ⭐ **Pulau Ndana** *(Rote Ndao)* | **9** | **unproven** | — | ⚠️ **One column only** |
+| **Air Terjun Saluopa** *(Pamona Utara, Poso)* | **5.5** | 7.5 | **13** | ❌ Cut |
+
+**205 → 206.**
+
+### ⭐ Air Terjun Binangalom 15.5 — the first Toba entry, and the mechanism is the boat price
+
+| | |
+|---|---|
+| ⭐ **The arrival** | **It falls directly into Lake Toba**, so ***"akses ke lokasi hanya bisa dilalui menggunakan kapal"*** — **the only way in is by boat.** ~15 minutes from Parapat, hiring a motorboat at **Rp300,000–500,000** |
+| ⭐ **The crowd mechanism** | ***"Harga sewa kapal yang tinggi disebut membuat tempat ini lebih sering didatangi wisatawan mancanegara"*** — **the high boat-hire cost means it is mostly foreign visitors who come.** A price acting as a throttle, stated outright |
+| ⭐ **The admission against interest** | **ANTARA's headline: *"Air Terjun Situmurun di Tobasa Butuh Sentuhan"*** — it **needs development.** A national news agency saying the infrastructure is absent |
+| **The falls** | **~70 m in 7 tiers**, into ***"kolam jernih di bawah — bisa berenang"*** — a clear pool you can swim in |
+| **Colour 7.5** | *"Kolam jernih"* is the only colour-adjacent claim. **No turquoise word, no clarity figure**, and Toba is a 500 m-deep caldera lake |
+
+⚠️ **Gate flag, and it is handled as pass 77 established:** one source says you may
+swim and soak; another warns ***"arus air terjun ini sangat deras"*** — the current
+is very strong — and most advise caution in the pool. **Flagged, not cut: a
+caution is not an impossibility, and the constraint belongs in the itinerary.**
+
+> ⭐ **And the important part is where it came from. This was found while cutting
+> Sipiso-piso.** North Sumatra holds **3 entries** and the gap has always been
+> assumed to be crowds. **It was partly the search.**
+>
+> **That is three for three on a pattern now worth naming as rule 25:**
+>
+> | The name that failed | The place it produced |
+> |---|---|
+> | **Kabalutan** *(a stilt village, not a water body)* | ⭐ **Pantai Karina 15.5** |
+> | **Met Bal Sorbal** *(does not exist)* | ⭐ **Air Salobar 15.5** |
+> | **Sipiso-piso** *(fails the gate)* | ⭐ **Binangalom 15.5** |
+>
+> **Every unscorable name so far has produced a real entry beside it. A failed
+> search is not a wasted search — it is a search in the right neighbourhood.**
+
+### ⭐ Pulau Ndana — Discovery 9, and nobody has described its water
+
+**This is the highest Discovery awarded to anything in the recovery, and it
+cannot be scored.**
+
+| | |
+|---|---|
+| ⭐ **Uninhabited** | **No residents at all.** Its only occupants are **TNI task-force soldiers, rotating roughly every nine months** |
+| ⭐ **Permission AND a boat** | ***Visitors must report first at the TNI post at Oeseli***, giving personal details and the purpose of the visit — then **~30 minutes by hired fishing boat or TNI speedboat** |
+| **What it is** | ⭐ **Indonesia's southernmost point**, next to Australia. An outermost small island under **Keppres 6/2017** |
+| **Build** | **1** — a TNI post and a General Sudirman statue |
+| 🔴 **Colour: unproven** | **"White sand stretching along the shoreline" is the only bottom fact, and not one source describes the water's colour or clarity** |
+
+> ⭐ **Access band 5 is satisfied twice over — *"nothing in view, and a boat or
+> permission is required"* — and Ndana requires both, with the permission in
+> writing.** That is the **Tumbatu mechanism in military uniform**, and Tumbatu
+> holds Discovery 10.
+>
+> **So it takes the Bonemnaisio treatment — scored on one column and left
+> there — and it is the most valuable unproven place in this catalogue.** ⚠️
+> **At Colour 8 it would be a 17, joint-sixth.** White sand is a real bottom
+> fact, but one bottom fact with no clarity or colour claim beside it is
+> thinner than Mapia's 21 km² lagoon argument, and this file does not promote
+> on thinner evidence than that.
+
+🔴 **And *Danau Merah* is not the answer.** The island's red lake is what draws
+visitors, and **a red lake is not what this catalogue is for** — the DNA says
+*not blue, not green*, and red is not on the ladder at all. **The redness is
+explained only by folklore** *(soldiers washing bloodied weapons after wars
+between Rote kingdoms)*, so the actual cause — algae, iron, tannin — **is
+unknown.** The beaches are the prospect; the lake is not.
+
+⭐ **One routing fact worth keeping: Ndana is reached from *Oeseli*** — the same
+village as **Telaga Nirwana 17.5** and the retired **Pantai Oeseli**. **Three
+catalogue items through one village on Rote.**
+
+### ❌ Air Terjun Saluopa 13 — and it establishes where Build hurts most
+
+**12 tiers, water *"sangat jernih dan sejuk"*, small rock pools at each level,
+~12 km west of Tentena then a 500 m walk.**
+
+| | |
+|---|---|
+| 🔴 **Built into the feature** | ⭐ ***"Setiap tingkat terdapat tangga yang terbuat dari beton"*** — **concrete stairs at every tier**, so visitors can climb to the top |
+| 🔴 **Hours** | **08:00–17:00 daily** |
+| 🔴 **Status** | ***"Objek wisata unggulan Poso"*** — **Poso's flagship attraction** |
+| 🔴 **Documented crowd peak** | A featured attraction of the **Festival Danau Poso**, during which ***"semua hotel dan penginapan yang ada di Tentena juga berstatus terisi penuh"*** — every hotel in Tentena full *(2022)* |
+
+> ⭐ **Rule 26 — concrete *in* the water feature is a heavier penalty than
+> concrete beside it.** The Build column reads *"what is constructed **on it or
+> at its edge**"*, and this file has treated those as one thing. **They are
+> not.** A fee booth, a car park, a toilet block all sit at the edge; **stairs
+> up every tier of the waterfall are in the frame you came to look at.** The
+> DNA's words are ***nothing built in the frame*** — and at Saluopa the
+> construction *is* the frame. **Build 3 and Access 2.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **30** |
+| **Added at 15+** | **11** |
+| Cut | **16** |
+| **Unproven / one column** | **5** — Batek, **Ndana**, Met Bal Sorbal, Namong, *(Bokan)* |
+| **Remaining** | **23** |
+
+⭐ **Group B is finished except Natuna. The 23 cluster names are all that is
+left.**
