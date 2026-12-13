@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**210 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
+**208 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -16,10 +16,10 @@ catalogue carry a flag -- see the pass that scored them.
 | **17.5** | 8 |
 | **17** | 21 |
 | **16.5** | 37 |
-| **16** | 46 |
+| **16** | 45 |
 | **15.5** | 50 |
-| **15** | 41 |
-| **TOTAL** | **210** |
+| **15** | 40 |
+| **TOTAL** | **208** |
 
 ---
 
@@ -108,7 +108,7 @@ catalogue carry a flag -- see the pass that scored them.
 - Teluk Sebakor
 - Urbinasi
 
-## 16 — 46
+## 16 — 45
 
 - Air Jodoh Ninifala
 - Air Terjun Karawawi
@@ -140,7 +140,6 @@ catalogue carry a flag -- see the pass that scored them.
 - Pantai Tampan Amma
 - Pantai Tanjung Bloam
 - Pantai Ternate
-- Pantai Tiga Warna / Puntaru
 - Pantai Wabula
 - Pasir Timbul
 - Pulau Bair / Baer
@@ -210,7 +209,7 @@ catalogue carry a flag -- see the pass that scored them.
 - Teluk Sarawandori
 - Watu Bella
 
-## 15 — 41
+## 15 — 40
 
 - Air Terjun Cunca Rami
 - Air Terjun Haratai
@@ -236,7 +235,6 @@ catalogue carry a flag -- see the pass that scored them.
 - Mata Jitu
 - Mulut Seribu
 - Pantai Bean
-- Pantai Ena Gera
 - Pantai Labuana
 - Pantai Mincau
 - Pantai Moale

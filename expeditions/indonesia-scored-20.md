@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **210 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **210 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7358,19 +7358,19 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Kepulauan Karimata** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Metro / Madwaer** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan ⚠️** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
-### 16 — 46
+### 16 — 45
 
-**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
+**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
 
 ### 15.5 — 50
 
 **Air Salobar / Wear Ahar ⚠️** · **Air Terjun Binangalom / Situmurun ⚠️** · **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Lapopu** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Lihaga** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Peucang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
-### 15 — 41
+### 15 — 40
 
-**Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri ⚠️** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pulau Temawan** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
+**Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri ⚠️** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pulau Temawan** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 210**
+### **TOTAL: 208**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -9288,3 +9288,127 @@ seafood**, with **Ocean Holiday Liukang** and **Anda Bungalows** named.
 
 **Catalogue: 210 at 15+**, saved to `expeditions/INDONESIA-15PLUS.md` and
 `data/indonesia-15plus.csv`.
+
+---
+
+## PASS 91 — THE BLACK SAND CHECK. TWO ENTRIES FALL, AND THE TOP TIER RANKED
+
+**Zac asked what scores *above* 15, asked for black sand to be checked against
+Colour, and asked for a ranking. The check cost two entries. 210 → 208.**
+
+### 🔴 Two cuts from the black-sand audit
+
+| | Was | Now | |
+|---|---|---|---|
+| **Pantai Tiga Warna / Puntaru** *(Pantar, Alor)* | **16** | **12.5** | ❌ CUT |
+| **Pantai Ena Gera** *(Mauponggo, Nagekeo)* | **15** | **13.5** | ❌ CUT |
+
+#### ❌ Pantai Tiga Warna 12.5 — the name was the warning all along
+
+⭐ ***"Tiga Warna" means "three colours", and the colours are the sand.***
+
+| | |
+|---|---|
+| 🔴 **The bands** | ***Reddish-brown sand to the east, BLACK at the centre, off-white to the west.*** Another source: reddish-brown, black and transparent-white. A 2025 piece: **black**, glittering white, golden yellow and reddish-brown |
+| 🔴 **The water** | ⭐ ***"Milky water offshore"*** — *milky*, which is a turbidity statement |
+| 🔴 **And the input** | ⭐ ***Small streams with sulphur-tinged water run into the sea.*** It sits at the foot of **Gunung Sirung**, an active volcano |
+| ⚠️ **The catalogue's access was wrong too** | It recorded *"reached by crossing to Pulau Marisa."* **No source mentions Pulau Marisa.** It is on **Pantar's south coast, 1–2 h by ojek from Baranusa**, and Pulau Lapang and Batang are off the **north** coast |
+
+> **Colour 5.** Discovery ~7.5 is real — a ferry then two hours by motorbike,
+> minimal facilities. **12.5, and it is a geological curiosity rather than a
+> swim.**
+
+#### ❌ Pantai Ena Gera 13.5 — contested sand is not a pale bottom
+
+**The catalogue recorded *"white sand, clear water"* at Colour 8. The sources do
+not agree:**
+
+| Says black | Says white |
+|---|---|
+| **Metro TV** — *"Pesona Pantai Berpasir Hitam Ena Gera NTT"* | Victory News |
+| **Tribun Flores** video | Jurnal Flores — and it calls the sand ***"butiran emas yang berkilau"***, glittering gold |
+| **Viva** — ***"a glossy black expanse mixed with rock and cliffs"*** | floresku.com |
+
+> ⭐ **Rule 14 settles it: where copy and geography disagree, the copy is the one
+> selling something.** **Metro TV and Viva are broadcasters and a news outlet;
+> Victory News, Jurnal Flores and floresku are travel pieces.** And a beach
+> described variously as **black, white and glittering gold** is **mixed** —
+> which is the same answer as Tiga Warna by a different route. **Colour 6.5.
+> 13.5.**
+>
+> ⚠️ **The folk etymology is no help** — *"Gera"* is said to be a landowner who
+> escaped a bat cave, not a colour word. **Unlike Ena Bhala, where the name
+> decided it.**
+
+### ✅ And Ena Bhala 16.5 passes the check outright
+
+⭐ ***"Ena Bhala berasal dari bahasa Keo, yakni Ena (Pasir) dan Bhala
+(Putih)"*** — **the name literally means *white sand* in the Keo language.**
+Water *"jernih dan bersih"*, with Gunung Watuwea behind. **The 16.5 stands, and
+it is now the best-evidenced bottom in Flores.**
+
+### ⭐ Rule 28 — a beach whose sand colour is named, or contested, fails Colour by construction
+
+> **The turquoise condition requires *one* pale bottom.** `CLAUDE.md`: *"White
+> sand or pale limestone in the shallows is what makes turquoise."* **Singular.**
+>
+> - **A beach named for having several sand colours cannot have one pale
+>   bottom** — *Tiga Warna* says so in its own name.
+> - **A beach whose sand colour sources cannot agree on does not have one
+>   either** — *Ena Gera* is black to a broadcaster, white to a travel site and
+>   gold to a third.
+>
+> ⭐ **This completes the albedo finding from Kolbano and Tanjung Gundul.** White
+> gravel works *(Gundul 8.5)*; coloured gravel does not *(Kolbano 7)*; **and
+> multi-coloured or disputed sand is worse than either, because the bottom has
+> no single value at all.**
+
+### 📊 168 places score ABOVE 15. The top tier, ranked
+
+**Ranking inside a band uses `CLAUDE.md`'s own tiebreaker — *"where two places
+sit level, the one with a hard figure from the place itself beats the one
+scored off an adjective"* — and then reachability.**
+
+#### The seven 18s
+
+| | | Why it ranks here |
+|---|---|---|
+| **1** | ⭐ **Sombori** | ⭐ **The only 18 with a hard crowd figure: *7,234 visitors in 2021*, about 20 a day.** Plus **30 m visibility**, and no accommodation, shop or fee on the islands |
+| **2** | **The Five Lagoons** | Same island group, same evidence, and the lagoons are the reason to go |
+| **3** | **Padaido** | **54 islets, no hotels.** A structural fact, not an adjective |
+| **4** | **Telo (Batu) Islands** | ⭐ **A mechanism: *no rivers, no towns* — so clearer than anywhere on Nias** |
+| **5** | **Jaco Island** | **Uninhabited, sacred, nobody stays overnight.** Timor-Leste, so a separate country filter |
+| **6** | ⚠️ **Widi** | 🔴 **Rests on a season note — *"crossings dangerous May–September"* — not a Discovery or Colour reading. Flagged since pass 57 as the next 18 to check, and still unchecked** |
+| **7** | ⛔ **Wayag** | **Blockaded by the Kawei community since July 2025, no reopening date.** The highest score in the file you cannot visit |
+
+#### The eight 17.5s
+
+| | | |
+|---|---|---|
+| **1** | **Takabonerate** | `CLAUDE.md` calls it *"the highest-scoring place in the country"* — cut on **fifteen hours of travel, not on its number** |
+| **2** | **Laguna Tobelo** | |
+| **3** | **Karawapop** *(Misool)* | |
+| **4–5** | **Pulau Anano · Moromaho** | ⚠️ **Wakatobi's outer atolls.** Pass 84 found the regency takes ~350/day with a new Bali route — **but these sit outside that mechanism, like Kapoposang. Not reassessed** |
+| **6** | 📌 **Telaga Nirwana** | **Held at 17.5 by Zac's decision.** Depth flag: waist-deep |
+| **7–8** | ⛔ **Kepulauan Mapia · Kepulauan Asia** | **Out of the buildable set**, and 🔴 **both have Colour reasoned from atoll geomorphology, never read** |
+
+#### The twenty-one 17s — where the evidence is strongest
+
+⭐ **Hard figures:** **Pantai Tanjung Gundul** *("gradasi biru dan toska")* ·
+**Pulau Menjangan** *(20–30 m visibility **and** turquoise, which almost nothing
+else has)* · **Pantai Tinakareng** *("sejernih kaca")* · **Gua Allo** *(a 30 m
+brackish lake inside a cave)*
+
+⚠️ **Weakest:** ⛔ **Ayau** *(removed from the buildable set; Colour reasoned)* ·
+**Danau Keramat** and **Danau Balbullol** *(Misool marine lakes, thin evidence)*
+
+**Full list: `expeditions/INDONESIA-15PLUS.md` and `data/indonesia-15plus.csv`.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| **Catalogue** | **208 at 15+** · **168 above 15** |
+| Owed at pass 67 | 62 · **Resolved 52** · **Remaining 4** |
+
+**Left: Natuna · Panambungan · Jogan · Blue Lagoon Ceningan.**
