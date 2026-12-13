@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **287** |
+| **At 15+** | **288** |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **287** |
+| **At 15+** | **288** |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -5981,8 +5981,9 @@ spread across all three.
 | **Pantai Oyama** *(Banggai **Laut**)* | **17** | 1½ h by boat from Banggai port, Colour resolved |
 | **Pulo Dua** *(Banggai)* | **15.5** | Discounted for a 2017 festival |
 | **Air Terjun Mokokawa** *(Banggai)* | **15.5** | |
-| **Danau Lemelu** *(Banggai **Kepulauan**)* | — | Named beside Paisu Pok, **no detail, still unscored** |
-| **Gua Susundeng** · **Pantai Poganda** *(Banggai)* | — | **Still unscored** |
+| **Danau Lemelu** *(Banggai **Kepulauan**)* | **16** | ✅ **Scored in pass 60** |
+| **Gua Susundeng** *(Banggai **Kepulauan**)* | 14.5 | ❌ **Cut in pass 60 — on light** |
+| **Pantai Poganda** *(Banggai **Kepulauan**)* | 14.5 | ❌ **Cut in pass 60 — restaurant, parking, photo swings** |
 
 ### 🔴 Danau Paisu Pok — six passes of discussion, never a score. Now 13, and cut
 
@@ -6033,3 +6034,92 @@ and **clarity is not colour**.
 **No crocodile evidence was found**, so the gate is not what removed it — and
 per Zac's calibration, absence of evidence would not have removed it anyway.
 **287 stands.**
+
+---
+
+## PASS 60 — THE THREE UNSCORED BANGGAI NAMES. ONE IN, TWO OUT
+
+All three sit in **Bulagi Selatan or Bulagi Utara, Banggai Kepulauan, on Pulau
+Peling** — a limestone island, which turns out to explain all three results.
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Danau Lemelu** *(Desa Lemelu, Bulagi Selatan)* | **8** | **8** | **16** | ✅ **IN** |
+| **Gua Susundeng** *(Desa Pandaluk, Bulagi Selatan)* | 8 | 6.5 | **14.5** | ❌ Cut on light |
+| **Pantai Poganda** *(Dusun Poganda, Desa Lukpanenteng, Bulagi Utara)* | 6.5 | 8 | **14.5** | ❌ Cut on what is sold |
+
+**287 → 288.**
+
+### ✅ Danau Lemelu 16 — a valley lake that nobody has monetised
+
+| | |
+|---|---|
+| **Colour 8** | ⭐ ***"Airnya yang jernih berwarna biru kehijauan"*** — clear, blue-green, stated directly. **Surrounded by *"bebatuan serupa karang"*** — coral-like rock, i.e. pale carbonate, which is the turquoise condition the Colour column is built on. *"Beningnya air seperti kolam besar di tengah hutan"* |
+| **Discovery 8** | ⭐ ***Development is limited***, and it is **explicitly less known than Paisu Pok** — whose ordinary-weekend cap is 100 a day. **No fee, no toilets, no changing rooms, no shops found anywhere.** Enclosed: a forested valley ringed by rock |
+| **The arrival** | Luwuk → **3.5 h by boat** to Desa Sabang → **~2 h by road**; or **4 h overland** from the regency centre; a final **9 km / 25 min** leg from the Matamaling junction |
+| **What there is to do** | **Swimming**, plus **two small waterfalls at the head of the valley** — a **10–15 minute walk over sharp rocks and across a clear river** |
+
+**It is everything Paisu Pok is not, 30 km away in the same regency.** Same
+island, same limestone, same water — and one has a ticket booth, changing
+rooms, equipment rental, MSMEs and a *Desa Wisata* designation while the other
+has *"pembangunan terbatas."* **The difference is not the water. It is who
+decided to sell it.**
+
+> ⚠️ **One flag, and it is a gate question rather than a score one.** A single
+> source says **the lake drains every six months**, with grass growing on the
+> bottom before it refills. **One source, so it does not move the score** — but
+> if true it is a *polje*, a karst valley that empties through sinkholes, which
+> is entirely plausible on a limestone island and consistent with the local
+> name ***Lembah*** *Lemelu* — Lemelu **Valley**.
+>
+> **If it is a polje, the trip date decides whether there is any water at all**,
+> and the Water gate is 10 or nothing. **Verify before this goes in an
+> itinerary.** It is the single most important unresolved fact about any entry
+> added since pass 50.
+
+### ❌ Gua Susundeng 14.5 — cut on light, which is now twice
+
+*"Kolam air yang jernih"*, **swimmable** — *"berenang atau menyelam di
+dalamnya"* — reached by **a footpath several hundred metres down a mountainside**,
+and **protected under Banggai Regency Regulation No. 16/2019** on the karst
+ecosystem. **Discovery 8** is well earned.
+
+**Colour 6.5 is what cuts it, and it is the Goa Berlian ruling applied a second
+time:** *light is the variable for scoring a cave, not the roof.* The sources
+describe ***"stalagmit dan stalaktit"***, and **stalactites only form under a
+roof** — so the pool is enclosed and dim. **Clear water in the dark is not
+turquoise**, because colour requires light returning off a pale bottom. Kuza
+Cave holds Colour 10 on an **open** roof; this is the other case.
+
+⚠️ **And its trajectory is the wrong way:** the village government was
+reportedly **building a concrete road for the descent**, which would take the
+footpath — the whole of its Discovery 8 — out of the arrival.
+
+### ❌ Pantai Poganda 14.5 — and it is in Paisu Pok's own village
+
+**Colour 8 is good:** white sand, clear, ***"biru kehijauan"* in good weather**,
+calm enough to swim, with **coral at 2–4 m just thirty steps off the
+shoreline.**
+
+**Discovery 6.5 is what fails it.** In the frame: **restrooms, a parking area
+and a restaurant**, plus **bamboo shelters with palm-leaf roofs along the beach
+and swings for photographs.** Entry Rp2,000–5,000, and the route is **"by boat
+with a travel agent based in Luwuk"** — you book it as a product.
+
+> ⭐ **The connection worth keeping: Poganda is in *Desa Lukpanenteng* — the
+> same village as Paisu Pok, and the designated *Desa Wisata*.** The flagship
+> rule says a regency's official flagship is the worst place in it to look, and
+> here it is visible at village scale: **designation funded a restaurant, a car
+> park and photo swings at one beach and a ticket booth at one lake, inside one
+> village — and left Lemelu, 30 km away in the next subdistrict, alone.**
+
+**Borderline, and say so:** at Colour 8.5 it would reach exactly 15. It is cut
+on the swings and the restaurant rather than on the water, which is the
+*"somebody sells this place"* test doing its job.
+
+### What Pulau Peling taught, in one line
+
+**Four water bodies on one limestone island, and the limestone predicted all
+four:** pale carbonate gave Lemelu and Poganda their blue-green, a roofed karst
+cave cost Susundeng its colour, and sinkhole drainage may yet empty Lemelu.
+**Read the geology first and the three scores follow.**
