@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **197 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **196 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **197 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **196 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7362,15 +7362,15 @@ scores corrected by hand — all six stated below the table.
 
 **Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo**
 
-### 15.5 — 46
+### 15.5 — 45
 
-**Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Talokan** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
+**Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
 ### 15 — 40
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 197**
+### **TOTAL: 196**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -7382,6 +7382,8 @@ scores corrected by hand — all six stated below the table.
 | ❌ `Pantai Mingar` | **Corrected to 14.5** in the stragglers pass — its white sand turns to coral rock April–January. The prose still carries the superseded 16 |
 | ✅ `Ayau / Ayu / Ajoe` → **17** | The revision chain reads *18 → 16.5 → 17*; the extractor took the middle value |
 | ✅ `Swimming Pool Cave` → **15** | Revised down from 17; the row still carries the old score |
+| ❌ `Air Terjun Talokan` | **Cut to 13.5 in pass 47** — it is beside the Trans-Sulawesi road. The pass-20 row still carries 15.5, and the index caught it **one pass after being created** |
+| ⚠️ `Pantai Sorendiweri` **15** | Kept, but the file calls it ***"the single weakest entry in the catalogue"*** — *Sorendiweri* is the capital of Supiori Regency yet the beach is described as far from any settlement. A **Sorendiweri/Sorendidori** spelling problem, one letter apart |
 | ➕ `The Five Lagoons` → **18** | Dropped by the noise filter because it begins *"The "*. Real, and in the 18 table |
 
 ### What the list exposes that the total hid
