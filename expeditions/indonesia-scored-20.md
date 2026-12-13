@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **199 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **201 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **199 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **201 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -491,7 +491,7 @@ sits in the August trip.
 | **Pantai Tinakareng** *(Sangihe)* | 8.5 | 8.5 | **17** | Boat from Tahuna's Petta. Water *"sejernih kaca"* |
 | **Pulau Mendaku** *(Sangihe)* | 8 | 8.5 | **16.5** | |
 | **Air Terjun Matei** *(Sangihe)* | 8.5 | 7.5 | **16** | 30 m, untouched forest, **forms a lake 5–7 m deep** |
-| **Pantai Tampan Amma** *(Karakelong, Talaud)* | 8 | 8 | **16** | *"Tersembunyi di balik bukit"* |
+| **Ngurtafur** · **Pantai Tampan Amma** *(Karakelong, Talaud)* | 8 | 8 | **16** | *"Tersembunyi di balik bukit"* |
 | **Air Terjun Kadadima** *(Manganitu Selatan)* | 8 | 7.5 | **15.5** | Three falls; the lake at Nahepese is swum |
 | **Air Terjun Nguralawo** *(Tamako)* | 8 | 7.5 | **15.5** | Two falls sharing one river channel |
 
@@ -728,7 +728,7 @@ primary forest, but no water established. Unresolved.
 
 | | D | C | /20 | Season |
 |---|---|---|---|---|
-| **Telaga Biru Tulung Ni' Lenggo** *(E Kalimantan)* | 8 | 8 | **16** | Renowned for clarity, in the middle of forest. Mar–Oct ✅ |
+| **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️ *(E Kalimantan)* | 8 | 8 | **16** | Renowned for clarity, in the middle of forest. Mar–Oct ✅ |
 
 Cut: **Telaga Biru Cisoka** *(Tangerang)* — a flooded sand quarry, like Danau
 Biru Semin. Not karst, not natural.
@@ -7358,9 +7358,9 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan** ⚠️ · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
-### 16 — 43
+### 16 — 45
 
-**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo**
+**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Ngurtafur** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
 
 ### 15.5 — 45
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 199**
+### **TOTAL: 201**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -7660,3 +7660,99 @@ inspection visit in 2008.
 > ⭐ **Six of thirteen have cleared — 46%, against a projection of roughly 25%.**
 > **Group B is running far richer than pass 67 predicted**, and every one of the
 > six came from the remote end of the list.
+
+---
+
+## PASS 73 — GROUP B CONTINUES. TWO MORE AT 16
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| ⭐ **Ngurtafur** *(Warbal, Kei Kecil)* | **7** | **9** | **16** | ✅ **IN** |
+| ⭐ **Telaga Nirwana** *(Desa Oeseli, Rote Ndao)* | **7.5** | **8.5** | **16** | ⚠️ **IN — depth flag** |
+| **Danau Satonda** *(Dompu, NTB)* | 7.5 | **7** | **14.5** | ❌ Cut — **on depth** |
+
+**199 → 201.**
+
+### ✅ Ngurtafur 16 — the highest Colour added in twenty passes
+
+| | |
+|---|---|
+| ⭐ **Colour 9** | ***"Pasir putihnya halus dan air lautnya jernih di kedua sisi"*** — fine white sand with clear water **on both sides**, and another source calls it ***"air sejernih kristal."*** **A sandbar 7 m wide means shallow pale water on both flanks**, which is the turquoise mechanism in its purest form — the bottom is the whole water column |
+| **What it is** | ⭐ **A *pasir timbul* 2–2.5 km long and 7 m wide**, claimed as Indonesia's longest. **Best at low tide, ~10:00–12:00**; at high tide most of the sand goes back under |
+| **Access** | **Boat from Debut** (~30 min drive from Ohoidertawun). **Boat Rp700,000 plus retribusi Rp200,000 per boat** |
+| **Pelicans** | Migrate from Australia in **April–May** |
+
+🔴 **Discovery held to 7, and the reason is the best crowd evidence in the
+worklist so far:**
+
+> ⭐ ***"Pelikan enggan mampir ke pulau ini karena kerap terganggu dengan
+> kehadiran manusia"*** — **the pelicans are reluctant to stop because they are
+> frequently disturbed by human presence.**
+>
+> **That is a crowd figure in disguise and it is negative.** No visitor count
+> exists, but **a migratory bird population changing its behaviour is a
+> measurement of human traffic** — and a better one than any number a tourism
+> office publishes. Add *"makin menjadi favorit para wisatawan"* and 2026
+> TripAdvisor reviews, plus **open horizon** on a sandbar, and 7 is right.
+
+> **Rule 7 holds on both halves here:** *pasir timbul* **cannot be built on**
+> because the sea covers them — Build 0 — **but a documented sandbar is
+> documented because boats go there.** It sits level with **Pasir Timbul
+> Mansuar at 16**, above Nain 15.5 and Rangko 15. **Consistent.**
+
+### ⚠️ Telaga Nirwana 16 — turquoise, stated, over white sand, and waist-deep
+
+| | |
+|---|---|
+| ⭐ **Colour 8.5** | ***"Air biru-toska"*** and *"hijau-toska"* — **turquoise named outright** — clear enough to see the bottom, over **white sand**, with a heart-shaped rock in the middle |
+| **Discovery 7.5** | **~30 km from Ba'a** on a **partly damaged road**, then a **fisherman's boat ~200 m / 10 min** from Pantai Baadale — or, per RRI, a boat then a **1.5 km walk**. ⭐ ***No official government tariff***; boat Rp10,000–20,000 a head. Warungs limited enough that sources say **bring your own food and water** |
+| **When** | **Dry season** — the overland route is hard in the wet *(2026 source)* |
+
+🔴 **The depth flag: *"kedalamannya hanya setinggi pinggang orang dewasa"* —
+waist-high on an adult.**
+
+> **The DNA says *deep enough to swim in*, and waist-deep is marginal.** It is
+> **flagged, not cut**, on the Elafonissi precedent — one depth claim does not
+> close a gate, and a waist-deep turquoise pool over white sand is a swim for
+> an eleven-year-old even if it is a paddle for an adult. **But it is a wade,
+> not a dive, and the itinerary should say so.**
+
+⚠️ **And note where it is: *Desa Oeseli*** — the same village as **Pantai
+Oeseli**, which this file **retired for producing no results at all.** One
+village, one dead name and one 16.
+
+### ❌ Danau Satonda 14.5 — cut on the deepest water in the worklist
+
+**An ancient salt lake in a volcanic crater**, saline long before Tambora
+erupted in 1815, inside **Taman Nasional Gunung Tambora.** ~3 h overland from
+Dompu then **~30 min by sea from Pelabuhan Calabai.**
+
+🔴 **Colour 7, and the mechanism is explicit in `CLAUDE.md`:**
+
+> **Depth 69 m (1.2 km across) or 86 m (2.5 km²)** — sources differ, **and both
+> are far too deep.** *"Deep water goes navy whatever the clarity"*, and **Lake
+> Matano holds Colour 7.5 at 590 m deep *with a measured 23 m Secchi
+> depth*.** **Satonda has no clarity figure at all and its bottom is never
+> described** — so it sits **below** Matano, not beside it. *"Hijau kebiruan"*
+> is exactly what deep water over dark volcanic rock looks like.
+
+**Discovery 7.5** — a national park, forest-ringed, but a famous legend site
+*(the Tambora king's tears of regret)* with **a wishing tree where visitors hang
+their hopes.** **14.5. Cut by half a point, on physics.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **16** |
+| **Added at 15+** | **8** — Bair 17, Suwehan 16.5 ⚠️, Karimata 16.5, Durai 16.5, Matayangu 16, **Ngurtafur 16**, **Telaga Nirwana 16** ⚠️, Lohia 15 |
+| Cut | 6 |
+| One column only | 1 — Batek |
+| Unscorable | 1 — Bokan |
+| **Remaining** | **37** |
+
+> ⭐ **Eight of sixteen have cleared — exactly 50%, against a projected 25%.**
+> Pass 67 predicted the catalogue would land near 230 and that **~25 of the 62
+> would fail on cluster grounds.** **The cluster half may still do that. Group B
+> is running at one entry for every two names.**
