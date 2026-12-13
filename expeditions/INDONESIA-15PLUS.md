@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**172 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
+**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -16,12 +16,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 |---|---|
 | **18** | 5 |
 | **17.5** | 12 |
-| **17** | 21 |
-| **16.5** | 38 |
-| **16** | 24 |
+| **17** | 20 |
+| **16.5** | 40 |
+| **16** | 26 |
 | **15.5** | 39 |
-| **15** | 33 |
-| **TOTAL** | **172** |
+| **15** | 35 |
+| **TOTAL** | **177** |
 
 ---
 
@@ -48,7 +48,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Takabonerate  ⛔ **scored but not in the buildable set**
 - Telaga Nirwana  ⚠️ **flagged — see the pass that scored it**
 
-## 17 — 21
+## 17 — 20
 
 - Danau Anggi Gida
 - Danau Balbullol
@@ -63,7 +63,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Oyama
 - Pantai Tanjung Gundul
 - Pulau Ai
-- Pulau Bitila (Boalemo, Gorontalo)  ⚠️ **flagged — see the pass that scored it**
 - Pulau Koon
 - Pulau Menjangan  ⚠️ **flagged — see the pass that scored it**
 - Pulau Ri'i Ta'a
@@ -72,7 +71,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran
 - Yeben  ⚠️ **flagged — see the pass that scored it**
 
-## 16.5 — 38
+## 16.5 — 40
 
 - Air Terjun Mokokawa
 - Atauro
@@ -94,6 +93,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Patokan
 - Pantai Sembunyi
 - Pantai Tutu
+- Pulau Aiwai (Poom, Kepulauan Yapen)
+- Pulau Bandang Besar (Banggai Laut)
 - Pulau Dolangan / Panjang
 - Pulau Durai
 - Pulau Gala Kecil
@@ -113,7 +114,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor
 - Urbinasi
 
-## 16 — 24
+## 16 — 26
 
 - Air Terjun Karawawi
 - Air Terjun Lubuk Bulan
@@ -138,7 +139,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Bunta
 - Pulau Kelapa
 - Pulau Liwo  ⚠️ **flagged — see the pass that scored it**
+- Pulau Mincau (Simeulue, Aceh)
 - Pulau Rani
+- Pulau Tanjung Kunyit (Kotabaru)
 
 ## 15.5 — 39
 
@@ -165,9 +168,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Labobo
 - Pantai Lakadao
 - Pantai Lambu / Pink Lambu
+- Pantai Tolanamon (Inaoe, Rote Ndao)
 - Pantai Tolundadu
 - Pantai Tonweru
-- Pantai Watotena
 - Pantai Watu Bella (Lamboya, Sumba Barat)
 - Pasir Timbul Nain
 - Pulau Busak
@@ -182,7 +185,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango
 - Teluk Sarawandori
 
-## 15 — 33
+## 15 — 35
 
 - Air Terjun Cunca Rami
 - Air Terjun Haratai
@@ -209,7 +212,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Sowa
 - Pantai Syota
 - Pantai Ternate
+- Pantai Watotena
 - Pasir Timbul Rangko
+- Pulau Bitila (Boalemo, Gorontalo)  ⚠️ **flagged — see the pass that scored it**
 - Pulau Boki  ⚠️ **flagged — see the pass that scored it**
 - Pulau California
 - Pulau Indo
