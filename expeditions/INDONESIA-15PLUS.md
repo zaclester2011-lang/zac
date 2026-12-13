@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**226 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
+**225 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -9,18 +9,19 @@
 The scale is **Discovery /10 + Colour /10 = 20**, and the bar is
 **15**. Water is a gate, not a column. Entries marked ⚠️ in the
 catalogue carry a flag, and are marked below and in the CSV's
-`flagged` column.
+`flagged` column. Entries marked ⛔ are scored but NOT reachable or
+not wanted: the score stands, the trip does not. Pass 97.
 
 | Score | Count |
 |---|---|
 | **18** | 7 |
 | **17.5** | 12 |
-| **17** | 23 |
+| **17** | 22 |
 | **16.5** | 42 |
 | **16** | 46 |
 | **15.5** | 56 |
 | **15** | 40 |
-| **TOTAL** | **226** |
+| **TOTAL** | **225** |
 
 ---
 
@@ -31,7 +32,7 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Sombori
 - Telo Islands
 - The Five Lagoons
-- Wayag
+- Wayag  ⛔ **scored but not in the buildable set**
 - Widi
 
 ## 17.5 — 12
@@ -39,19 +40,18 @@ catalogue carry a flag, and are marked below and in the CSV's
 - Balbulol
 - Hatta
 - Karawapop
-- Kepulauan Asia
-- Kepulauan Mapia
+- Kepulauan Asia  ⛔ **scored but not in the buildable set**
+- Kepulauan Mapia  ⛔ **scored but not in the buildable set**
 - Kiti Kiti
 - Laguna Tobelo
 - Misool
 - Moromaho
 - Pulau Anano
-- Takabonerate
+- Takabonerate  ⛔ **scored but not in the buildable set**
 - Telaga Nirwana  ⚠️ **flagged — see the pass that scored it**
 
-## 17 — 23
+## 17 — 22
 
-- Ayau / Ayu / Ajoe
 - Danau Anggi Gida
 - Danau Balbullol
 - Danau Framu

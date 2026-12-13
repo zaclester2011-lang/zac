@@ -35,9 +35,10 @@ for h in re.finditer(r'^### (\d[\d.]*) — (\d+)\s*$\n\n(.+?)(?=\n\n|\Z)',
     names = []
     for n in raw:
         flagged = '⚠️' in n
-        clean = re.sub(r'\*|⚠️|⭐', '', n).strip()
+        blocked = '⛔' in n
+        clean = re.sub(r'\*|⚠️|⭐|⛔', '', n).strip()
         if clean:
-            names.append((clean, flagged))
+            names.append((clean, flagged, blocked))
     bands.append((score, claimed, names))
 tm = re.search(r'### \*\*TOTAL: (\d+)\*\*', block)
 if tm: total = int(tm.group(1))
@@ -49,7 +50,7 @@ counted = sum(len(n) for _, _, n in bands)
 seen = {}
 dupes = []
 for score, _, names in bands:
-    for n, _fl in names:
+    for n, _fl, _bl in names:
         k = re.sub(r'\s+', ' ', n).strip().lower()
         if k in seen:
             dupes.append((n, seen[k], score))
@@ -60,10 +61,10 @@ mismatch = [(s, c, len(n)) for s, c, n in bands if c != len(n)]
 os.makedirs('data', exist_ok=True)
 with open(CSV, 'w', newline='') as f:
     w = csv.writer(f)
-    w.writerow(['score', 'place', 'flagged'])
+    w.writerow(['score', 'place', 'flagged', 'blocked'])
     for score, _, names in bands:
-        for n, fl in names:
-            w.writerow([score, n, 'FLAG' if fl else ''])
+        for n, fl, bl in names:
+            w.writerow([score, n, 'FLAG' if fl else '', 'BLOCKED' if bl else ''])
 
 with open(MD, 'w') as f:
     f.write('# Indonesia — every place scored 15+\n\n')
@@ -75,15 +76,18 @@ with open(MD, 'w') as f:
     f.write('The scale is **Discovery /10 + Colour /10 = 20**, and the bar is\n'
             '**15**. Water is a gate, not a column. Entries marked ⚠️ in the\n'
             f'catalogue carry a flag, and are marked below and in the CSV\'s\n'
-            '`flagged` column.\n\n')
+            '`flagged` column. Entries marked ⛔ are scored but NOT reachable or\n'
+            'not wanted: the score stands, the trip does not. Pass 97.\n\n')
     f.write('| Score | Count |\n|---|---|\n')
     for score, _, names in bands:
         f.write(f'| **{score}** | {len(names)} |\n')
     f.write(f'| **TOTAL** | **{counted}** |\n\n---\n\n')
     for score, _, names in bands:
         f.write(f'## {score} — {len(names)}\n\n')
-        for n, fl in sorted(names):
-            f.write(f'- {n}' + ('  ⚠️ **flagged — see the pass that scored it**' if fl else '') + '\n')
+        for n, fl, bl in sorted(names):
+            f.write(f'- {n}'
+                    + ('  ⚠️ **flagged — see the pass that scored it**' if fl else '')
+                    + ('  ⛔ **scored but not in the buildable set**' if bl else '') + '\n')
         f.write('\n')
 
 print(f'wrote {MD} and {CSV}')

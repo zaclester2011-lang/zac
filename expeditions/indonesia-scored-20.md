@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **226 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **225 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **226 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **225 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7344,15 +7344,15 @@ scores corrected by hand — all six stated below the table.
 
 ### 18 — 7
 
-**Jaco Island** · **Padaido** · **Sombori** · **Telo Islands** · **The Five Lagoons** · **Wayag** · **Widi**
+**Jaco Island** · **Padaido** · **Sombori** · **Telo Islands** · **The Five Lagoons** · **Wayag** ⛔ · **Widi**
 
 ### 17.5 — 12
 
-**Balbulol** · **Hatta** · **Karawapop** · **Kepulauan Asia** · **Kepulauan Mapia** · **Kiti Kiti** · **Laguna Tobelo** · **Misool** · **Moromaho** · **Pulau Anano** · **Takabonerate** · **Telaga Nirwana** ⚠️
+**Balbulol** · **Hatta** · **Karawapop** · **Kepulauan Asia** ⛔ · **Kepulauan Mapia** ⛔ · **Kiti Kiti** · **Laguna Tobelo** · **Misool** · **Moromaho** · **Pulau Anano** · **Takabonerate** ⛔ · **Telaga Nirwana** ⚠️
 
-### 17 — 23
+### 17 — 22
 
-**Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Laguna Mahumalalang** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Ai** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Menjangan ⚠️** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
+**Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Laguna Mahumalalang** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Ai** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Menjangan ⚠️** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
 ### 16.5 — 42
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri ⚠️** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pulau Temawan** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 226**
+### **TOTAL: 225**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -9937,3 +9937,82 @@ search found two facts that make the *Discovery* wrong in the other direction:
 
 **`tools/count_catalogue.py` must no longer skip season tables, and cluster rows
 must be split on `·` before extraction. Both faults cost four 17.5s.**
+
+---
+
+## PASS 97 — 🔴 PASS 96 GOT THE *CAUSE* WRONG, AND THE SWEEP FOUND FIVE TOP-END ENTRIES YOU CANNOT GO TO
+
+### First: pass 96's own explanation, corrected
+
+**Pass 96 blamed the eighteen losses on two things. One of them is wrong.**
+
+| Claimed | Checked |
+|---|---|
+| **The `seasons` skip-filter** | ⭐ **Confirmed.** Removing it took the extractor from **199 → 217** |
+| **Cluster rows splitting on `·`** | 🔴 **Wrong. `count_catalogue.py` already splits on `·`** — the code was there all along |
+
+⭐ **And the two are not even the same eighteen.** With the filter removed the
+extractor finds 217 — but **Balbulol, Hatta, Misool, Kiti Kiti and the rest are
+still not among them.** The season fix recovered a *different* eighteen names,
+and I read a coincidence of number as a confirmation. **The eighteen were
+recovered by reading the file, not by fixing the tool.**
+
+*(The recovery itself is sound — diffed name by name against the pre-recovery
+commit: 18 added, 0 removed, 0 moved between bands, no duplicates.)*
+
+### 🔴 And now the finding that matters: five entries you cannot or will not go to
+
+**The index records a score and nothing else. So it has been listing, without a
+mark of any kind, five places at the very top of the catalogue that are not
+available:**
+
+| | | |
+|---|---|---|
+| **18** | **Wayag** | ⛔ **Kawei blockade since July 2025, no reopening date.** The file's own signature example of fame that never converted — and it is shut |
+| **17.5** | **Kepulauan Asia** | ⛔ **No scheduled service of any kind** *(pass 58)* |
+| **17.5** | **Kepulauan Mapia** | ⛔ **17–18 hours by ship from Biak**, through a tide-gated reef passage, from a different province's gateway |
+| **17.5** | **Takabonerate** | ⛔ **Fifteen hours of travel.** CLAUDE.md names it outright: *the highest-scoring place in the country, cut on travel, not on its number* |
+| **17** | ⭐ **Ayau / Ayu / Ajoe** | 🔴 **Zac removed this by name** — *"remove ayu its not worth all that just for a 17 if there's loads of 17's"* — **and it was still in the index** |
+
+> ⭐ **Ayau is deleted. The other four keep their scores and gain a ⛔.** The
+> distinction is the whole point: Asia, Mapia, Takabonerate and Wayag are
+> correct scores of real places, and **a score is not a plan.** Ayau is
+> different — it was removed on an instruction, and an instruction is not a
+> score to be preserved.
+>
+> 🔴 **The defect is structural, not clerical.** The index was built to answer
+> *"what scored 15+"*, and every consumer of it — including the itinerary — has
+> been reading it as *"where we could go"*. **Four of the top eleven entries
+> fail that second question**, and nothing in the file said so.
+
+**`tools/save_15plus.py` now carries ⛔ through to both generated files and to a
+new `blocked` column in the CSV**, beside the existing `flagged` column for the
+crocodile and water-gate warnings.
+
+### ✅ And one that is correctly absent
+
+**Pulau Batek** extracts at 16.5 and is **rightly not in the index** —
+*Discovery ~9, Colour unproven, one column only.* **An unproven column is not a
+score.** Same for **Ndana** *(Discovery 9, Colour unproven)* and
+**Kapoposang** *(Colour 7.5, Discovery open)*.
+
+### Where it stands
+
+| | |
+|---|---|
+| **At 15+** | **225** *(226 − Ayau)* |
+| **Above 15** | **185** |
+| **Of which ⛔ not buildable** | ⭐ **4** |
+| **Of which ⚠️ flagged** | **6** |
+| **Genuinely available at 15+** | ⭐ **221** |
+| Verified | No cross-band duplicates · all band counts match · total agrees |
+
+**Two rules out of this pass.**
+
+> **30. A catalogue of scores is not a catalogue of trips, and the file must say
+> which it is on every line.** Wayag has been an anchor in CLAUDE.md for the
+> whole project *and has been closed since July 2025.*
+>
+> **31. When a fix and a recovery produce the same number, that is not
+> corroboration.** Check that they name the same things. Pass 96 did not, and
+> the error survived into a commit message.

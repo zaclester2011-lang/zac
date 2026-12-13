@@ -25,9 +25,11 @@ FILE = 'expeditions/indonesia-scored-20.md'
 SC = r'(?:1[0-9](?:\.5)?|20)'
 
 # Sections whose numbers are entry-counts or errors, not scores.
+# 'seasons|every season' was in here and cost eighteen entries (pass 96): the
+# season tables are not commentary, they carry real scores. Do not put it back.
 SKIP_SECTION = re.compile(r'(?i)province|by province|coverage|scorecard|what the whole sweep|'
                           r'error|the anchors|crete|sorrento|colour runs|ladder|band|'
-                          r'seasons|every season|holes|pipeline|calibrat')
+                          r'holes|pipeline|calibrat')
 # Headings that declare a score for the rows beneath them.
 HEADED = re.compile(r'(?i)^#+\s*(?:the\s+\w+\s+)?(?:at|place[s]?\s+at)\s+(' + SC + r')\b|'
                     r'^#+\s*.*\bat\s+(' + SC + r')\b\s*$')
