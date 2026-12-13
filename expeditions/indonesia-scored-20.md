@@ -576,7 +576,7 @@ Cut: **Paniai** 14.5 *(boat hire, fishing trips)* · **Sentani** 12 *(9,360 ha,
 | **Palambak** *(Pulau Banyak)* | 8 | 8.5 | **16.5** | Aug — the Banyaks are dry Mar–Oct and shelter each other |
 | **Tailana** *(Pulau Banyak)* | 8 | 8.5 | **16.5** | Aug |
 | **Pantai Pasir Tinggi** *(Simeulue)* | 7.5 | 8.5 | **16** | ⚠️ **West-facing Indian Ocean. August is peak swell** — the mechanism that cut Mentawai |
-| **Pantai Metro** ⚠️ · **Pantai Mincau** *(Simeulue)* | 7 | 8 | **15** | ⚠️ Same |
+| **Pantai Mincau** *(Simeulue)* | 7 | 8 | **15** | ⚠️ Same |
 
 **Bangkaru's 17.5 is confirmed and strengthened:** a turtle conservation zone
 with **strictly controlled access** — Access band 5, *"nothing in view, and a
@@ -1193,7 +1193,7 @@ nothing but the ride itself. Recorded as he set them.
 
 | Place | D | C | /20 | |
 |---|---|---|---|---|
-| **Pantai Oirata** *(Pulau Kisar)* | 8.5 | 8 | **16.5** | White sand, clear water, reef with turtles and rays |
+| **Pantai Metro / Madwaer** · **Pantai Oirata** *(Pulau Kisar)* | 8.5 | 8 | **16.5** | White sand, clear water, reef with turtles and rays |
 | **Pantai Tonweru** *(Pulau Moa)* | 8 | 7.5 | **15.5** | *"Belum banyak wisatawan"* — blue, not turquoise, rock along the shore |
 | **Pantai Liukety** *(Pulau Moa)* | 7.5 | 8 | **15.5** | Fine white sand, *"gradasi warna air laut yang indah"*, 21 km from Moa town |
 | **Pantai Syota** *(Pulau Moa)* | 7 | 8 | **15** | 1.2 km of white sand, calm, explicitly safe to swim and snorkel |
@@ -7354,7 +7354,7 @@ scores corrected by hand — all six stated below the table.
 
 **Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
-### 16.5 — 36
+### 16.5 — 37
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
@@ -7366,7 +7366,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
-### 15 — 42
+### 15 — 41
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
@@ -8443,3 +8443,97 @@ tersebut sangat sepi"*** — very quiet.
 
 **Catalogue: 205 at 15+.** **Group B is nearly finished — five names left in it,
 then the 23 cluster names.**
+
+---
+
+## PASS 81 — PANTAI METRO 15 → 16.5 ON ITS SECOND SEARCH, AND SIPISO-PISO FAILS THE GATE
+
+| | | |
+|---|---|---|
+| ⭐ **Pantai Metro / Madwaer** *(Kei Kecil Barat)* | **8.5 + 8 = 16.5** | ⬆ **from 15** |
+| **Pantai Kolbano** *(TTS, Timor)* | 6.5 + 7 = **13.5** | ❌ Cut |
+| 🔴 **Air Terjun Sipiso-piso** *(Karo, N Sumatra)* | — | ❌ **FAILS THE WATER GATE** |
+
+**205 at 15+** *(Metro moved between bands).*
+
+### ⭐ Pantai Metro 16.5 — and this is the Dai Dewa rule paying for itself
+
+**Pass 80 scored it 15 on one search and flagged it as thin. The second search
+moved it a point and a half up.** Every new fact pointed the same way:
+
+| | |
+|---|---|
+| ⭐ **Facilities, confirmed by several sources not one** | ***"Tidak ada warung, jadi memang harus membawa bekal makan siang"*** — no warung, bring your own lunch. ***"Tidak ada kamar mandi, toilet, atau warung makan."*** **No rinse facilities either.** **Build 0** |
+| ⭐ **Crowd, and now plural-sourced** | ***"Sering disebut sebagai salah satu yang paling sepi di Pulau Kei Kecil"*** — **frequently described as one of the quietest beaches on Kei Kecil**, and *"belum ada fasilitas-fasilitas seperti di objek wisata lain"* |
+| ⭐ **Permission** | ⚠️ One blog records an ***adat levy of ~Rp200,000 for permission to enter***, paid to the **beach keeper**. **One source only** — but if it holds, that is a **customary permission regime**, the Tumbatu mechanism |
+| **The road** | **~2 hours from Langgur**, and ⭐ **the western route's bridge at Desa Rumadian was already unsafe for cars in October 2019**, forcing a detour round the east coast |
+
+> ⭐ **Discovery 8.5 — Access band 4, *"nothing built in view from the
+> water"*** — with **Build 0** and **Crowd 1**. Pass 80's 7 was built on the
+> *Desa Wisata* listing doing more work than it deserved. **Nothing is built
+> there. That is what the sources say, repeatedly.**
+>
+> **This is the fourth entry corrected upward in this session, and the third
+> where I had softened a source.** The pattern named in pass 74 holds exactly.
+
+### ❌ Pantai Kolbano 13.5 — and it sharpens what Tanjung Gundul taught
+
+**Colourful pebbles instead of sand**, water described as **light blue,
+*reflecting the colour of the pebbles***. 🔴 **No source describes the water as
+*jernih* at all.** 130–150 km and 4–6 hours from Kupang, limited public
+transport, parking charged, **lopo shelters**, scarce food vendors, and **Fatu
+Un**, a rock you can climb for the view.
+
+> ⭐ **The precision worth keeping, because it looks like a contradiction and is
+> not.** Pass 61 gave **Tanjung Gundul Colour 8.5 on *white gravel*** — *kerikil
+> putih* — writing that *"it does not matter optically: gravel is the same pale
+> carbonate returning the same light."*
+>
+> **Kolbano is the same substrate and the opposite result, because its gravel
+> is *coloured*.** ⭐ **What matters is albedo, not grain size.** A pale bottom
+> returns light and makes turquoise; a multicoloured one absorbs it and returns
+> the pebbles' own colours. **Same material class, inverted outcome — and the
+> file now has both cases to point at.** **Colour 7.**
+
+### 🔴 Air Terjun Sipiso-piso — cut on the gate, like Kelimutu
+
+| | |
+|---|---|
+| **The descent is real** | **30–60 minutes down hundreds of steps**, steep, tiring and rocky, with the climb back harder than the way down |
+| 🔴 **But there is no pool** | ⭐ ***Not one source mentions a swimming pool at the bottom.*** The only swimming reference anywhere in the results is for **Binangalom — a different waterfall** |
+| 🔴 **And the condition** | **Liputan6's headline: *"Melihat Objek Wisata Air Terjun Sipiso-piso yang Super Kotor"*** — the **super dirty** Sipiso-piso tourist attraction |
+| 🔴 **And the status** | ***"Destinasi Andalan Sumatera Utara"*** — an official flagship of North Sumatra. Ticket Rp5,000–10,000 plus parking; one source gives a Rp7,500 retribution |
+
+> **`CLAUDE.md`: *"Viewpoints and waterfalls you cannot get into are out, which
+> is why Kelimutu went."*** **Sipiso-piso is a 120 m fall into a gorge that
+> drains to Lake Toba, and nobody describes water you can enter at the bottom.**
+> **It fails the gate and is not scored.**
+>
+> ⭐ **And the cut is over-determined, which is worth saying:** even granting a
+> pool, *"super kotor"* is a direct quality statement from a national outlet,
+> and *"destinasi andalan"* is the flagship signal. **Three independent reasons,
+> any one sufficient.**
+
+### ⭐ One new lead, and it is a good one
+
+| | |
+|---|---|
+| **Binangalom** *(Lake Toba)* | ⭐ **"Water falls into a clear pool below, and swimming is possible"** — a waterfall **directly into Lake Toba** with a swimmable pool. **The only swimmable Toba waterfall named in any of this** |
+
+> **Lake Toba has been nearly absent from this catalogue** — North Sumatra holds
+> **3 entries** — and the reason has always been assumed to be crowds.
+> **Binangalom is the first evidence that the gap might be the search rather
+> than the place.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **27** |
+| **Added at 15+** | **10** |
+| Cut | **15** |
+| Unproven / one column | 4 |
+| **Remaining** | **26** |
+
+**Group B has three names left — Natuna, Ndana, Saluopa — then the 23 clusters.**
