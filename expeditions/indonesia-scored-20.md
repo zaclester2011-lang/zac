@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **206 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **207 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -489,7 +489,7 @@ sits in the August trip.
 | | D | C | /20 | |
 |---|---|---|---|---|
 | **Pantai Tinakareng** *(Sangihe)* | 8.5 | 8.5 | **17** | Boat from Tahuna's Petta. Water *"sejernih kaca"* |
-| **Pulau Mendaku** *(Sangihe)* | 8 | 8.5 | **16.5** | |
+| **Pulau Mendaku** · **Pulau Menjangan** *(Sangihe)* | 8 | 8.5 | **16.5** | |
 | **Air Terjun Matei** *(Sangihe)* | 8.5 | 7.5 | **16** | 30 m, untouched forest, **forms a lake 5–7 m deep** |
 | **Ngurtafur** · **Pantai Tampan Amma** *(Karakelong, Talaud)* | 8 | 8 | **16** | *"Tersembunyi di balik bukit"* |
 | **Air Salobar / Wear Ahar** ⚠️ · **Air Terjun Kadadima** · **Air Terjun Lapopu** *(Manganitu Selatan)* | 8 | 7.5 | **15.5** | Three falls; the lake at Nahepese is swum |
@@ -7354,7 +7354,7 @@ scores corrected by hand — all six stated below the table.
 
 **Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
-### 16.5 — 37
+### 16.5 — 38
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 206**
+### **TOTAL: 207**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -8838,3 +8838,75 @@ rather than assumed — the Kapoposang discipline.
 **Still to do: Natuna · Liukang Loe · Panambungan · Sebayur · Tomia · Hoga ·
 Menjangan · Jemeluk Bay · Siladen · Lihaga & Gangga · Iboih · Rubiah · Jogan ·
 Peucang · Blue Lagoon Ceningan.**
+
+---
+
+## PASS 85 — ⭐ PULAU MENJANGAN 16.5. BALI'S SECOND ENTRY, FROM THE CLUSTER I EXPECTED TO YIELD NOTHING
+
+**206 → 207.** **Discovery 8 · Colour 8.5.**
+
+> 🔴 **This file records *"Bali — 1"* and *"forty operators sell Bali"*, and
+> pass 67 listed Menjangan among roughly 25 names that would fail "on cluster
+> grounds."** **It does not fail. It is the equal-ninth highest entry added in
+> the entire recovery**, and a cluster verdict would have deleted it unchecked.
+
+### Discovery 8 — it is Misali's situation almost exactly
+
+| | |
+|---|---|
+| ⭐ **Uninhabited, and nothing on it** | ***"Sebagai pulau tak berpenghuni, Pulau Menjangan tidak memiliki akomodasi berupa penginapan, restoran, toko, dan lainnya"*** — **no lodging, no restaurant, no shop, nothing.** Accommodation is on the mainland around **Pemuteran**, across the channel |
+| ⭐ **A boat is mandatory** | **Access is by sea only, through two official entry points fixed by decree — Labuan Lalang and Banyuwedang.** **30–45 minutes** |
+| **Official tariff** | ⭐ **Rp525,000 per boat for 10 people**, published by **Balai Taman Nasional Bali Barat** itself |
+| ⚠️ **Possibly a ranger** | One blog states visits **must be accompanied by an official TNBB guide or ranger.** One source only — but if it holds, that is Access band 5 twice over |
+| **Build** | **0–1.** A ranger presence and nothing else |
+
+> **Set beside the anchor it matches: *Misali 8.5 — "uninhabited and protected,
+> but the standard Pemba day trip at $40–120."*** **Menjangan is uninhabited,
+> protected, and reached on the standard day trip.** It sits **half a point
+> below Misali**, and the reason is stated: **Bali's dive industry is far larger
+> than Pemba's and the crossing is shorter.** ⚠️ **No visitor figure exists**, and
+> this is Bali's signature dive — so the fame is discounted, not ignored.
+
+### Colour 8.5 — turquoise named *and* a clarity figure, which is rare
+
+| | |
+|---|---|
+| ⭐ **The word** | ***"Laut di sekitar Pulau Menjangan memancarkan warna biru toska yang menenangkan"*** — **turquoise, named** — and ***"gradasi biru kehijauan yang begitu jernih saat mendekati pulau"*** |
+| ⭐ **The figure** | **Visibility up to 30 m** in several sources, 20 m in another, *"puluhan meter"* in a third |
+| ⭐ **The proof from the surface** | ***"Dinding bawah laut ini tetap kelihatan jelas dari permukaan"*** — **the underwater wall stays clearly visible from the surface.** A concrete observation, not an adjective |
+| **The shallows** | **Coral Garden** is named as calm enough for beginners; also **Pos 2** and **Cave Point** |
+| ⚠️ **Held at 8.5, not 9** | **White sand is unverified** — one source mentions it, and for the Menjangan-plus-Tabuhan package generally rather than this beach. And 🔴 **the signature feature is a 40 m wall**, and *deep water goes navy whatever the clarity* |
+| **When** | **April–October** for calm seas and better visibility. ⚠️ **Turbid in heavy rain** |
+
+> ⭐ **`CLAUDE.md`'s tiebreaker normally forces a choice — *"Sombori's '30 m
+> visibility' outranks another cove's 'turquoise'."* Menjangan has both**, which
+> almost nothing in this catalogue does. **That is why it reaches 8.5 despite an
+> unverified bottom.**
+
+### 🔴 What this says about the remaining cluster work
+
+> **Pass 67 projected that ~25 of the 62 would fail on grounds this file had
+> already established. Four cluster assumptions have now been refused — Suwehan,
+> Kapoposang, the Komodo boundary, Wakatobi's four islands — and the fifth one
+> I actually tested produced a 16.5.**
+>
+> ⭐ **The projection was not just pessimistic. It was structurally wrong about
+> what a cluster is.** *Nusa Penida* is one island with one fee regime, so it
+> behaves as a cluster. ***Bali* is not a cluster — it is a province containing
+> a national park with an uninhabited island in it.** **The grouping in the
+> worklist was mine, and it was a convenience, not a finding.**
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **41** |
+| **Added at 15+** | **12** — and ⭐ **Menjangan is the first from Group A** |
+| Cut | **22** |
+| Unproven / open | **10** |
+| **Remaining** | **12** |
+
+**Catalogue: 207 at 15+.** **Still to do: Natuna · Liukang Loe · Panambungan ·
+Sebayur · Tomia · Hoga · Jemeluk Bay · Siladen · Lihaga & Gangga · Iboih ·
+Rubiah · Jogan · Peucang · Blue Lagoon Ceningan.**
