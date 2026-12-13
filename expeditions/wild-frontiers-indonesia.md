@@ -51,13 +51,13 @@ Indonesia offers the same proposition at scale:
 | Day | | /20 |
 |---|---|---|
 | 1 | Arrive Makassar | |
-| 2 | **Maros-Pangkep karst** — Rammang-Rammang by boat through limestone towers; **Salukang Kallang**, a 12 km cave system with an underground river | **16** |
+| 2 | **Maros-Pangkep karst** — **Salukang Kallang**, a 12 km cave system with an underground river; Rammang-Rammang by boat through limestone towers *(unscored — see note)* | **16** |
 | 3 | North to **Tana Toraja** | |
 | 4–5 | **Tana Toraja** — cliff graves, tau-tau effigies, funeral rites | |
 | 6 | Fly **Makassar → Morowali** *(Wings Air)* | |
 | 7–8 | **SOMBORI** — the Five Lagoons, **Gua Allo**. No accommodation, shop or fee on the islands; ~20 visitors a day | **18 · 18 · 18** |
 | 9 | **Morowali → Kendari** *(Wings Air)* | |
-| 10–11 | **LABENGKI** — **Laguna Tobelo**, enterable only through a cave at full low tide; Laguna Mahumalalang; the Swimming Pool Cave | **17.5 · 17 · 17** |
+| 10–11 | **LABENGKI** — **Laguna Tobelo**, enterable only through a cave at full low tide; Laguna Mahumalalang; the Swimming Pool Cave | **17.5 · 17 · 15** |
 | 12 | Kendari → Makassar → home | |
 
 **Seven water bodies at 17 or above, three of them 18.** Open risks: boat
@@ -162,3 +162,21 @@ Morowali routes, and insurance treatment of the boat legs.
 
 The research is done. The commercial work is not, and that is the part I want
 to learn.
+
+
+---
+
+## ⚠️ Two citation corrections, December 2026
+
+**Both were errors in this document, found by auditing it against the
+catalogue's saved list rather than against the prose.**
+
+| | |
+|---|---|
+| **Day 2** | The **16 belongs to Salukang Kallang, not to Rammang-Rammang.** ⭐ **Rammang-Rammang has never been scored** — it does not appear in `data/indonesia-15plus.csv` at all. It stays in the itinerary as the *approach* to the karst, which is what it is, but **no number may be attached to it** |
+| **Days 10–11** | **The Swimming Pool Cave is 15, not 17.** It was revised down, and this document still carried the superseded figure. **17.5 · 17 · 15** |
+
+> **Both are the same class of fault as the ones `tools/save_15plus.py` was
+> written to catch: a score quoted in prose, detached from the list that
+> holds it.** ⭐ **Any figure in this proposal should be checkable against
+> `data/indonesia-15plus.csv`, and these two were not.**
