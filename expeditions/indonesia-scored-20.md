@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **207 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **208 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **207 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7358,9 +7358,9 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Kepulauan Karimata** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Metro / Madwaer** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan ⚠️** · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
-### 16 — 45
+### 16 — 44
 
-**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
+**Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Ngurtafur** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bair / Baer** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo**
 
 ### 15.5 — 50
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri ⚠️** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pulau Temawan** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 208**
+### **TOTAL: 207**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -9574,3 +9574,112 @@ Ngurtafur 16 · Air Salobar 15.5 ⚠️ · Binangalom 15.5 · Lapopu 15.5 · Lih
 **New leads generated by the recovery, not yet scored: Paisu Batongan · Kejora
 Kawalu · Mbuang-Mbuang · Matakus · Seira · Sangliat Dol · Larat · Weluan ·
 Pulau Senua.**
+
+---
+
+## PASS 93 — NO, IT IS NOT PERFECT. TWO DEFECTS FOUND IN THE SAVE ITSELF
+
+**Zac asked whether Indonesia is finished and perfect. The worklist is finished.
+It is not perfect, and checking in order to answer him found two faults in the
+file I built four passes ago to prevent exactly this.**
+
+### 🔴 Defect 1 — the save was discarding the flags
+
+**`tools/save_15plus.py` stripped ⚠️ along with the markdown asterisks.** So
+`INDONESIA-15PLUS.md` listed ⭐ **Suwehan at 16.5 with no indication that it
+carries a water-gate warning** — the very thing that nearly got it cut twice.
+
+> **Zac's instruction was to save them so they would not be lost. The save was
+> losing the most important thing about six of them.** **Fixed: both files now
+> carry the flag, and the CSV has a `flagged` column.**
+
+**The six flagged entries, now visible in the saved list:**
+
+| | |
+|---|---|
+| **Telaga Nirwana 17.5** | Waist-deep — a wade, not a dive. *Held by Zac's decision* |
+| **Pulau Menjangan 17** | Crowd unknown, not low; no visitor figure after two searches |
+| **Suwehan 16.5** | Water gate — swimming advised against, beach vanishes at high tide |
+| **Air Salobar 15.5** | One search only |
+| **Binangalom 15.5** | Strong current at the falls |
+| **Pantai Sorendiweri 15** | The thinnest 15 in the catalogue |
+
+### 🔴 Defect 2 — Telaga Nirwana was in two bands, and had been for four passes
+
+⭐ **It appeared in the 17.5 band *and* the 16 band.** Pass 74 moved it from 16 to
+17.5 and **the deletion did not land** — the same `replace(..., 1)` bug that
+cost eleven names in pass 89, which I fixed for insertions and never checked for
+removals.
+
+> **The total was inflated by one for four passes. 208 → 207.**
+>
+> ⭐ **The script now refuses to pass silently: it checks that no place appears
+> in more than one band and names any that do.** With the band-count check and
+> the total check, **three independent assertions now have to agree** before a
+> save is clean.
+
+### 📊 Where Indonesia actually stands
+
+| | |
+|---|---|
+| **At 15+** | ⭐ **207** |
+| **Above 15** | **167** |
+| At 17+ | **36** |
+| Flagged | **6** |
+| Saved to | `expeditions/INDONESIA-15PLUS.md`, `data/indonesia-15plus.csv` |
+
+### 🔴 And what is NOT finished, stated plainly
+
+**1. Nobody has stood in any of it.** ⭐ **All 207 Indonesian entries are desk
+scores. The only ground truth in this entire system is eight Mediterranean
+places Zac rated himself** — six in Crete, two in Sorrento. **Indonesia has no
+validation at all.**
+
+**2. Colour runs +1.0, measured and deliberately uncorrected.** So **every
+Colour figure in the catalogue may be a point high**, including all 207 totals.
+Zac decided not to correct it because rewriting would break comparability — the
+right call, and it does not make the numbers right.
+
+**3. Five of the best entries have Colour that was reasoned, never read:**
+**Mapia 17.5 · Asia 17.5 · Ayu 17 · Karina 15.5 · California 15.** **Nothing is
+geotagged at any of them on Commons.** *(Ndana ~9 and Batek ~9 are worse — scored
+on one column only, and Ndana would be a 17.)*
+
+**4. Widi's 18 still rests on a season note**, not a Discovery or Colour
+reading. **Flagged since pass 57 and never checked. It is the oldest unresolved
+item in the file.**
+
+**5. Three open Colours that would each add an entry:** **Kapoposang 7.5 ·
+Gili Layar ~6.5 · Pulau Senua.**
+
+**6. Nine leads the recovery generated and never scored:** Paisu Batongan ·
+Kejora Kawalu · Mbuang-Mbuang · Matakus · Seira · Sangliat Dol · Larat · Weluan
+· Pulau Senua.
+
+**7. The three seams — ~380 water bodies, six named.** Buton Tengha's 300+
+caves, Lahat's 75 waterfalls, Pulau Banyak's lagoons. **Unreachable by search,
+because nobody has written about them.**
+
+**8. Thousands of *pasir timbul*. Seven in the catalogue.**
+
+### The honest verdict
+
+> ⭐ **The worklist is finished: 62 of 62. The systematic sweep has been finished
+> since pass 57. The count is, for the first time, derived from a saved list
+> that three checks have to agree on.**
+>
+> 🔴 **The country is not finished and will not be.** Pass 66 measured why:
+> **the sweep declared itself closed at pass 57 and the catalogue has grown by
+> more than twenty entries since** — every one of them from Zac naming
+> something, or from a failed search turning up a neighbour. **That rate has not
+> slowed.**
+>
+> ⭐ **But it is finished enough, and that is the part that matters.** **207
+> places, 167 above 15, 36 at 17 or better — and a three-week trip holds about
+> fifteen.** The catalogue has been oversupplied by a factor of ten since long
+> before this recovery started. **What is left to find cannot change which ten
+> places you go to, because that is decided by flights, ferries and the August
+> window.**
+>
+> **It is not perfect. It is correct as far as it has been checked, honest about
+> where it has not, and ten times larger than the trip needs.**

@@ -31,22 +31,39 @@ bands, total = [], None
 for h in re.finditer(r'^### (\d[\d.]*) — (\d+)\s*$\n\n(.+?)(?=\n\n|\Z)',
                      block, re.S | re.M):
     score, claimed, body = h.group(1), int(h.group(2)), h.group(3)
-    names = [re.sub(r'\*|⚠️|⭐', '', n).strip() for n in body.split('·')]
-    names = [n for n in names if n]
+    raw = [n.strip() for n in body.split('·') if n.strip()]
+    names = []
+    for n in raw:
+        flagged = '⚠️' in n
+        clean = re.sub(r'\*|⚠️|⭐', '', n).strip()
+        if clean:
+            names.append((clean, flagged))
     bands.append((score, claimed, names))
 tm = re.search(r'### \*\*TOTAL: (\d+)\*\*', block)
 if tm: total = int(tm.group(1))
 
 counted = sum(len(n) for _, _, n in bands)
+
+# A place must appear in exactly one band. Telaga Nirwana was in two (17.5 and
+# 16) for four passes before anyone noticed, inflating the total by one.
+seen = {}
+dupes = []
+for score, _, names in bands:
+    for n, _fl in names:
+        k = re.sub(r'\s+', ' ', n).strip().lower()
+        if k in seen:
+            dupes.append((n, seen[k], score))
+        else:
+            seen[k] = score
 mismatch = [(s, c, len(n)) for s, c, n in bands if c != len(n)]
 
 os.makedirs('data', exist_ok=True)
 with open(CSV, 'w', newline='') as f:
     w = csv.writer(f)
-    w.writerow(['score', 'place'])
+    w.writerow(['score', 'place', 'flagged'])
     for score, _, names in bands:
-        for n in names:
-            w.writerow([score, n])
+        for n, fl in names:
+            w.writerow([score, n, 'FLAG' if fl else ''])
 
 with open(MD, 'w') as f:
     f.write('# Indonesia — every place scored 15+\n\n')
@@ -57,20 +74,27 @@ with open(MD, 'w') as f:
             '> makes the two drift with no way to tell which is right.\n\n')
     f.write('The scale is **Discovery /10 + Colour /10 = 20**, and the bar is\n'
             '**15**. Water is a gate, not a column. Entries marked ⚠️ in the\n'
-            'catalogue carry a flag -- see the pass that scored them.\n\n')
+            f'catalogue carry a flag, and are marked below and in the CSV\'s\n'
+            '`flagged` column.\n\n')
     f.write('| Score | Count |\n|---|---|\n')
     for score, _, names in bands:
         f.write(f'| **{score}** | {len(names)} |\n')
     f.write(f'| **TOTAL** | **{counted}** |\n\n---\n\n')
     for score, _, names in bands:
         f.write(f'## {score} — {len(names)}\n\n')
-        for n in sorted(names):
-            f.write(f'- {n}\n')
+        for n, fl in sorted(names):
+            f.write(f'- {n}' + ('  ⚠️ **flagged — see the pass that scored it**' if fl else '') + '\n')
         f.write('\n')
 
 print(f'wrote {MD} and {CSV}')
 print(f'counted {counted} places across {len(bands)} bands')
 print(f'index TOTAL line says: {total}')
+if dupes:
+    print('DUPLICATES ACROSS BANDS -- the total is inflated:')
+    for n, a, b in dupes:
+        print(f'   {n}: in both {a} and {b}')
+else:
+    print('no place appears in more than one band')
 if mismatch:
     print('BAND HEADING MISMATCHES (heading count vs actual names):')
     for s, c, a in mismatch:

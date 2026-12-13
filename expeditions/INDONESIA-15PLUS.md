@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**208 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
+**207 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -8,7 +8,8 @@
 
 The scale is **Discovery /10 + Colour /10 = 20**, and the bar is
 **15**. Water is a gate, not a column. Entries marked ⚠️ in the
-catalogue carry a flag -- see the pass that scored them.
+catalogue carry a flag, and are marked below and in the CSV's
+`flagged` column.
 
 | Score | Count |
 |---|---|
@@ -16,10 +17,10 @@ catalogue carry a flag -- see the pass that scored them.
 | **17.5** | 8 |
 | **17** | 21 |
 | **16.5** | 37 |
-| **16** | 45 |
+| **16** | 44 |
 | **15.5** | 50 |
 | **15** | 40 |
-| **TOTAL** | **208** |
+| **TOTAL** | **207** |
 
 ---
 
@@ -42,7 +43,7 @@ catalogue carry a flag -- see the pass that scored them.
 - Moromaho
 - Pulau Anano
 - Takabonerate
-- Telaga Nirwana
+- Telaga Nirwana  ⚠️ **flagged — see the pass that scored it**
 
 ## 17 — 21
 
@@ -61,7 +62,7 @@ catalogue carry a flag -- see the pass that scored them.
 - Pulau Bunta
 - Pulau Koon
 - Pulau Liwo
-- Pulau Menjangan
+- Pulau Menjangan  ⚠️ **flagged — see the pass that scored it**
 - Pulau Ri'i Ta'a
 - Pulau Tabailenge
 - Pulau Venu
@@ -101,14 +102,14 @@ catalogue carry a flag -- see the pass that scored them.
 - Pulau Pisang
 - Pulau Samber Gelap
 - Riam Bedawan
-- Suwehan
+- Suwehan  ⚠️ **flagged — see the pass that scored it**
 - Tailana
 - Telaga Samares
 - Teluk Mioka
 - Teluk Sebakor
 - Urbinasi
 
-## 16 — 45
+## 16 — 44
 
 - Air Jodoh Ninifala
 - Air Terjun Karawawi
@@ -154,12 +155,11 @@ catalogue carry a flag -- see the pass that scored them.
 - Pulau Salando
 - Tanjung Gorango
 - Telaga Biru Tulung Ni' Lenggo
-- Telaga Nirwana
 
 ## 15.5 — 50
 
-- Air Salobar / Wear Ahar
-- Air Terjun Binangalom / Situmurun
+- Air Salobar / Wear Ahar  ⚠️ **flagged — see the pass that scored it**
+- Air Terjun Binangalom / Situmurun  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Inih
 - Air Terjun Jeruk Manis
 - Air Terjun Kadadima
@@ -238,7 +238,7 @@ catalogue carry a flag -- see the pass that scored them.
 - Pantai Labuana
 - Pantai Mincau
 - Pantai Moale
-- Pantai Sorendiweri
+- Pantai Sorendiweri  ⚠️ **flagged — see the pass that scored it**
 - Pantai Sowa
 - Pantai Syota
 - Pasir Timbul Rangko
