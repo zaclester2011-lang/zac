@@ -6967,3 +6967,122 @@ and it was never the coverage. ***It was knowing what to ask***, which pass 57
 wrote down and then forgot to act on.
 
 **211 verifiable at 15+. Three at 18, and one of those is blockaded.**
+
+---
+
+## PASS 67 — THE 80 ARE FOUND. THEY ARE REAL NAMES OWED A SCORE, AND PASS 66 EXPLAINED THEM WRONG
+
+**Zac said find them. They are found, they are real, and there are 62 of
+them.**
+
+### 🔴 First, pass 66's explanation was wrong
+
+Pass 66 claimed the gap came from two summary rows asserting ***"+13 at 15+"***
+and ***"+37 at 15+"*** — *"fifty entries asserted in aggregate and never
+written down."* **That is a misreading of the table.** It reads:
+
+| | |
+|---|---|
+| Scored from the file's own names | 194 |
+| Six-island sweep | **+13 at 15+** |
+| National sweep | **+37 at 15+** |
+| **TOTAL AT 15+** | **168** |
+
+**The +13 and +37 are components *of* the 168, not additions to it.** 194 is
+places *scored*, 168 is those *at 15+*. **No entries were double-counted
+there, and I accused that table of something it did not do.**
+
+### What actually happened: the total was asserted at every pass and never once computed
+
+**Traced through the file, the claimed total reads:**
+
+> **168** → 170 → 192 → **222** *(pass 12)* → 227 → 229 → 230 → 231 → 235 →
+> 237 → 238 → 243 → 244 → 249 → 251 → 252 → 272 → 276 → 282 → … → **287**
+> *(pass 57)* → 288 → 289 → 290 → **291**
+
+🔴 **168, 170 and 192 all appear within 400 lines of each other, describing the
+same catalogue, with no reconciliation between them** — *"keeping all 170"*,
+*"applied consistently to all 192"*, total at 15+ **168**. **Then the jump 192
+→ 222 happens across pass 12 with no itemised list.**
+
+> **There was never a verified base.** Every increment after it was arithmetic
+> on an assertion. **This is not an aggregate-counting error — it is a running
+> total that was declared rather than derived, and nobody, me most of all,
+> ever ran the count.**
+
+### 🔴 And here is the real find: 62 named places have never been given a /20 score
+
+**Cross-checking every name in the old /30 catalogue against every line in the
+/20 file that pairs it with a number:**
+
+| | |
+|---|---|
+| Names in `indonesia-2027.md` | **251** |
+| **Mentioned in the /20 file but never scored** | **52** |
+| **Absent from the /20 file entirely** | **10** |
+| Non-places and duplicates discarded | 5 |
+| ⭐ **Real places owed a score** | **62** |
+
+**62 against a gap of 80.** The missing entries are not phantom. **They are
+places the /30 catalogue named, the /20 re-score counted as swept, and nobody
+ever wrote a score line for.**
+
+#### The 10 absent from the /20 file entirely
+
+**Bair Island** *(Kei)* · **Bokan Islands** *(Banggai Laut)* · **Danau
+Ubur-Ubur Lohia** *(Muna)* · **Lihaga & Gangga** *(N Sulawesi)* · **Padar /
+Pink Beach** *(Komodo)* · **Pantai Kertasari** · **Pantai Namong** ·
+**Permandian Hendaopa** · **Riung 17 Islands** *(Flores)* · **Rubiah Sea
+Garden** *(Weh)*
+
+#### The 52 mentioned but never scored
+
+Batek · Blue Lagoon Ceningan · Cangke · Daftel · Danau Napabale · Diamond
+Beach · Do'o Reef · Durai · Gamat Bay · Gili Asahan · Gili Layar · Hoga ·
+Iboih · Jaco Island · Jemeluk Bay · Jogan · Kanawa · Kapoposang · Karimata ·
+Kolbano · Lapopu · Liukang Loe · Matayangu · Menjangan · Met Bal Sorbal ·
+Miangas · Natuna · Ndana · Ngiawarat · Ngurtafur · North & South Lintea ·
+Ohoidertawun · Panambungan · Pantai Metro · Pantai Oeseli · Peucang ·
+Rebi-Rebi · Saluopa · Sangalaki · Satonda · Sebayur · Selayar · Seraya ·
+Siladen · Sipiso-piso · Suwehan · Telaga Nirwana · Temawan · Tomia ·
+Wangi-Wangi · Weekuri Lagoon
+
+### ⚠️ A third extractor miss, and it matters for the count
+
+🔴 **`## THE NINE AT 18` carries its score in the heading and not in any row.**
+Ten names sit in that table — Sombori, the Five Lagoons, Gua Allo, Padaido,
+Telo, **Jaco Island**, Wayag, Ayau, Widi — **with no number on the line.**
+That is why **Jaco appeared in the unscored list despite being an 18**, and it
+is a third counting defect alongside the province entry-count and the
+superseded-value problem.
+
+> **So 211 is a floor, not a verdict.** Headed-score tables, prose-format
+> entries *(`**Pulau Kokoya** 16.5`, `**Pantai Mingar** 16`, `**Dodola** 16`)*
+> and cluster rows all sit outside a strict row-based extraction. **The real
+> figure is above 211 and well below 291, and the only way to settle it is to
+> score the 62.**
+
+### 🔴 The honest projection, stated before the work starts
+
+**Scoring the 62 will not reach 291, and I should say so now rather than after.**
+
+**Look at what they are.** Nusa Penida gives four *(Diamond Beach, Blue
+Lagoon Ceningan, Gamat Bay, Suwehan)* and this file already demoted Nusa
+Penida to **11–13.5**. Bali gives two, and *"forty operators sell Bali."*
+Wakatobi gives three, and **Tolandono already went 26 → ~12** because a dive
+resort controls access. Komodo gives five. The Lombok gilis give two. Bunaken
+gives two. Pulau Weh gives two. South Sulawesi gives five, and **pass 22 found
+nothing on that entire coast clears 15.**
+
+> **That is roughly 25 of the 62 in places this file has already established
+> are developed, crowded or operator-controlled.** The genuine prospects are
+> the remote ones — **Bair Island, the Bokan Islands, Daftel, Batek, Miangas,
+> Karimata, Durai, Ohoidertawun, Matayangu, Lapopu, Temawan, Permandian
+> Hendaopa, Pantai Namong** — perhaps fifteen to twenty names that could
+> clear.
+>
+> **Expected outcome: the count lands somewhere near 230–240, not 291.** The
+> 291 was never a count of places. **But the 62 are real, and they are owed a
+> score whatever the total comes to.**
+
+**Recovery starts with the ten that are absent from this file altogether.**
