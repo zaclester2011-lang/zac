@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **197 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **199 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **197 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **199 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -1655,7 +1655,7 @@ five recorded unscorable, one cut.**
 
 | Place | D | C | /20 | |
 |---|---|---|---|---|
-| **Pulau Dolangan / Panjang** *(Tolitoli Utara)* | 8.5 | 8 | **16.5** | **Uninhabited.** White sand, clear sea, facing Taragusung at Desa Santigi |
+| **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** *(Tolitoli Utara)* | 8.5 | 8 | **16.5** | **Uninhabited.** White sand, clear sea, facing Taragusung at Desa Santigi |
 | **Pulau Laga** *(Nuangan, Boltim)* | 8 | 8 | **16** | *"Laut jernih dengan warna kebiruan"* — clear and blue |
 | **Pulau Salando** *(Tolitoli)* | 8 | 8 | **16** | *"Dikelilingi air laut yang tenang dan jernih"* |
 | **Pantai Tolundadu** *(Bolsel)* | 7.5 | 8 | **15.5** | *"Jernih dan berwarna biru kehijauan"*. 30–40 min from Bolaang Uki, **part of the road still dirt** |
@@ -7354,9 +7354,9 @@ scores corrected by hand — all six stated below the table.
 
 **Ayau / Ayu / Ajoe** · **Danau Anggi Gida** · **Danau Balbullol** · **Danau Framu** · **Danau Kaco** · **Danau Keramat** · **Desa Tifu** · **Gua Allo** · **Lenmakana** · **Pantai Oyama** · **Pantai Tanjung Gundul** · **Pantai Tinakareng** · **Pulau Bair / Baer** · **Pulau Bunta** · **Pulau Koon** · **Pulau Liwo** · **Pulau Ri'i Ta'a** · **Pulau Tabailenge** · **Pulau Venu** · **Rondo** · **Teluk Toran**
 
-### 16.5 — 34
+### 16.5 — 36
 
-**Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Pulau Dolangan / Panjang** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan** ⚠️ · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
+**Air Terjun Krayan** · **Danau Haji Buang** · **Danau Lenkafal** · **Dollar Beach** · **Gua Keramat Tomolol** · **Gua Lakasa** · **Lubuk Kula** · **Namatota lagoon** · **Palambak** · **Pantai Ena Bhala** · **Pantai Kekeo** · **Pantai Komang** · **Pantai Oirata** · **Pantai Patokan** · **Pantai Sembunyi** · **Pantai Tolanamon** · **Pantai Tutu** · **Pulau Aiwai** · **Kepulauan Karimata** · **Pulau Dolangan / Panjang** · **Pulau Durai** · **Pulau Gala Kecil** · **Pulau Harapan** · **Pulau Kinde** · **Pulau Kokoya** · **Pulau Mendaku** · **Pulau Nisa Pudu** · **Pulau Pisang** · **Pulau Samber Gelap** · **Riam Bedawan** · **Suwehan** ⚠️ · **Tailana** · **Telaga Samares** · **Teluk Mioka** · **Teluk Sebakor** · **Urbinasi**
 
 ### 16 — 43
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 197**
+### **TOTAL: 199**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -7560,3 +7560,103 @@ Seira** · **Pantai Sangliat Dol** · **Pulau Larat** · **Pantai Weluan**
 > would fail on already-established cluster grounds. **Four of the first nine
 > cleared, including a 17 and a 16.5** — so Group B is likely to run richer
 > than the projection, and **Group A is where the projection will hold.**
+
+---
+
+## PASS 72 — GROUP B, FIRST FOUR. TWO AT 16.5
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| ⭐ **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* | **8.5** | **8** | **16.5** | ✅ **IN** |
+| ⭐ **Pulau Durai** *(Anambas)* | **8.5** | **8** | **16.5** | ✅ **IN** |
+| **Pulau Miangas** *(Talaud)* | ~6 | ~8 | **~14** | ❌ Cut — **it has an airport** |
+| **Pulau Batek** *(Kupang)* | ~9 | **unproven** | — | ⚠️ **One column only** |
+
+**197 → 199.**
+
+### ✅ Kepulauan Karimata 16.5 — and the tourism department makes the case against itself
+
+| | |
+|---|---|
+| ⭐ **The scale** | ***83 islands in the Karimata Strait, and only 11 are inhabited*** |
+| ⭐ **Discovery 8.5** | **Pontianak → Ketapang ~14 h by motorboat, then ~7 h by fishing boat.** Twenty-one hours of sea. Charter **Rp300,000–500,000 one way**, and ***schedules are not regular — you book well ahead.*** Homestays only, **Rp150,000–250,000**, with ⭐ **electricity from 16:00 to 06:00 only** |
+| ⭐ **The admission against interest** | **Dinas Pariwisata Kayong Utara stated in 2015 that limited access and a lack of information about its tourism potential were the main obstacles.** *The tourism department saying nobody can get there is worth more than any operator saying it is pristine* |
+| **Colour 8** | *"Laut jernih"* and coral, with **Pulau Serutu** described as fine white sand with **granite boulders at the water's edge** — and the comparison the sources reach for is ⭐ ***"jauh lebih liar dan sunyi dibanding Belitung"***, far wilder and quieter than Belitung, whose granite beaches are the Indonesian benchmark for this bottom type. **No visibility figure, so not 8.5** |
+
+⚠️ **One name to watch: "Pulau Datok" is listed among its beaches, and there is a
+well-known *Pantai Pulau Datok* at Sukadana on the mainland, by Gunung Palung.**
+**Pulau Serutu is confirmed in the group; Datok may be a collision.** Scored on
+Serutu and the group, not on Datok.
+
+> **Scored as a group entry, which is consistent rather than a shortcut** —
+> this file already scores **Telo (Batu) Islands** and **Padaido** at 18 as
+> groups. The Bokan ruling stands beside it: **a *subdistrict* is not a water
+> body, but a named island group with described water is.**
+
+### ✅ Pulau Durai 16.5 — a turtle island with nothing on it
+
+| | |
+|---|---|
+| **Discovery 8.5** | ⭐ **~1 hour by *pompong* from Tarempa**, and ⭐ ***"there is no pavilion or restaurant for visitors on the island yet."*** Build is **a turtle hatchery and nothing else** |
+| **Colour 8** | Clear water and white sand, snorkelling and marine life. No figure, no turquoise word |
+| ⭐ **What it is** | **A nesting site for hawksbill and green turtles**, with a conservation operation protecting the eggs until they hatch — run since 2009 by an oil-company subsidiary *(sources spell it both "Prima Oil" and "Primer Oil")* |
+
+> ⚠️ **Flag: a nesting beach is a managed beach.** Turtle conservation sites
+> commonly restrict access and hours, and **no fee or access rule could be
+> found** — the pages claiming ticket prices show headings only. **Check with
+> Dinas Pariwisata Kepulauan Anambas before planning around it.** And note that
+> *biological richness predicts optical poverty* does **not** bite here:
+> turtles are not plankton.
+
+### ❌ Pulau Miangas ~14 — an airport on a 2.4 km² island
+
+**It is Indonesia's northernmost island, five hours from Jakarta, and that is
+exactly the problem.**
+
+| | |
+|---|---|
+| 🔴 **The airport** | ***"With the Miangas airport, the trip from Jakarta by plane takes about 5 hours"*** — where travellers previously faced long sea journeys **exposed to dangerous waves.** *Where it is heading, not only where it is* |
+| 🔴 **Density** | **820 residents on 2.39 km²** *(BPS 2021)* — **343 people per km².** Plus a village, simple guesthouses and the **NKRI border monument** at Racuna, the main beach |
+| **The beaches** | Racuna, Merra, Mera, Mariu, Larawa *(floating rocks)*, **Wolo** *(clear water, underwater scenery, used for the Manammi fishing ceremony)*, Tanjung Panci, **Tanjung Wora** *(separates from the island at high tide)* |
+
+> ⭐ **A metric worth keeping: people per km² is the Discovery proxy for a small
+> island.** On 2.4 km² with 820 residents **nothing can be far from
+> habitation** — the island *is* a village. That is a cleaner test than asking
+> whether any one beach looks quiet, and it dispatches Miangas without needing
+> to score eight beaches separately.
+
+### ⚠️ Pulau Batek — Discovery ~9, Colour unproven, and it is scored on one column
+
+**0.8 km² in the Sawu Sea on the Timor-Leste border. One of the 111 outermost
+small islands by Keppres 6/2017.** ⭐ **Garrisoned by TNI** — one of four outer
+NTT islands with a military presence, ***with Ndana Rote, Ndana Sabu and
+Mengudu.***
+
+🔴 **Not one source describes its access, its beaches or its water.** Every
+result was border politics, a 2005 sovereignty dispute, or a general's
+inspection visit in 2008.
+
+> **It takes the Bonemnaisio treatment — *"scored on one column and left there,
+> per the rule."*** Boat plus military permission is **Access band 5**, so the
+> Discovery is high and the Colour is **unknown, not low.** **It does not enter
+> the 15+ count.**
+>
+> ⭐ **And the search answered a different worklist name for free: *Ndana* is
+> also TNI-garrisoned** — so expect the same outcome, and expect the same
+> absence of water description.
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **13** |
+| **Added at 15+** | **6** — Bair 17, Suwehan 16.5 ⚠️, **Karimata 16.5**, **Durai 16.5**, Matayangu 16, Lohia 15 |
+| Cut | 5 |
+| One column only | 1 — Batek |
+| Unscorable | 1 — Bokan |
+| **Remaining** | **40** |
+
+> ⭐ **Six of thirteen have cleared — 46%, against a projection of roughly 25%.**
+> **Group B is running far richer than pass 67 predicted**, and every one of the
+> six came from the remote end of the list.
