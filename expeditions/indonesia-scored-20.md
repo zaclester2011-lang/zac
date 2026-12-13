@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **201 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **203 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -492,7 +492,7 @@ sits in the August trip.
 | **Pulau Mendaku** *(Sangihe)* | 8 | 8.5 | **16.5** | |
 | **Air Terjun Matei** *(Sangihe)* | 8.5 | 7.5 | **16** | 30 m, untouched forest, **forms a lake 5–7 m deep** |
 | **Ngurtafur** · **Pantai Tampan Amma** *(Karakelong, Talaud)* | 8 | 8 | **16** | *"Tersembunyi di balik bukit"* |
-| **Air Terjun Kadadima** *(Manganitu Selatan)* | 8 | 7.5 | **15.5** | Three falls; the lake at Nahepese is swum |
+| **Air Salobar / Wear Ahar** ⚠️ · **Air Terjun Kadadima** · **Air Terjun Lapopu** *(Manganitu Selatan)* | 8 | 7.5 | **15.5** | Three falls; the lake at Nahepese is swum |
 | **Air Terjun Nguralawo** *(Tamako)* | 8 | 7.5 | **15.5** | Two falls sharing one river channel |
 
 ## Lakes
@@ -7362,7 +7362,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Jodoh Ninifala** · **Air Terjun Karawawi** · **Air Terjun Lubuk Bulan** · **Air Terjun Matayangu** · **Air Terjun Matei** · **Air Terjun Meyah** · **Air Terjun Sarang Walet** · **Air Terjun Sengkuang** · **Air Terjun Tanggedu** · **Batu Tilam** · **Danau Ayamaru** · **Danau Dua Rasa** · **Danau Laut Tinggal** · **Danau Lemelu** · **Danau Maobu** · **Dodola** · **Kolam Sisir** · **Pantai Batu Cincin** · **Pantai Biluhu** · **Pantai Diule** · **Pantai Ilmarang** · **Pantai Kepo** · **Pantai Lingal** · **Pantai Mandorak** · **Pantai Pasir Tinggi** · **Pantai Rae Mea** · **Ngurtafur** · **Pantai Tampan Amma** · **Pantai Tanjung Bloam** · **Pantai Ternate** · **Pantai Tiga Warna / Puntaru** · **Pantai Wabula** · **Pasir Timbul** · **Pulau Bintang Tolala** · **Pulau Bitila** · **Pulau Boki** · **Pulau Kelapa** · **Pulau Kelapan** · **Pulau Laga** · **Pulau Mandena** · **Pulau Rani** · **Pulau Salando** · **Tanjung Gorango** · **Telaga Biru Tulung Ni' Lenggo** · **Telaga Nirwana** ⚠️
 
-### 15.5 — 45
+### 15.5 — 47
 
 **Air Terjun Inih** · **Air Terjun Jeruk Manis** · **Air Terjun Kadadima** · **Air Terjun Mokokawa** · **Air Terjun Nguralawo** · **Air Terjun Ogomojolo** · **Air Terjun Sianak** · **Air Terjun Siluman** · **Air Terjun Tumburano** · **Air Terjun Waeroa** · **Air Terjun Wafsarak** · **Akrema** · **Curup Buluh** · **Curup Maung** · **Danau Anggi Giji** · **Danau Biru Kolaka** · **Danau Rana** · **Danau Tebing Makariki** · **Goa Berlian** · **Gua Kristal** · **Mursala** · **Pantai Abadi** · **Pantai Dunu** · **Pantai Harlem** · **Pantai Karina** · **Pantai Kucing** · **Pantai Labobo** · **Pantai Lakadao** · **Pantai Lepu** · **Pantai Liukety** · **Pantai Losarley** · **Pantai Tolundadu** · **Pantai Tonweru** · **Pasir Timbul Nain** · **Pulau Beras Basah** · **Pulau Busak** · **Pulau Karampuang** · **Pulau Meko** · **Pulau Osi** · **Pulau Pangabatang** · **Pulau Temajo** · **Pulo Dua** · **Taman Laut Olele** · **Teluk Sarawandori** · **Watu Bella**
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** · **Air Terjun Haratai** · **Air Terjun Hoko** · **Air Terjun Kedebodu** · **Air Terjun Limbong** · **Air Terjun Lodovavo** · **Air Terjun Lubuk Hitam** · **Air Terjun Mantembu** · **Air Terjun Mataru** · **Air Terjun Namu** · **Air Terjun Oehala** · **Air Terjun Pabeti Lakera** · **Air Terjun Panca Saneo** · **Air Terjun Semolon** · **Air Terjun Tamasapi** · **Air Terjun Waeremat** · **Air Terjun Weekacura** · **Batu Dinding** · **Danau Ubur-Ubur Lohia** · **Jikumerasa tidal lake** · **Leuwi Tonjong** · **Mata Jitu** · **Mulut Seribu** · **Pantai Bean** · **Pantai Ena Gera** · **Pantai Labuana** · **Pantai Mincau** · **Pantai Moale** · **Pantai Sorendiweri** · **Pantai Sowa** · **Pantai Syota** · **Pasir Timbul Rangko** · **Pulau California** · **Pulau Indo** · **Pulau Mandiki** · **Pusentasi** · **Sungai Kandi** · **Swimming Pool Cave** · **Tansaran Bidin** · **Valu Beach**
 
-### **TOTAL: 201**
+### **TOTAL: 203**
 
 **Hand corrections applied to the generated output, so they are auditable:**
 
@@ -7858,3 +7858,97 @@ the itinerary must say. **But it is a flag on the experience, not on the score**
 > at all" became "warungs limited". "Several sources say toska" became one. Both
 > moves were downward, neither was evidenced, and **Zac caught it by asking a
 > one-line question.**
+
+---
+
+## PASS 75 — TWO MORE AT 15.5, AND ONE OF THEM WAS NOT ON ANY LIST
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| ⭐ **Air Terjun Lapopu** *(Wanokaka, West Sumba)* | **7** | **8.5** | **15.5** | ✅ **IN** |
+| ⭐ **Air Salobar / Wear Ahar** *(Ohoi Ohoirenan, Kei Besar)* | **8** | **7.5** | **15.5** | ⚠️ **IN — provisional, one search** |
+| **Met Bal Sorbal** | — | — | — | ⚠️ **Does not exist in anything searchable** |
+| **Pantai Namong** *(S Komodo)* | — | — | — | ⚠️ **Unproven — one source** |
+
+**201 → 203.**
+
+### ✅ Air Terjun Lapopu 15.5 — Sumba's tallest, and its tourism mascot
+
+| | |
+|---|---|
+| ⭐ **Colour 8.5** | **RRI's headline is *"Pesona Tersembunyi Sumba dengan Kolam Hijau Toska"*** — a **turquoise-green pool**, and another source has *"jernih dan biru."* **Pool ~2 m deep and people swim in it**, so the gate is clean — unlike Telaga Nirwana's waist-deep wade |
+| **The falls** | ⭐ **90–92 m, the tallest on Sumba** *(one source says in all NTT)*, dropping over cliffs in **terraced steps** |
+| **Discovery 7** | **800 m trail from the park gate**, inside **Taman Nasional Manupeu Tanah Daru dan Laiwangi Wanggameti** — the same park as Matayangu. Access road **narrow and unpaved, hard for low cars, worse in the rains**, with limited signage. **20–30 km from Waikabubak** |
+| 🔴 **What caps it** | ⚠️ ***Tickets are bought at a checkpoint before the site.*** And the framing: ***"Jadi Tujuan Liburan Selebriti"*** — a celebrity holiday destination — and ***"Si Cantik Maskot Wisata Pulau Sumba"***, **the mascot of Sumba tourism** |
+
+> ⭐ **Set it against Matayangu 16 in the same national park and the gap is
+> exactly right.** Matayangu: a **2 km energy-draining climb or 1.5 hours on
+> foot**, **no fee, no facilities**, sacred and obscure. Lapopu: an **800 m
+> trail**, **a ticket checkpoint**, and it is the island's official mascot.
+> **Same park, same water, 1.5 points apart — and the difference is entirely
+> what has been built and who is being sold it.**
+>
+> *A national award is a crowd signal, not an endorsement*, and **"tourism
+> mascot" is that signal at its strongest.**
+
+### ⭐ Air Salobar / Wear Ahar 15.5 — found while looking for something else
+
+**Met Bal Sorbal returned nothing. This did.**
+
+| | |
+|---|---|
+| ⭐ **What it is** | **Freshwater pools that emerge at the shoreline when the sea goes out** — ***"airnya tawar, jernih, serta tidak asin"***, fresh and clear and **not salty**. The largest is **~1.5 m deep**, and sources describe ***berendam*** — soaking in it |
+| ⭐ **The tide** | ***Meti Kei*** — the local name for a recession that reaches ***more than a kilometre from shore*** |
+| ⭐ **Discovery 8** | ***"Warga Ohoi Ohoirenan terbuka menerima wisatawan di rumah mereka, karena daerah itu belum memiliki fasilitas penginapan"*** — villagers host visitors **in their own homes, because the area has no lodging facilities at all.** Described as ***a destination with potential to be developed, not an established attraction*** |
+| **The island** | **Kei Besar is *"lebih alami dan menantang untuk dijelajahi dibandingkan Kei Kecil"*** — more natural and more challenging than Kei Kecil |
+| **Colour 7.5** | **Clear and fresh, 1.5 m deep — but not one source uses a colour word.** Clear is not turquoise, and this is a tidal flat rather than a pale-sand lagoon |
+| **When** | **September–April** |
+
+> ⚠️ **Carried provisionally on a single search**, which is the Sorendiweri
+> treatment. It has **ANTARA**, a national news agency, among its sources, which
+> is why it is scored at all rather than logged — but **one search is a gap, not
+> an answer**, and the Dai Dewa rule wants a second.
+
+### ⚠️ Met Bal Sorbal — no such place in anything searchable
+
+**Searched directly, in Indonesian, with and without the "Sorbal" element.
+Nothing.** The nearest match is **Air Salobar** above, and Kei's local naming
+varies so widely between sources that *Sorbal* may be a variant of *Salobar* —
+**but that is a guess, and this file does not score guesses.**
+
+> **It joins Lindo, Tampo and Bambu: a name with no published substance.** And
+> it repeats the pattern — **the search for a name that does not exist found a
+> real place next to it.** That is now twice: Kabalutan produced Pantai Karina,
+> and Met Bal Sorbal produced Air Salobar.
+
+### ⚠️ Pantai Namong — unproven, and it reveals a cluster problem
+
+**One source, and it says two useful things:** a **bright pink sand beach** on
+the **south side of Pulau Komodo** inside the national park, and
+⭐ ***"letaknya tidak terlalu strategis, sehingga masih sedikit orang yang
+berkunjung kesini"*** — not strategically placed, so **few people visit.**
+
+**But no route, no transport, and no description of the water.** **Unproven
+after one targeted search — a gap, not an answer.**
+
+> 🔴 **And it exposes something for the Komodo cluster: Komodo has more than one
+> pink beach.** The famous one is **Pantai Merah / Pink Beach**, which is on the
+> Group A list as *"Padar / Pink Beach"*. **Namong is a different pink beach on
+> the same island.** **Do not let a Pink Beach verdict land on Namong** — that
+> would be the Suwehan error with sand instead of stairs.
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **19** |
+| **Added at 15+** | **10** — Bair 17, **Telaga Nirwana 17.5** ⚠️, Suwehan 16.5 ⚠️, Karimata 16.5, Durai 16.5, Matayangu 16, Ngurtafur 16, **Lapopu 15.5**, **Air Salobar 15.5** ⚠️, Lohia 15 |
+| Cut | 6 |
+| Unproven / one column | 4 — Batek, Met Bal Sorbal, Namong, *(Bokan unscorable)* |
+| **Remaining** | **34** |
+
+> ⭐ **Ten of nineteen have cleared — 53%.** And **two of the ten were not on
+> the worklist at all**: Pantai Karina and Air Salobar, both found while
+> chasing names that turned out not to exist. **Searching for a place that is
+> not there is not a wasted search.**
