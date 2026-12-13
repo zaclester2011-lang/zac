@@ -8649,3 +8649,100 @@ catalogue items through one village on Rote.**
 
 ⭐ **Group B is finished except Natuna. The 23 cluster names are all that is
 left.**
+
+---
+
+## PASS 83 — TWO CLUSTERS. THE SPERMONDE VERDICT COMES FROM SCIENTIFIC LITERATURE
+
+**206 stands. Six names addressed, none cleared, and four stay open rather than
+being assumed.**
+
+| | D | C | /20 | |
+|---|---|---|---|---|
+| **Gili Asahan** *(Sekotong, Lombok)* | **~4** | — | **≤14** | ❌ **Cut arithmetically** |
+| **Pulau Cangke** *(Liukang Tupabbiring)* | ~7 | **~6** | **~13** | ❌ Cut |
+| **Gili Layar** *(Sekotong)* | ~6.5 | **unproven** | — | ⚠️ Open |
+| **Pulau Kapoposang** *(Pangkep)* | **7.5** | **unproven** | — | ⚠️ **Open — and the cluster verdict is deliberately NOT applied** |
+| **Liukang Loe** · **Panambungan** | — | — | — | ⚠️ **No results at all** |
+
+### 🔴 The "Secret Gilis" are a boutique-resort brand
+
+**Gili Asahan is described as *"the most secluded and upscale of the Secret
+Gilis"*, and what is actually on it is five named properties: Gili Asahan Eco
+Lodge, Pearl Beach Resort, Amahelia, Bleu MATHIS and Vayam Boutique Resort** —
+with rooms at **Rp500,000–2,500,000 a night**, and it has been marketed as
+accommodation for **MotoGP spectators.** A 10-minute crossing from Sekotong.
+
+> ⭐ **Access band 1 — *"hotels, restaurants or a resort in view. Somebody sells
+> this place."* Discovery ~4, so 4 + 10 = 14 and it cannot reach the bar
+> whatever its water looks like.** Cut without needing a Colour, the same clean
+> way Kadidiri went.
+>
+> **And *"Secret Gilis"* is rule 14 again: the name is the marketing.** A
+> genuinely secret island does not have a collective brand with five lodges on
+> one member of it.
+
+⚠️ **Gili Layar is different and stays open.** ***"Layar Beach Bungalow yang
+menjadi satu-satunya penginapan di gili ini"*** — **the only lodging on the
+island.** But access is *"hubungi pihak resort terdekat"* — arranged through the
+resort network — and ⚠️ **not one source describes its water.** **Discovery ~6.5,
+Colour unproven.** At a generous Colour 8.5 it reaches 15, so **it is open, not
+cut.**
+
+### ⭐ The Spermonde Colour verdict — and it is the best-sourced one in the file
+
+**Searching the archipelago's water returned scientific literature instead of
+travel copy, and it is unambiguous:**
+
+| | |
+|---|---|
+| 🔴 **Mongabay, 2013** | ***"Ekosistem Laut Kepulauan Spermonde Rusak Parah"*** — **severely damaged.** ***"Sedimentasi dan limbah rumah tangga membuat sebagian kawasan menjadi keruh"***, and *"banyak limbah sampah rumah tangga yang membuat kawasan ini menjadi kotor dan keruh"* — **dirty and turbid** |
+| 🔴 **Torani, 2019** | ⭐ ***Only 2% of the reef remains in "sangat bagus" condition*** |
+| 🔴 **A six-station, four-month study** | ***"Sedimentation level was increased significantly until the end of the study"*** |
+| 🔴 **Turbidity named as the pressure** | Human-caused turbidity is identified as the governing environmental factor. **Normal turbidity for coral is 0–10 mg/l** |
+| ⭐ **Amri, 2011 — the mechanism** | **Turbidity and suspended solids differ *significantly* between populated Barranglompo and uninhabited Bonebatang.** Population drives the turbidity, island by island |
+
+> ⭐ **This is the strongest Colour evidence in the entire catalogue, and it is
+> worth saying why: it is peer-reviewed measurement, not an adjective.** Every
+> other Colour reading in this file rests on what somebody called the water.
+> **This one rests on suspended-solids studies.** `CLAUDE.md`'s tiebreaker —
+> *"the one with a hard figure from the place itself beats the one scored off an
+> adjective"* — **has never had a harder figure to work with.**
+>
+> **Applied to Pulau Cangke**, on the inner shelf at 1–2 hours from Makassar or
+> Pangkep: **Colour ~6. With Discovery ~7 that is ~13. Cut.**
+
+### ⚠️ And Kapoposang is deliberately exempted from that verdict
+
+**This is the Suwehan discipline, applied before it costs anything rather than
+after.**
+
+| | |
+|---|---|
+| **Why it might be exempt** | **Kapoposang is 4–5 hours out — the *outer* edge of the shelf**, well beyond the Makassar river plume. ⭐ **And the Amri study that establishes the mechanism compared two *inner* islands with each other**, so it says nothing about the outer ones |
+| **Discovery 7.5** | ⭐ ***"Tidak adanya sarana transportasi umum regular yang menuju ke pulau ini"*** — **no regular public transport.** Charter from Paotere, Kalibone or Tonasa. A **Taman Wisata Perairan** under **BKKPN Kupang.** Build 2: a **rest house**, a place of worship, sports facilities — **no commercial hotel found** |
+| **Attractions** | **Shark Point and Turtle Point**, with hawksbill turtles and a rule against disturbing nesting |
+| 🔴 **Colour unproven** | **No source describes its water, and the cluster finding must not be borrowed** |
+
+> ⭐ **If Kapoposang's Colour came in at 8 it would be 15.5 and in.** Assuming
+> the inner-shelf turbidity onto it would have been **exactly the error Suwehan
+> caught** — a cluster verdict landing on the member that sits outside the
+> cluster's mechanism. **It stays open and needs its own search.**
+>
+> ⚠️ **And note a finding from pass 22 that does *not* apply here:** *"nothing on
+> the entire east coast of South Sulawesi clears 15."* **Spermonde is off the
+> *west* coast.** That verdict has no jurisdiction over these islands.
+
+### Scoreboard
+
+| | |
+|---|---|
+| Owed at pass 67 | **62** |
+| **Resolved** | **36** |
+| **Added at 15+** | **11** |
+| Cut | **18** |
+| **Unproven / open** | **7** — Batek, Ndana, Met Bal Sorbal, Namong, **Gili Layar**, **Kapoposang**, *(Bokan)* |
+| **Remaining** | **17** |
+
+**Catalogue: 206 at 15+.** **Still to do: Natuna, Liukang Loe, Panambungan, and
+the Bali, Wakatobi, Komodo, Bunaken, Weh, Java and Ceningan clusters.**
