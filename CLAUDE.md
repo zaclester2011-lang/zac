@@ -745,7 +745,7 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 128
+### The Indonesia list, as of pass 131
 
 ⭐ **182 rows, 174 of them plannable.** 181 at 15+ — **5 at 18 · 8 at 17.5 · 21 at
 17 · 39 at 16.5 · 34 at 16 · 40 at 15.5 · 34 at 15** — plus **Danau Paisu Pok 13**,
@@ -769,11 +769,28 @@ Paisu Pok stays counted.
   does — its resort contradiction resolved in the entry's favour: the resort is
   Pulo Cinta Eco Resort, on **Pulau Cinta**, a different island.)*
 
-  🔴 **`Pulau Yeben 17` is the flagged entry most likely to be wrong.** Its score
-  rests on a **2016** CNN quote that only fishermen stop there; a **August 2025**
-  source says *"penginapan telah dibangun di sepanjang pantai"*. **Whether that
-  accommodation is on Yeben Kecil or Yeben Besar decides whether it is a 17 or a
-  14** — settle it before Raja Ampat is routed.
+  ⭐ **Pass 131 cleared Yeben and Tumburano.** Yeben's "penginapan along the
+  beach" resolves to homestays on **Pam, Gam and Saukabu** — Stay Raja Ampat lists
+  nothing on Yeben — and the entry is now named **Yeben Kecil**, which is
+  uninhabited. Tumburano's *hijau toska* quote is real and correctly attributed to
+  Tumburano; two searches claiming otherwise were both wrong.
+
+  🔴 **`Widi 18` now carries a concession flag.** PT Leadership Islands Indonesia
+  holds an **exclusive management permit over all 83–104 islands** and listed them
+  on Sotheby's Concierge Auctions in 2022. KKP said they cannot be sold and that
+  LII lacked PKKPRL approval; Halmahera Selatan moved to revoke the exclusive
+  rights; the Interior Minister noted LII had seven years to develop ecotourism and
+  had not. **No 2025–26 reporting found.** Nothing is built, so the 18 stands — but
+  this is *"a resort permitted but unbuilt"* at the largest scale in the file.
+
+  🔴 **`Air Terjun Ogomojolo 15.5` is a likely over-score.** Locating it showed it
+  sits **350 m from the Trans-Sulawesi Highway**, 100 m from the village, with a
+  Rp10,000 ticket. Flagged rather than moved, because its columns are not stored.
+
+  ⭐ **Timor-Leste is mostly one island.** `Akrema` and `Atecru` are both on
+  **Atauro**, which is itself an entry at 16.5 — three of six Timor-Leste rows on
+  one small island. Good for routing, and a duplicate risk Zac has already caught
+  once.
 
 🔴 **There is no ⛔ band any more, and the reason is a standing rule, not a
 one-off.** Zac's instruction — *"remove ayu its not worth all that just for a

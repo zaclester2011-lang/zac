@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**181 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**180 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -20,8 +20,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **16.5** | 40 |
 | **16** | 34 |
 | **15.5** | 40 |
-| **15** | 33 |
-| **TOTAL** | **181** |
+| **15** | 32 |
+| **TOTAL** | **180** |
 
 ---
 
@@ -31,7 +31,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Padaido  —  *Biak Numfor, Papua*
 - Sombori  —  *Morowali*
 - Wayag  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
-- Widi  —  *Maluku*
+- Widi  —  *Gane Timur Selatan, Halmahera Selatan*  ⚠️ **flagged — see the pass that scored it**
 
 ## 17.5 — 8
 
@@ -46,7 +46,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 ## 17 — 21
 
-- Air Terjun Tumburano  —  *Wawonii, SE Sulawesi*  ⚠️ **flagged — see the pass that scored it**
+- Air Terjun Tumburano  —  *Wawonii, SE Sulawesi*
 - Danau Anggi Gida  —  *Pegunungan Arfak, Papua Barat*
 - Danau Framu  —  *Teluk Wondama, Papua Barat*
 - Danau Kaco  —  *Kerinci Seblat, Jambi*
@@ -66,7 +66,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Venu  —  *Kaimana*
 - Rondo  —  *Sabang, Aceh*
 - Teluk Toran  —  *Fakfak*
-- Yeben  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
+- Yeben Kecil  —  *Yeben, Raja Ampat*
 
 ## 16.5 — 40
 
@@ -115,7 +115,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 - Air Terjun Harangur  —  *Desa Harangur, Kei Besar*
 - Air Terjun Karawawi  —  *Kaimana*
-- Air Terjun Lubuk Bulan  —  *Sumatra*
+- Air Terjun Lubuk Bulan  —  *Mungka, Lima Puluh Kota, W Sumatra*
 - Air Terjun Matayangu  —  *Sumba Tengah*
 - Air Terjun Mokokawa  —  *Banggai*
 - Air Terjun Sarang Walet  —  *Lombok Timur*
@@ -131,7 +131,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Kolam Sisir  —  *Kampung Masri, Kaimana*
 - Ngurtafur  —  *Kei, Maluku Tenggara*
 - Pantai Batu Cincin  —  *Ende, Flores*
-- Pantai Biluhu  —  *Gorontalo*
+- Pantai Biluhu  —  *Biluhu Timur, Batudaa Pantai, Kab. Gorontalo*
 - Pantai Diule  —  *Tolitoli Utara*
 - Pantai Ilmarang  —  *Mdona Hiera, MBD*
 - Pantai Mandorak  —  *Kodi Utara, Sumba Barat Daya*
@@ -155,12 +155,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Kadadima  —  *Sangihe, N Sulawesi*
 - Air Terjun Lapopu  —  *Sumba Barat, NTT*
 - Air Terjun Oehala  —  *Timor Tengah Selatan, NTT*
-- Air Terjun Ogomojolo  —  *Central Sulawesi*
+- Air Terjun Ogomojolo  —  *Palasa, Parigi Moutong*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Siluman  —  *Langkat, N Sumatra*
 - Air Terjun Waeroa  —  *Bajawa Utara, Ngada*
 - Air Terjun Wafsarak  —  *Biak*
-- Akrema  —  *Timor-Leste, 23 on the /30*
-- Atecru  —  *Timor-Leste*
+- Akrema  —  *Biqueli, Atauro, Timor-Leste*
+- Atecru  —  *west coast, Atauro, Timor-Leste*
 - Danau Biru Kolaka  —  *Walasiho, Kolaka Utara*
 - Danau Rana  —  *Buru, Maluku*
 - Danau Tebing Makariki  —  *Seram, Maluku*
@@ -191,7 +191,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 33
+## 15 — 32
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
@@ -213,7 +213,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Bean  —  *Buyasuri, Lembata*
 - Pantai Moale  —  *Hilinamazihono, O'ou, Nias Selatan*
 - Pantai Rae Mea  —  *Savu*
-- Pantai Sorendiweri  —  *Supiori Timur*  ⚠️ **flagged — see the pass that scored it**
 - Pantai Sowa  —  *Nabire, Papua*
 - Pantai Syota  —  *Pulau Moa*
 - Pantai Ternate  —  *Alor*
