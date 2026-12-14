@@ -7346,9 +7346,9 @@ scores corrected by hand — all six stated below the table.
 
 **Jaco Island** *(Lautém, Timor-Leste)* · **Padaido** *(Biak Numfor, Papua)* · **Sombori** *(Morowali)* · **Wayag** *(Raja Ampat)* ⚠️ · **Widi** *(Maluku)*
 
-### 17.5 — 9
+### 17.5 — 8
 
-**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Misool** *(Raja Ampat)* · **Moromaho** *(Wakatobi, SE Sulawesi)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* · **Pulau Meko** *(Flores Timur)* · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
+**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Misool** *(Raja Ampat)* · **Moromaho** *(Wakatobi, SE Sulawesi)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
 
 ### 17 — 20
 
@@ -7362,9 +7362,9 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
-### 15.5 — 40
+### 15.5 — 41
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Ogomojolo** *(Central Sulawesi)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Timor-Leste, 23 on the /30)* · **Atecru** *(Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Ameth** *(Nusalaut, Maluku Tengah)* ⚠️ · **Pantai Karina** *(Togean, Central Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Ogomojolo** *(Central Sulawesi)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Timor-Leste, 23 on the /30)* · **Atecru** *(Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Ameth** *(Nusalaut, Maluku Tengah)* ⚠️ · **Pantai Karina** *(Togean, Central Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
 ### 15 — 34
 
@@ -11454,3 +11454,80 @@ test them against the ladder instead of rediscovering the problem.
 > strict.** One Colour 9 in 181 entries is not Indonesia being less turquoise
 > than Pemba. **It is an evidence bar I raised on one rung and not the one
 > below it.**
+
+---
+
+## PASS 119 — ⭐ NOTHING BEATS RIAM BEDAWAN. AND A CORRECTION THAT HAD BEEN UNDONE
+
+### ✅ Is there a better tiered waterfall? No — and the obvious candidate fails
+
+**Air Terjun Moramo**, Konawe Selatan, is Indonesia's famous tiered waterfall —
+⭐ **67 limestone steps**, about seven main tiers plus dozens of small ones,
+*"setiap tingkatan menciptakan kolam alami tempat air mengalir jernih dan
+bening"*, inside the Tanjung Peropa nature reserve.
+
+🔴 **And its arrival is a concrete staircase.**
+
+| | |
+|---|---|
+| **The road** | *"Jalan dari Kendari umumnya sudah **beraspal**"* — sealed, ~2 h, 60–65 km |
+| 🔴 **The path** | From the car park, 1–2 km on a trail *"sudah **dibeton** dan memakai **tangga**"* — **concreted and stepped** |
+| **Hours** | 07:00 or 08:00 to 17:00 |
+| **Colour** | *"Kolam yang jernih dan berwarna **kehijauan**"* — clear and greenish, and *"tidak semua kolam di Moramo aman untuk berenang"* |
+
+> **Discovery 6, Colour 8 = 14. Not in.** ⭐ **Rule 26 at its purest: the famous
+> one has concrete poured along the feature, and the unknown one in Landak needs
+> the village head's permission and up to seven hours on foot.** Riam Bedawan
+> stands alone, and nothing in the catalogue or outside it comes near its
+> Discovery 9.
+
+### 🔴 Pulau Meko 17.5 → 15.5. A correction that was applied and then undone
+
+**The file already contained this, in a section headed *Correction five*:**
+
+> **Pulau Meko** *(Flores Timur)* 15.5 → **14.5**. A sandbar visible only at low
+> tide, which is why it scored — but *"setiap akhir pekan atau pada musim libur
+> dikunjungi banyak wisatawan."* **Busy every weekend and every holiday.** The
+> geology was scored and the crowd was missed.
+
+🔴 **Pass 99 then raised Meko from 15.5 to 17.5 on the pink coral sand — working
+from the superseded 15.5 and never seeing the 14.5.** The crowd evidence was
+found, applied, and then quietly reversed by a later pass reading stale data.
+
+| | |
+|---|---|
+| **Colour 9** | ⭐ The pink coral sand is real and is top-tier — *"white sand with a slight pink hue… from broken coral"* on a tide-only sandbar. **That part of pass 99 stands** |
+| 🔴 **Discovery 6.5** | **Busy every weekend and every holiday.** Build is 0 by physics, but Crowd is not |
+| | **15.5, and flagged** |
+
+> ⭐ **This is rule 43 in its worst form.** Rule 43 said a revision written in
+> prose is not a revision. **Here the revision *was* applied — and then undone,
+> because pass 99 read the thin-entry list instead of the corrections.**
+
+### 🔴 And pass 118's Colour measurement was understated
+
+**It counted 148 rows matching the standard `| name | D | C | total |` table
+format.** ⭐ **Every score set in a pass narrative from 99 onward is outside that
+format** — Salando's own row still reads `| 8 | 8 | **16** |` while the entry
+sits at 17.5 with Colour 9.
+
+| | |
+|---|---|
+| **So "one Colour 9 in 181 entries" is wrong** | It is one *in the 148 old-format rows*. Salando and others carry a 9 set in prose |
+| ⭐ **But the finding survives, and gets worse in a different way** | **The per-column values for roughly 34 entries exist only in pass prose and nowhere machine-readable.** The CSV carries the total and not the columns, so **Discovery and Colour cannot be audited for a fifth of the catalogue** |
+
+### ✅ Of the five Colour-9 candidates
+
+| | |
+|---|---|
+| ✅ **Pulau Salando — confirmed 9** | ⭐ *"Destinasi Wisata dengan Air **Sejernih Kaca**, Bikin **Perahu Terlihat Melayang**"* — boats appear to float. Plus *"dasar laut… jelas terlihat dari permukaan"*, a detik video on its underwater clarity, *"biru kehijauan, begitu bersih dan jernih"*, and 2 km² of fine white sand at low tide. **Five independent outlets. That is the ladder's standard met** |
+| **Air Terjun Mokokawa — 8.5 holds** | 🔴 *Hijau toska* appears in **GNFI only**; Tribun Palu and Bisniswisata describe the **terraces**, not the colour. **One source saying turquoise is not "several, consistently"** |
+| **Pulau Meko — 9 holds**, but the Discovery falls as above |
+| ⚠️ **Pantai Ameth · Pulau Sabolo** | **Not tested.** Both rest on single sources |
+
+> **56. The columns must live in the data, not in the prose.** A fifth of the
+> catalogue's Discovery and Colour values exist only inside pass narratives, so
+> the one audit that matters most — **is this column measuring anything?** —
+> cannot be run on them.
+
+**At 15+: 182.** Meko 15.5 ⚠️ · Moramo not in · Salando's Colour 9 confirmed.

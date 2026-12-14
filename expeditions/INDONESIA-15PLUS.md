@@ -15,11 +15,11 @@ not wanted: the score stands, the trip does not. Pass 97.
 | Score | Count |
 |---|---|
 | **18** | 5 |
-| **17.5** | 9 |
+| **17.5** | 8 |
 | **17** | 20 |
 | **16.5** | 39 |
 | **16** | 35 |
-| **15.5** | 40 |
+| **15.5** | 41 |
 | **15** | 34 |
 | **TOTAL** | **182** |
 
@@ -33,7 +33,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Wayag  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 - Widi  —  *Maluku*
 
-## 17.5 — 9
+## 17.5 — 8
 
 - Balbulol  —  *Misool, Raja Ampat*
 - Karawapop  —  *Misool, Raja Ampat*
@@ -41,7 +41,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Misool  —  *Raja Ampat*
 - Moromaho  —  *Wakatobi, SE Sulawesi*
 - Pulau Anano  —  *Wakatobi, SE Sulawesi*
-- Pulau Meko  —  *Flores Timur*
 - Pulau Salando  —  *Tolitoli*
 - Telaga Nirwana  —  *Rote Ndao, NTT*  ⚠️ **flagged — see the pass that scored it**
 
@@ -148,7 +147,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Suwehan  —  *Tanglad, Nusa Penida*  ⚠️ **flagged — see the pass that scored it**
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 40
+## 15.5 — 41
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
@@ -182,6 +181,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Busak  —  *Buol, Central Sulawesi*
 - Pulau Karampuang  —  *Mamuju*
 - Pulau Lihaga  —  *Likupang, Minahasa Utara*
+- Pulau Meko  —  *Witihama, Adonara*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Osi  —  *Seram Bagian Barat, Maluku*
 - Pulau Pangabatang  —  *Teluk Maumere, Sikka*
 - Pulau Peucang  —  *Ujung Kulon, Banten*
