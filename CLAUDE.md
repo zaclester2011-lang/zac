@@ -762,6 +762,40 @@ Two marks on the rows, and they mean different things:
   its sources contradict each other on whether a resort exists, and Zac settled
   it at 15 in December 2026.
 
+### The five planning regions — set December 2026
+
+**The `group` column in the CSV holds these.** They are what a trip is built
+from, because the two halves of Indonesia have opposite seasons and no single
+trip can take both.
+
+| Region | Places | At 17+ |
+|---|---:|---:|
+| **Sulawesi** | 45 | 8 |
+| **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 40 | 5 |
+| **Papua** | 35 | **16** |
+| **Maluku** | 31 | 6 |
+| **Sumatra** *(incl. the one Java entry)* | 18 | 2 |
+| | **169** | **37** |
+
+⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
+Sundas — but it is **a separate country**, so its six entries need their own
+entry rules and a border crossing. Jaco 18 and Atauro 16.5 are the two that
+justify it.
+
+**Java folds into Sumatra**, not Nusa Tenggara: Java, Sumatra, Borneo and
+Sulawesi are the **Greater Sundas**, and Java's single entry is in *West* Java,
+whose gateway is Jakarta.
+
+🔴 **Kalimantan was DROPPED as a destination.** Eight places in **seven
+different corners** of an island the size of France and Germany combined — only
+Kotabaru has a pair — **none above 16.5, and the only region with nothing at
+17+.** Maratua, where the July 2026 crocodile fatality happened, holds its
+joint-highest entry.
+
+> ⭐ **The rows are kept, exactly as Los Angeles's four anchors were kept after
+> that destination was dropped. Filter on `group`, never delete.** Dropping it
+> costs nothing above 16.5.
+
 **Rule 32 governs what to do next: verify the itinerary, not the catalogue.**
 A score only has to be right if somebody is standing in it, so build the route
 first, then audit the twenty-odd names it lands on.

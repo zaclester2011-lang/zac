@@ -10427,3 +10427,71 @@ opposite seasons, so no single trip can take both.**
 > **39. The index needs a region on every row before anything can be routed.**
 > It is the second time the same fault has cost a pass: a list built to answer
 > one question cannot answer the next one.
+
+---
+
+## PASS 104 — FIVE PLANNING REGIONS SET. KALIMANTAN DROPPED AS A DESTINATION
+
+**Zac asked for the 177 grouped at a level he could plan holidays from, then
+made the calls himself. Recorded here so the next session inherits the
+decisions rather than the argument.**
+
+### The five, and the three decisions behind them
+
+| Region | Places | At 17+ | 18 | 17.5 | 17 | 16.5 | 16 | 15.5 | 15 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **Sulawesi** | **45** | 8 | 1 | 3 | 4 | 8 | 5 | 15 | 9 |
+| **Nusa Tenggara** | **40** | 5 | 1 | 2 | 2 | 6 | 7 | 8 | 14 |
+| **Papua** | **35** | ⭐ **16** | 2 | 5 | 9 | 8 | 6 | 3 | 2 |
+| **Maluku** | **31** | 6 | 1 | 2 | 3 | 9 | 4 | 7 | 5 |
+| **Sumatra** | **18** | 2 | · | · | 2 | 5 | 3 | 4 | 4 |
+| | **169** | **37** | 5 | 12 | 20 | 36 | 25 | 37 | 34 |
+
+| Decision | Why |
+|---|---|
+| ⭐ **Timor-Leste into Nusa Tenggara** | It is on Timor, in the Lesser Sundas. **But it is a separate country** — six entries needing their own entry rules and a border crossing, and CLAUDE.md puts the country filters *before* any water body is scored. **Jaco 18 and Atauro 16.5 are what justify the crossing** |
+| **Java into Sumatra** | Java, Sumatra, Borneo and Sulawesi are the **Greater Sundas**; Nusa Tenggara is the Lesser Sundas, starting at Bali. And Java's one entry sits in *West* Java, whose gateway is Jakarta — Bali is 900 km the other way |
+| 🔴 **Kalimantan dropped** | See below |
+
+### 🔴 Why Kalimantan went
+
+| | |
+|---|---|
+| 16.5 | **Danau Haji Buang** — Maratua, far **NE** |
+| 16.5 | **Kepulauan Karimata** — Kayong Utara, far **SW** |
+| 16.5 | **Pulau Samber Gelap** — Kotabaru, far **SE** |
+| 16.5 | **Riam Bedawan** — Landak, **W** |
+| 16 | **Pulau Tanjung Kunyit** — Kotabaru, far **SE** |
+| 15.5 | **Air Terjun Inih** — Barito Utara, **central interior** |
+| 15.5 | **Air Terjun Sianak** — Sebatik, **the Malaysian border** |
+| 15 | **Air Terjun Haratai** — Loksado, **S** |
+
+> ⭐ **Seven different corners of an island the size of France and Germany
+> combined.** Only Kotabaru has a pair; every other one is a separate flight.
+> **Nothing above 16.5, and the only region with nothing at 17+.** And Maratua,
+> where the **July 2026 crocodile fatality** happened, holds its joint-highest
+> entry.
+>
+> **The rows are kept.** That is the Los Angeles precedent exactly — dropped as
+> a destination in December 2026, four places kept in CLAUDE.md as anchors.
+> **Filter on `group`, never delete.** Dropping Kalimantan costs nothing above
+> 16.5, and deleting it would cost the option for no gain.
+
+### And a bug the grouping caught
+
+🔴 **Kepulauan Karimata was being counted under Sumatra.** It is **Kayong
+Utara, West Kalimantan**. Caught on the third read of the region column — which
+has now produced a bad row on **all three** of its first three uses: nine wrong
+on the island listing, five on the outlier grouping, one here. **Fifteen of 177,
+about one in twelve.**
+
+### What changed in the tooling
+
+`tools/save_15plus.py` now carries a **`group`** column, so the five regions are
+in the data rather than in a script somebody wrote once. All 177 rows group
+cleanly; none falls through.
+
+> **41. Record the planning decisions, not just the scores.** Which region a
+> place belongs to, whether Timor-Leste counts as Nusa Tenggara, and why
+> Kalimantan is off the list are judgements that took a conversation to reach
+> and would otherwise have to be re-reached from scratch.

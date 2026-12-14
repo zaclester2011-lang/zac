@@ -17,6 +17,50 @@ way round, or the two drift and there is no way to tell which is right.
 """
 import re, csv, os, datetime
 
+# --- The five planning regions, set December 2026 -------------------------
+# Kalimantan was DROPPED as a destination (pass 104): 8 places in seven
+# different corners of the island, none above 16.5, and the only region with
+# nothing at 17+. Its rows are KEPT, exactly as Los Angeles's four anchors
+# were kept after that destination was dropped. Filter on group, do not delete.
+GROUPS = [
+    ('Papua', r'papua|raja ampat|misool|waigeo|salawati|batanta|karawapop|balbulol|'
+              r'lenmakana|keramat|friwen|kabui|yeben|wayag|kepulauan asia|biak|yapen|'
+              r'supiori|padaido|nabire|cenderawasih|jayapura|sarmi|manokwari|arfak|'
+              r'wondama|maybrat|kaimana|fakfak|karas|triton|sorong'),
+    ('Maluku', r'maluku|halmahera|ternate|tidore|bacan|obi|\bsula\b|widi|guraici|'
+               r'morotai|banda|seram|ambon|buru|saparua|haruku|makariki|\bkei\b|tual|'
+               r'tanimbar|babar|moa|kisar|mdona|mbd|\baru\b'),
+    ('Sulawesi', r'sulawesi|gorontalo|boalemo|bone bolango|pohuwato|sangihe|talaud|'
+                 r'minahasa|bitung|manado|boltim|bolaang|bolsel|sitaro|bunaken|banggai|'
+                 r'peling|peleng|togean|tojo|morowali|sombori|labengki|poso|luwuk|'
+                 r'tolitoli|buol|donggala|parigi|wakatobi|buton|muna|wawonii|kendari|'
+                 r'konawe|kolaka|selayar|bira|bulukumba|makassar|maros|pangkep|mamuju|'
+                 r'jeneponto'),
+    ('Nusa Tenggara', r'\bbali\b|penida|ceningan|menjangan|lombok|sumbawa|bima|dompu|'
+                      r'moyo|gili|flores|komodo|labuan bajo|ende|sikka|manggarai|ngada|'
+                      r'nagekeo|riung|alor|lembata|adonara|pantar|buyasuri|sumba|rote|'
+                      r'savu|sabu|kupang|timor tengah|semau|ndana|ntt|ntb|timor-leste|'
+                      r'laut[eé]m|atauro|jaco|atecru'),
+    ('Kalimantan (dropped)', r'kalimantan|kalbar|berau|kotabaru|derawan|maratua|'
+                             r'mempawah|nunukan|malinau|landak|barito|loksado|sebatik|'
+                             r'banjar|karimata|kayong'),
+    ('Sumatra', r'aceh|simeulue|sabang|banyak|rondo|weh|nias|mentawai|enggano|lahat|'
+                r'kampar|toba|samosir|langkat|solok|kuantan|tapanuli|mursala|padang|'
+                r'jambi|lampung|bengkulu|sumatra|anambas|natuna|kep\. riau|\briau\b|'
+                r'bangka|belitung|jawa|java|banten|yogyakarta|tasikmalaya|pacitan|'
+                r'malang|jember|banyuwangi|peucang'),
+]
+
+
+def group_of(place, region):
+    t = (region + ' ' + place).lower()
+    for name, pat in GROUPS:
+        if re.search(pat, t):
+            return name
+    return ''
+
+
+
 SRC = 'expeditions/indonesia-scored-20.md'
 MD  = 'expeditions/INDONESIA-15PLUS.md'
 CSV = 'data/indonesia-15plus.csv'
@@ -64,10 +108,11 @@ mismatch = [(s, c, len(n)) for s, c, n in bands if c != len(n)]
 os.makedirs('data', exist_ok=True)
 with open(CSV, 'w', newline='') as f:
     w = csv.writer(f)
-    w.writerow(['score', 'place', 'region', 'flagged', 'blocked'])
+    w.writerow(['score', 'place', 'region', 'group', 'flagged', 'blocked'])
     for score, _, names in bands:
         for n, fl, bl, rg in names:
-            w.writerow([score, n, rg, 'FLAG' if fl else '', 'BLOCKED' if bl else ''])
+            w.writerow([score, n, rg, group_of(n, rg),
+                        'FLAG' if fl else '', 'BLOCKED' if bl else ''])
 
 with open(MD, 'w') as f:
     f.write('# Indonesia — every place scored 15+\n\n')
