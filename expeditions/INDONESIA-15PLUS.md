@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**180 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**179 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -19,9 +19,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **17** | 21 |
 | **16.5** | 40 |
 | **16** | 34 |
-| **15.5** | 40 |
+| **15.5** | 39 |
 | **15** | 32 |
-| **TOTAL** | **180** |
+| **TOTAL** | **179** |
 
 ---
 
@@ -148,14 +148,13 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Tanjung Kunyit  —  *Kotabaru*
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 40
+## 15.5 — 39
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
 - Air Terjun Kadadima  —  *Sangihe, N Sulawesi*
 - Air Terjun Lapopu  —  *Sumba Barat, NTT*
 - Air Terjun Oehala  —  *Timor Tengah Selatan, NTT*
-- Air Terjun Ogomojolo  —  *Palasa, Parigi Moutong*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Siluman  —  *Langkat, N Sumatra*
 - Air Terjun Waeroa  —  *Bajawa Utara, Ngada*
 - Air Terjun Wafsarak  —  *Biak*

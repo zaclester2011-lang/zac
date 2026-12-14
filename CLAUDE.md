@@ -745,7 +745,7 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 131
+### The Indonesia list, as of pass 132
 
 ⭐ **182 rows, 174 of them plannable.** 181 at 15+ — **5 at 18 · 8 at 17.5 · 21 at
 17 · 39 at 16.5 · 34 at 16 · 40 at 15.5 · 34 at 15** — plus **Danau Paisu Pok 13**,
@@ -783,9 +783,13 @@ Paisu Pok stays counted.
   had not. **No 2025–26 reporting found.** Nothing is built, so the 18 stands — but
   this is *"a resort permitted but unbuilt"* at the largest scale in the file.
 
-  🔴 **`Air Terjun Ogomojolo 15.5` is a likely over-score.** Locating it showed it
-  sits **350 m from the Trans-Sulawesi Highway**, 100 m from the village, with a
-  Rp10,000 ticket. Flagged rather than moved, because its columns are not stored.
+  ⭐ **`Air Terjun Ogomojolo` was rated in pass 132 and REMOVED at 14.5**
+  *(Discovery 6.5 + Colour 8)* — 350 m off the Trans-Sulawesi trunk road on the
+  flat, clear but with no turquoise reading. **`Pantai Sorendiweri` was removed
+  outright** on Zac's instruction. **Rule 67: pin the location before trusting the
+  score** — Ogomojolo's region read only "Central Sulawesi" for forty passes, and
+  the first thing pinning it produced was the highway distance that cost it a
+  point.
 
   ⭐ **Timor-Leste is mostly one island.** `Akrema` and `Atecru` are both on
   **Atauro**, which is itself an entry at 16.5 — three of six Timor-Leste rows on

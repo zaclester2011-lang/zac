@@ -112,7 +112,6 @@ score,place,region,group,discovery,colour,flagged,blocked
 15.5,Air Terjun Kadadima,"Sangihe, N Sulawesi",Sulawesi,,,,
 15.5,Air Terjun Lapopu,"Sumba Barat, NTT",Nusa Tenggara,,,,
 15.5,Air Terjun Oehala,"Timor Tengah Selatan, NTT",Nusa Tenggara,7,8.5,,
-15.5,Air Terjun Ogomojolo,"Palasa, Parigi Moutong",Sulawesi,,,FLAG,
 15.5,Air Terjun Siluman,"Langkat, N Sumatra",Sumatra,,,,
 15.5,Air Terjun Waeroa,"Bajawa Utara, Ngada",Nusa Tenggara,,,,
 15.5,Air Terjun Wafsarak,Biak,Papua,,,,
@@ -180,4 +179,3 @@ score,place,region,group,discovery,colour,flagged,blocked
 15,Swimming Pool Cave,Labengki Kecil,Sulawesi,,,,
 15,Valu Beach,"Lautém, Timor-Leste",Nusa Tenggara,,,,
 13,Danau Paisu Pok,"Luk Panenteng, Banggai Kepulauan",Sulawesi,,,CARRIED-BELOW-BAR,
-14,Pantai Sorendiweri,"Supiori Timur, Supiori",Papua,,,CARRIED-BELOW-BAR,

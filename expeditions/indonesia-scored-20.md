@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **180 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **179 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **180 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **179 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7362,17 +7362,17 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Mungka, Lima Puluh Kota, W Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Biluhu Timur, Batudaa Pantai, Kab. Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Boki** *(Lunguto, Paleleh Barat, Buol)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
-### 15.5 — 40
+### 15.5 — 39
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Ogomojolo** *(Palasa, Parigi Moutong)* ⚠️ · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Togean, Central Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Togean, Central Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
 ### 15 — 32
 
 **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 180**
+### **TOTAL: 179**
 
-### Below the bar, carried on Zac's instruction — 2
+### Below the bar, carried on Zac's instruction — 1
 
 **Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
 
@@ -7381,15 +7381,6 @@ scores corrected by hand — all six stated below the table.
 > to."*** **Carried on his instruction, with its number unchanged** — a planning
 > decision, not a re-score. ⚠️ It is also on the freshwater-and-brackish-lake
 > crocodile list, so ask the question before swimming.
-
-**Pantai Sorendiweri** *(Supiori Timur, Supiori)* — **14** ⚠️
-
-> Scored 15 in pass 78 on Zac's push after a pass-76 cut to ~14. **Pass 131
-> confirmed the cut's reasoning**: Indonesian sources state *"pusat pemerintahan
-> kabupaten ini terletak di Sorendiweri"* — **it is the seat of government of
-> Kabupaten Supiori**, in Distrik Supiori Timur, and Tribun Papua reported
-> penginapan near the beach in 2022. **Discovery 6 + Colour 8 = 14.** Kept on his
-> *"keep all of them"* instruction. ⚠️ Carried below the bar, not routed.
 
 ### 🔢 Columns — verified Discovery and Colour
 
@@ -12392,3 +12383,78 @@ treated as separate destinations.**
 > infrastructure on a small island, confirm the infrastructure's own address
 > before believing it** — and where an island has a Besar and a Kecil, **name
 > which one the entry is.**
+
+---
+
+## PASS 132 — SORENDIWERI REMOVED · OGOMOJOLO RATED 14.5 · WIDI KEPT
+
+Zac: *"remove sorendiweri · rate ogomojolo · keep widi."*
+
+### Pantai Sorendiweri — removed
+
+Gone from the file, not carried. It was 15 on his pass-78 push, re-scored to 14 in
+pass 131 once Indonesian sources confirmed **Sorendiweri is the seat of government
+of Kabupaten Supiori**. **179 → 179 at 15+** *(it was already below the bar)*; the
+below-bar block is back to Paisu Pok alone.
+
+### ⭐ Air Terjun Ogomojolo — rated properly. 15.5 → 14.5, below the bar
+
+**Discovery 6.5.** The deciding fact is geographic and carried by several sources,
+not an adjective: it is **350 m from the Trans-Sulawesi Highway** — the
+Palu–Gorontalo–Manado trunk road — and about **100 m from the village**, on the
+flat. A coach can park at the end of it.
+
+Against the ladder, *"a real walk, but you could see where you were going"* is 7
+and *"car park on a beach"* is 6. **Ogomojolo is neither.** It sits at **6.5**:
+lifted off 6 because the forest genuinely conceals it and the place is quiet —
+*"belum banyak diketahui oleh wisatawan secara luas"* — and held under 7 because
+**the arrival entails nothing.** No descent, no gorge, no hands on rock, 350 flat
+metres. The DNA's test is *"a secluded road, a descent, a gorge, a boat you run
+yourself"*, and this is none of them.
+
+*(The fee is contradictory — one source Rp10,000, another explicitly none — so by
+rule 38 it carries no weight either way.)*
+
+**Colour 8.** Clear is well attested: *"bening hingga ke dasar kolam"* — clear to
+the bottom of the pool — spring-fed from mountain springs, and one source names
+**"biru kehijauan"**, blue-green. **No source calls it turquoise, no visibility
+figure exists, and the bottom is unestablished.** That is the Preveli rung
+exactly: *clear but not turquoise*. **Not 8.5** — Tumburano holds 8.5 on an
+explicit *hijau toska* reading over water-smoothed boulders, and Ogomojolo has
+neither half of that.
+
+> **6.5 + 8 = 14.5.** Below the bar, so it comes out of the index. **It is not
+> carried** — Paisu Pok is carried because Zac asked for it by name. If he wants
+> Ogomojolo kept the same way, it takes one word.
+
+🔴 **Note what found this: locating the place, not scoring it.** Ogomojolo sat at
+15.5 for forty passes with the region recorded only as *"Central Sulawesi"*. The
+moment it was pinned to Palasa, Parigi Moutong, the highway distance came with it
+and the score fell a point. **Pass 131's location work was not bookkeeping.**
+
+### Widi 18 — kept, flag intact
+
+Unchanged at **18**, joint-top in the country, ⚠️ on the row. The flag is the
+concession, not a closure: **PT Leadership Islands Indonesia holds an exclusive
+management permit over all 83–104 islands** and listed them on Sotheby's Concierge
+Auctions in 2022; KKP said they cannot be sold and that LII lacked PKKPRL
+approval; Halmahera Selatan moved to revoke the rights; the Interior Minister
+noted LII had seven years to develop ecotourism and had not. **Nothing is built,
+which is why the 18 stands.**
+
+### Where the count lands
+
+| | |
+|---|---|
+| **At 15+** | **179** |
+| Below the bar, carried | 1 *(Danau Paisu Pok 13)* |
+| Removed this pass | Pantai Sorendiweri 14 · Air Terjun Ogomojolo 14.5 |
+
+### Rule
+
+> **67. Pin the location before trusting the score.** Ogomojolo's region was
+> *"Central Sulawesi"* — a province — for forty passes, and the score was 15.5.
+> Pinned to Palasa, Parigi Moutong, it is 350 m off a national trunk road and the
+> score is 14.5. **A vague region does not merely fail to confirm a score; it
+> hides the facts that would change it.** Six rows were under-specified at the
+> start of pass 131 and the first one pinned lost a point.
