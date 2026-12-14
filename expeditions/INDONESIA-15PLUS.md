@@ -121,14 +121,13 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Matayangu  —  *Sumba Tengah*
 - Air Terjun Sarang Walet  —  *Lombok Timur*
 - Air Terjun Tanggedu  —  *Sumba Timur*
-- Danau Ayamaru  —  *Doberai Peninsula, Maybrat*
+- Danau Ayamaru  —  *Maybrat, Papua Barat*
 - Danau Lemelu  —  *Banggai Kepulauan*
 - Danau Maobu  —  *Buton Tengah*
 - Dodola  —  *Morotai*
 - Kali Biru  —  *Waigeo, Raja Ampat*
 - Kolam Sisir  —  *Kampung Masri, Kaimana*
-- Ngurtafur  —  *Kei,
-already in*
+- Ngurtafur  —  *Kei, Maluku Tenggara*
 - Pantai Batu Cincin  —  *Ende, Flores*
 - Pantai Biluhu  —  *Gorontalo*
 - Pantai Diule  —  *Tolitoli Utara*
@@ -157,7 +156,7 @@ already in*
 - Air Terjun Wafsarak  —  *Biak*
 - Akrema  —  *Timor-Leste, 23 on the /30*
 - Atecru  —  *Timor-Leste*
-- Batu Dinding  —  *Riau*
+- Batu Dinding  —  *Kampar, Riau*
 - Danau Biru Kolaka  —  *Kolaka, SE Sulawesi*
 - Danau Rana  —  *Buru, Maluku*
 - Danau Tebing Makariki  —  *Seram, Maluku*
@@ -190,7 +189,7 @@ already in*
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
-- Air Terjun Hoko  —  *Kei*
+- Air Terjun Hoko  —  *Kei Besar, Maluku Tenggara*
 - Air Terjun Kedebodu  —  *Ende*
 - Air Terjun Limbong  —  *Samosir, N Sumatra*
 - Air Terjun Lodovavo  —  *Lembata*
@@ -203,7 +202,7 @@ already in*
 - Air Terjun Weekacura  —  *Sumba*
 - Danau Ubur-Ubur Lohia  —  *Muna*
 - Jikumerasa tidal lake  —  *Buru, Maluku*
-- Leuwi Tonjong  —  *Gunung Gong, West Java*
+- Leuwi Tonjong  —  *Tasikmalaya, West Java*
 - Mata Jitu  —  *Moyo, Sumbawa*
 - Mulut Seribu  —  *Rote Ndao*
 - Pantai Bean  —  *Buyasuri, Lembata*
