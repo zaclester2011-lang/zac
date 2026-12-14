@@ -12220,3 +12220,67 @@ holds the title.
 > place in the catalogue and is the one most likely to be wrong**, because a score
 > built on a ten-year-old sentence looks exactly like a score built on good
 > evidence until somebody dates it.
+
+---
+
+## PASS 130 — THE GROUPING AUDITED BY HAND. ✅ ALL 182 CORRECT, NO DUPLICATES, ONE DOC ERROR
+
+Zac: *"is everything correct and in the correct group now and are we finally ready
+to build."*
+
+**The province cross-check added in pass 129 is not sufficient evidence**, because
+its patterns share assumptions with the grouper that just failed. So all **182
+region strings** were read against actual Indonesian geography by hand.
+
+| Group | Places | Distinct regions | |
+|---|---:|---:|---|
+| **Sulawesi** | 52 | 39 | ✅ Includes Gorontalo, Sangihe and Sitaro, which are separate island groups but administratively North Sulawesi |
+| **Nusa Tenggara** | 41 | 38 | ✅ Includes Bali, Nusa Penida and Timor-Leste by documented decision |
+| **Papua** | 33 | 21 | ✅ |
+| **Maluku** | 28 | 20 | ✅ |
+| **Sumatra** | 20 | 17 | ✅ Includes Anambas *(Kep. Riau)* and **two** Java entries by documented decision |
+| **Kalimantan** *(dropped)* | 8 | 8 | ✅ Maratua is Berau, Sebatik is North Kalimantan |
+
+### ✅ No duplicates — and the three near-misses are all genuinely separate
+
+The band check catches a name appearing twice; **it cannot catch one place under two
+spellings.** A fuzzy pass over all 182 found three pairs above 0.82 similarity, and
+every one is two real places:
+
+| | |
+|---|---|
+| **Balbulol 17.5** *vs* **Danau Balbullol 16.5** | Both on Misool — a karst lagoon and a marine lake. Separate entries, inconsistent spelling |
+| **Lubuk Kula 16.5** *vs* **Air Terjun Lubuk Bulan 16** | *Kula* and *Bulan*. Different places |
+| **Pasir Timbul 16** *(Mansuar)* *vs* **Pasir Timbul Nain 15.5** *(Minahasa Utara)* | *Pasir timbul* just means sandbar. 1,800 km apart |
+
+### 🔴 The one error: there are TWO Java entries, not one
+
+`CLAUDE.md` has said **"incl. the one Java entry"** for twenty-odd passes. There are
+two: **Leuwi Tonjong** *(Tasikmalaya, West Java)* and **Pulau Peucang** *(Ujung
+Kulon, Banten — Banten is on Java)*.
+
+⭐ **Peucang became a Java entry the moment Zac corrected its region from Maumere**,
+and the documentation never followed. **A correction to a row is not a correction to
+the prose about the row** — rule 43 again, pointing the other way this time.
+
+Also corrected: the region table in `CLAUDE.md` still carried the pre-129 counts
+*(Sulawesi 49, Maluku 33)* and the pre-128 flag counts.
+
+### ✅ Ready to build — and what "correct" does and does not cover
+
+| | |
+|---|---|
+| ✅ **Groups** | All 182 audited by hand. Correct |
+| ✅ **No duplicates** | Verified by fuzzy match, not just exact name |
+| ✅ **Index integrity** | Eight automated checks, all passing |
+| 🔴 **Arithmetic** | **13 of 182.** The other 169 store a total and nothing else |
+| 🔴 **Locations** | **Rule 44: ~160 unverified.** Zac's own spot-checks found **10 faults in 10 rows**, every one geography |
+| 🔴 **Three entries the evidence says are probably wrong** | **Yeben 17** *(2025 accommodation vs a 2016 basis)* · **Sorendiweri 15** *(the regency seat)* · **Tumburano's Colour** |
+| 🔴 **One live closure** | **Wayag 18** |
+
+**So: everything checkable from the desk is checked. Nothing else is, and that is
+the design.** Rule 32 settles it — *a score only has to be right if somebody is
+standing in it.* The route picks twenty-odd names and those get audited; auditing
+the other 150 first would be the work this file has already proven to be wasted.
+
+**Build the route.**

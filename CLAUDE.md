@@ -801,22 +801,25 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13)* | **49** | 9 | 4 |
-| **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 40 | 5 | 4 |
+| **Sulawesi** *(incl. Paisu Pok 13)* | **52** | 11 | 4 |
+| **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 33 | **13** | 3 |
-| **Maluku** | 33 | 5 | 3 |
-| **Sumatra** *(incl. the one Java entry)* | 19 | 2 | 0 |
-| **PLANNABLE** | ⭐ **174** | **34** | **14** |
+| **Maluku** | 28 | 3 | 3 |
+| **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 0 |
+| **PLANNABLE** | ⭐ **174** | **34** | **12** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *182* | *34* | *15* |
+| *all rows* | *182* | *34* | *13* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own
 entry rules and a border crossing. Jaco 18 and Atauro 16.5 justify it.
 
 **Java folds into Sumatra**, not Nusa Tenggara: Java, Sumatra, Borneo and
-Sulawesi are the **Greater Sundas**, and Java's single entry is in *West* Java,
-whose gateway is Jakarta.
+Sulawesi are the **Greater Sundas**. ⭐ **There are TWO Java entries, not one** —
+`Leuwi Tonjong` *(Tasikmalaya, West Java)* and `Pulau Peucang` *(Ujung Kulon,
+Banten)*. Peucang became a Java entry when **Zac corrected its region from
+Maumere**, and this line said "the one Java entry" for twenty-odd passes after.
+Both route from **Jakarta**.
 
 🔴 **Kalimantan is dropped as a destination, PERMANENTLY — pass 127.** Dropped 104,
 restored 125, dropped 126, settled 127 on Zac's *"remove kalimantan forever"*.
