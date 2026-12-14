@@ -739,6 +739,32 @@ measured since.
 | `tools/score_la.py` | Scores an arbitrary region. **Kept for its shared machinery** — `measure()`, `km()`, the subject filters and the foliage guard — which `score_place.py` imports. The name is historical; it is not about Los Angeles |
 | `site/app.js` | `SCORED` holds the six hand-rated Crete anchors |
 | `expeditions/` | Hand-built itineraries, scored on the same scale |
+| `expeditions/indonesia-scored-20.md` | **The Indonesia catalogue — 103 passes.** `## 📋 THE MASTER INDEX` at the foot is the authoritative list; everything above it is the evidence |
+| **`data/indonesia-15plus.csv`** | ⭐ **Start here for anything Indonesian.** Every place at 15+, one row each: `score, place, region, flagged, blocked`. **Generated — never edit it** |
+| `expeditions/INDONESIA-15PLUS.md` | The same list, readable. Also generated |
+| `tools/save_15plus.py` | Regenerates both from the master index and **verifies three things**: the count matches the TOTAL line, no place sits in two bands, and every band heading matches its names. Run it after any index edit |
+| `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
+
+### The Indonesia list, as of pass 103
+
+**177 places at 15+**, every one carrying its region. **5 at 18 · 12 at 17.5 ·
+20 at 17 · 40 at 16.5 · 26 at 16 · 39 at 15.5 · 35 at 15.** Nine regions hold ten
+or more entries each; Raja Ampat is the densest at 9 of 14 above 17.
+
+Two marks on the rows, and they mean different things:
+
+- **⛔ `blocked` — 4 places, scored correctly and not available.** Wayag 18
+  *(Kawei blockade since July 2025)*, Kepulauan Asia and Kepulauan Mapia 17.5
+  *(no scheduled service / 17–18 h by ship)*, Takabonerate 17.5 *(fifteen hours
+  of travel)*. **A score is not a plan.**
+- **⚠️ `flagged` — 9 places** carrying a crocodile, water-gate or
+  evidence warning. **Pulau Bitila 15 is the least certain entry in the file**:
+  its sources contradict each other on whether a resort exists, and Zac settled
+  it at 15 in December 2026.
+
+**Rule 32 governs what to do next: verify the itinerary, not the catalogue.**
+A score only has to be right if somebody is standing in it, so build the route
+first, then audit the twenty-odd names it lands on.
 
 **Los Angeles was dropped in December 2026.** Thirty-six places scored within
 2.5 hours of the city and not one cleared the bar, so `site/la_scores.json` is
