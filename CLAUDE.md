@@ -747,12 +747,11 @@ measured since.
 
 ### The Indonesia list, as of pass 126
 
-⭐ **182 plannable.** 181 at 15+ — **5 at 18 · 8 at 17.5 · 21 at 17 · 39 at 16.5 ·
-34 at 16 · 40 at 15.5 · 34 at 15** — plus **Danau Paisu Pok 13**, carried below the
-bar on Zac's instruction and **counted in the total with everything else**.
+⭐ **182 rows, 174 of them plannable.** 181 at 15+ — **5 at 18 · 8 at 17.5 · 21 at
+17 · 39 at 16.5 · 34 at 16 · 40 at 15.5 · 34 at 15** — plus **Danau Paisu Pok 13**,
+carried below the bar on Zac's instruction and counted with everything else.
 
-⭐ **174 of those are plannable; Kalimantan's 8 are retained but not routed.**
-Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
+**Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
 pass 126 — all three his call. **The rows are never deleted, only relabelled.**
 Paisu Pok stays counted.
 
@@ -781,7 +780,7 @@ indigenous community**, amid a row over nickel mining — a land-rights dispute,
 not a conservation closure, and with no reopening date. **Confirm it is open
 before any trip is built around it.**
 
-### The five planning regions — set December 2026
+### The five planning regions — set December 2026, Kalimantan dropped from them
 
 **The `group` column in the CSV holds these.** They are what a trip is built
 from, because the two halves of Indonesia have opposite seasons and no single
@@ -794,8 +793,9 @@ trip can take both.
 | **Papua** | 33 | **13** | 3 |
 | **Maluku** | 33 | 5 | 3 |
 | **Sumatra** *(incl. the one Java entry)* | 19 | 2 | 0 |
-| **Kalimantan** | 8 | 0 | 1 |
-| | **182** | **34** | **15** |
+| **PLANNABLE** | ⭐ **174** | **34** | **14** |
+| *Kalimantan — retained, not routed* | *8* | *0* | *1* |
+| *all rows* | *182* | *34* | *15* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own
@@ -844,7 +844,7 @@ CC BY-SA or CC BY and **require the photographer to be credited**; a small numbe
 are CC0 or public domain and require nothing. Do not source copyrighted images
 from elsewhere.
 
-### Rule 58 is implemented, and it covers twelve rows out of 181
+### Rule 58 is implemented, and it covers twelve rows out of 182
 
 A score is three numbers and the catalogue stored one of them. Since pass 122 the
 master index carries a **`### 🔢 Columns`** block holding Discovery and Colour for
@@ -855,7 +855,7 @@ equals the band the place sits in**.
 Both failure modes are tested: a column changed with the total left behind — pass
 120's actual mistake — and a drifting table total. Both fire.
 
-🔴 **Twelve of 181. The other 169 store a total and nothing else, so their
+🔴 **Twelve of 182. The other 169 store a total and nothing else, so their
 arithmetic is still unverifiable.** They get their columns when the route lands on
 them, which is what rule 32 already says: build the route, then audit the names it
 touches.
