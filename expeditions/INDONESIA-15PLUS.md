@@ -203,7 +203,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Panca Saneo  —  *Desa Saneo, Dompu*
 - Air Terjun Tamasapi  —  *Mamuju*
 - Air Terjun Waeremat  —  *Buru, Maluku*  ⚠️ **flagged — see the pass that scored it**
-- Air Terjun Weekacura  —  *Sumba*
+- Air Terjun Weekacura  —  *Wewewa Timur, Sumba Barat Daya*
 - Danau Moko  —  *Tongkuno, Muna*  ⚠️ **flagged — see the pass that scored it**
 - Danau Ubur-Ubur Lohia  —  *Muna*
 - Jikumerasa tidal lake  —  *Buru, Maluku*

@@ -7368,7 +7368,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 15 — 34
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Sumba)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sorendiweri** *(Supiori Timur)* ⚠️ · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* ⚠️ · **Pulau Boki** *(Buol, Central Sulawesi)* ⚠️ · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sorendiweri** *(Supiori Timur)* ⚠️ · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* ⚠️ · **Pulau Boki** *(Buol, Central Sulawesi)* ⚠️ · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
 ### **TOTAL: 181**
 
@@ -7382,6 +7382,30 @@ scores corrected by hand — all six stated below the table.
 > decision, not a re-score. ⚠️ It is also on the freshwater-and-brackish-lake
 > crocodile list, so ask the question before swimming.
 
+### 🔢 Columns — verified Discovery and Colour
+
+**Rule 58: store the columns or you cannot check the sum.** Every row here has
+had both columns read from evidence in a named pass. `save_15plus.py` carries
+them into the CSV and **asserts that Discovery + Colour equals the score**, so
+a change to one column can no longer leave the total behind — which is the
+mistake pass 120 made with Mokokawa.
+
+| Place | D | C | /20 | Set in |
+|---|---:|---:|---:|---|
+| Pulau Salando | 8.5 | 9 | 17.5 | 99, 119 |
+| Batu Dinding | 9 | 7.5 | 16.5 | 117 |
+| Riam Bedawan | 9 | 7.5 | 16.5 | 116 |
+| Pulau Sabolo | 7.5 | 9 | 16.5 | 109, 120 |
+| Air Terjun Harangur | 8.5 | 7.5 | 16 | 115 |
+| Air Terjun Mokokawa | 7.5 | 8.5 | 16 | 121 |
+| Air Terjun Sianak | 8.5 | 7.5 | 16 | 117 |
+| Air Terjun Tumburano | 7.5 | 8.5 | 16 | 116 |
+| Suwehan | 7.5 | 8.5 | 16 | 116 |
+| Air Terjun Oehala | 7 | 8.5 | 15.5 | 116 |
+| Pulau Meko | 6.5 | 9 | 15.5 | 119 |
+| Air Terjun Weekacura | 7 | 8 | 15 | 82 |
+
+**Twelve of 181.** The other 169 store a total and nothing else.
 
 ## PASS 71 — SCORING THE 56 BEGINS. NUSA PENIDA, AND A 16.5 NOBODY EXPECTED
 

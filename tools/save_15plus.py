@@ -107,12 +107,25 @@ for score, _, names in bands:
 mismatch = [(s, c, len(n)) for s, c, n in bands if c != len(n)]
 
 os.makedirs('data', exist_ok=True)
+_cb = re.search(r'### 🔢 Columns.*?(?=\n## |\n### |\Z)', text, re.S)
+COLUMNS = {mm.group(1).strip(): (mm.group(2), mm.group(3), mm.group(4))
+           for mm in re.finditer(r'^\|\s*([A-Za-z][^|]{2,44}?)\s*\|\s*(\d[\d.]*)\s*\|'
+                                 r'\s*(\d[\d.]*)\s*\|\s*(\d[\d.]*)\s*\|',
+                                 _cb.group(0) if _cb else '', re.M)}
+bad_sum = []
+
 with open(CSV, 'w', newline='') as f:
     w = csv.writer(f)
-    w.writerow(['score', 'place', 'region', 'group', 'flagged', 'blocked'])
+    w.writerow(['score', 'place', 'region', 'group', 'discovery', 'colour',
+                'flagged', 'blocked'])
     for score, _, names in bands:
         for n, fl, bl, rg in names:
-            w.writerow([score, n, rg, group_of(n, rg),
+            d, c, shown = COLUMNS.get(n, ('', '', ''))
+            if d and float(d) + float(c) != float(score):
+                bad_sum.append(f'{n}: D{d}+C{c} != band {score}')
+            elif d and float(shown) != float(score):
+                bad_sum.append(f'{n}: table says {shown}, band says {score}')
+            w.writerow([score, n, rg, group_of(n, rg), d, c,
                         'FLAG' if fl else '', 'BLOCKED' if bl else ''])
 
 # Carried below the bar on Zac's instruction: a planning decision, not a score.
@@ -124,7 +137,8 @@ if CARRIED:
         w = csv.writer(f)
         for nm, rg, sc in CARRIED:
             nm = nm.strip()
-            w.writerow([sc, nm, rg.strip(), group_of(nm, rg), 'CARRIED-BELOW-BAR', ''])
+            w.writerow([sc, nm, rg.strip(), group_of(nm, rg), '', '',
+                        'CARRIED-BELOW-BAR', ''])
     print(f'plus {len(CARRIED)} carried below the bar: '
           + ', '.join(f'{n.strip()} {s}' for n, _, s in CARRIED))
 
@@ -161,6 +175,10 @@ if dupes:
         print(f'   {n}: in both {a} and {b}')
 else:
     print('no place appears in more than one band')
+_miss = sorted(c for c in COLUMNS if c.lower() not in seen)
+print(f'columns stored for {len(COLUMNS)} places'
+      + (f'; NOT IN INDEX: {_miss}' if _miss else '')
+      + ('; SUM MISMATCHES: ' + '; '.join(bad_sum) if bad_sum else '; every stored sum checks out'))
 if mismatch:
     print('BAND HEADING MISMATCHES (heading count vs actual names):')
     for s, c, a in mismatch:
