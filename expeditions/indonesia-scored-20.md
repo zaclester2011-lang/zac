@@ -11364,3 +11364,93 @@ having a protected top pool, which is the opposite of what it should reward.
 > conservation.
 
 **At 15+: 182.** Batu Dinding 16.5 · Sianak 16 · Mata Jitu out.
+
+---
+
+## PASS 118 — 🔴 WHAT I HAVE DONE ABOUT THE COLOUR PROBLEM: FIVE WATERFALLS. WHAT IT ACTUALLY NEEDS: THE WHOLE COLUMN
+
+**Zac asked what has been done about the Colour-default finding. The honest
+answer is five entries in pass 116 and nothing systematic. So I measured the
+whole column.**
+
+### 🔴 Colour across all 148 scored rows at 15+
+
+| Value | Discovery | **Colour** |
+|---|---:|---:|
+| **9** | 13 | ⭐ **1** |
+| **8.5** | 31 | 36 |
+| **8** | 47 | **61** |
+| **7.5** | 36 | 39 |
+| **7** | 20 | 9 |
+| **6.5** | 1 | 2 |
+
+> 🔴 **Three values carry 92% of every Colour score in the catalogue** — 7.5, 8
+> and 8.5 account for **136 of 148**. Discovery's top three carry 78%, with a
+> real tail at 9 and at 7.
+>
+> ⭐ **And one place in the entire file scores Colour 9. Nothing scores above
+> it.** The ladder has 9, 9.5 and 10 — Misali, Balos, Wayag, Sombori,
+> Vumawimbi, Elafonissi — **and 181 Indonesian entries have produced a single 9
+> between them.**
+
+### ⭐ Why, and it is an asymmetry I have been applying without noticing
+
+| | |
+|---|---|
+| **Colour 8** | The ladder's 8 is Preveli — *"clear but not turquoise"*. **So one source saying *jernih* gets an 8** |
+| **Colour 7.5** | The default when nothing is said at all *(pass 116)* |
+| 🔴 **Colour 9** | Requires *"several independent sources saying turquoise, **consistently**"* |
+
+> 🔴 **One word of clarity buys an 8. Turquoise needs three agreeing sources to
+> buy a 9.** That is two different evidence standards on adjacent rungs, and it
+> is mine, not the ladder's. **The result is a column squeezed into one and a
+> half points while Discovery uses four.**
+>
+> ⭐ **It also sits oddly beside the +1.0 bias finding.** Both can be true at
+> once — the whole distribution shifted up *and* compressed into the upper
+> middle — but it means **Colour is not ranking anything.** A column where 92%
+> of entries sit within one point is doing almost no work, which is exactly what
+> CLAUDE.md says Water was doing before it was removed as a column.
+
+**What I am not going to do is rewrite 148 numbers.** CLAUDE.md forbids
+docking or lifting places on a statistical adjustment rather than evidence
+about that place — *"the Elafonissi error in a new coat"*. **The fix is the
+evidence standard going forward, and a named list of candidates for a 9.**
+
+### ✅ Candidates for Colour 9, from evidence already in the file
+
+**Entries whose sources already say turquoise with a hard figure or multiple
+independent voices, and which currently sit at 8.5 or below:**
+
+**Pulau Salando** *(visibility up to 30 m + white sand + a 2 km² sandbar)* ·
+**Pulau Meko** *(pink coral sand on a tide-only sandbar)* · **Pantai Ameth**
+*(20 m visibility)* · **Air Terjun Mokokawa** *(turquoise over limestone
+terraces, spring-fed)* · **Pulau Sabolo** *(sandspit, turquoise to deep blue)*.
+
+**None is moved in this pass.** They are written down so the next person can
+test them against the ladder instead of rediscovering the problem.
+
+### ✅ And the direct answer: is Riam Bedawan in?
+
+| | |
+|---|---|
+| **In the index** | ⭐ **Yes — 16.5** |
+| **In the five planning regions** | 🔴 **No.** Its group is **`Kalimantan (dropped)`** |
+
+> ⭐ **And this is now awkward, because Kalimantan has changed since it was
+> dropped.** The drop was argued on *"nothing above 16.5, and the only region
+> with nothing at 17+"*. **Riam Bedawan is Discovery 9** — permission from the
+> *kepala dusun* at Dange Aji and two to seven hours on foot through forest and
+> river, which is **the strongest arrival in the catalogue outside Tumbatu and
+> Wayag** — and pass 117 lifted **Sianak to 16**.
+>
+> **Kalimantan now holds a 16.5 at Discovery 9 and a 16.** It still has nothing
+> at 17+, and its eight places are still in seven corners of the island, **so the
+> drop still stands on its own reasoning. But Zac should know it is a closer
+> call than it was**, and that Riam Bedawan is the single best-earned place
+> currently sitting outside the buildable set.
+
+> **55. A column that cannot reach the top of its own ladder is mis-set, not
+> strict.** One Colour 9 in 181 entries is not Indonesia being less turquoise
+> than Pemba. **It is an evidence bar I raised on one rung and not the one
+> below it.**
