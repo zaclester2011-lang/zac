@@ -745,17 +745,16 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 125
+### The Indonesia list, as of pass 126
 
 ⭐ **182 plannable.** 181 at 15+ — **5 at 18 · 8 at 17.5 · 21 at 17 · 39 at 16.5 ·
 34 at 16 · 40 at 15.5 · 34 at 15** — plus **Danau Paisu Pok 13**, carried below the
 bar on Zac's instruction and **counted in the total with everything else**.
 
-🔴 **Nothing is excluded from the count. Do not reintroduce a reduced figure.**
-Pass 125 is Zac's instruction — *"i want 182 plannable inc paisu pok and stop
-excluding"* — and it reverses both exclusions this file used to apply: Kalimantan's
-eight rows and Paisu Pok's below-bar row. Reasons to prefer one place over another
-belong in the routing, not in the headline number.
+⭐ **174 of those are plannable; Kalimantan's 8 are retained but not routed.**
+Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
+pass 126 — all three his call. **The rows are never deleted, only relabelled.**
+Paisu Pok stays counted.
 
 **One mark on the rows now:**
 
@@ -806,16 +805,19 @@ entry rules and a border crossing. Jaco 18 and Atauro 16.5 justify it.
 Sulawesi are the **Greater Sundas**, and Java's single entry is in *West* Java,
 whose gateway is Jakarta.
 
-⭐ **Kalimantan was dropped in pass 104 and RESTORED in pass 125**, on Zac's
-instruction. It is a sixth planning region and its eight rows count like everyone
-else's. **Do not filter it out.**
+🔴 **Kalimantan is dropped as a destination** — pass 104, restored pass 125,
+dropped again pass 126, all three on Zac's instruction. ⭐ **The eight rows are
+kept and must never be deleted. Only the `group` label changes.**
 
-**What made it a weak region is still true, and it is a routing fact rather than
-an exclusion:** eight places in **seven different corners** of an island the size
+**Why:** eight places in **seven different corners** of an island the size
 of France and Germany combined — only Kotabaru has a pair — **none above 16.5, and
-the only region with nothing at 17+.** So it does not route as one holiday the way
-the other five do; its places attach to a trip individually, and the two Kotabaru
-entries are the only pair that share a base.
+the only region with nothing at 17+.** It does not route as one holiday the way
+the other five do, and that — not quality — is what removed it; **Riam Bedawan
+16.5 is still one of the two best tiered waterfalls in the catalogue.**
+
+🔴 **Rule 63's cost is proven on these exact rows**, so `save_15plus.py` now prints
+a **WARNING** naming any flagged row inside a dropped group, whatever the label
+says. A row nobody counts is a row nobody checks.
 
 ⚠️ **Danau Haji Buang 16.5, on Maratua, is where the July 2026 crocodile fatality
 happened.** The gate was asked and the removal downgraded to a flag — two

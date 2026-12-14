@@ -11994,3 +11994,51 @@ nobody counts is a row nobody checks.
 > was being read as a judgement about its **places** — and the row that went
 > unchecked for it, Danau Haji Buang, was the one carrying a crocodile fatality.
 > **Count everything. Put the preferences in the routing.**
+
+---
+
+## PASS 126 — KALIMANTAN DROPPED AGAIN. 174 PLANNABLE, 8 RETAINED, AND A SAFEGUARD SO THEY STAY VISIBLE
+
+Zac: *"remove kalimantan and then we can start the build if thats ok."* Done.
+
+**This is not him contradicting pass 125.** He asked to see the full count, saw
+it, and decided. That is the right order — and the full count was worth seeing,
+because it is what surfaced **Danau Haji Buang's missing crocodile flag**.
+
+| | |
+|---|---|
+| **Plannable** | ⭐ **174** — five regions, Paisu Pok 13 included |
+| **Retained, not routed** | 8 Kalimantan rows |
+| Total rows | 182, unchanged |
+
+**The rows are relabelled, never deleted** — `CLAUDE.md`'s own standing
+instruction, and the same treatment the Californian anchors get.
+
+### ⚠️ The safeguard, because rule 63 was proven on these exact rows
+
+Pass 125 established what hiding Kalimantan cost: **Danau Haji Buang 16.5 sat
+unflagged for twenty-one passes** while the island it is on recorded a crocodile
+fatality, because a row nobody counts is a row nobody checks.
+
+So `save_15plus.py` now prints, on every run, whatever the group label says:
+
+```
+WARNING - flagged rows inside a dropped group (rule 63): Danau Haji Buang 16.5
+```
+
+**The place can be dropped. The warning cannot.** That is the whole of rule 63
+made mechanical rather than remembered — the sixth thing the generator verifies.
+
+### The five, ready to route
+
+| Region | Places | At 17+ | ⚠️ |
+|---|---:|---:|---:|
+| **Sulawesi** *(incl. Paisu Pok 13)* | **49** | 9 | 4 |
+| **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 40 | 5 | 4 |
+| **Papua** | 33 | **13** | 3 |
+| **Maluku** | 33 | 5 | 3 |
+| **Sumatra** *(incl. the one Java entry)* | 19 | 2 | 0 |
+| | ⭐ **174** | **34** | **14** |
+
+**Rule 32 now governs: build the route, then audit the twenty-odd names it lands
+on.** The catalogue is finished work until a route touches it.

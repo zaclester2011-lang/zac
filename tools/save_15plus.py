@@ -18,9 +18,11 @@ way round, or the two drift and there is no way to tell which is right.
 import re, csv, os, datetime
 
 # --- The five planning regions, set December 2026 -------------------------
-# Kalimantan was dropped as a destination in pass 104 and RESTORED in pass 125
-# on Zac's instruction ("stop excluding"). The reasoning for the drop stands as
-# a routing fact, not as an exclusion: 8 places in seven
+# Kalimantan: dropped pass 104, restored pass 125, dropped again pass 126 - all
+# three on Zac's instruction. The rows are ALWAYS kept; only the group label
+# changes. Rule 63 cost: while it was hidden, Danau Haji Buang's crocodile flag
+# went unnoticed for 21 passes, so any flagged row in a dropped group is printed
+# below whatever the label says. The reason for the drop: 8 places in seven
 # different corners of the island, none above 16.5, and the only region with
 # nothing at 17+. Its rows are KEPT, exactly as Los Angeles's four anchors
 # were kept after that destination was dropped. Filter on group, do not delete.
@@ -43,7 +45,7 @@ GROUPS = [
                       r'nagekeo|riung|alor|lembata|adonara|pantar|buyasuri|sumba|rote|'
                       r'savu|sabu|kupang|timor tengah|semau|ndana|ntt|ntb|timor-leste|'
                       r'laut[eé]m|atauro|jaco|atecru'),
-    ('Kalimantan', r'kalimantan|kalbar|berau|kotabaru|derawan|maratua|'
+    ('Kalimantan (dropped)', r'kalimantan|kalbar|berau|kotabaru|derawan|maratua|'
                              r'mempawah|nunukan|malinau|landak|barito|loksado|sebatik|'
                              r'banjar|karimata|kayong'),
     ('Sumatra', r'aceh|simeulue|sabang|banyak|rondo|weh|nias|mentawai|enggano|lahat|'
@@ -178,6 +180,11 @@ if dupes:
 else:
     print('no place appears in more than one band')
 _miss = sorted(c for c in COLUMNS if c.lower() not in seen)
+_hidden = [(r0, p0) for sc0, _, nm0 in bands for n0, fl0, _b0, rg0 in nm0
+           for r0, p0 in [(sc0, n0)] if fl0 and 'dropped' in group_of(n0, rg0)]
+if _hidden:
+    print('WARNING - flagged rows inside a dropped group (rule 63): '
+          + '; '.join(f'{p} {r}' for r, p in _hidden))
 print(f'columns stored for {len(COLUMNS)} places'
       + (f'; NOT IN INDEX: {_miss}' if _miss else '')
       + ('; SUM MISMATCHES: ' + '; '.join(bad_sum) if bad_sum else '; every stored sum checks out'))
