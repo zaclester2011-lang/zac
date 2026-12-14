@@ -10859,3 +10859,50 @@ that must stay true.
 > **46. A name the user supplies is a lead, not a place.** *Sabolon* is a resort
 > island and *Sabolo* is a 16. *Kanawa* is a USD 300-a-night resort. **Check
 > which one they mean before scoring either.**
+
+---
+
+## PASS 110 — SIX MORE SCORED. ⭐ ONE IS IN, AND PAISU POK NOW REACHES THE CSV
+
+**Zac also asked whether Paisu Pok is in Sulawesi. ⭐ Yes — Luk Panenteng,
+Banggai Kepulauan, Central Sulawesi. It is in the same subdistrict as the four
+other lakes of the controlled experiment** *(Poganda 14.5, Kawalu 14, Paisu
+Batango 14)*, and 51 km from the regency centre.
+
+🔴 **But it was not in the generated files.** Pass 109 put it in a prose block
+under the index, and `save_15plus.py` only reads the `### <score> — <n>` bands,
+so **the CSV and the readable list did not carry it at all.** Fixed: the script
+now reads the below-bar block too, and the row carries
+`flagged = CARRIED-BELOW-BAR`, so nothing can mistake it for a 15+ entry.
+
+### The six
+
+| | | |
+|---|---|---|
+| ✅ **Pulau Sabolo** *(see pass 109)* | **16 — IN** | The sandspit, turquoise to deep blue, boat-only |
+| 🔴 **Pulau Ontoloe / 17 Islands, Riung** | **13.5** | ⭐ **Ontoloe is the wrong island in a good group.** It is the **bat island** — *"habitat ribuan kelelawar atau kalong raksasa"* — and *"pulau terbesar dengan **cincin hutan bakau**"*, **ringed with mangrove**. Mangrove is the Uzi Colour 5 condition and thousands of roosting bats are not an improvement. **The 17-Islands park itself may hold a better island; Ontoloe is not it** |
+| 🔴 **Pulau Pototoga** *(Mentawai)* | **13.5** | **Rule 24, at the world capital of it.** *"Pulau ini dikenal sebagai tujuan **selancar**"*, peak April–October. White sand and blue water, on the open Indian Ocean swell, in the archipelago with more surf charters and camps than anywhere in Indonesia |
+| 🔴 **Telaga Bidadari** *(Batam)* | **14.5** | ⭐ **The closest miss.** Genuinely good Discovery — a **1.5-hour walk** from the parking post, **in protected forest, not an official tourist site, no ticket**, and you jump from the rocks. **But the setting kills it:** Batamnews's own headline is *"Air Terjun Telaga Bidadari di Tengah **Kepungan Kawasan Industri**"* — encircled by industrial estates, in Muka Kuning, a city of 1.2 million. A 3 m fall into a clear forest pool, with no turquoise claim anywhere |
+| 🔴 **Pulau Menui & Gua Kumapa** | **Not a separate entry** | ⭐ **Its water is already catalogued twice.** The Menui Islands are the group that contains **Sombori 18** and **Gua Allo 17**. "Pulau Menui" itself rests on one six-year-old guide that puts it in the wrong province. **And Gua Kumapa is held sacred** — *"warga setempat menganggap keramat… tempat leluhur pertama kali menetap"* — with **no source describing its water** |
+| 🔴 **Sera Beach** *(Banggai)* | **Unproven** | One promotional travel blog, white sand and blue-green water, **and nothing at all about access**. ⭐ **Discovery cannot be scored from zero sources** — the same reason Krayan, Meyah and Anggi Giji came out |
+
+### ⭐ And two he named were already answered
+
+| | | |
+|---|---|---|
+| **Waikuri / Weekuri Lagoon** | **14 — cut** | **Discovery 5, Colour 9.** The colour is genuinely among the best in the file; the arrival is a car park. And *"its own tourism office contradicts itself on one page"* |
+| **Pantai Ora / Teluk Sawai** | **13.5 — cut** | Pass 109 |
+
+### Where it stands
+
+| | |
+|---|---|
+| **At 15+** | **175** |
+| **Carried below the bar** | **1** — Danau Paisu Pok 13 ⚠️, now in the CSV |
+| **Nusa Tenggara** | **40** |
+
+> **47. A good island group is not a good island.** Ontoloe sits inside a marine
+> park full of white sand and is itself mangrove and bats; Menui is the group
+> that holds Sombori and Gua Allo and is nothing on its own. **Score the water,
+> never the archipelago it belongs to** — which is the Vundwe error, written in
+> CLAUDE.md since the beginning and still being made.

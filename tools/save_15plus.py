@@ -71,6 +71,7 @@ if not m:
     raise SystemExit('MASTER INDEX section not found in ' + SRC)
 block = m.group(0)
 
+
 bands, total = [], None
 for h in re.finditer(r'^### (\d[\d.]*) — (\d+)\s*$\n\n(.+?)(?=\n\n|\Z)',
                      block, re.S | re.M):
@@ -113,6 +114,19 @@ with open(CSV, 'w', newline='') as f:
         for n, fl, bl, rg in names:
             w.writerow([score, n, rg, group_of(n, rg),
                         'FLAG' if fl else '', 'BLOCKED' if bl else ''])
+
+# Carried below the bar on Zac's instruction: a planning decision, not a score.
+CARRIED = re.findall(
+    r'^\*\*([^*]+)\*\*\s*(?:\*\(([^)]*)\)\*)?\s*—\s*\*\*(\d[\d.]*)\*\*',
+    text[text.index('### Below the bar'):] if '### Below the bar' in text else '', re.M)
+if CARRIED:
+    with open(CSV, 'a', newline='') as f:
+        w = csv.writer(f)
+        for nm, rg, sc in CARRIED:
+            nm = nm.strip()
+            w.writerow([sc, nm, rg.strip(), group_of(nm, rg), 'CARRIED-BELOW-BAR', ''])
+    print(f'plus {len(CARRIED)} carried below the bar: '
+          + ', '.join(f'{n.strip()} {s}' for n, _, s in CARRIED))
 
 with open(MD, 'w') as f:
     f.write('# Indonesia — every place scored 15+\n\n')
