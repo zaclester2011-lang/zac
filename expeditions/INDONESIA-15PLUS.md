@@ -16,9 +16,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 |---|---|
 | **18** | 5 |
 | **17.5** | 9 |
-| **17** | 20 |
+| **17** | 19 |
 | **16.5** | 40 |
-| **16** | 26 |
+| **16** | 27 |
 | **15.5** | 39 |
 | **15** | 35 |
 | **TOTAL** | **174** |
@@ -45,10 +45,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Salando  —  *Tolitoli*
 - Telaga Nirwana  —  *Rote Ndao, NTT*  ⚠️ **flagged — see the pass that scored it**
 
-## 17 — 20
+## 17 — 19
 
 - Danau Anggi Gida  —  *Pegunungan Arfak, Papua Barat*
-- Danau Balbullol  —  *Misool, Raja Ampat*
 - Danau Framu  —  *Teluk Wondama, Papua Barat*
 - Danau Kaco  —  *Kerinci Seblat, Jambi*
 - Danau Keramat  —  *Misool, Raja Ampat*
@@ -72,8 +71,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 - Air Terjun Mokokawa  —  *Banggai*
 - Atauro  —  *Atauro*
+- Danau Balbullol  —  *Misool, Raja Ampat*
 - Danau Haji Buang  —  *Maratua*
-- Danau Lenkafal  —  *Misool*
 - Dollar Beach  —  *Atauro, Timor-Leste*
 - Gua Keramat Tomolol  —  *Misool*
 - Guraici  —  *Halmahera Selatan, N Maluku*
@@ -111,7 +110,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor  —  *Fakfak*
 - Urbinasi  —  *Supiori*
 
-## 16 — 26
+## 16 — 27
 
 - Air Terjun Karawawi  —  *Kaimana*
 - Air Terjun Lubuk Bulan  —  *Sumatra*
@@ -120,6 +119,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Tanggedu  —  *Sumba Timur*
 - Danau Ayamaru  —  *Maybrat, Papua Barat*
 - Danau Lemelu  —  *Banggai Kepulauan*
+- Danau Lenkafal  —  *Misool*
 - Danau Maobu  —  *Buton Tengah*
 - Dodola  —  *Morotai*
 - Kali Biru  —  *Waigeo, Raja Ampat*
@@ -131,7 +131,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Ilmarang  —  *Mdona Hiera, MBD*
 - Pantai Mandorak  —  *Kodi Utara, Sumba Barat Daya*
 - Pasir Timbul  —  *Mansuar, Raja Ampat*
-- Pulau Bair / Baer  —  *Ende*
+- Pulau Bair / Baer  —  *Kei Kecil, Maluku Tenggara*
 - Pulau Bintang Tolala  —  *Kolaka Utara*
 - Pulau Bunta  —  *Aceh Besar*
 - Pulau Kelapa  —  *near Sape, Bima*
@@ -172,7 +172,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pasir Timbul Nain  —  *Minahasa Utara, N Sulawesi*
 - Pulau Busak  —  *Buol, Central Sulawesi*
 - Pulau Karampuang  —  *Mamuju*
-- Pulau Lihaga  —  *Pulau Moa*
+- Pulau Lihaga  —  *Likupang, Minahasa Utara*
 - Pulau Osi  —  *Seram Bagian Barat, Maluku*
 - Pulau Pangabatang  —  *Teluk Maumere, Sikka*
 - Pulau Peucang  —  *Teluk Maumere, Sikka*
