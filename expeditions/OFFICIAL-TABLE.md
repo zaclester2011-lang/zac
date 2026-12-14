@@ -109,15 +109,22 @@
 
 🔴 **13 of 180.** Rule 64: a sum check verifies consistency, not currency.
 
-## 6 · Removed or demoted in passes 127–132
+## 6 · What changed in passes 124–132
+
+### ⬆️ Upgraded — all three are IN the index
+
+| | | |
+|---|---|---|
+| **Air Terjun Tumburano** | 16 → ⭐ **17** | Tier 3 is the *spot utama* — swimming, jumping, canyoning. Zac overruled a wrong downgrade |
+| **Suwehan** | 16 → ⭐ **16.5** | Pass 78 had corrected both columns to 8 + 8.5; the index never followed |
+| **Pulau Boki** | 15 → ⭐ **16** | The only score line in the file read 8 + 8, and no revision was ever recorded |
+
+### ⬇️ Removed
 
 | | | |
 |---|---|---|
 | **Pantai Sorendiweri** | 15 → **removed** | It is the seat of government of Kabupaten Supiori |
 | **Air Terjun Ogomojolo** | 15.5 → **14.5, removed** | 350 m off the Trans-Sulawesi trunk road, on the flat |
-| *Suwehan* | *16 → **16.5*** | *Pass 78 had corrected both columns; the index never followed* |
-| *Pulau Boki* | *15 → **16*** | *The only score line in the file read 8 + 8* |
-| *Air Terjun Tumburano* | *16 → **17*** | *Tier 3 is the main spot; swimming, jumping, canyoning* |
 
 ## 7 · What the generator verifies on every run
 

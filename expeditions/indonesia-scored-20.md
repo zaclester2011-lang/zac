@@ -12458,3 +12458,38 @@ which is why the 18 stands.**
 > score is 14.5. **A vague region does not merely fail to confirm a score; it
 > hides the facts that would change it.** Six rows were under-specified at the
 > start of pass 131 and the first one pinned lost a point.
+
+---
+
+## PASS 133 — 🔴 A HEADING THAT SAID THE OPPOSITE OF THE DATA
+
+Zac: *"add suwehan, boki and tumburano they shouldnt have been removed."*
+
+**None of the three was ever removed. All three were upgraded, and all three are in
+the index.** The CSV confirms it:
+
+| | | | |
+|---|---:|---|---|
+| **Air Terjun Tumburano** | **17** | Wawonii, SE Sulawesi | D 8.5 · C 8.5 |
+| **Suwehan** | **16.5** | Tanglad, Nusa Penida | D 8 · C 8.5 |
+| **Pulau Boki** | **16** | Lunguto, Paleleh Barat, Buol | D 8 · C 8 |
+
+🔴 **The fault is entirely in how pass 132 presented them.** The official table's
+section 6 was headed **"Removed or demoted in passes 127–132"** and then listed
+five rows — two removals and **three upgrades** — with the upgrades merely
+italicised. **Anyone reading that heading would conclude Suwehan, Boki and
+Tumburano had been cut.** That is not a misreading; it is what the table said.
+
+Fixed: section 6 is now **"What changed in passes 124–132"**, split into
+**⬆️ Upgraded — all three are IN the index** and **⬇️ Removed**, with no shared
+heading over the two.
+
+### Rule
+
+> **68. A heading is an assertion, and italics do not retract it.** Pass 132 put
+> three promotions under the word "Removed" and relied on formatting to signal the
+> difference. **Every check in this file is aimed at the data and none at the
+> prose around it** — the generator verifies eight properties of the index and
+> cannot see a heading at all. Rule 56 said the columns must live in the data;
+> this is its mirror. **When a table mixes directions, split it. Never signal a
+> reversal with styling.**
