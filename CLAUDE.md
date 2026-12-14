@@ -745,22 +745,34 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies three things**: the count matches the TOTAL line, no place sits in two bands, and every band heading matches its names. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 103
+### The Indonesia list, as of pass 105
 
-**177 places at 15+**, every one carrying its region. **5 at 18 · 12 at 17.5 ·
-20 at 17 · 40 at 16.5 · 26 at 16 · 39 at 15.5 · 35 at 15.** Nine regions hold ten
-or more entries each; Raja Ampat is the densest at 9 of 14 above 17.
+**173 places at 15+**, every one carrying its region and planning group.
+**4 at 18 · 9 at 17.5 · 20 at 17 · 40 at 16.5 · 26 at 16 · 39 at 15.5 · 35 at 15.**
+Nine regions hold ten or more entries each; Raja Ampat is the densest.
 
-Two marks on the rows, and they mean different things:
+**One mark on the rows now:**
 
-- **⛔ `blocked` — 4 places, scored correctly and not available.** Wayag 18
-  *(Kawei blockade since July 2025)*, Kepulauan Asia and Kepulauan Mapia 17.5
-  *(no scheduled service / 17–18 h by ship)*, Takabonerate 17.5 *(fifteen hours
-  of travel)*. **A score is not a plan.**
-- **⚠️ `flagged` — 9 places** carrying a crocodile, water-gate or
-  evidence warning. **Pulau Bitila 15 is the least certain entry in the file**:
-  its sources contradict each other on whether a resort exists, and Zac settled
-  it at 15 in December 2026.
+- **⚠️ `flagged` — 9 places** carrying a crocodile, water-gate or evidence
+  warning. **Pulau Bitila 15 is the least certain entry in the file**: its
+  sources contradict each other on whether a resort exists, and Zac settled it
+  at 15 in December 2026.
+
+🔴 **There is no ⛔ band any more, and the reason is a standing rule, not a
+one-off.** Zac's instruction — *"remove ayu its not worth all that just for a
+17 if there's loads of 17's"* — is **the rule for the whole catalogue**:
+**if a place is unreachable or extremely inconvenient, it comes out.** Pass 97
+kept four such places behind a flag on the invented reasoning that "a score is
+not a plan"; pass 105 removed them, because the instruction already covered it.
+
+**Removed under it:** Ayau 17 · **Wayag 18** *(Kawei blockade, July 2025)* ·
+Kepulauan Asia 17.5 *(no scheduled service)* · Kepulauan Mapia 17.5 *(17–18 h
+by ship)* · Takabonerate 17.5 *(fifteen hours of travel)*.
+
+⭐ **Wayag stays in this file as an anchor** — it holds Discovery 9 and Colour 9
+on the ladders above, and is the project's standing example of fame that never
+converted. **It is not a destination.** Same arrangement as the four Californian
+anchors.
 
 ### The five planning regions — set December 2026
 
@@ -770,17 +782,16 @@ trip can take both.
 
 | Region | Places | At 17+ |
 |---|---:|---:|
-| **Sulawesi** | 45 | 8 |
+| **Sulawesi** | 44 | 7 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 40 | 5 |
-| **Papua** | 35 | **16** |
+| **Papua** | 32 | **13** |
 | **Maluku** | 31 | 6 |
 | **Sumatra** *(incl. the one Java entry)* | 18 | 2 |
-| | **169** | **37** |
+| | **165** | **33** |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own
-entry rules and a border crossing. Jaco 18 and Atauro 16.5 are the two that
-justify it.
+entry rules and a border crossing. Jaco 18 and Atauro 16.5 justify it.
 
 **Java folds into Sumatra**, not Nusa Tenggara: Java, Sumatra, Borneo and
 Sulawesi are the **Greater Sundas**, and Java's single entry is in *West* Java,
@@ -790,11 +801,8 @@ whose gateway is Jakarta.
 different corners** of an island the size of France and Germany combined — only
 Kotabaru has a pair — **none above 16.5, and the only region with nothing at
 17+.** Maratua, where the July 2026 crocodile fatality happened, holds its
-joint-highest entry.
-
-> ⭐ **The rows are kept, exactly as Los Angeles's four anchors were kept after
-> that destination was dropped. Filter on `group`, never delete.** Dropping it
-> costs nothing above 16.5.
+joint-highest entry. ⭐ **The rows are kept, as Los Angeles's anchors were.
+Filter on `group`, never delete.**
 
 **Rule 32 governs what to do next: verify the itinerary, not the catalogue.**
 A score only has to be right if somebody is standing in it, so build the route

@@ -2,19 +2,15 @@ score,place,region,group,flagged,blocked
 18,Jaco Island,"Lautém, Timor-Leste",Nusa Tenggara,,
 18,Padaido,"Biak Numfor, Papua",Papua,,
 18,Sombori,Morowali,Sulawesi,,
-18,Wayag,Raja Ampat,Papua,,BLOCKED
 18,Widi,Maluku,Maluku,,
 17.5,Balbulol,"Misool, Raja Ampat",Papua,,
 17.5,Karawapop,"Misool, Raja Ampat",Papua,,
-17.5,Kepulauan Asia,Raja Ampat,Papua,,BLOCKED
-17.5,Kepulauan Mapia,"Supiori, Papua",Papua,,BLOCKED
 17.5,Laguna Tobelo,"Labengki, SE Sulawesi",Sulawesi,,
 17.5,Misool,Raja Ampat,Papua,,
 17.5,Moromaho,"Wakatobi, SE Sulawesi",Maluku,,
 17.5,Pulau Anano,"Wakatobi, SE Sulawesi",Maluku,,
 17.5,Pulau Meko,Flores Timur,Nusa Tenggara,,
 17.5,Pulau Salando,Tolitoli,Sulawesi,,
-17.5,Takabonerate,"Selayar, S Sulawesi",Sulawesi,,BLOCKED
 17.5,Telaga Nirwana,"Rote Ndao, NTT",Nusa Tenggara,FLAG,
 17,Danau Anggi Gida,"Pegunungan Arfak, Papua Barat",Papua,,
 17,Danau Balbullol,"Misool, Raja Ampat",Papua,,

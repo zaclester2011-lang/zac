@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**173 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -14,38 +14,34 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 | Score | Count |
 |---|---|
-| **18** | 5 |
-| **17.5** | 12 |
+| **18** | 4 |
+| **17.5** | 9 |
 | **17** | 20 |
 | **16.5** | 40 |
 | **16** | 26 |
 | **15.5** | 39 |
 | **15** | 35 |
-| **TOTAL** | **177** |
+| **TOTAL** | **173** |
 
 ---
 
-## 18 — 5
+## 18 — 4
 
 - Jaco Island  —  *Lautém, Timor-Leste*
 - Padaido  —  *Biak Numfor, Papua*
 - Sombori  —  *Morowali*
-- Wayag  —  *Raja Ampat*  ⛔ **scored but not in the buildable set**
 - Widi  —  *Maluku*
 
-## 17.5 — 12
+## 17.5 — 9
 
 - Balbulol  —  *Misool, Raja Ampat*
 - Karawapop  —  *Misool, Raja Ampat*
-- Kepulauan Asia  —  *Raja Ampat*  ⛔ **scored but not in the buildable set**
-- Kepulauan Mapia  —  *Supiori, Papua*  ⛔ **scored but not in the buildable set**
 - Laguna Tobelo  —  *Labengki, SE Sulawesi*
 - Misool  —  *Raja Ampat*
 - Moromaho  —  *Wakatobi, SE Sulawesi*
 - Pulau Anano  —  *Wakatobi, SE Sulawesi*
 - Pulau Meko  —  *Flores Timur*
 - Pulau Salando  —  *Tolitoli*
-- Takabonerate  —  *Selayar, S Sulawesi*  ⛔ **scored but not in the buildable set**
 - Telaga Nirwana  —  *Rote Ndao, NTT*  ⚠️ **flagged — see the pass that scored it**
 
 ## 17 — 20
