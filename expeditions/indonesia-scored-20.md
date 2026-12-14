@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **182 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **184 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **182 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **184 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7358,19 +7358,19 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Mokokawa** *(Banggai)* · **Atauro** *(Atauro, Timor-Leste)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Nusa Penida, Bali)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
-### 16 — 31
+### 16 — 32
 
-**Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
+**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
 ### 15.5 — 42
 
 **Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Ogomojolo** *(Central Sulawesi)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Timor-Leste, 23 on the /30)* · **Atecru** *(Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Ameth** *(Nusalaut, Maluku Tengah)* ⚠️ · **Pantai Karina** *(Togean, Central Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
-### 15 — 36
+### 15 — 37
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Lubuk Hitam** *(Solok, W Sumatra)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Weekacura** *(Sumba)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mata Jitu** *(Moyo, Sumbawa)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sorendiweri** *(Supiori Timur)* ⚠️ · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* ⚠️ · **Pulau Boki** *(Buol, Central Sulawesi)* ⚠️ · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Lubuk Hitam** *(Solok, W Sumatra)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Sumba)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mata Jitu** *(Moyo, Sumbawa)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sorendiweri** *(Supiori Timur)* ⚠️ · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* ⚠️ · **Pulau Boki** *(Buol, Central Sulawesi)* ⚠️ · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 182**
+### **TOTAL: 184**
 
 ### Below the bar, carried on Zac's instruction — 1
 
@@ -11052,3 +11052,76 @@ Paisu Pok at 13.**
 > 37 said to search the bare name. **It is not enough to do that once — the
 > wrong answer from a region-bound query survives, looking settled.** Waeroa was
 > declared resolved for two passes because the query had already chosen Buru.
+
+---
+
+## PASS 113 — ALL THREE LOOSE ENDS CLOSED. ⭐ HARANGUR IS IN AT 16
+
+### ✅ Air Terjun Harangur — 16. The Colour is found, and it is not turquoise
+
+**The strongest unscored place in the file for three passes, held out because
+nothing described the water. Four sources now do:**
+
+| | |
+|---|---|
+| **MyTrip** | On one tier *"terdapat satu bagian yang lebih dalam, membentuk semacam kolam jacuzzi yang airnya berwarna **hijau muda**"* — light green |
+| **Dinas Pariwisata Maluku** | The water *"tampak jernih, jatuh perlahan ke tepian laut dengan warna **biru kehijauan**"* — clear, blue-green |
+| **Timenews** | *"**Airnya jernih dan sejuk**"* in the natural pool below the fall |
+| **Tripzilla** | The flow forms a **fairly deep pool** before dropping to the sea |
+
+> 🔴 **And the correction that matters: *"hijau toska"* belongs to Air Terjun
+> HOKO, not Harangur.** MyTrip gives Hoko's pool as *hijau toska* and Pergi
+> Traveling gives it *"gradasi biru langit dan hijau toska"*. **Harangur is
+> green; Hoko is the turquoise one.** Had I not checked which, Harangur would
+> have been scored off its neighbour's colour — the Lihaga and Menjangan error
+> in a new form.
+
+**Discovery 8.5 + Colour 7.5 = 16.** Colour held at 7.5, not higher: clear and
+green over a rock pool, **no turquoise claim and no clarity figure**. The
+Discovery is unchanged — an hour by motorbike from Pelabuhan Elaat, **a
+15-minute walk from the main road**, and a waterfall that drops into the sea
+with a jacuzzi pool on the way down.
+
+### ✅ Air Terjun Waeremat — 15. The region is Buru after all
+
+**GeoKepo places it in Buru, Maluku** — *"hidden in the dense tropical forest of
+Buru"*, offered to hikers, *"access requires good physical preparation"*, best
+May–August.
+
+> ⭐ **So pass 100 had the right island and the wrong conclusion.** Waeremat and
+> Waeura are **both on Buru and are different waterfalls** — merging them was
+> the error, not the island. **Restored at 15** *(Discovery 8, Colour 7 — the
+> Colour was always judged, only the location was missing)*, ⚠️ **flagged: one
+> promotional source with no measurements of any kind.**
+
+### 🔴 Pulau Mandiki — region found, and it settles the place as a cut
+
+**Kecamatan Poto Tano, Kabupaten Sumbawa Barat, NTB** — from Wikipedia's island
+list and the **KKP's own island directory**.
+
+| | |
+|---|---|
+| 🔴 **Size** | ⭐ **0.24 hectares.** That is about **2,400 m²** — roughly fifty metres across |
+| 🔴 **Where** | **Beside Pelabuhan Poto Tano** — the ferry port between Lombok and Sumbawa |
+| 🔴 **What** | Uninhabited, *"hampir seluruh bagian pulau dipenuhi **batu**"*, nicknamed **Pulau Batu**. A blog's title is *"**Mendaki** Pulau Mandiki"* — climbing it |
+
+> **Discovery 6, Colour 6.5 = 12.5. Out — and now for a reason rather than for
+> absence.** A quarter-hectare rock beside a ferry terminal has no pale bottom
+> and nothing to find. ⭐ **Three near-identical names exist** — Pulau Madiki in
+> Tojo Una-Una and in Pohuwato, and Pulau Mandike in Muna Barat, which is
+> inhabited. **None is this one.**
+
+### Where it stands
+
+| | |
+|---|---|
+| **At 15+** | ⭐ **184** |
+| **Rows in the CSV** | **185** |
+| ⚠️ Flagged | **15** |
+| **Open loose ends** | ⭐ **0** |
+
+> **50. Check whose colour you are reading.** Harangur sits one article away
+> from Hoko, and every listicle covers both. *Hijau toska* appears on the same
+> pages as Harangur and belongs to a different waterfall. **Before taking a
+> colour word, confirm which place the sentence is about** — that is the third
+> distinct form of the same fault, after cluster rows and near-identical names.

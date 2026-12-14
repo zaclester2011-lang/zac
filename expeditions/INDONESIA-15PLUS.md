@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**182 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**184 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -18,10 +18,10 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **17.5** | 9 |
 | **17** | 20 |
 | **16.5** | 39 |
-| **16** | 31 |
+| **16** | 32 |
 | **15.5** | 42 |
-| **15** | 36 |
-| **TOTAL** | **182** |
+| **15** | 37 |
+| **TOTAL** | **184** |
 
 ---
 
@@ -110,8 +110,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor  —  *Fakfak*
 - Urbinasi  —  *Supiori*
 
-## 16 — 31
+## 16 — 32
 
+- Air Terjun Harangur  —  *Desa Harangur, Kei Besar*
 - Air Terjun Karawawi  —  *Kaimana*
 - Air Terjun Lubuk Bulan  —  *Sumatra*
 - Air Terjun Matayangu  —  *Sumba Tengah*
@@ -189,7 +190,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 36
+## 15 — 37
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
@@ -203,6 +204,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Oehala  —  *Timor Tengah Selatan, NTT*
 - Air Terjun Panca Saneo  —  *Desa Saneo, Dompu*
 - Air Terjun Tamasapi  —  *Mamuju*
+- Air Terjun Waeremat  —  *Buru, Maluku*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Weekacura  —  *Sumba*
 - Danau Moko  —  *Tongkuno, Muna*  ⚠️ **flagged — see the pass that scored it**
 - Danau Ubur-Ubur Lohia  —  *Muna*
