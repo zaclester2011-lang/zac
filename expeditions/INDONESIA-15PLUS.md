@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**173 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**175 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -18,10 +18,10 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **17.5** | 9 |
 | **17** | 19 |
 | **16.5** | 39 |
-| **16** | 27 |
+| **16** | 29 |
 | **15.5** | 39 |
 | **15** | 35 |
-| **TOTAL** | **173** |
+| **TOTAL** | **175** |
 
 ---
 
@@ -109,7 +109,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor  —  *Fakfak*
 - Urbinasi  —  *Supiori*
 
-## 16 — 27
+## 16 — 29
 
 - Air Terjun Karawawi  —  *Kaimana*
 - Air Terjun Lubuk Bulan  —  *Sumatra*
@@ -117,6 +117,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Sarang Walet  —  *Lombok Timur*
 - Air Terjun Tanggedu  —  *Sumba Timur*
 - Danau Ayamaru  —  *Maybrat, Papua Barat*
+- Danau Gunung Tujuh  —  *Kerinci Seblat, Jambi*
 - Danau Lemelu  —  *Banggai Kepulauan*
 - Danau Lenkafal  —  *Misool*
 - Danau Maobu  —  *Buton Tengah*
@@ -137,6 +138,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Liwo  —  *Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Mincau  —  *Simeulue, Aceh*
 - Pulau Rani  —  *Supiori, Papua*
+- Pulau Sabolo  —  *Komodo NP, off Labuan Bajo*
 - Pulau Tanjung Kunyit  —  *Kotabaru*
 
 ## 15.5 — 39

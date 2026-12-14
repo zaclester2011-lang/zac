@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **173 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **175 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **173 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **175 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7358,9 +7358,9 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Mokokawa** *(Banggai)* · **Atauro** *(Atauro, Timor-Leste)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Nusa Penida, Bali)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
-### 16 — 27
+### 16 — 29
 
-**Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Tanjung Kunyit** *(Kotabaru)*
+**Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Tanjung Kunyit** *(Kotabaru)*
 
 ### 15.5 — 39
 
@@ -7370,7 +7370,18 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Lubuk Hitam** *(Solok, W Sumatra)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Weekacura** *(Sumba)* · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mata Jitu** *(Moyo, Sumbawa)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sorendiweri** *(Supiori Timur)* ⚠️ · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* ⚠️ · **Pulau Boki** *(Buol, Central Sulawesi)* ⚠️ · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 173**
+### **TOTAL: 175**
+
+### Below the bar, carried on Zac's instruction — 1
+
+**Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
+
+> Scored **Discovery 6 + Colour 7 = 13** and cut in pass 68, after six passes of
+> discussion. Zac: ***"I want to include paisupok it's so cool I feel obliged
+> to."*** **Carried on his instruction, with its number unchanged** — a planning
+> decision, not a re-score. ⚠️ It is also on the freshwater-and-brackish-lake
+> crocodile list, so ask the question before swimming.
+
 
 ## PASS 71 — SCORING THE 56 BEGINS. NUSA PENIDA, AND A 16.5 NOBODY EXPECTED
 
@@ -10774,3 +10785,77 @@ Liwo keeps its own.**
 > end of a cluster row belongs to the last name only. **So does a ⚠️.** Menjangan
 > carried a nickel-mining warning for two passes because the warning sat next to
 > somebody else's name.
+
+---
+
+## PASS 109 — FOUR OF THE FIVE WERE ALREADY TESTED AND CUT. ⭐ ONE NAME RESOLVED TO ITS CLEAN NEIGHBOUR, AND PAISU POK IS IN
+
+### 🔴 Four had already been through the file
+
+| | Score | Why it failed |
+|---|---|---|
+| **Pulau Kanawa** | **≤13.5** | ⭐ **Kanawa Resort** — a bungalow resort with a ***private beach***, restaurant, diving and snorkelling, at **USD 300–600 a night**, day trips from USD 150 |
+| **Teluk Triton** | **12** | **Pass 99, on six independent dive sources.** *"Lots of nutrients, plankton and often quite poor visibility"*; **Bo's Rainbow 5–10 m**; *"lower visibility compared to Raja Ampat"*. **The Mafia condition** — the nutrients are why the soft corals and whale sharks are there |
+| **Pantai Nambung** | **14.5** | A salt *"waterfall"* that is **wave spray off rock**, not a pool |
+| **Pantai Ora / Teluk Sawai** | **13.5** | Held down *"on a third independent source"*. The resort row of overwater bungalows is the whole frame |
+
+> ⭐ **Four for four already answered.** The catalogue is doing its job — these
+> are not gaps, they are closed questions. **Triton Bay in particular should not
+> come back**: it is the single best-evidenced cut in the file.
+
+### ⭐ Sabolon → Sabolo. Rule 19 again, and the neighbour is the good one
+
+**Pulau Sabolon is out.** *"Satu-satunya akomodasi di pulau ini adalah resor **Le
+Pirate Island**"* — a resort occupies it. Pink coral grains and turquoise water,
+and none of it matters.
+
+**But the near-identical name next door is clean, and it is better:**
+
+| **Pulau Sabolo** | **16 — IN** |
+|---|---|
+| **Colour 8.5** | ⭐ A sandspit running out into the sea, with water *"yang berubah dari **hijau toska** hingga **biru pekat**"* — turquoise shading to deep blue. **A sandbar is the best colour condition there is** |
+| **Discovery 7.5** | **Uninhabited**, on the northern edge of the Komodo core zone, **boat only** — 1–1½ h by wooden boat or 20–30 min by speedboat. Snorkelling, diving and **a short trek to a savanna hill**. RRI: *"Surga Snorkeling **Sunyi**"*. **Held at 7.5, not higher: it is 20 minutes from Labuan Bajo and sits on published one-day-trip itineraries** |
+
+### ⭐ And a genuinely lost entry, found by checking his list
+
+> `| ✅ **Danau Gunung Tujuh** *(Kerinci Seblat)* | **16** — in |`
+
+**Scored 16, written down as *"in"*, and never put in the index.** Its own
+heading says it: ***"Danau Gunung Tujuh 16 — no vehicle reaches it."***
+**Added.** ⭐ **That is Sumatra's joint-best entry, and it was missing** — the
+region had 18 places and should have had 19.
+
+**A sweep for others like it** found 34 lines marking a place *"in"* with a
+score, and only this one actually absent. 🔴 **One of my four candidates was a
+false positive** — a garbled parse of *"Diule 16 and Sianak"* made me add a
+second **Pantai Diule**, which was already in the index. **`save_15plus.py`
+caught it on the next run** — *"DUPLICATES ACROSS BANDS — the total is
+inflated"* — which is exactly the check's purpose and the first time it has
+fired in anger.
+
+### ✅ Danau Paisu Pok — carried, below the bar, on his instruction
+
+> **Zac: *"I want to include paisupok it's so cool I feel obliged to."***
+
+**It scores 13** — Discovery 6, Colour 7 — and was cut in pass 68 after six
+passes of discussion. **It is carried with its number unchanged**, in its own
+block under the index, because the index claims *"every place scored 15+"* and
+that must stay true.
+
+| | |
+|---|---|
+| **This is a planning decision, not a re-score** | The 13 stands. Nothing about the place changed |
+| ⚠️ **One live caution** | It is on the file's **freshwater-and-brackish-lake crocodile list**. CLAUDE.md says ask the question of every one of those. **Ask it before swimming** |
+
+### Where it stands
+
+| | |
+|---|---|
+| **At 15+** | **175** |
+| **Carried below the bar by instruction** | **1** *(Paisu Pok 13)* |
+| **Sumatra** | 18 → ⭐ **19** |
+| **Nusa Tenggara** | 39 → **40** |
+
+> **46. A name the user supplies is a lead, not a place.** *Sabolon* is a resort
+> island and *Sabolo* is a 16. *Kanawa* is a USD 300-a-night resort. **Check
+> which one they mean before scoring either.**
