@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**182 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**181 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -17,11 +17,11 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 8 |
 | **17** | 20 |
-| **16.5** | 39 |
-| **16** | 35 |
-| **15.5** | 41 |
+| **16.5** | 40 |
+| **16** | 34 |
+| **15.5** | 40 |
 | **15** | 34 |
-| **TOTAL** | **182** |
+| **TOTAL** | **181** |
 
 ---
 
@@ -67,7 +67,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 
-## 16.5 — 39
+## 16.5 — 40
 
 - Air Terjun Mokokawa  —  *Banggai*
 - Atauro  —  *Atauro, Timor-Leste*
@@ -101,6 +101,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Nisa Pudu  —  *Dompu, NTB*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Pisang  —  *Enggano, Bengkulu*
 - Pulau Run  —  *Banda, Maluku*
+- Pulau Sabolo  —  *Komodo NP, off Labuan Bajo*
 - Pulau Samber Gelap  —  *Kotabaru, South Kalimantan*
 - Riam Bedawan  —  *Landak, Kalbar*
 - Tailana  —  *Pulau Banyak*
@@ -109,7 +110,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor  —  *Fakfak*
 - Urbinasi  —  *Supiori*
 
-## 16 — 35
+## 16 — 34
 
 - Air Terjun Harangur  —  *Desa Harangur, Kei Besar*
 - Air Terjun Karawawi  —  *Kaimana*
@@ -141,13 +142,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Liwo  —  *Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Mincau  —  *Simeulue, Aceh*
 - Pulau Rani  —  *Supiori, Papua*
-- Pulau Sabolo  —  *Komodo NP, off Labuan Bajo*
 - Pulau Sayafi  —  *Patani Utara, Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Tanjung Kunyit  —  *Kotabaru*
 - Suwehan  —  *Tanglad, Nusa Penida*  ⚠️ **flagged — see the pass that scored it**
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 41
+## 15.5 — 40
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
@@ -168,7 +168,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Laguna Gayau  —  *Teluk Kiluan, Tanggamus, Lampung*
 - Mursala  —  *Tapanuli Tengah, N Sumatra*
 - Pantai Abadi  —  *Boltim, N Sulawesi*
-- Pantai Ameth  —  *Nusalaut, Maluku Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Pantai Karina  —  *Togean, Central Sulawesi*
 - Pantai Labobo  —  *Buton Tengah*
 - Pantai Lakadao  —  *Buton Selatan*
