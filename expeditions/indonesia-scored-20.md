@@ -7354,13 +7354,13 @@ scores corrected by hand — all six stated below the table.
 
 **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben** *(Raja Ampat)* ⚠️
 
-### 16.5 — 40
+### 16.5 — 39
 
-**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Mokokawa** *(Banggai)* · **Atauro** *(Atauro, Timor-Leste)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Nusa Penida, Bali)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Air Terjun Mokokawa** *(Banggai)* · **Atauro** *(Atauro, Timor-Leste)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Nusa Penida, Bali)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
-### 16 — 31
+### 16 — 32
 
-**Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
+**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
 ### 15.5 — 42
 
@@ -11161,3 +11161,73 @@ three waters and the entry only read one of them.**
 > four words.
 
 **At 15+: 184. Harangur now sits at 16.5.**
+
+---
+
+## PASS 115 — 🔴 HARANGUR DONE PROPERLY: IT GOES BACK TO 16. AND NO, RULE 51 HAS NEVER BEEN APPLIED BACKWARDS
+
+### 🔴 First, the correction that runs against Zac
+
+**Pass 114 moved Harangur 16 → 16.5 on a sentence I read favourably. Reading
+the page properly shows the sentence does not say what I took it to say.**
+
+> **Dinas Pariwisata Maluku:** *"Air yang mengalir dari bebatuan karang tampak
+> jernih, jatuh perlahan ke tepian laut dengan warna biru kehijauan yang
+> memukau."*
+
+⭐ **The clause does not separate the falling stream from the sea.** Pass 114
+treated *biru kehijauan* as a description **of the sea**. It is at least as
+likely to describe **the falling water**, and nothing else on the page resolves
+it. **I gave half a point on an ambiguity, in his favour. That is still wrong.**
+
+**And the fuller read makes the bottom explicit: *"bebatuan karang"* — coral
+rock.** The Colour ladder puts Preveli at 8 for *"a river mouth over **sand**,
+clear but not turquoise."* **Harangur is clear, blue-green, over coral rock.**
+→ **Colour 7.5. Total 16.**
+
+### ✅ What reading all five pages actually established
+
+| | |
+|---|---|
+| **The jacuzzi** | *"Kolam jacuzzi yang airnya berwarna **hijau muda**"* — light green, *"lumayan dalam"*. 🔴 **And it corrects pass 114: *"yang nggak bisa berenang sebaiknya menghindari area ini"* — non-swimmers should AVOID the jacuzzi.** The safe shallow part is *"area persis di depan air terjunnya"*, with stepping stones |
+| **The tier pools** | ⭐ **No colour or clarity on any readable page.** Only *"membentuk tingkat-tingkatan pendek-pendek"* — short tiers |
+| **The sea** | ⭐ **Nothing. No sand, no reef, no clarity, no depth.** The only sea fact is the cliff height |
+| ⭐ **Something to do** | **The cliff to the sea is *"tidak sampai 15 m"* and local visitors jump it** — *"cukup aman asal kalian yakin bisa melompat cukup jauh agar jatuhnya ke air, bukan ke dasar batu"* |
+| **Access, corrected** | **45 minutes southwest of Elat by road, then ~25 minutes' trek** — not the 15 the file carried — shaded earth paths through gardens and forest, **last part steep, rocky and root-strewn** |
+| **Build** | ⭐ **Wooden chairs at the cliff edge** — *"disediakan kursi kayu"*. Build 1. No fee mentioned |
+| **Crowd** | Only *"some local tourists jumping from the cliff"* |
+
+**Discovery 8.5 holds** — the trek is longer than recorded, the final section is
+committing, nothing is built but chairs, and there is a cliff jump. **Colour 7.5.
+Harangur = 16.**
+
+🔴 **Two of five pages were 403 and will stay 403** *(keibesartravel,
+timenews)*, and **KeiCares is about Holly, Hoko and Horlai, not Harangur at
+all** — a page I had counted as a Harangur source in pass 109.
+
+### 🔴 Rule 51 has not been applied to anything else. Fifteen entries are candidates
+
+**It was written in pass 114 and applied to exactly one place. Scanning the
+index for entries whose own text names more than one body of water:**
+
+| | |
+|---|---|
+| **Probably sound** | **Karawapop 17.5 · Misool 17.5 · Lenmakana 17 · Danau Balbullol 16.5** — ⭐ the Misool lakes were each scored **separately, with their own depth figures** *(Karawapop 4.5 m, Lenmakana 18 m, Keramat 109 m)*. That is rule 51 done before it existed |
+| 🔴 **The real exposure — tiered waterfalls** | **Riam Bedawan 16.5** *(seven tiers)* · **Air Terjun Sianak 15.5** · **Air Terjun Tumburano 15.5** · **Air Terjun Lubuk Hitam 15** · **Air Terjun Oehala 15** · **Air Terjun Weekacura 15** *(several pools)* · **Mata Jitu 15** *(tiers)* · **Suwehan 16.5** |
+| **Unclear, generic match** | **Danau Biru Kolaka 15.5 · Danau Rana 15.5 · Pulau Busak 15.5** |
+
+> ⭐ **A seven-tier waterfall has seven pools, and the score almost certainly
+> read one of them.** Batu Dinding 15.5 is the clearest case already in the
+> file — *"seven tiers, and most visitors only reach the fourth"* — which means
+> **three of its pools have never been described by anybody, and the entry is
+> scored on the four that have.**
+>
+> **I am not going to pretend this has been checked.** Eight tiered waterfalls
+> need a rule-51 read, and none has had one.
+
+> **52. A rule written in a pass applies only to that pass until somebody
+> sweeps.** Rule 51 was stated, used once, and would have sat there looking
+> applied. **Every new rule now gets a backwards scan in the pass that creates
+> it, or an explicit note saying it has not had one.**
+
+**At 15+: 184. Harangur 16.5 → 16.**
