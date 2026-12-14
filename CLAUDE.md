@@ -747,13 +747,13 @@ measured since.
 
 ### The Indonesia list, as of pass 105
 
-**173 places at 15+**, every one carrying its region and planning group.
-**4 at 18 · 9 at 17.5 · 20 at 17 · 40 at 16.5 · 26 at 16 · 39 at 15.5 · 35 at 15.**
+**174 places at 15+**, every one carrying its region and planning group.
+**5 at 18 · 9 at 17.5 · 20 at 17 · 40 at 16.5 · 26 at 16 · 39 at 15.5 · 35 at 15.**
 Nine regions hold ten or more entries each; Raja Ampat is the densest.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 9 places** carrying a crocodile, water-gate or evidence
+- **⚠️ `flagged` — 10 places** carrying a crocodile, water-gate or evidence
   warning. **Pulau Bitila 15 is the least certain entry in the file**: its
   sources contradict each other on whether a resort exists, and Zac settled it
   at 15 in December 2026.
@@ -765,14 +765,16 @@ one-off.** Zac's instruction — *"remove ayu its not worth all that just for a
 kept four such places behind a flag on the invented reasoning that "a score is
 not a plan"; pass 105 removed them, because the instruction already covered it.
 
-**Removed under it:** Ayau 17 · **Wayag 18** *(Kawei blockade, July 2025)* ·
-Kepulauan Asia 17.5 *(no scheduled service)* · Kepulauan Mapia 17.5 *(17–18 h
+**Removed under it:** Ayau 17 · Kepulauan Asia 17.5 *(no scheduled service)* · Kepulauan Mapia 17.5 *(17–18 h
 by ship)* · Takabonerate 17.5 *(fifteen hours of travel)*.
 
-⭐ **Wayag stays in this file as an anchor** — it holds Discovery 9 and Colour 9
-on the ladders above, and is the project's standing example of fame that never
-converted. **It is not a destination.** Same arrangement as the four Californian
-anchors.
+⭐ **Wayag 18 is the one exception, and it is Zac's call, made December 2026.**
+It was removed under this rule and he put it back — it stays a destination at
+18, flagged ⚠️. **The fact it is flagged for:** Indonesian sources say Wayag has
+been **shut to all visitors since late July 2025 under a blockade by the Kawei
+indigenous community**, amid a row over nickel mining — a land-rights dispute,
+not a conservation closure, and with no reopening date. **Confirm it is open
+before any trip is built around it.**
 
 ### The five planning regions — set December 2026
 
@@ -784,10 +786,10 @@ trip can take both.
 |---|---:|---:|
 | **Sulawesi** | 44 | 7 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 40 | 5 |
-| **Papua** | 32 | **13** |
+| **Papua** | 33 | **14** |
 | **Maluku** | 31 | 6 |
 | **Sumatra** *(incl. the one Java entry)* | 18 | 2 |
-| | **165** | **33** |
+| | **166** | **34** |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own

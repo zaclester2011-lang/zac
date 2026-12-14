@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**173 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**174 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -14,22 +14,23 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 | Score | Count |
 |---|---|
-| **18** | 4 |
+| **18** | 5 |
 | **17.5** | 9 |
 | **17** | 20 |
 | **16.5** | 40 |
 | **16** | 26 |
 | **15.5** | 39 |
 | **15** | 35 |
-| **TOTAL** | **173** |
+| **TOTAL** | **174** |
 
 ---
 
-## 18 — 4
+## 18 — 5
 
 - Jaco Island  —  *Lautém, Timor-Leste*
 - Padaido  —  *Biak Numfor, Papua*
 - Sombori  —  *Morowali*
+- Wayag  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 - Widi  —  *Maluku*
 
 ## 17.5 — 9
