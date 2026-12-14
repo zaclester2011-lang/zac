@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-13.
+**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -27,199 +27,200 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 ## 18 — 5
 
-- Jaco Island
-- Padaido
-- Sombori
-- Wayag  ⛔ **scored but not in the buildable set**
-- Widi
+- Jaco Island  —  *Lautém, Timor-Leste*
+- Padaido  —  *Biak Numfor, Papua*
+- Sombori  —  *Morowali*
+- Wayag  —  *Raja Ampat*  ⛔ **scored but not in the buildable set**
+- Widi  —  *Maluku*
 
 ## 17.5 — 12
 
-- Balbulol
-- Karawapop
-- Kepulauan Asia  ⛔ **scored but not in the buildable set**
-- Kepulauan Mapia  ⛔ **scored but not in the buildable set**
-- Laguna Tobelo
-- Misool
-- Moromaho
-- Pulau Anano
-- Pulau Meko
-- Pulau Salando
-- Takabonerate  ⛔ **scored but not in the buildable set**
-- Telaga Nirwana  ⚠️ **flagged — see the pass that scored it**
+- Balbulol  —  *Misool, Raja Ampat*
+- Karawapop  —  *all Misool*
+- Kepulauan Asia  —  *Raja Ampat*  ⛔ **scored but not in the buildable set**
+- Kepulauan Mapia  —  *Supiori, Papua*  ⛔ **scored but not in the buildable set**
+- Laguna Tobelo  —  *Labengki*
+- Misool  —  *Raja Ampat*
+- Moromaho  —  *Wakatobi outer*
+- Pulau Anano  —  *Wakatobi, SE Sulawesi*
+- Pulau Meko  —  *Flores Timur*
+- Pulau Salando  —  *Tolitoli*
+- Takabonerate  —  *Selayar, S Sulawesi*  ⛔ **scored but not in the buildable set**
+- Telaga Nirwana  —  *Rote Ndao, NTT*  ⚠️ **flagged — see the pass that scored it**
 
 ## 17 — 20
 
-- Danau Anggi Gida
-- Danau Balbullol
-- Danau Framu
-- Danau Kaco
-- Danau Keramat
-- Gua Allo
-- Kiti Kiti
-- Laguna Mahumalalang
-- Lenmakana
-- Pantai Lingal
-- Pantai Oyama
-- Pantai Tanjung Gundul
-- Pulau Ai
-- Pulau Koon
-- Pulau Menjangan  ⚠️ **flagged — see the pass that scored it**
-- Pulau Ri'i Ta'a
-- Pulau Venu
-- Rondo
-- Teluk Toran
-- Yeben  ⚠️ **flagged — see the pass that scored it**
+- Danau Anggi Gida  —  *Arfak*
+- Danau Balbullol  —  *all Misool*
+- Danau Framu  —  *Teluk Wondama, Papua Barat*
+- Danau Kaco  —  *Kerinci Seblat, Jambi*
+- Danau Keramat  —  *Misool*
+- Gua Allo  —  *Sombori, Central Sulawesi*
+- Kiti Kiti  —  *Karas, Fakfak*
+- Laguna Mahumalalang  —  *Labengki*
+- Lenmakana  —  *Misool, Raja Ampat*
+- Pantai Lingal  —  *Alor*
+- Pantai Oyama  —  *Banggai Laut*
+- Pantai Tanjung Gundul  —  *Banggai **Laut***
+- Pulau Ai  —  *Yapen*
+- Pulau Koon  —  *Seram Bagian Timur, Maluku*
+- Pulau Menjangan  —  *Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
+- Pulau Ri'i Ta'a  —  *Nagekeo*
+- Pulau Venu  —  *Kaimana*
+- Rondo  —  *Sabang, Aceh*
+- Teluk Toran  —  *Fakfak*
+- Yeben  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 
 ## 16.5 — 40
 
-- Air Terjun Mokokawa
-- Atauro
-- Danau Haji Buang
-- Danau Lenkafal
-- Dollar Beach
-- Gua Keramat Tomolol
-- Guraici
-- Hatta
-- Kepulauan Karimata
-- Lubuk Kula
-- Palambak
-- Pantai Ena Bhala
-- Pantai Harlem
-- Pantai Kekeo
-- Pantai Komang
-- Pantai Metro / Madwaer
-- Pantai Oirata
-- Pantai Patokan
-- Pantai Sembunyi
-- Pantai Tutu
-- Pulau Aiwai (Poom, Kepulauan Yapen)
-- Pulau Bandang Besar (Banggai Laut)
-- Pulau Dolangan / Panjang
-- Pulau Durai
-- Pulau Gala Kecil
-- Pulau Harapan
-- Pulau Kinde
-- Pulau Kokoya
-- Pulau Laga
-- Pulau Nisa Pudu  ⚠️ **flagged — see the pass that scored it**
-- Pulau Pisang
-- Pulau Run
-- Pulau Samber Gelap
-- Riam Bedawan
-- Suwehan  ⚠️ **flagged — see the pass that scored it**
-- Tailana
-- Telaga Samares
-- Teluk Mioka
-- Teluk Sebakor
-- Urbinasi
+- Air Terjun Mokokawa  —  *Banggai*
+- Atauro  —  *Atauro*
+- Danau Haji Buang  —  *Maratua*
+- Danau Lenkafal  —  *Misool*
+- Dollar Beach  —  *Atauro, Timor-Leste*
+- Gua Keramat Tomolol  —  *Misool*
+- Guraici  —  *Halmahera Selatan, N Maluku*
+- Hatta  —  *Banda*
+- Kepulauan Karimata  —  *Kayong Utara, W Kalimantan*
+- Lubuk Kula  —  *Kuantan Singingi, Riau*
+- Palambak  —  *Pulau Banyak*
+- Pantai Ena Bhala  —  *Keo Tengah, Nagekeo*
+- Pantai Harlem  —  *Jayapura, Papua*
+- Pantai Kekeo  —  *Balaesang Tanjung, Donggala*
+- Pantai Komang  —  *Enggano, Bengkulu*
+- Pantai Metro / Madwaer  —  *Pulau Kisar*
+- Pantai Oirata  —  *Pulau Kisar*
+- Pantai Patokan  —  *Boltim, N Sulawesi*
+- Pantai Sembunyi  —  *Tanjung Boina, Saumlaki, Tanimbar*
+- Pantai Tutu  —  *Babar, by Pantai Nama*
+- Pulau Aiwai  —  *Poom, Kepulauan Yapen*
+- Pulau Bandang Besar  —  *Banggai Laut*
+- Pulau Dolangan / Panjang  —  *Tolitoli Utara*
+- Pulau Durai  —  *Tolitoli Utara*
+- Pulau Gala Kecil  —  *Maginti, Muna Barat*
+- Pulau Harapan  —  *Jeneponto, S Sulawesi*
+- Pulau Kinde  —  *Tendakinde, Wolowae, Nagekeo*
+- Pulau Kokoya  —  *Morotai*
+- Pulau Laga  —  *Boltim, N Sulawesi*
+- Pulau Nisa Pudu  —  *Dompu, NTB*  ⚠️ **flagged — see the pass that scored it**
+- Pulau Pisang  —  *Enggano, Bengkulu*
+- Pulau Run  —  *Banda, Maluku*
+- Pulau Samber Gelap  —  *Kotabaru, South Kalimantan*
+- Riam Bedawan  —  *Landak, Kalbar*
+- Suwehan  —  *Nusa Penida, Bali*  ⚠️ **flagged — see the pass that scored it**
+- Tailana  —  *Pulau Banyak*
+- Telaga Samares  —  *Biak*
+- Teluk Mioka  —  *Yapen*
+- Teluk Sebakor  —  *Fakfak*
+- Urbinasi  —  *Supiori*
 
 ## 16 — 26
 
-- Air Terjun Karawawi
-- Air Terjun Lubuk Bulan
-- Air Terjun Matayangu
-- Air Terjun Sarang Walet
-- Air Terjun Tanggedu
-- Danau Ayamaru
-- Danau Lemelu
-- Danau Maobu
-- Dodola
-- Kali Biru
-- Kolam Sisir
-- Ngurtafur
-- Pantai Batu Cincin
-- Pantai Biluhu
-- Pantai Diule
-- Pantai Ilmarang
-- Pantai Mandorak
-- Pasir Timbul
-- Pulau Bair / Baer
-- Pulau Bintang Tolala
-- Pulau Bunta
-- Pulau Kelapa
-- Pulau Liwo  ⚠️ **flagged — see the pass that scored it**
-- Pulau Mincau (Simeulue, Aceh)
-- Pulau Rani
-- Pulau Tanjung Kunyit (Kotabaru)
+- Air Terjun Karawawi  —  *Kaimana*
+- Air Terjun Lubuk Bulan  —  *Sumatra*
+- Air Terjun Matayangu  —  *Sumba Tengah*
+- Air Terjun Sarang Walet  —  *Lombok Timur*
+- Air Terjun Tanggedu  —  *Sumba Timur*
+- Danau Ayamaru  —  *Doberai Peninsula, Maybrat*
+- Danau Lemelu  —  *Banggai Kepulauan*
+- Danau Maobu  —  *Buton Tengah*
+- Dodola  —  *Morotai*
+- Kali Biru  —  *Waigeo, Raja Ampat*
+- Kolam Sisir  —  *Kampung Masri, Kaimana*
+- Ngurtafur  —  *Kei,
+already in*
+- Pantai Batu Cincin  —  *Ende, Flores*
+- Pantai Biluhu  —  *Gorontalo*
+- Pantai Diule  —  *Tolitoli Utara*
+- Pantai Ilmarang  —  *Mdona Hiera, MBD*
+- Pantai Mandorak  —  *Kodi Utara, Sumba Barat Daya*
+- Pasir Timbul  —  *Mansuar, Raja Ampat*
+- Pulau Bair / Baer  —  *Ende*
+- Pulau Bintang Tolala  —  *Kolaka Utara*
+- Pulau Bunta  —  *Aceh Besar*
+- Pulau Kelapa  —  *near Sape, Bima*
+- Pulau Liwo  —  *Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
+- Pulau Mincau  —  *Simeulue, Aceh*
+- Pulau Rani  —  *Supiori, Papua*
+- Pulau Tanjung Kunyit  —  *Kotabaru*
 
 ## 15.5 — 39
 
-- Air Terjun Inih
-- Air Terjun Jeruk Manis
-- Air Terjun Kadadima
-- Air Terjun Lapopu
-- Air Terjun Ogomojolo
-- Air Terjun Sianak
-- Air Terjun Siluman
-- Air Terjun Tumburano
-- Air Terjun Wafsarak
-- Akrema
-- Atecru
-- Batu Dinding
-- Danau Biru Kolaka
-- Danau Rana
-- Danau Tebing Makariki
-- Friwen Wall
-- Goa Berlian
-- Mursala
-- Pantai Abadi
-- Pantai Karina
-- Pantai Labobo
-- Pantai Lakadao
-- Pantai Lambu / Pink Lambu
-- Pantai Tolanamon (Inaoe, Rote Ndao)
-- Pantai Tolundadu
-- Pantai Tonweru
-- Pantai Watu Bella (Lamboya, Sumba Barat)
-- Pasir Timbul Nain
-- Pulau Busak
-- Pulau Karampuang
-- Pulau Lihaga
-- Pulau Osi
-- Pulau Pangabatang
-- Pulau Peucang
-- Pulau Tabailenge
-- Pulo Dua
-- Taman Laut Olele
-- Tanjung Gorango
-- Teluk Sarawandori
+- Air Terjun Inih  —  *Barito Utara, C Kalimantan*
+- Air Terjun Jeruk Manis  —  *Bengkulu Selatan*
+- Air Terjun Kadadima  —  *Sangihe, N Sulawesi*
+- Air Terjun Lapopu  —  *Sumba Barat, NTT*
+- Air Terjun Ogomojolo  —  *Central Sulawesi*
+- Air Terjun Sianak  —  *Sebatik, N Kalimantan*
+- Air Terjun Siluman  —  *Langkat, N Sumatra*
+- Air Terjun Tumburano  —  *Wawonii, SE Sulawesi*
+- Air Terjun Wafsarak  —  *Biak*
+- Akrema  —  *Timor-Leste, 23 on the /30*
+- Atecru  —  *Timor-Leste*
+- Batu Dinding  —  *Riau*
+- Danau Biru Kolaka  —  *Kolaka, SE Sulawesi*
+- Danau Rana  —  *Buru, Maluku*
+- Danau Tebing Makariki  —  *Seram, Maluku*
+- Friwen Wall  —  *Raja Ampat*
+- Goa Berlian  —  *Sombori, Central Sulawesi*
+- Mursala  —  *Tapanuli Tengah, N Sumatra*
+- Pantai Abadi  —  *Boltim, N Sulawesi*
+- Pantai Karina  —  *Togean, Central Sulawesi*
+- Pantai Labobo  —  *Buton Tengah*
+- Pantai Lakadao  —  *Buton Selatan*
+- Pantai Lambu / Pink Lambu  —  *Bima*
+- Pantai Tolanamon  —  *Inaoe, Rote Ndao*
+- Pantai Tolundadu  —  *Bolsel, N Sulawesi*
+- Pantai Tonweru  —  *Pulau Moa*
+- Pantai Watu Bella  —  *Lamboya, Sumba Barat*
+- Pasir Timbul Nain  —  *Minahasa Utara, N Sulawesi*
+- Pulau Busak  —  *Buol, Central Sulawesi*
+- Pulau Karampuang  —  *Mamuju*
+- Pulau Lihaga  —  *Pulau Moa*
+- Pulau Osi  —  *Seram Bagian Barat, Maluku*
+- Pulau Pangabatang  —  *Teluk Maumere, Sikka*
+- Pulau Peucang  —  *Teluk Maumere, Sikka*
+- Pulau Tabailenge  —  *Morotai*
+- Pulo Dua  —  *Banggai*
+- Taman Laut Olele  —  *Bone Bolango, Gorontalo*
+- Tanjung Gorango  —  *Morotai*
+- Teluk Sarawandori  —  *Yapen*
 
 ## 15 — 35
 
-- Air Terjun Cunca Rami
-- Air Terjun Haratai
-- Air Terjun Hoko
-- Air Terjun Kedebodu
-- Air Terjun Limbong
-- Air Terjun Lodovavo
-- Air Terjun Lubuk Hitam
-- Air Terjun Mataru
-- Air Terjun Namu
-- Air Terjun Oehala
-- Air Terjun Panca Saneo
-- Air Terjun Tamasapi
-- Air Terjun Weekacura
-- Danau Ubur-Ubur Lohia
-- Jikumerasa tidal lake
-- Leuwi Tonjong
-- Mata Jitu
-- Mulut Seribu
-- Pantai Bean (Buyasuri, Lembata)
-- Pantai Moale
-- Pantai Rae Mea
-- Pantai Sorendiweri  ⚠️ **flagged — see the pass that scored it**
-- Pantai Sowa
-- Pantai Syota
-- Pantai Ternate
-- Pantai Watotena
-- Pasir Timbul Rangko
-- Pulau Bitila (Boalemo, Gorontalo)  ⚠️ **flagged — see the pass that scored it**
-- Pulau Boki  ⚠️ **flagged — see the pass that scored it**
-- Pulau California
-- Pulau Indo
-- Pulau Temawan
-- Pusentasi
-- Swimming Pool Cave
-- Valu Beach
+- Air Terjun Cunca Rami  —  *Manggarai Barat*
+- Air Terjun Haratai  —  *Loksado, S Kalimantan*
+- Air Terjun Hoko  —  *Kei*
+- Air Terjun Kedebodu  —  *Ende*
+- Air Terjun Limbong  —  *Samosir, N Sumatra*
+- Air Terjun Lodovavo  —  *Lembata*
+- Air Terjun Lubuk Hitam  —  *Solok, W Sumatra*
+- Air Terjun Mataru  —  *Alor*
+- Air Terjun Namu  —  *Konawe Selatan*
+- Air Terjun Oehala  —  *Timor Tengah Selatan, NTT*
+- Air Terjun Panca Saneo  —  *Desa Saneo, Dompu*
+- Air Terjun Tamasapi  —  *Mamuju*
+- Air Terjun Weekacura  —  *Sumba*
+- Danau Ubur-Ubur Lohia  —  *Muna*
+- Jikumerasa tidal lake  —  *Buru, Maluku*
+- Leuwi Tonjong  —  *Gunung Gong, West Java*
+- Mata Jitu  —  *Moyo, Sumbawa*
+- Mulut Seribu  —  *Rote Ndao*
+- Pantai Bean  —  *Buyasuri, Lembata*
+- Pantai Moale  —  *Hilinamazihono, O'ou, Nias Selatan*
+- Pantai Rae Mea  —  *Savu*
+- Pantai Sorendiweri  —  *Supiori Timur*  ⚠️ **flagged — see the pass that scored it**
+- Pantai Sowa  —  *Nabire, Papua*
+- Pantai Syota  —  *Pulau Moa*
+- Pantai Ternate  —  *Alor*
+- Pantai Watotena  —  *Adonara*
+- Pasir Timbul Rangko  —  *Labuan Bajo*
+- Pulau Bitila  —  *Boalemo, Gorontalo*  ⚠️ **flagged — see the pass that scored it**
+- Pulau Boki  —  *Buol, Central Sulawesi*  ⚠️ **flagged — see the pass that scored it**
+- Pulau California  —  *Togean, Central Sulawesi*
+- Pulau Indo  —  *Tiworo, Muna Barat*
+- Pulau Temawan  —  *Anambas, Kep. Riau*
+- Pusentasi  —  *Towale, Donggala*
+- Swimming Pool Cave  —  *Labengki Kecil*
+- Valu Beach  —  *Lautém, Timor-Leste*
 

@@ -36,9 +36,12 @@ for h in re.finditer(r'^### (\d[\d.]*) — (\d+)\s*$\n\n(.+?)(?=\n\n|\Z)',
     for n in raw:
         flagged = '⚠️' in n
         blocked = '⛔' in n
-        clean = re.sub(r'\*|⚠️|⭐|⛔', '', n).strip()
+        rm = re.search(r'\*\(([^)]*)\)\*', n)
+        region = rm.group(1).strip() if rm else ''
+        clean = re.sub(r'\s*\*\([^)]*\)\*', '', n)
+        clean = re.sub(r'\*|⚠️|⭐|⛔', '', clean).strip()
         if clean:
-            names.append((clean, flagged, blocked))
+            names.append((clean, flagged, blocked, region))
     bands.append((score, claimed, names))
 tm = re.search(r'### \*\*TOTAL: (\d+)\*\*', block)
 if tm: total = int(tm.group(1))
@@ -50,7 +53,7 @@ counted = sum(len(n) for _, _, n in bands)
 seen = {}
 dupes = []
 for score, _, names in bands:
-    for n, _fl, _bl in names:
+    for n, _fl, _bl, _rg in names:
         k = re.sub(r'\s+', ' ', n).strip().lower()
         if k in seen:
             dupes.append((n, seen[k], score))
@@ -61,10 +64,10 @@ mismatch = [(s, c, len(n)) for s, c, n in bands if c != len(n)]
 os.makedirs('data', exist_ok=True)
 with open(CSV, 'w', newline='') as f:
     w = csv.writer(f)
-    w.writerow(['score', 'place', 'flagged', 'blocked'])
+    w.writerow(['score', 'place', 'region', 'flagged', 'blocked'])
     for score, _, names in bands:
-        for n, fl, bl in names:
-            w.writerow([score, n, 'FLAG' if fl else '', 'BLOCKED' if bl else ''])
+        for n, fl, bl, rg in names:
+            w.writerow([score, n, rg, 'FLAG' if fl else '', 'BLOCKED' if bl else ''])
 
 with open(MD, 'w') as f:
     f.write('# Indonesia — every place scored 15+\n\n')
@@ -84,8 +87,8 @@ with open(MD, 'w') as f:
     f.write(f'| **TOTAL** | **{counted}** |\n\n---\n\n')
     for score, _, names in bands:
         f.write(f'## {score} — {len(names)}\n\n')
-        for n, fl, bl in sorted(names):
-            f.write(f'- {n}'
+        for n, fl, bl, rg in sorted(names):
+            f.write(f'- {n}' + (f'  —  *{rg}*' if rg else '')
                     + ('  ⚠️ **flagged — see the pass that scored it**' if fl else '')
                     + ('  ⛔ **scored but not in the buildable set**' if bl else '') + '\n')
         f.write('\n')
