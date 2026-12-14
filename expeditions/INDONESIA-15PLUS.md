@@ -18,8 +18,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **17.5** | 8 |
 | **17** | 20 |
 | **16.5** | 39 |
-| **16** | 35 |
-| **15.5** | 40 |
+| **16** | 34 |
+| **15.5** | 41 |
 | **15** | 34 |
 | **TOTAL** | **181** |
 
@@ -109,7 +109,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor  —  *Fakfak*
 - Urbinasi  —  *Supiori*
 
-## 16 — 35
+## 16 — 34
 
 - Air Terjun Harangur  —  *Desa Harangur, Kei Besar*
 - Air Terjun Karawawi  —  *Kaimana*
@@ -119,7 +119,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Sarang Walet  —  *Lombok Timur*
 - Air Terjun Sianak  —  *Sebatik, N Kalimantan*
 - Air Terjun Tanggedu  —  *Sumba Timur*
-- Air Terjun Tumburano  —  *Wawonii, SE Sulawesi*
 - Danau Ayamaru  —  *Maybrat, Papua Barat*
 - Danau Gunung Tujuh  —  *Kerinci Seblat, Jambi*
 - Danau Lemelu  —  *Banggai Kepulauan*
@@ -147,7 +146,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Suwehan  —  *Tanglad, Nusa Penida*  ⚠️ **flagged — see the pass that scored it**
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 40
+## 15.5 — 41
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
@@ -156,6 +155,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Oehala  —  *Timor Tengah Selatan, NTT*
 - Air Terjun Ogomojolo  —  *Central Sulawesi*
 - Air Terjun Siluman  —  *Langkat, N Sumatra*
+- Air Terjun Tumburano  —  *Wawonii, SE Sulawesi*
 - Air Terjun Waeroa  —  *Bajawa Utara, Ngada*
 - Air Terjun Wafsarak  —  *Biak*
 - Akrema  —  *Timor-Leste, 23 on the /30*
