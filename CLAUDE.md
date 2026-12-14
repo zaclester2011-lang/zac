@@ -742,18 +742,19 @@ measured since.
 | `expeditions/indonesia-scored-20.md` | **The Indonesia catalogue — 103 passes.** `## 📋 THE MASTER INDEX` at the foot is the authoritative list; everything above it is the evidence |
 | **`data/indonesia-15plus.csv`** | ⭐ **Start here for anything Indonesian.** Every place at 15+, one row each: `score, place, region, flagged, blocked`. **Generated — never edit it** |
 | `expeditions/INDONESIA-15PLUS.md` | The same list, readable. Also generated |
-| `tools/save_15plus.py` | Regenerates both from the master index and **verifies three things**: the count matches the TOTAL line, no place sits in two bands, and every band heading matches its names. Run it after any index edit |
+| `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 105
+### The Indonesia list, as of pass 124
 
-**173 places at 15+**, every one carrying its region and planning group.
-**5 at 18 · 9 at 17.5 · 20 at 17 · 40 at 16.5 · 26 at 16 · 39 at 15.5 · 35 at 15.**
+**181 places at 15+**, every one carrying its region and planning group.
+**5 at 18 · 8 at 17.5 · 21 at 17 · 39 at 16.5 · 34 at 16 · 40 at 15.5 · 34 at 15**,
+plus **Danau Paisu Pok 13** carried below the bar on Zac's instruction.
 Nine regions hold ten or more entries each; Raja Ampat is the densest.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 9 places** carrying a crocodile, water-gate or evidence
+- **⚠️ `flagged` — 14 places** carrying a crocodile, water-gate or evidence
   warning. **Pulau Bitila 15 is the least certain entry in the file**: its
   sources contradict each other on whether a resort exists, and Zac settled it
   at 15 in December 2026.
@@ -824,3 +825,19 @@ All photographs come from Wikimedia Commons and are freely licensed. Most are
 CC BY-SA or CC BY and **require the photographer to be credited**; a small number
 are CC0 or public domain and require nothing. Do not source copyrighted images
 from elsewhere.
+
+### Rule 58 is implemented, and it covers twelve rows out of 181
+
+A score is three numbers and the catalogue stored one of them. Since pass 122 the
+master index carries a **`### 🔢 Columns`** block holding Discovery and Colour for
+every place whose columns have been read from evidence in a named pass, and
+`save_15plus.py` emits them in the CSV and **asserts that Discovery + Colour
+equals the band the place sits in**.
+
+Both failure modes are tested: a column changed with the total left behind — pass
+120's actual mistake — and a drifting table total. Both fire.
+
+🔴 **Twelve of 181. The other 169 store a total and nothing else, so their
+arithmetic is still unverifiable.** They get their columns when the route lands on
+them, which is what rule 32 already says: build the route, then audit the names it
+touches.

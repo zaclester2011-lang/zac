@@ -16,10 +16,10 @@ not wanted: the score stands, the trip does not. Pass 97.
 |---|---|
 | **18** | 5 |
 | **17.5** | 8 |
-| **17** | 20 |
+| **17** | 21 |
 | **16.5** | 39 |
 | **16** | 34 |
-| **15.5** | 41 |
+| **15.5** | 40 |
 | **15** | 34 |
 | **TOTAL** | **181** |
 
@@ -44,8 +44,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Salando  —  *Tolitoli*
 - Telaga Nirwana  —  *Rote Ndao, NTT*  ⚠️ **flagged — see the pass that scored it**
 
-## 17 — 20
+## 17 — 21
 
+- Air Terjun Tumburano  —  *Wawonii, SE Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Danau Anggi Gida  —  *Pegunungan Arfak, Papua Barat*
 - Danau Framu  —  *Teluk Wondama, Papua Barat*
 - Danau Kaco  —  *Kerinci Seblat, Jambi*
@@ -146,7 +147,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Suwehan  —  *Tanglad, Nusa Penida*  ⚠️ **flagged — see the pass that scored it**
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 41
+## 15.5 — 40
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
@@ -155,7 +156,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Oehala  —  *Timor Tengah Selatan, NTT*
 - Air Terjun Ogomojolo  —  *Central Sulawesi*
 - Air Terjun Siluman  —  *Langkat, N Sumatra*
-- Air Terjun Tumburano  —  *Wawonii, SE Sulawesi*
 - Air Terjun Waeroa  —  *Bajawa Utara, Ngada*
 - Air Terjun Wafsarak  —  *Biak*
 - Akrema  —  *Timor-Leste, 23 on the /30*

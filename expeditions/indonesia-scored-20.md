@@ -7350,9 +7350,9 @@ scores corrected by hand — all six stated below the table.
 
 **Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Misool** *(Raja Ampat)* · **Moromaho** *(Wakatobi, SE Sulawesi)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
 
-### 17 — 20
+### 17 — 21
 
-**Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben** *(Raja Ampat)* ⚠️
+**Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* ⚠️ · **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben** *(Raja Ampat)* ⚠️
 
 ### 16.5 — 39
 
@@ -7362,9 +7362,9 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
-### 15.5 — 41
+### 15.5 — 40
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Ogomojolo** *(Central Sulawesi)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Timor-Leste, 23 on the /30)* · **Atecru** *(Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Togean, Central Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Ogomojolo** *(Central Sulawesi)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Timor-Leste, 23 on the /30)* · **Atecru** *(Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Togean, Central Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
 ### 15 — 34
 
@@ -7399,7 +7399,7 @@ mistake pass 120 made with Mokokawa.
 | Air Terjun Harangur | 8.5 | 7.5 | 16 | 115 |
 | Air Terjun Mokokawa | 7.5 | 8.5 | 16 | 121 |
 | Air Terjun Sianak | 8.5 | 7.5 | 16 | 117 |
-| Air Terjun Tumburano | 7 | 8.5 | 15.5 | 116, 123 |
+| Air Terjun Tumburano | 8.5 | 8.5 | 17 | 124 |
 | Suwehan | 7.5 | 8.5 | 16 | 116 |
 | Air Terjun Oehala | 7 | 8.5 | 15.5 | 116 |
 | Pulau Meko | 6.5 | 9 | 15.5 | 119 |
@@ -11806,3 +11806,121 @@ still in Sulawesi, still the best tiered waterfall in a plannable region.
 > quote exists. **Check what has already been gathered before accepting an
 > absence**, because a summary reporting no evidence looks identical to real
 > evidence of absence.
+
+---
+
+## PASS 124 — ⭐ ZAC OVERRULES PASS 123 AND IS RIGHT. TUMBURANO 15.5 → 17, THE HIGHEST TIERED WATERFALL IN THE CATALOGUE
+
+Pass 123 cut Tumburano's Discovery from 7.5 to 7 on the reasoning that the upper
+tiers are a tree-root climb Indonesian sources call a falling risk, and that a
+party including a twelve-year-old would therefore reach tier 1 only. Zac's reply
+was four words: **"we will climb it."**
+
+**He is right, and the precedent is mine.** Line 8110 of this file, written seven
+passes ago: *"whether Jacob goes past knee depth is a decision for Zac, not for a
+score."* Pass 123 made exactly that decision on his behalf, from an age, having
+never met the boy. **Who is going is an input Zac supplies. It is not one to
+infer.**
+
+### 🔴 And the research done on the back of his correction overturns pass 123 outright
+
+Searching tier 3 specifically — which pass 123 never did, having stopped at the
+tier 2 warning — returns this from **Jelajah Sultra**, the same source that
+describes the root climb:
+
+> **"tingkat ketiga adalah spot utama, dimana wisatawan umumnya langsung naik ke
+> tingkat ini"** — the third tier is the main spot, and visitors generally go
+> straight up to it.
+
+With it: height ~80–90 m, **pool about 50 m wide**, and *"wisatawan bisa
+berenang, **melompat** atau mencoba **canyoning**"* — swim, jump, or try
+canyoning.
+
+**The *"tidak direkomendasikan"* attaches to tier 2, not to the destination.**
+Tier 3 is where people normally go. Pass 123 read a warning about one tier as a
+warning about the climb, and then scored the place as though the top were
+effectively closed. It is not closed and it is not unusual — it is the objective.
+
+### The columns
+
+**Discovery 7 → 8.5.** Access band 4 on all five questions: nothing built in view,
+fully enclosed, no coach, no boat required, and 200 m plus a climb from the
+nearest vehicle. Crowd band 1 — *"masih sepi pengunjung"*, no entry fee. Build 1
+— a path and a car park.
+
+It sits level with **Katholiko 8.5** and above **Seitan 8**, and the reason is
+the one the ladder names: *"a gorge, a ravine, a cliff descent... **and it
+conceals the place until you arrive**."* Tier 3 does not exist until you have
+climbed to it. On crowd it is Katholiko-like rather than Seitan-like — Seitan is
+*"famous, photographed, still small"*; Tumburano is nearly empty.
+
+**Not 9.** That rung is for the near-inaccessible — Wayag's eight hours of open
+sea, Sombori's two boat legs with no accommodation on the islands. Wawonii has an
+asphalted road to within 200 m. That is the honest boundary and it is where the
+score stops.
+
+**The facts that are not numbers**, recorded the way `CLAUDE.md` says to record
+them — as description, not as a column: *canyoning*, a 50 m pool under an 80–90 m
+fall, and a tier you jump from. Those say what the day is.
+
+### ⚠️ Colour 8.5 carried, and flagged — the attribution will not reproduce
+
+Pass 123 defended Colour 8.5 on a quote found in pass 120: *"Kolam alami dengan
+air berwarna **hijau toska jernih** yang tenang"*, among large water-smoothed
+boulders.
+
+🔴 **Two independent searches have now failed to reproduce that attribution**, and
+both actively assigned the tosca wording to *other* waterfalls — Air Terjun Lepo
+in Yogyakarta and Air Terjun Nglirip. **Rule 50: check whose colour you are
+reading.**
+
+**It is carried, not downgraded.** Rule 61 forbids the downgrade: a search
+returning nothing has not proved nothing exists, and docking a place on a failure
+to re-find evidence is the Elafonissi error. But `CLAUDE.md` is equally clear
+that *"a 27 resting on one operator's page is not a 27 resting on three
+independent dated sources"*, and this is one quote whose source two later searches
+could not confirm. **So it carries the ⚠️, exactly as Niamembe was carried at 27
+with its thinness stated in writing.**
+
+What *is* independently attested for tier 3: very clear water, very cold, a 50 m
+pool, rock surround, mist off the fall. Clear is established. **Turquoise is not,
+and the bottom is unestablished.** If the quote proves to belong to another
+waterfall, Colour is 8 and the total is 16.5 — still well above the bar, so the
+flag changes the confidence rather than the plan.
+
+### 🔴 Season: the flow and the climb are in direct tension
+
+This file already records Wawonii's waterfalls as **Nov–Mar for flow** — the dry
+peak is Jul–Sep. **The months that make the falls worth climbing are the months
+that make the roots wet.** That is not a score adjustment; it is the single most
+important line in the itinerary entry, and it needs settling on the ground rather
+than from a desk.
+
+### What changed
+
+| | Pass 123 | Pass 124 |
+|---|---|---|
+| Discovery | 7 | **8.5** |
+| Colour | 8.5 | **8.5** ⚠️ |
+| **Total** | **15.5** | ⭐ **17** |
+
+**Tumburano is now the highest-scoring tiered waterfall in the catalogue**, above
+Batu Dinding 16.5 and Riam Bedawan 16.5 — and unlike Riam Bedawan it is in a
+plannable region. Total at 15+ stays **181**; places at 17 go from 20 to 21.
+
+### Rule 60, rewritten — pass 123 had it wrong
+
+> **60. *Closed* is a gate. *Discouraged* is an input Zac supplies.** Pass 123
+> wrote that *"not recommended"* and *"closed"* cut the same way. **They do not,
+> and the distinction is the whole thing.** Mata Jitu's top pool is a
+> **conservation zone, formally closed to swimming** — that is a gate, it is not
+> anybody's to overrule, and Mata Jitu stays cut at 14.5. Tumburano's tier 2 is
+> **open and discouraged** — that is a risk the party either takes or does not,
+> and which it is depends on who is going, which only Zac knows. **Never score a
+> place as though a tier were closed when what it actually is, is hard.**
+
+> **62. Search the destination, not just the warning.** Pass 123 found the tier 2
+> root-climb warning and stopped, then scored the place as though tier 1 were the
+> ceiling. One search aimed at tier 3 returned *"spot utama... wisatawan umumnya
+> langsung naik ke tingkat ini"* and swimming, jumping and canyoning there.
+> **A warning about the route is not a finding about the place.**
