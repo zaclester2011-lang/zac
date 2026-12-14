@@ -7407,7 +7407,7 @@ mistake pass 120 made with Mokokawa.
 | Pulau Meko | 6.5 | 9 | 15.5 | 119 |
 | Air Terjun Weekacura | 7 | 8 | 15 | 82 |
 
-**Fourteen of 181.** The other 167 store a total and nothing else.
+**Thirteen of 181.** The other 168 store a total and nothing else.
 
 🔴 **Rule 64: a sum check verifies consistency, not currency.** Suwehan sat here
 for five passes as 7.5 / 8.5 / 16 and passed every run, because 7.5 + 8.5 really

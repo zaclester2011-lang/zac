@@ -845,7 +845,7 @@ CC BY-SA or CC BY and **require the photographer to be credited**; a small numbe
 are CC0 or public domain and require nothing. Do not source copyrighted images
 from elsewhere.
 
-### Rule 58 is implemented, and it covers fourteen rows out of 182
+### Rule 58 is implemented, and it covers thirteen rows out of 182
 
 A score is three numbers and the catalogue stored one of them. Since pass 122 the
 master index carries a **`### 🔢 Columns`** block holding Discovery and Colour for
@@ -862,7 +862,7 @@ the pair was internally consistent and four passes out of date. **Pass 122's own
 twelve rows were never checked against the narratives they came from, and one was
 wrong on arrival.** Find the pass that set a column before trusting it.
 
-🔴 **Fourteen of 182. The other 169 store a total and nothing else, so their
+🔴 **Thirteen of 182. The other 169 store a total and nothing else, so their
 arithmetic is still unverifiable.** They get their columns when the route lands on
 them, which is what rule 32 already says: build the route, then audit the names it
 touches.
