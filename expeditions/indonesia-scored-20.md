@@ -7356,7 +7356,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 16.5 — 39
 
-**Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
 ### 16 — 34
 
@@ -11924,3 +11924,73 @@ plannable region. Total at 15+ stays **181**; places at 17 go from 20 to 21.
 > ceiling. One search aimed at tier 3 returned *"spot utama... wisatawan umumnya
 > langsung naik ke tingkat ini"* and swimming, jumping and canyoning there.
 > **A warning about the route is not a finding about the place.**
+
+---
+
+## PASS 125 — ⭐ KALIMANTAN RESTORED AND PAISU POK COUNTED. 182 PLANNABLE, NOTHING EXCLUDED
+
+Zac: *"it says 173 plannable but i want 182 plannable inc paisu pok and stop
+excluding."*
+
+**Both exclusions reversed.** He made the original Kalimantan drop himself in pass
+104 — *"drop it and please show the new table so we are ready to plan 5
+holidays"* — so reversing it is his to do, and Paisu Pok was always his carry.
+
+| | |
+|---|---|
+| Was | 173 "plannable" — Kalimantan's 8 filtered out, Paisu Pok counted separately |
+| **Now** | ⭐ **182.** Six planning regions, nothing filtered, Paisu Pok counted with everything else |
+
+### 🔴 What the drop's reasoning actually was, and why it survives as a routing fact
+
+Kalimantan was never dropped on quality. It was dropped on **shape**: eight places
+in **seven different corners** of an island the size of France and Germany
+combined, only Kotabaru holding a pair, none above 16.5, and the only region with
+nothing at 17+.
+
+**That is all still true and none of it is a reason to exclude anything from a
+count.** It is a reason Kalimantan does not route as one holiday the way the other
+five do — its places attach to a trip individually rather than forming one. The
+distinction matters because the previous framing collapsed the two: a weak *region*
+became eight invisible *places*, and Riam Bedawan 16.5 — **one of the two best
+tiered waterfalls in the catalogue** — disappeared from every table it should have
+been in.
+
+### ⚠️ And the restore exposed a real gap: Danau Haji Buang carried no mark
+
+`CLAUDE.md` records the crocodile gate being asked at Maratua and answered: the
+**July 2026 fatality** is there, and the removal was **downgraded to a flag**
+because two incidents in eighteen months are not a population. That is a correct
+and recorded decision.
+
+🔴 **But the row carried no flag at all.** Danau Haji Buang 16.5 sat in the CSV
+clean, and it is **Kalimantan's joint-highest entry**. Anybody planning from the
+data rather than from the prose would never have learned that the gate had been
+asked there. **That is rule 56 — the columns must live in the data, not in the
+prose — applied to flags rather than to scores.** It is flagged now, taking the
+catalogue to **15 ⚠️ rows**.
+
+**Being hidden behind the drop is almost certainly why it was missed.** A row
+nobody counts is a row nobody checks.
+
+### The six regions
+
+| Region | Places | At 17+ | ⚠️ |
+|---|---:|---:|---:|
+| **Sulawesi** *(incl. Paisu Pok 13)* | **49** | 9 | 4 |
+| **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 40 | 5 | 4 |
+| **Papua** | 33 | **13** | 3 |
+| **Maluku** | 33 | 5 | 3 |
+| **Sumatra** *(incl. the one Java entry)* | 19 | 2 | 0 |
+| **Kalimantan** | 8 | 0 | 1 |
+| | ⭐ **182** | **34** | **15** |
+
+### Rule
+
+> **63. A reduced headline is a decision hiding inside a number.** This file spent
+> twenty-one passes reporting "173 plannable" when it held 182 scored places. The
+> exclusions were both defensible and both Zac's own, but reporting the reduced
+> figure as *the* figure meant a planning judgement about Kalimantan's **shape**
+> was being read as a judgement about its **places** — and the row that went
+> unchecked for it, Danau Haji Buang, was the one carrying a crocodile fatality.
+> **Count everything. Put the preferences in the routing.**
