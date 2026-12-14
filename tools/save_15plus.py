@@ -31,9 +31,9 @@ GROUPS = [
               r'lenmakana|keramat|friwen|kabui|yeben|wayag|kepulauan asia|biak|yapen|'
               r'supiori|padaido|nabire|cenderawasih|jayapura|sarmi|manokwari|arfak|'
               r'wondama|maybrat|kaimana|fakfak|karas|triton|sorong'),
-    ('Maluku', r'maluku|halmahera|ternate|tidore|bacan|obi|\bsula\b|widi|guraici|'
-               r'morotai|banda|seram|ambon|buru|saparua|haruku|makariki|\bkei\b|tual|'
-               r'tanimbar|babar|moa|kisar|mdona|mbd|\baru\b'),
+    ('Maluku', r'maluku|halmahera|ternate|tidore|bacan|\bobi\b|\bsula\b|widi|guraici|'
+               r'morotai|\bbanda\b|seram|ambon|buru|saparua|haruku|makariki|\bkei\b|tual|'
+               r'tanimbar|babar|\bmoa\b|kisar|mdona|mbd|\baru\b'),
     ('Sulawesi', r'sulawesi|gorontalo|boalemo|bone bolango|pohuwato|sangihe|talaud|'
                  r'minahasa|bitung|manado|boltim|bolaang|bolsel|sitaro|bunaken|banggai|'
                  r'peling|peleng|togean|tojo|morowali|sombori|labengki|poso|luwuk|'
@@ -57,6 +57,14 @@ GROUPS = [
 
 
 def group_of(place, region):
+    # The REGION decides, and only then the place name. "Pantai Ternate" is on
+    # Alor; matching the place name first filed it under Maluku. Four substring
+    # collisions were found in pass 129 - obi in wakatOBI, banda in BANDAng,
+    # moa in MOAle, and ternate as a place name - which is why the short tokens
+    # now carry word boundaries.
+    for name, pat in GROUPS:
+        if re.search(pat, region.lower()):
+            return name
     t = (region + ' ' + place).lower()
     for name, pat in GROUPS:
         if re.search(pat, t):
@@ -194,3 +202,29 @@ if mismatch:
         print(f'   {s}: heading says {c}, {a} names listed')
 else:
     print('all band headings match their name counts')
+
+# Pass 129: four substring collisions had misfiled five places for ~25 passes.
+# Cross-check every row's group against the province its region text names.
+PROV = [('Sulawesi', r'sulawesi|gorontalo|wakatobi|banggai|tolitoli|buol|morowali|'
+                     r'minahasa|sangihe|sitaro|togean|konawe|kolaka|muna|buton|mamuju'),
+        ('Maluku', r'\bmaluku\b|halmahera|seram|\bburu\b|\bbanda\b|\bkei\b|tanimbar|'
+                   r'morotai|ternate|tidore|\bsula\b|babar|kisar|mbd'),
+        ('Papua', r'papua|raja ampat|misool|waigeo|biak|supiori|yapen|fakfak|kaimana|'
+                  r'nabire|sorong|manokwari|arfak|wondama|maybrat|karas|mansuar'),
+        ('Nusa Tenggara', r'\bntb\b|\bntt\b|lombok|sumbawa|bima|dompu|flores|sumba|'
+                          r'timor|alor|lembata|adonara|savu|rote|komodo|\bbali\b|penida|'
+                          r'sikka|ende|ngada|nagekeo|manggarai|labuan bajo'),
+        ('Sumatra', r'sumatra|sumatera|aceh|\briau\b|jambi|bengkulu|lampung|nias|'
+                    r'simeulue|anambas|enggano|samosir|langkat|padang|kampar|java|'
+                    r'banten|kerinci|tapanuli|kuantan'),
+        ('Kalimantan', r'kalimantan|kalbar|kotabaru|berau|maratua|landak|barito|sebatik')]
+wrong = []
+for sc0, _, nm0 in bands:
+    for n0, _f, _b, rg0 in nm0:
+        grp = group_of(n0, rg0).split(' (')[0]
+        for pv, pat in PROV:
+            if re.search(pat, rg0.lower()) and pv != grp:
+                wrong.append(f'{n0} ({rg0}): grouped {grp}, region says {pv}')
+print('province cross-check: '
+      + (f'{len(wrong)} MISFILED - ' + '; '.join(wrong[:6]) if wrong
+         else 'every row\'s group matches the province its region names'))
