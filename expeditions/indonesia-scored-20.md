@@ -7360,7 +7360,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 16 — 34
 
-**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Boki** *(Buol, Central Sulawesi)* ⚠️ · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
+**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Boki** *(Lunguto, Paleleh Barat, Buol)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
 ### 15.5 — 40
 
@@ -7368,7 +7368,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 15 — 33
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sorendiweri** *(Supiori Timur)* ⚠️ · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* ⚠️ · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sorendiweri** *(Supiori Timur)* ⚠️ · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
 ### **TOTAL: 181**
 
@@ -12126,3 +12126,97 @@ route.
 **The three things still needed are Zac's, not the catalogue's: region, dates and
 length** — and dates are not cosmetic, because **Crowd is scored on the actual days
 of the trip** and the two halves of Indonesia have opposite seasons.
+
+---
+
+## PASS 128 — THE SEVEN EVIDENCE FLAGS RESEARCHED AND RANKED. 🔴 THREE RESOLVE, TWO GET WORSE
+
+Zac: *"upgrade the two to their true results. keep all of them and rank the seven
+properly that need evidence and then put the official table with everything in."*
+
+The two upgrades landed in pass 127 — **Suwehan 16.5** and **Pulau Boki 16**.
+**Nothing is cut here**, as instructed. Each of the seven was searched in
+Indonesian, and the ranking below is **by how solid the evidence is, not by score.**
+
+### The ranking — strongest evidence first
+
+| # | | Evidence now | Flag |
+|---|---|---|---|
+| **1** | **Pulau Boki 16** *(Lunguto, Paleleh Barat, Buol)* | ⭐ **An official Kementerian Pariwisata directory entry** with coordinates *(1.0953, 121.8114)*, plus three regional sources agreeing: fine white sand, clear water, **largely intact reef**, *"still rarely visited"*, 3 h from town, Rp 25,000 | ✅ **CLEARED** |
+| **2** | **Pulau Nisa Pudu 16.5** *(Kempo, Dompu)* | Location confirmed in Teluk Saleh across many sources; **uninhabited**, two islands joined by a sandbar, 15–30 min in a hired fishing boat from Soro, no warung. *Nisa Pudu* is Mbojo for **"handful island"** | 🔄 **REASON CHANGED** — see below |
+| **3** | **Pulau Bitila 15** *(Boalemo)* | ⭐ **The contradiction is resolved and the entry wins it.** Independent sources agree: **uninhabited, no warung, no penginapan on the island** — bring your own food, people come for half a day | ✅ **CLEARED** |
+| **4** | **Air Terjun Tumburano 17** *(Wawonii)* | Discovery is **multi-sourced** — tiers, the root climb, tier 3 as *spot utama*, canyoning. Colour still rests on **one quote two searches could not reproduce** | ⚠️ **NARROWED to Colour only** |
+| **5** | 🔴 **Pulau Yeben 17** *(Raja Ampat)* | **Worse, and it is the Bawe error exactly** | 🔴 **ESCALATED** |
+| **6** | 🔴 **Pantai Sorendiweri 15** *(Supiori)* | **Worse. The earlier cut was probably right** | 🔴 **ESCALATED** |
+| **7** | **Air Terjun Waeremat 15** *(Buru)* | ⭐ **The thinnest entry in the catalogue, now measured** | ⚠️ **STANDS, thinnest** |
+
+### 🔴 Yeben 17 — the 17 rests on a 2016 sentence and a 2025 source contradicts it
+
+Yeben's score came from a guide telling **CNN** the island is used only by
+*"fishermen stopping off, occasionally, mainly at night."* **That source is 2016.**
+
+**Disway Jogja, August 2025:** *"penginapan telah dibangun di sepanjang pantai"* —
+**accommodation has been built along the beach**, for domestic and foreign
+visitors. The same piece markets Yeben as *"wisata terbaru 2024"*. And
+**National Geographic placed Raja Ampat 4th in its Top 5 Best Places in the World
+to Travel 2025.**
+
+**This is the Bawe failure in a new place:** a high score resting on sources that
+predate construction. Build 0–1 becomes **Build 3** if the accommodation is on the
+scored island. *(One caveat worth keeping: sources distinguish **Yeben Kecil** —
+uninhabited, karst cliffs behind white sand — from **Yeben Besar** opposite. The
+penginapan may be on Besar. **That single question decides whether Yeben is a 17 or
+a 14.**)*
+
+### 🔴 Sorendiweri 15 — it is the regency capital, and that was the original cut
+
+Pass 76 cut it to ~14 on *"the beach is at the regency capital"*; pass 78 restored
+it to 15 on Zac's push. **The research backs pass 76.** **Sorendiweri is the seat of
+Kabupaten Supiori** — the beach is at the administrative centre. Kompas 2012 said
+there were no adequate hotels; **Tribun Papua 2022 says there are penginapan not
+far from the beach.** The name question resolves harmlessly — *Sorendiweri* and
+*Sorendidori* are the same place, Distrik Supiori Timur — but the flag's real
+problem was never the name.
+
+### Waeremat 15 — one directory page, and the searches keep returning a different waterfall
+
+Everything known about it comes from **a single aggregator entry (GeoKepo)**, which
+gives no height, no trail, no facilities, and makes only generic claims. **No
+independent confirmation exists.** Every other result returns **Air Terjun
+Waeura** — *the exact confusion pass 100 made* when it merged Waeroa, Waeremat and
+Waeura. GeoKepo also places it in **Kecamatan Namlea**, which this file did not have.
+
+**It is kept, as instructed. But it is the least-evidenced row in 181** — thinner
+than Bitila ever was, and Bitila held that title in `CLAUDE.md` until today.
+
+### 🔄 Nisa Pudu — the flag does not clear, it changes reason
+
+Location is settled. **But Kumparan's own headline is *"Nisa Pudu, Sepotong Surga
+yang Tak Terawat Lagi"*** — a piece of paradise no longer cared for — reporting
+**almost the entire shoreline covered in rubbish**, with a second outlet pleading
+with visitors not to litter. The reports are 2019, so this needs a current check
+rather than a downgrade. **A location flag became a condition flag.**
+
+### What moved
+
+| | |
+|---|---|
+| ✅ **Flags cleared — 2** | Pulau Boki · Pulau Bitila |
+| 🔴 **Flags escalated — 2** | Pulau Yeben *(a 2025 source contradicts the 2016 basis)* · Pantai Sorendiweri *(it is the regency capital)* |
+| 🔄 **Reason changed — 2** | Nisa Pudu *(location → condition)* · Tumburano *(narrowed to Colour)* |
+| ⚠️ **Stands — 1** | Waeremat, now the thinnest row in the file |
+| **Flag count** | **15 → 13** *(12 plannable + Haji Buang)* |
+
+🔴 **`CLAUDE.md` needs its "least certain entry" line changed.** It names **Pulau
+Bitila**; Bitila is now one of the better-evidenced rows and **Air Terjun Waeremat**
+holds the title.
+
+### Rule
+
+> **65. Research the flag before ranking it — the direction is not predictable.**
+> Seven flags were expected to be seven degrees of thin. Three resolved outright,
+> two got materially worse, and the two worst were **not** the two with the least
+> text written about them. **Yeben at 17 was the second-highest-scoring flagged
+> place in the catalogue and is the one most likely to be wrong**, because a score
+> built on a ten-year-old sentence looks exactly like a score built on good
+> evidence until somebody dates it.

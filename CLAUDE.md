@@ -745,7 +745,7 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 127
+### The Indonesia list, as of pass 128
 
 ⭐ **182 rows, 174 of them plannable.** 181 at 15+ — **5 at 18 · 8 at 17.5 · 21 at
 17 · 39 at 16.5 · 34 at 16 · 40 at 15.5 · 34 at 15** — plus **Danau Paisu Pok 13**,
@@ -757,10 +757,23 @@ Paisu Pok stays counted.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 15 places** carrying a crocodile, water-gate or evidence
-  warning. **Pulau Bitila 15 is the least certain entry in the file**: its
-  sources contradict each other on whether a resort exists, and Zac settled it
-  at 15 in December 2026.
+- **⚠️ `flagged` — 13 places** carrying a crocodile, water-gate or evidence
+  warning *(12 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
+  researched all seven evidence flags and **the direction was not predictable** —
+  three resolved, two got materially worse.
+
+  ⭐ **`Air Terjun Waeremat 15` is now the least certain entry in the file**:
+  everything known about it comes from a single aggregator page with no height,
+  trail or facilities, and every other search result returns a *different*
+  waterfall, Waeura. *(Pulau Bitila held this title until pass 128 and no longer
+  does — its resort contradiction resolved in the entry's favour: the resort is
+  Pulo Cinta Eco Resort, on **Pulau Cinta**, a different island.)*
+
+  🔴 **`Pulau Yeben 17` is the flagged entry most likely to be wrong.** Its score
+  rests on a **2016** CNN quote that only fishermen stop there; a **August 2025**
+  source says *"penginapan telah dibangun di sepanjang pantai"*. **Whether that
+  accommodation is on Yeben Kecil or Yeben Besar decides whether it is a 17 or a
+  14** — settle it before Raja Ampat is routed.
 
 🔴 **There is no ⛔ band any more, and the reason is a standing rule, not a
 one-off.** Zac's instruction — *"remove ayu its not worth all that just for a

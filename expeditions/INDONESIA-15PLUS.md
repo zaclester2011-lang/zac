@@ -138,7 +138,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pasir Timbul  —  *Mansuar, Raja Ampat*
 - Pulau Bair / Baer  —  *Kei Kecil, Maluku Tenggara*
 - Pulau Bintang Tolala  —  *Kolaka Utara*
-- Pulau Boki  —  *Buol, Central Sulawesi*  ⚠️ **flagged — see the pass that scored it**
+- Pulau Boki  —  *Lunguto, Paleleh Barat, Buol*
 - Pulau Bunta  —  *Aceh Besar*
 - Pulau Kelapa  —  *near Sape, Bima*
 - Pulau Liwo  —  *Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
@@ -219,7 +219,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Ternate  —  *Alor*
 - Pantai Watotena  —  *Adonara*
 - Pasir Timbul Rangko  —  *Labuan Bajo*
-- Pulau Bitila  —  *Boalemo, Gorontalo*  ⚠️ **flagged — see the pass that scored it**
+- Pulau Bitila  —  *Boalemo, Gorontalo*
 - Pulau California  —  *Togean, Central Sulawesi*
 - Pulau Indo  —  *Tiworo, Muna Barat*
 - Pulau Temawan  —  *Anambas, Kep. Riau*
