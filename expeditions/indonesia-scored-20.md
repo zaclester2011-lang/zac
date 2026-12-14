@@ -7354,13 +7354,13 @@ scores corrected by hand — all six stated below the table.
 
 **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben** *(Raja Ampat)* ⚠️
 
-### 16.5 — 40
+### 16.5 — 39
 
-**Air Terjun Mokokawa** *(Banggai)* · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
-### 16 — 34
+### 16 — 35
 
-**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Twin Lagoon** *(Labengki, Konawe Utara)*
+**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu** *(Buton Tengah)* · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
 ### 15.5 — 40
 
@@ -11600,3 +11600,47 @@ pink.** Applied literally, rule 28 would cut it.
 > the difference is albedo, which was in the physics all along.
 
 **At 15+: 181.** Sabolo 16.5 · Ameth cut.
+
+---
+
+## PASS 121 — THE FIVE, WITH THEIR COLUMNS. 🔴 AND RULE 56 BIT WITHIN ONE PASS
+
+### The five Colour-9 candidates, scored
+
+| | Discovery | Colour | /20 | |
+|---|---:|---:|---:|---|
+| ✅ **Pulau Salando** *(Tolitoli)* | **8.5** | ⭐ **9** | **17.5** | Two lighthouse keepers the only inhabitants · 2 km² sandbar at low tide · *"sejernih kaca, bikin perahu terlihat melayang"* · 30 m visibility |
+| ✅ **Pulau Sabolo** *(Komodo NP)* | **7.5** | ⭐ **9** | **16.5** | Uninhabited, no stalls or toilets · white-and-pink coral sandspit · tosca to deep blue, *"as clear as crystal"* · 1 h by boat, on day-trip itineraries |
+| ❌ **Air Terjun Mokokawa** *(Banggai)* | **7.5** | **8.5** | 🔴 **16** | Turquoise pool over **limestone terraces**, spring-fed, *"sangat jernih"* · 30–45 min trek on a narrow rocky dirt road · **but *hijau toska* is GNFI's word alone** |
+| ✅ **Pulau Meko** *(Adonara)* | **6.5** | ⭐ **9** | **15.5** ⚠️ | **Pink coral sand on a sandbar that only exists at low tide** — Build 0 by physics · 🔴 **but "dikunjungi banyak wisatawan" every weekend and holiday** |
+| ❌ **Pantai Ameth** *(Nusalaut)* | **6.5** | **8** | **14.5** | Coral cover 50–70%, hammerheads, turtles · 🔴 **up to 1 km from the beach to the reef**, fees, one promotional source. **Cut** |
+
+### 🔴 And writing that table out caught an error from one pass ago
+
+**Pass 120 ruled Mokokawa's Colour down from 9 to 8.5 — and left the total at
+16.5.** It should have been 16. ⭐ **The column moved and the total did not
+follow, because the columns are not in the data.**
+
+> **That is rule 56 — *"the columns must live in the data, not in the prose"* —
+> landing within a single pass of being written.** Nothing checked the
+> arithmetic because nothing could: the index stores one number per place, and
+> `save_15plus.py` verifies the count, the duplicates and the band headings, but
+> **it cannot verify that Discovery plus Colour equals the total, because it has
+> never been given Discovery or Colour.**
+
+**Corrected: Mokokawa 16.5 → 16.**
+
+### ⭐ What the five show about the two columns
+
+| | |
+|---|---|
+| **Colour is now doing work** | **Three 9s** where the machine could see one. The spread across these five runs **8 to 9** on evidence, not on default |
+| ⭐ **And Discovery is doing the separating, exactly as the ladder says it should** | **All three Colour 9s differ by Discovery alone** — Salando 8.5, Sabolo 7.5, Meko 6.5 — **giving 17.5, 16.5 and 15.5.** Same water quality, two points apart, entirely on what the arrival asks of you. **That is the scale working as designed** |
+| 🔴 **And it shows the real cost of a crowd** | **Meko has the best sand in the group — pink coral on a tide-only sandbar, Build 0 — and it sits two points below Salando purely because it is busy every weekend** |
+
+> **58. Store the columns or you cannot check the sum.** A score is three
+> numbers, two of which the catalogue throws away. **Every total in this file is
+> unverifiable arithmetic**, and pass 120 proved it by getting one wrong within
+> hours of the rule being written.
+
+**At 15+: 181.** Mokokawa 16.

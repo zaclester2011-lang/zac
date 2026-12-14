@@ -17,8 +17,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 8 |
 | **17** | 20 |
-| **16.5** | 40 |
-| **16** | 34 |
+| **16.5** | 39 |
+| **16** | 35 |
 | **15.5** | 40 |
 | **15** | 34 |
 | **TOTAL** | **181** |
@@ -67,9 +67,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 
-## 16.5 — 40
+## 16.5 — 39
 
-- Air Terjun Mokokawa  —  *Banggai*
 - Atauro  —  *Atauro, Timor-Leste*
 - Batu Dinding  —  *Kampar, Riau*
 - Danau Balbullol  —  *Misool, Raja Ampat*
@@ -110,12 +109,13 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor  —  *Fakfak*
 - Urbinasi  —  *Supiori*
 
-## 16 — 34
+## 16 — 35
 
 - Air Terjun Harangur  —  *Desa Harangur, Kei Besar*
 - Air Terjun Karawawi  —  *Kaimana*
 - Air Terjun Lubuk Bulan  —  *Sumatra*
 - Air Terjun Matayangu  —  *Sumba Tengah*
+- Air Terjun Mokokawa  —  *Banggai*
 - Air Terjun Sarang Walet  —  *Lombok Timur*
 - Air Terjun Sianak  —  *Sebatik, N Kalimantan*
 - Air Terjun Tanggedu  —  *Sumba Timur*
