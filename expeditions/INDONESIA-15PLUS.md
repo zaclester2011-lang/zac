@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**174 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**173 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -17,11 +17,11 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 9 |
 | **17** | 19 |
-| **16.5** | 40 |
+| **16.5** | 39 |
 | **16** | 27 |
 | **15.5** | 39 |
 | **15** | 35 |
-| **TOTAL** | **174** |
+| **TOTAL** | **173** |
 
 ---
 
@@ -67,13 +67,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 
-## 16.5 — 40
+## 16.5 — 39
 
 - Air Terjun Mokokawa  —  *Banggai*
-- Atauro  —  *Atauro*
+- Atauro  —  *Atauro, Timor-Leste*
 - Danau Balbullol  —  *Misool, Raja Ampat*
 - Danau Haji Buang  —  *Maratua*
-- Dollar Beach  —  *Atauro, Timor-Leste*
 - Gua Keramat Tomolol  —  *Misool*
 - Guraici  —  *Halmahera Selatan, N Maluku*
 - Hatta  —  *Banda*
@@ -143,7 +142,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 ## 15.5 — 39
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
-- Air Terjun Jeruk Manis  —  *Bengkulu Selatan*
+- Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
 - Air Terjun Kadadima  —  *Sangihe, N Sulawesi*
 - Air Terjun Lapopu  —  *Sumba Barat, NTT*
 - Air Terjun Ogomojolo  —  *Central Sulawesi*
@@ -175,7 +174,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Lihaga  —  *Likupang, Minahasa Utara*
 - Pulau Osi  —  *Seram Bagian Barat, Maluku*
 - Pulau Pangabatang  —  *Teluk Maumere, Sikka*
-- Pulau Peucang  —  *Teluk Maumere, Sikka*
+- Pulau Peucang  —  *Ujung Kulon, Banten*
 - Pulau Tabailenge  —  *Morotai*
 - Pulo Dua  —  *Banggai*
 - Taman Laut Olele  —  *Bone Bolango, Gorontalo*
