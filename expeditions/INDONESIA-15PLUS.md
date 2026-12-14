@@ -60,7 +60,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Tanjung Gundul  —  *Banggai Laut*
 - Pulau Ai  —  *Banda, Maluku*
 - Pulau Koon  —  *Seram Bagian Timur, Maluku*
-- Pulau Menjangan  —  *Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
+- Pulau Menjangan  —  *West Bali NP, Buleleng*
 - Pulau Ri'i Ta'a  —  *Nagekeo*
 - Pulau Venu  —  *Kaimana*
 - Rondo  —  *Sabang, Aceh*

@@ -7352,7 +7352,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 17 — 19
 
-**Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Menjangan** *(Halmahera Tengah)* ⚠️ · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben** *(Raja Ampat)* ⚠️
+**Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben** *(Raja Ampat)* ⚠️
 
 ### 16.5 — 39
 
@@ -10718,3 +10718,59 @@ never reconciled with the island entry already there.**
 | **At 15+** | **173** |
 | **In the five planning regions** | **165** |
 | ⚠️ Flagged | 10 |
+
+---
+
+## PASS 108 — 🔴 MENJANGAN WAS IN HALMAHERA. IT IS IN BALI. AND THE ROW HAD TWO FAULTS, NOT ONE
+
+**Fifth from Zac, fifth correct. He is nine for nine across three batches.**
+
+### The row
+
+> `| **Pulau Liwo** · **Pulau Menjangan** ⚠️ *(Halmahera Tengah)* | 8.5 | 8.5 | **17** | "Masih jarang terekspos" |`
+
+⭐ **The cluster-row fault for the fifth time — and this one carried the flag
+across too.**
+
+| What Menjangan inherited from Liwo | |
+|---|---|
+| 🔴 **The region** | *Halmahera Tengah* is **Liwo's**, established in pass 101 |
+| 🔴 **The ⚠️ flag** | **It was the Weda Bay nickel warning** — pass 101 put it on Liwo because Halmahera Tengah is one of the largest nickel operations on earth. **Menjangan has been carrying a mining flag for a place 2,400 km away** |
+
+**And the file knew, twice over:**
+
+> `| **Bali & the Nusas** — Menjangan, Suwehan, quad biking | **Apr–Oct** | ✅ |`
+> `| **Bali** | Menjangan · Jemeluk Bay |`
+
+⭐ **Pass 86's research was Bali's Menjangan all along** — the mandatory permit
+and ranger escort that took its Discovery 8 → 8.5 are **West Bali National
+Park's rules**. The evidence was right and the row it sat on was wrong.
+
+**Corrected: West Bali NP, Buleleng. Maluku → Nusa Tenggara. Flag removed;
+Liwo keeps its own.**
+
+### ⭐ What this does to the smallest group
+
+**Bali had one entry — Suwehan 16.5.** It now has **two, and the better one is a
+17.** Not a trip on its own, but it stops being a single stranded place.
+
+### The score so far
+
+| | Rows read | Faults |
+|---|---|---|
+| Pass 106 | 3 | 4 |
+| Pass 107 | 6 | 4 |
+| Pass 108 | **1** | **2** |
+| ⭐ **Zac, total** | **10** | **10** |
+
+> 🔴 **Ten rows read by hand, ten faults. One per row.** Five of them were the
+> same cluster-row mechanism — Lihaga, Peucang, Menjangan, plus Suwehan and
+> Lapopu from pass 103 — and the sixth variant was a near-identical name
+> *(Ai / Aiwai)*.
+>
+> ⭐ **Twenty-one of 173 rows corrected. One in eight.**
+
+> **45. The flag travels with the fault.** Rule 40 said a parenthetical at the
+> end of a cluster row belongs to the last name only. **So does a ⚠️.** Menjangan
+> carried a nickel-mining warning for two passes because the warning sat next to
+> somebody else's name.

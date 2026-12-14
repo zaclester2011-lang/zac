@@ -747,13 +747,13 @@ measured since.
 
 ### The Indonesia list, as of pass 105
 
-**174 places at 15+**, every one carrying its region and planning group.
+**173 places at 15+**, every one carrying its region and planning group.
 **5 at 18 · 9 at 17.5 · 20 at 17 · 40 at 16.5 · 26 at 16 · 39 at 15.5 · 35 at 15.**
 Nine regions hold ten or more entries each; Raja Ampat is the densest.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 10 places** carrying a crocodile, water-gate or evidence
+- **⚠️ `flagged` — 9 places** carrying a crocodile, water-gate or evidence
   warning. **Pulau Bitila 15 is the least certain entry in the file**: its
   sources contradict each other on whether a resort exists, and Zac settled it
   at 15 in December 2026.
