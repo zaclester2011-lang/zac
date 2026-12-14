@@ -36,12 +36,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 ## 17.5 — 12
 
 - Balbulol  —  *Misool, Raja Ampat*
-- Karawapop  —  *all Misool*
+- Karawapop  —  *Misool, Raja Ampat*
 - Kepulauan Asia  —  *Raja Ampat*  ⛔ **scored but not in the buildable set**
 - Kepulauan Mapia  —  *Supiori, Papua*  ⛔ **scored but not in the buildable set**
-- Laguna Tobelo  —  *Labengki*
+- Laguna Tobelo  —  *Labengki, SE Sulawesi*
 - Misool  —  *Raja Ampat*
-- Moromaho  —  *Wakatobi outer*
+- Moromaho  —  *Wakatobi, SE Sulawesi*
 - Pulau Anano  —  *Wakatobi, SE Sulawesi*
 - Pulau Meko  —  *Flores Timur*
 - Pulau Salando  —  *Tolitoli*
@@ -50,19 +50,19 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 ## 17 — 20
 
-- Danau Anggi Gida  —  *Arfak*
-- Danau Balbullol  —  *all Misool*
+- Danau Anggi Gida  —  *Pegunungan Arfak, Papua Barat*
+- Danau Balbullol  —  *Misool, Raja Ampat*
 - Danau Framu  —  *Teluk Wondama, Papua Barat*
 - Danau Kaco  —  *Kerinci Seblat, Jambi*
-- Danau Keramat  —  *Misool*
+- Danau Keramat  —  *Misool, Raja Ampat*
 - Gua Allo  —  *Sombori, Central Sulawesi*
 - Kiti Kiti  —  *Karas, Fakfak*
-- Laguna Mahumalalang  —  *Labengki*
+- Laguna Mahumalalang  —  *Labengki, SE Sulawesi*
 - Lenmakana  —  *Misool, Raja Ampat*
 - Pantai Lingal  —  *Alor*
 - Pantai Oyama  —  *Banggai Laut*
-- Pantai Tanjung Gundul  —  *Banggai **Laut***
-- Pulau Ai  —  *Yapen*
+- Pantai Tanjung Gundul  —  *Banggai Laut*
+- Pulau Ai  —  *Banda, Maluku*
 - Pulau Koon  —  *Seram Bagian Timur, Maluku*
 - Pulau Menjangan  —  *Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Ri'i Ta'a  —  *Nagekeo*

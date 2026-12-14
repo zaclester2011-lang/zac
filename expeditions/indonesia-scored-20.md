@@ -7348,11 +7348,11 @@ scores corrected by hand — all six stated below the table.
 
 ### 17.5 — 12
 
-**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(all Misool)* · **Kepulauan Asia** *(Raja Ampat)* ⛔ · **Kepulauan Mapia** *(Supiori, Papua)* ⛔ · **Laguna Tobelo** *(Labengki)* · **Misool** *(Raja Ampat)* · **Moromaho** *(Wakatobi outer)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* · **Pulau Meko** *(Flores Timur)* · **Pulau Salando** *(Tolitoli)* · **Takabonerate** *(Selayar, S Sulawesi)* ⛔ · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
+**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Kepulauan Asia** *(Raja Ampat)* ⛔ · **Kepulauan Mapia** *(Supiori, Papua)* ⛔ · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Misool** *(Raja Ampat)* · **Moromaho** *(Wakatobi, SE Sulawesi)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* · **Pulau Meko** *(Flores Timur)* · **Pulau Salando** *(Tolitoli)* · **Takabonerate** *(Selayar, S Sulawesi)* ⛔ · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
 
 ### 17 — 20
 
-**Danau Anggi Gida** *(Arfak)* · **Danau Balbullol** *(all Misool)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai **Laut**)* · **Pulau Ai** *(Yapen)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Menjangan** *(Halmahera Tengah)* ⚠️ · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben** *(Raja Ampat)* ⚠️
+**Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Menjangan** *(Halmahera Tengah)* ⚠️ · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben** *(Raja Ampat)* ⚠️
 
 ### 16.5 — 40
 
