@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**181 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
+**182 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-14.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -19,9 +19,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **17** | 20 |
 | **16.5** | 39 |
 | **16** | 31 |
-| **15.5** | 41 |
+| **15.5** | 42 |
 | **15** | 36 |
-| **TOTAL** | **181** |
+| **TOTAL** | **182** |
 
 ---
 
@@ -144,7 +144,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Tanjung Kunyit  —  *Kotabaru*
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 41
+## 15.5 — 42
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
@@ -154,16 +154,17 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Sianak  —  *Sebatik, N Kalimantan*
 - Air Terjun Siluman  —  *Langkat, N Sumatra*
 - Air Terjun Tumburano  —  *Wawonii, SE Sulawesi*
+- Air Terjun Waeroa  —  *Bajawa Utara, Ngada*
 - Air Terjun Wafsarak  —  *Biak*
 - Akrema  —  *Timor-Leste, 23 on the /30*
 - Atecru  —  *Timor-Leste*
 - Batu Dinding  —  *Kampar, Riau*
-- Danau Biru Kolaka  —  *Kolaka, SE Sulawesi*  ⚠️ **flagged — see the pass that scored it**
+- Danau Biru Kolaka  —  *Walasiho, Kolaka Utara*
 - Danau Rana  —  *Buru, Maluku*
 - Danau Tebing Makariki  —  *Seram, Maluku*
 - Friwen Wall  —  *Raja Ampat*
 - Goa Berlian  —  *Sombori, Central Sulawesi*
-- Laguna Gayau  —  *Teluk Kiluan, Tanggamus*
+- Laguna Gayau  —  *Teluk Kiluan, Tanggamus, Lampung*
 - Mursala  —  *Tapanuli Tengah, N Sumatra*
 - Pantai Abadi  —  *Boltim, N Sulawesi*
 - Pantai Ameth  —  *Nusalaut, Maluku Tengah*  ⚠️ **flagged — see the pass that scored it**
