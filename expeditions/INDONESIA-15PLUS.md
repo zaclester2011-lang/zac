@@ -17,10 +17,10 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 8 |
 | **17** | 21 |
-| **16.5** | 39 |
+| **16.5** | 40 |
 | **16** | 34 |
 | **15.5** | 40 |
-| **15** | 34 |
+| **15** | 33 |
 | **TOTAL** | **181** |
 
 ---
@@ -68,7 +68,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 
-## 16.5 — 39
+## 16.5 — 40
 
 - Atauro  —  *Atauro, Timor-Leste*
 - Batu Dinding  —  *Kampar, Riau*
@@ -104,6 +104,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Sabolo  —  *Komodo NP, off Labuan Bajo*
 - Pulau Samber Gelap  —  *Kotabaru, South Kalimantan*
 - Riam Bedawan  —  *Landak, Kalbar*
+- Suwehan  —  *Tanglad, Nusa Penida*  ⚠️ **flagged — see the pass that scored it**
 - Tailana  —  *Pulau Banyak*
 - Telaga Samares  —  *Biak*
 - Teluk Mioka  —  *Yapen*
@@ -137,6 +138,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pasir Timbul  —  *Mansuar, Raja Ampat*
 - Pulau Bair / Baer  —  *Kei Kecil, Maluku Tenggara*
 - Pulau Bintang Tolala  —  *Kolaka Utara*
+- Pulau Boki  —  *Buol, Central Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Bunta  —  *Aceh Besar*
 - Pulau Kelapa  —  *near Sape, Bima*
 - Pulau Liwo  —  *Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
@@ -144,7 +146,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Rani  —  *Supiori, Papua*
 - Pulau Sayafi  —  *Patani Utara, Halmahera Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Tanjung Kunyit  —  *Kotabaru*
-- Suwehan  —  *Tanglad, Nusa Penida*  ⚠️ **flagged — see the pass that scored it**
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
 ## 15.5 — 40
@@ -190,7 +191,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 34
+## 15 — 33
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
@@ -219,7 +220,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Watotena  —  *Adonara*
 - Pasir Timbul Rangko  —  *Labuan Bajo*
 - Pulau Bitila  —  *Boalemo, Gorontalo*  ⚠️ **flagged — see the pass that scored it**
-- Pulau Boki  —  *Buol, Central Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Pulau California  —  *Togean, Central Sulawesi*
 - Pulau Indo  —  *Tiworo, Muna Barat*
 - Pulau Temawan  —  *Anambas, Kep. Riau*

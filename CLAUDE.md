@@ -745,7 +745,7 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 126
+### The Indonesia list, as of pass 127
 
 ⭐ **182 rows, 174 of them plannable.** 181 at 15+ — **5 at 18 · 8 at 17.5 · 21 at
 17 · 39 at 16.5 · 34 at 16 · 40 at 15.5 · 34 at 15** — plus **Danau Paisu Pok 13**,
@@ -805,8 +805,9 @@ entry rules and a border crossing. Jaco 18 and Atauro 16.5 justify it.
 Sulawesi are the **Greater Sundas**, and Java's single entry is in *West* Java,
 whose gateway is Jakarta.
 
-🔴 **Kalimantan is dropped as a destination** — pass 104, restored pass 125,
-dropped again pass 126, all three on Zac's instruction. ⭐ **The eight rows are
+🔴 **Kalimantan is dropped as a destination, PERMANENTLY — pass 127.** Dropped 104,
+restored 125, dropped 126, settled 127 on Zac's *"remove kalimantan forever"*.
+**No future pass proposes restoring it.** ⭐ **The eight rows are
 kept and must never be deleted. Only the `group` label changes.**
 
 **Why:** eight places in **seven different corners** of an island the size
@@ -844,7 +845,7 @@ CC BY-SA or CC BY and **require the photographer to be credited**; a small numbe
 are CC0 or public domain and require nothing. Do not source copyrighted images
 from elsewhere.
 
-### Rule 58 is implemented, and it covers twelve rows out of 182
+### Rule 58 is implemented, and it covers fourteen rows out of 182
 
 A score is three numbers and the catalogue stored one of them. Since pass 122 the
 master index carries a **`### 🔢 Columns`** block holding Discovery and Colour for
@@ -855,7 +856,13 @@ equals the band the place sits in**.
 Both failure modes are tested: a column changed with the total left behind — pass
 120's actual mistake — and a drifting table total. Both fire.
 
-🔴 **Twelve of 182. The other 169 store a total and nothing else, so their
+🔴 **Rule 64: a sum check verifies consistency, not currency.** Suwehan was stored as
+7.5 / 8.5 / 16 and passed every run for five passes, because 7.5 + 8.5 really is 16 —
+the pair was internally consistent and four passes out of date. **Pass 122's own
+twelve rows were never checked against the narratives they came from, and one was
+wrong on arrival.** Find the pass that set a column before trusting it.
+
+🔴 **Fourteen of 182. The other 169 store a total and nothing else, so their
 arithmetic is still unverifiable.** They get their columns when the route lands on
 them, which is what rule 32 already says: build the route, then audit the names it
 touches.

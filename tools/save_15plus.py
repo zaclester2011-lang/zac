@@ -45,7 +45,7 @@ GROUPS = [
                       r'nagekeo|riung|alor|lembata|adonara|pantar|buyasuri|sumba|rote|'
                       r'savu|sabu|kupang|timor tengah|semau|ndana|ntt|ntb|timor-leste|'
                       r'laut[eé]m|atauro|jaco|atecru'),
-    ('Kalimantan (dropped)', r'kalimantan|kalbar|berau|kotabaru|derawan|maratua|'
+    ('Kalimantan (dropped — permanent, pass 127)', r'kalimantan|kalbar|berau|kotabaru|derawan|maratua|'
                              r'mempawah|nunukan|malinau|landak|barito|loksado|sebatik|'
                              r'banjar|karimata|kayong'),
     ('Sumatra', r'aceh|simeulue|sabang|banyak|rondo|weh|nias|mentawai|enggano|lahat|'
