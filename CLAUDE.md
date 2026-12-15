@@ -739,13 +739,14 @@ measured since.
 | `tools/score_la.py` | Scores an arbitrary region. **Kept for its shared machinery** — `measure()`, `km()`, the subject filters and the foliage guard — which `score_place.py` imports. The name is historical; it is not about Los Angeles |
 | `site/app.js` | `SCORED` holds the six hand-rated Crete anchors |
 | `expeditions/` | Hand-built itineraries, scored on the same scale |
+| ⭐ **`expeditions/sulawesi.md`** | **The Sulawesi route — 14 days, 15 water bodies, 5 at 17+, no internal flight.** Kendari hub: Labengki–Sombori (7 places), Wawonii (Tumburano 17), Muna–Buton (7). Carries the transport skeleton, the audit list and what to change if the dates move |
 | `expeditions/indonesia-scored-20.md` | **The Indonesia catalogue — 103 passes.** `## 📋 THE MASTER INDEX` at the foot is the authoritative list; everything above it is the evidence |
 | **`data/indonesia-15plus.csv`** | ⭐ **Start here for anything Indonesian.** Every place at 15+, one row each: `score, place, region, flagged, blocked`. **Generated — never edit it** |
 | `expeditions/INDONESIA-15PLUS.md` | The same list, readable. Also generated |
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 133
+### The Indonesia list, as of pass 134
 
 ⭐ **180 rows, 172 of them plannable.** 179 at 15+ — **5 at 18 · 8 at 17.5 · 21 at 17 · 40 at 16.5 · 34 at 16 · 39 at 15.5 · 32 at 15** — plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else.
@@ -789,6 +790,16 @@ Paisu Pok stays counted.
   score** — Ogomojolo's region read only "Central Sulawesi" for forty passes, and
   the first thing pinning it produced was the highway distance that cost it a
   point.
+
+  🔴 **`Moromaho 17.5` was REMOVED in pass 134 — it fails the water gate.** KKP's
+  marine research centre on the Wakatobi core zone: *"namanya Pulau Moromaho…
+  Semua aktivitas terlarang, tidak boleh dilakukan apa pun disana"* — all activity
+  forbidden, island edge to 500 m out. Impossibility is disqualifying, the Mata
+  Jitu case. ⚠️ **`Pulau Anano 17.5` is flagged and kept but not routed**: SIMAKSI
+  with a daily cap is worth points, not a problem, but **no route to it exists in
+  any source searched.** **Rule 69: routing a region audits it in a way scoring
+  never did** — Moromaho survived 134 passes and four flag reviews because every
+  one asked *how good is this place* and none asked *how do we get in*.
 
   ⭐ **Timor-Leste is mostly one island.** `Akrema` and `Atecru` are both on
   **Atauro**, which is itself an entry at 16.5 — three of six Timor-Leste rows on

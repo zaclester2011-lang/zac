@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **179 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **179 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7346,9 +7346,9 @@ scores corrected by hand — all six stated below the table.
 
 **Jaco Island** *(Lautém, Timor-Leste)* · **Padaido** *(Biak Numfor, Papua)* · **Sombori** *(Morowali)* · **Wayag** *(Raja Ampat)* ⚠️ · **Widi** *(Gane Timur Selatan, Halmahera Selatan)* ⚠️
 
-### 17.5 — 8
+### 17.5 — 7
 
-**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Misool** *(Raja Ampat)* · **Moromaho** *(Wakatobi, SE Sulawesi)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
+**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
 
 ### 17 — 21
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 179**
+### **TOTAL: 178**
 
 ### Below the bar, carried on Zac's instruction — 1
 
@@ -12493,3 +12493,87 @@ heading over the two.
 > cannot see a heading at all. Rule 56 said the columns must live in the data;
 > this is its mirror. **When a table mixes directions, split it. Never signal a
 > reversal with styling.**
+
+---
+
+## PASS 134 — ⭐ THE SULAWESI ROUTE BUILT. 🔴 MOROMAHO 17.5 FAILS THE WATER GATE
+
+Zac: *"morning lets start."* `expeditions/sulawesi.md` written — **14 days, 15
+water bodies, 5 at 17+, no internal flight.**
+
+### 🔴 Moromaho 17.5 removed — the water gate, not inconvenience
+
+Routing Wakatobi produced the finding. From the **KKP's own marine research
+centre** on the national park's core zone:
+
+> *"Zona inti terdapat di sebuah pulau kecil… namanya **Pulau Moromaho**…
+> Radiusnya dimulai dari garis terluar pulau hingga sekitar 500 meter.
+> **Semua aktivitas terlarang, tidak boleh dilakukan apa pun disana.**"*
+
+**All activity forbidden, island edge to 500 m out.** `CLAUDE.md`: *"if you
+cannot get in at all… it fails the Water column outright and the place is cut.
+Difficulty is earned; impossibility is disqualifying."* **It is the Mata Jitu
+case, and rule 60 governs: closed is a gate and nobody's to overrule.**
+
+Two supporting facts, neither needed: Moromaho is **60 km from Binongko**, and
+the only recorded 2026 crossing is two fishermen whose longboat engine failed and
+who were rescued in **Maluku** waters.
+
+**178 at 15+. The 17.5 band goes 8 → 7.**
+
+### ⚠️ Pulau Anano 17.5 flagged, kept, not routed
+
+Uninhabited white sand, and a **turtle nesting island** named by the park
+alongside Runduma, Tubuh-Tubuh and Moromaho. Park entry needs **SIMAKSI**,
+online, **with a daily cap and permits not always granted.**
+
+⭐ **The permit is not the problem — it is worth points.** Access band 5 is
+*"nothing in view, and a boat or permission is required"*, which is why Tumbatu
+scores 10. **The problem is that no route to Anano exists in any source
+searched**, Indonesian or English. It keeps 17.5 and comes off the itinerary
+until the Balai TN Wakatobi is asked directly.
+
+**Wakatobi is out of the route entirely:** FlyJaya flies Kendari–Wangi-Wangi
+twice weekly, the alternative is a **13-hour** ferry, and with Moromaho gone and
+Anano unreachable nothing scored there can be reached.
+
+### The clustering, which decided the route before anything was written
+
+Nine clusters across four arms with no joining road. **Nineteen of the fifty
+Sulawesi places and five of the ten at 17+ sit behind one airport — Kendari.**
+Banggai's two 17s are an east-arm flight away; Salando 17.5 is a separate trip
+from Palu. **Either would cost three days to gain one water body.**
+
+### What the route is
+
+| | |
+|---|---|
+| **Days 1–5** | **Labengki & Sombori** — 7 water bodies, **4 at 17+**, one boat trip operators already run. Sombori 18 is the highest score in Sulawesi and carries the hard crowd figure: **7,234 visitors in 2021, about 20 a day** |
+| **Days 6–8** | **Wawonii** — Tumburano 17, 4 h ferry each way, and the climb Zac called |
+| **Days 9–13** | **Muna & Buton** via Raha and Baubau — 7 water bodies |
+| **Day 14** | Out via Baubau |
+
+### 🔴 Two live facts recorded on the Wawonii leg
+
+**The season fights itself.** Wawonii's falls are **Nov–Mar for flow**, dry peak
+Jul–Sep. **The months that make the falls worth climbing are the months the roots
+are wet.** April is the compromise and the reason the leg sits early.
+
+**The nickel conflict is live, and the law is now on the island's side.**
+November 2025: the **Supreme Court rejected the review petitions** from the
+environment ministry and PT GKP, so revocation of its **707-hectare** forest-use
+permit stands. But residents say operations continued and occupied the site,
+**JATAM counts at least 44 residents criminalised**, and PT Bumi Konawe Mining is
+said to be moving in near settlements. No 2026 reporting found. The mining is
+south and east, the waterfall north. **Third nickel case in this catalogue after
+Raja Ampat and Weda Bay.**
+
+### Rule
+
+> **69. Routing a region audits it in a way scoring never did.** Moromaho sat at
+> 17.5 through **134 passes** and four separate flag reviews. Nothing found it,
+> because every one of those passes asked *how good is this place* and none asked
+> *how do we get in*. **The first attempt to put it in an itinerary killed it in
+> one search.** That is rule 32 working exactly as written — build the route, then
+> audit the names it lands on — and the corollary is sharper than the rule:
+> **a place nobody has tried to reach has not really been checked.**
