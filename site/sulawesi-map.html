@@ -1,0 +1,222 @@
+<title>Sulawesi must-visit map</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="A heat map of Sulawesi showing Zac's 24 must-visit water bodies, weighted by their score on the /20 Discovery-plus-Colour scale. The island is drawn as a schematic outline with glowing heat blobs over each cluster, and a sortable list beside it. It shows that nearly everything he wants sits in two clusters reachable from Kendari. Also known as the Sulawesi must-visit heat map or the Zac Sulawesi expedition map.">
+<style>
+/* Layout: a dark chart panel holding the island, with a ranked list beside it on wide screens and below it on narrow. */
+:root{
+  --bg:#f6f4ef; --fg:#171a1c; --muted:#5d6468; --line:#dcd7cd;
+  --panel:#0e1619; --panel-line:#1d2b30; --panel-fg:#cfe3e6;
+  --accent:#0d8f8f; --hot:#7af2e2; --warm:#2bb6a8; --cool:#176e79;
+  --flag:#c2703c; --dead:#8a5c5c;
+  --display:'Space Grotesk',system-ui,sans-serif; --body:'Inter',system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0a0f11; --fg:#e7edee; --muted:#8c9a9e; --line:#1e2a2d; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#0a0f11; --fg:#e7edee; --muted:#8c9a9e; --line:#1e2a2d; color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-family:var(--display);font-size:clamp(1.7rem,4vw,2.6rem);font-weight:600;letter-spacing:-.02em;margin:0;text-wrap:balance}
+.sub{color:var(--muted);margin:.4rem 0 0;max-width:62ch;font-size:.95rem}
+.stats{display:flex;flex-wrap:wrap;gap:0 2rem;margin:1.6rem 0 2rem;padding-block:1rem;border-block:1px solid var(--line)}
+.stat b{font-family:var(--display);font-size:1.5rem;font-weight:600;display:block;line-height:1.1;font-variant-numeric:tabular-nums}
+.stat span{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:var(--muted)}
+.grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:2rem;align-items:start}
+@media (max-width:860px){.grid{grid-template-columns:1fr}}
+.panel{background:var(--panel);border:1px solid var(--panel-line);border-radius:4px;padding:.75rem;position:relative}
+svg{display:block;width:100%;height:auto;max-width:100%}
+.key{display:flex;flex-wrap:wrap;gap:.35rem 1rem;padding:.7rem .4rem .2rem;font-size:.72rem;color:var(--panel-fg);font-family:var(--body)}
+.key i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:.35rem;vertical-align:-1px}
+.lst{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:3.1rem 1fr auto;gap:.8rem;align-items:baseline;
+  padding:.52rem .1rem;border-bottom:1px solid var(--line)}
+.sc{font-family:var(--display);font-weight:600;font-variant-numeric:tabular-nums;font-size:1rem;text-align:right}
+.nm{min-width:0}
+.nm b{font-weight:500}
+.nm small{display:block;color:var(--muted);font-size:.74rem;line-height:1.35}
+.pt{font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+.tag{font-size:.64rem;text-transform:uppercase;letter-spacing:.07em;padding:.08rem .34rem;border-radius:2px;margin-left:.35rem;white-space:nowrap}
+.t-out{background:color-mix(in srgb,var(--dead) 22%,transparent);color:var(--dead)}
+.t-lead{background:color-mix(in srgb,var(--flag) 20%,transparent);color:var(--flag)}
+.t-bar{background:color-mix(in srgb,var(--muted) 18%,transparent);color:var(--muted)}
+h2{font-family:var(--display);font-size:1rem;font-weight:600;letter-spacing:.02em;margin:0 0 .5rem}
+.note{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;max-width:72ch}
+.note b{color:var(--fg);font-weight:600}
+text{font-family:var(--body)}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap">
+
+<div class="wrap">
+  <h1>Sulawesi must-visit map</h1>
+  <p class="sub">Every water body on Zac's handwritten list, placed on the island and weighted by its score on the /20 scale. Kadadima and Patokan removed.</p>
+
+  <div class="stats">
+    <div class="stat"><b>24</b><span>places listed</span></div>
+    <div class="stat"><b>18</b><span>in the catalogue</span></div>
+    <div class="stat"><b>6</b><span>at 17 or above</span></div>
+    <div class="stat"><b>11</b><span>within reach of Kendari</span></div>
+    <div class="stat"><b>3</b><span>clusters hold 14</span></div>
+  </div>
+
+  <div class="grid">
+    <div>
+      <div class="panel">
+        <svg viewBox="0 0 740 850" role="img" aria-label="Schematic map of Sulawesi with heat points over the listed water bodies">
+          <defs>
+            <radialGradient id="h18"><stop offset="0%" stop-color="#7af2e2" stop-opacity=".95"/><stop offset="55%" stop-color="#2bb6a8" stop-opacity=".35"/><stop offset="100%" stop-color="#176e79" stop-opacity="0"/></radialGradient>
+            <radialGradient id="h17"><stop offset="0%" stop-color="#4fd9c8" stop-opacity=".8"/><stop offset="58%" stop-color="#2bb6a8" stop-opacity=".26"/><stop offset="100%" stop-color="#176e79" stop-opacity="0"/></radialGradient>
+            <radialGradient id="h16"><stop offset="0%" stop-color="#2bb6a8" stop-opacity=".6"/><stop offset="60%" stop-color="#1b8a93" stop-opacity=".18"/><stop offset="100%" stop-color="#176e79" stop-opacity="0"/></radialGradient>
+            <radialGradient id="h15"><stop offset="0%" stop-color="#1b8a93" stop-opacity=".45"/><stop offset="62%" stop-color="#176e79" stop-opacity=".12"/><stop offset="100%" stop-color="#176e79" stop-opacity="0"/></radialGradient>
+            <radialGradient id="hx"><stop offset="0%" stop-color="#c2703c" stop-opacity=".4"/><stop offset="60%" stop-color="#8a5c5c" stop-opacity=".12"/><stop offset="100%" stop-color="#8a5c5c" stop-opacity="0"/></radialGradient>
+          </defs>
+
+          <rect width="740" height="850" fill="#0e1619"/>
+          <g stroke="#152227" stroke-width="1">
+            <path d="M0 120H740M0 220H740M0 320H740M0 420H740M0 520H740M0 620H740M0 720H740"/>
+            <path d="M100 0V850M200 0V850M300 0V850M400 0V850M500 0V850M600 0V850M700 0V850"/>
+          </g>
+
+          <!-- Sulawesi, schematic outline. Equirectangular: x=(lon-118.4)*100, y=(2.2-lat)*100 -->
+          <path d="M680 70 L610 80 L540 120 L460 130 L380 120 L300 100 L240 90 L180 120 L150 190
+                   L140 250 L120 310 L80 360 L70 430 L60 500 L60 570 L90 650 L110 720 L170 790
+                   L210 770 L190 700 L200 630 L220 560 L230 490 L260 460 L300 480 L300 540
+                   L290 610 L320 670 L370 790 L410 820 L450 780 L440 710 L410 650 L380 590
+                   L360 550 L400 510 L450 470 L500 440 L540 420 L580 360 L520 310 L450 290
+                   L380 280 L320 290 L270 330 L230 310 L190 290 L170 240 L200 200 L280 170
+                   L360 180 L440 190 L520 200 L600 160 L660 100 Z"
+                fill="#15262b" stroke="#2a4248" stroke-width="2" stroke-linejoin="round"/>
+
+          <!-- heat layer -->
+          <g>
+            <circle cx="392" cy="692" r="92" fill="url(#h18)"/>
+            <circle cx="422" cy="772" r="100" fill="url(#h17)"/>
+            <circle cx="468" cy="835" r="62" fill="url(#h16)"/>
+            <circle cx="510" cy="383" r="78" fill="url(#h17)"/>
+            <circle cx="476" cy="320" r="60" fill="url(#h16)"/>
+            <circle cx="410" cy="928" r="54" fill="url(#h15)"/>
+            <circle cx="272" cy="640" r="52" fill="url(#h15)"/>
+            <circle cx="135" cy="295" r="48" fill="url(#h15)"/>
+            <circle cx="350" cy="260" r="44" fill="url(#h15)"/>
+            <circle cx="148" cy="520" r="44" fill="url(#h15)"/>
+          </g>
+
+          <g font-size="12.5" fill="#cfe3e6">
+            <!-- SOMBORI / MOROWALI -->
+            <circle cx="392" cy="692" r="6.5" fill="#7af2e2"/>
+            <text x="404" y="688" font-weight="600">Sombori 18</text>
+            <text x="404" y="703" fill="#8fb3b8" font-size="11">Gua Allo 17 · Goa Berlian 15.5</text>
+
+            <!-- LABENGKI -->
+            <circle cx="422" cy="772" r="6" fill="#4fd9c8"/>
+            <text x="434" y="768" font-weight="600">Laguna Tobelo 17.5</text>
+            <text x="434" y="783" fill="#8fb3b8" font-size="11">Mahumalalang 17 · Twin Lagoon 16</text>
+            <text x="434" y="796" fill="#8fb3b8" font-size="11">Gua Kolam Renang 15</text>
+
+            <!-- WAWONII -->
+            <circle cx="468" cy="828" r="5.5" fill="#4fd9c8"/>
+            <text x="480" y="832" font-weight="600">Tumburano 17</text>
+
+            <!-- BANGGAI LAUT -->
+            <circle cx="510" cy="383" r="5.5" fill="#4fd9c8"/>
+            <text x="522" y="380" font-weight="600">Tanjung Gundul 17</text>
+            <text x="522" y="395" fill="#8fb3b8" font-size="11">Paisu Pok 13</text>
+
+            <!-- LUWUK / BANGGAI -->
+            <circle cx="476" cy="320" r="5" fill="#2bb6a8"/>
+            <text x="470" y="310" text-anchor="end" font-weight="600">Mokokawa 16</text>
+            <text x="470" y="296" text-anchor="end" fill="#8fb3b8" font-size="11">Pulo Dua 15.5</text>
+
+            <!-- MUNA / BUTON -->
+            <circle cx="410" cy="915" r="5" fill="#1b8a93"/>
+            <text x="398" y="912" text-anchor="end" font-weight="600">Danau Moko 15</text>
+            <text x="398" y="927" text-anchor="end" fill="#8fb3b8" font-size="11">Lohia 15 · Lakadao 15.5</text>
+
+            <!-- KOLAKA -->
+            <circle cx="272" cy="640" r="5" fill="#1b8a93"/>
+            <text x="260" y="644" text-anchor="end" font-weight="600">Danau Biru Kolaka 15.5</text>
+
+            <!-- DONGGALA -->
+            <circle cx="135" cy="295" r="5" fill="#1b8a93"/>
+            <text x="147" y="292" font-weight="600">Pusentasi 15</text>
+
+            <!-- TOGEAN -->
+            <circle cx="350" cy="258" r="5" fill="#1b8a93"/>
+            <text x="350" y="243" text-anchor="middle" font-weight="600">Karina 15.5</text>
+            <text x="350" y="230" text-anchor="middle" fill="#8fb3b8" font-size="11">+ Togean boat route</text>
+
+            <!-- TORAJA / ENREKANG -->
+            <circle cx="148" cy="520" r="5" fill="#c2703c"/>
+            <text x="160" y="517" font-weight="600" fill="#e0a476">Tilanga · Lagandang</text>
+            <text x="160" y="531" fill="#a3785c" font-size="11">unscored leads</text>
+
+            <!-- MORAMO -->
+            <circle cx="420" cy="822" r="4.5" fill="#8a5c5c"/>
+            <text x="408" y="845" text-anchor="end" font-size="11" fill="#b08585">Moramo — not in</text>
+
+            <!-- KAMUMU -->
+            <circle cx="466" cy="327" r="4.5" fill="#8a5c5c"/>
+            <text x="478" y="340" font-size="11" fill="#b08585">Kamumu — cut 13.5</text>
+
+            <!-- KENDARI gateway -->
+            <path d="M452 800 l-9 -5 9 -5 z" fill="#f0c674"/>
+            <text x="466" y="801" font-size="11.5" fill="#f0c674" font-weight="600">KENDARI</text>
+          </g>
+
+          <text x="24" y="820" font-size="11" fill="#5c7479">Schematic outline — positions approximate, not for navigation</text>
+        </svg>
+        <div class="key">
+          <span><i style="background:#7af2e2"></i>18</span>
+          <span><i style="background:#4fd9c8"></i>17–17.5</span>
+          <span><i style="background:#2bb6a8"></i>16–16.5</span>
+          <span><i style="background:#1b8a93"></i>15–15.5</span>
+          <span><i style="background:#c2703c"></i>unscored lead</span>
+          <span><i style="background:#8a5c5c"></i>rejected by the scale</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h2>The list, as it stands</h2>
+      <div class="lst">
+        <div class="row"><div class="sc">18</div><div class="nm"><b>Sombori</b><small>Morowali</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">17.5</div><div class="nm"><b>Laguna Tobelo</b><small>Labengki</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">17</div><div class="nm"><b>Air Terjun Tumburano</b><small>Wawonii — the climb</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">17</div><div class="nm"><b>Laguna Mahumalalang</b><small>Labengki</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">17</div><div class="nm"><b>Gua Allo</b><small>Sombori</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">17</div><div class="nm"><b>Pantai Tanjung Gundul</b><small>Banggai Laut</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">16</div><div class="nm"><b>Twin Lagoon</b><small>Labengki</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">16</div><div class="nm"><b>Air Terjun Mokokawa</b><small>Banggai</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">15.5</div><div class="nm"><b>Danau Biru Kolaka</b><small>Walasiho, Kolaka Utara</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">15.5</div><div class="nm"><b>Pantai Lakadao</b><small>Buton Selatan</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">15.5</div><div class="nm"><b>Goa Berlian</b><small>Sombori</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">15.5</div><div class="nm"><b>Pulo Dua</b><small>Banggai</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">15.5</div><div class="nm"><b>Pantai Karina</b> <span class="tag t-bar">⚠ 6-yr sources</span><small>Pulau Carina, Togean</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">15</div><div class="nm"><b>Danau Moko</b> <span class="tag t-bar">⚠ crocodile</span><small>Tongkuno, Muna — the resident turtle</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">15</div><div class="nm"><b>Danau Ubur-Ubur Lohia</b><small>Muna — jellyfish lake</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">15</div><div class="nm"><b>Gua Kolam Renang</b><small>Labengki Kecil</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">15</div><div class="nm"><b>Pusentasi</b><small>Towale, Donggala</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">13</div><div class="nm"><b>Danau Paisu Pok</b> <span class="tag t-bar">below bar</span><small>Banggai Kepulauan — carried on your say-so</small></div><div class="pt">Central</div></div>
+      </div>
+
+      <h2 style="margin-top:1.8rem">Unscored leads — you wrote “15?”</h2>
+      <div class="lst">
+        <div class="row"><div class="sc">?</div><div class="nm"><b>Kolam Alam Tilanga</b> <span class="tag t-lead">lead</span><small>Tana Toraja</small></div><div class="pt">South</div></div>
+        <div class="row"><div class="sc">?</div><div class="nm"><b>Air Terjun Lagandang</b> <span class="tag t-lead">lead</span><small>Enrekang</small></div><div class="pt">South</div></div>
+        <div class="row"><div class="sc">?</div><div class="nm"><b>Air Terjun Biara</b> <span class="tag t-lead">lead</span><small>not in the catalogue at all</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">?</div><div class="nm"><b>Air Terjun Laumarang</b> <span class="tag t-lead">lead</span><small>not in the catalogue at all</small></div><div class="pt">Central</div></div>
+      </div>
+
+      <h2 style="margin-top:1.8rem">On your list, rejected by the scale</h2>
+      <div class="lst">
+        <div class="row"><div class="sc">—</div><div class="nm"><b>Air Terjun Moramo</b> <span class="tag t-out">not in</span><small>“tidak semua kolam di Moramo aman untuk berenang”</small></div><div class="pt">South East</div></div>
+        <div class="row"><div class="sc">13.5</div><div class="nm"><b>Air Terjun Kamumu</b> <span class="tag t-out">cut</span><small>Luwuk Utara — “may fail the gate”</small></div><div class="pt">Central</div></div>
+      </div>
+    </div>
+  </div>
+
+  <p class="note"><b>What the map shows.</b> Three clusters hold fourteen of the eighteen scored places. <b>Labengki</b> and <b>Sombori</b> sit an hour apart by speedboat and carry seven between them, including the 18 and the 17.5. <b>Wawonii</b>, <b>Muna</b> and <b>Buton</b> add five more, all from Kendari. Everything else is single points: Banggai and Pulo Dua need a flight to Luwuk, Pusentasi is a Palu trip, Karina is the Togeans, and Toraja is the far south-west. <b>Positions are approximate and the outline is schematic</b> — this is for seeing the shape of the trip, not for navigating.</p>
+</div>
