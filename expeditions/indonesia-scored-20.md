@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7354,9 +7354,9 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben Kecil** *(Yeben, Raja Ampat)*
 
-### 16.5 — 40
+### 16.5 — 39
 
-**Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(below the cliff between Lombonga and Walandano, Balaesang Tanjung)* ⚠️ · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
 ### 16 — 34
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 178**
+### **TOTAL: 177**
 
 ### Below the bar, carried on Zac's instruction — 1
 
@@ -12646,3 +12646,102 @@ in a north-west trip that this catalogue has not built.
 > department publishing that regency's attractions and not listing the place is
 > specific** — it is the one body whose silence is informative, because listing
 > it is its job. Say *which* source is silent, never just that nothing was found.
+
+---
+
+## PASS 136 — KEKEO REMOVED · ⭐ "GOA MAOBU" IS DANAU MAOBU · DANAU TOBA SCORES 8
+
+Zac: *"remove it please rate two places goa maobu and danau toba."*
+
+### Pantai Kekeo 16.5 — removed
+
+Four signals, and the fourth was mine. One 2015 blog unduplicated after two
+searches; **the Dinas Pariwisata of Central Sulawesi listing Labuana, Opa and
+Walandano either side of it and not Kekeo**; Zac unable to find it on any map;
+and 🔴 **its two reference villages are in different districts** — Walandano is
+Balaesang **Tanjung**, Lombonga is **Balaesang** — so the location line pass 135
+wrote into the index was itself unstable.
+
+**A 16.5 resting on a place nobody can point to.** Removed on Zac's word.
+**177 at 15+.**
+
+*Where to look if it is ever worth another try: the ~8.5 km of coast between*
+*Walandano **0.11626°S, 119.73734°E** and Lombonga **0.13220°S, 119.81211°E**.*
+
+### ⭐ "Goa Maobu" is Danau Maobu — the same water, and it is already in
+
+**Not a new place.** Sources use *goa*, *gua*, *pemandian* and *danau*
+interchangeably for one site in **Desa Lalibo, Mawasangka Tengah, Buton Tengah**:
+
+| | |
+|---|---|
+| GenPI | **"Danau Maobu"** — *"air… akan terasa payau karena campuran antara air tawar dan asin"*, from **Laut Flores** seeping in |
+| Parentsguide | **"Gua Maobu"** — *"warnanya biru dan sangat bersih"*, pool **5–8 m** deep |
+| Both | A karst basin **20–30 m across**, beside **Pantai Maobu** — not a large cave |
+
+**This is the Papaliseran / Belakang Wamar pattern**, and catching it *before* the
+name entered the index is the system working rather than failing. **Danau Maobu
+stays at 16 with one entry**, its region now pinned from "Buton Tengah" to **Desa
+Lalibo, Mawasangka Tengah**, and the name widened to **Danau Maobu / Goa Maobu**
+so the next person searching either word lands on the same row.
+
+⚠️ **Its crocodile flag is confirmed by this research, not weakened.** Two
+independent sources now state the water is brackish with the **Flores Sea** — the
+exact basis on which `CLAUDE.md` upgraded the flag, Maobu being in **Danau Fotu's
+own subdistrict**.
+
+🔴 **One genuinely new lead, and it is a serious one: "Gua Maobu Besar."** A
+visitor reports a *larger* Maobu cave reached by a **25-metre vertical descent on
+rope**. If that holds up it is an Access band 4–5 arrival. **A lead, not an
+entry** — rule 34.
+
+### 🔴 Danau Toba — Discovery 3 · Colour 5 · **8**
+
+The most famous lake in Indonesia, and it is not close.
+
+**Colour 5.** `CLAUDE.md`'s second Colour question is clarity, and names the
+mechanism: *"Check for plankton, algal blooms or river sediment — Mafia's whale
+sharks score 4 precisely because plankton-rich water is grey-green by
+definition."* Toba is eutrophic by the numbers:
+
+| | |
+|---|---|
+| Floating fish cages *(KJA)* | ⭐ **~10,000**, against LIPI's recommended carrying capacity of **543** — **eighteen times over** |
+| Growth | 2,845 units *(2005)* → 5,612 *(2007)* → 6,269 *(2009)* → ~10,000 *(2020)* |
+| Production | Over the 10,000 t/yr ceiling set by a North Sumatra governor's decree |
+| Measured | A 2023 study finds **high BOD and COD** — heavy organic loading from feed and fish waste. A 2025 paper adds phosphorus from cages **and hotels** |
+| Reported effect | Validnews 2018: visitors put off by *"air yang keruh"* — **murky water** |
+
+And it is **505 m deep**, so even a clean Toba reads navy: *"deep water goes navy
+whatever the bottom."* **5 is the Uzi rung — mangrove and seaweed farming — not
+the Elsinore floor.** It is still water you can swim in; it is not turquoise and
+nobody claims it is.
+
+**Discovery 3.** Towns on the shore — Parapat, Tuk Tuk, Samosir — hotels,
+restaurants, scheduled ferries, and status as a **government "Super Priority
+Destination"** with national tourism investment behind it. **Access band 1:**
+*"A town, hotels, restaurants or a resort in view. Somebody sells this place."*
+**Build 4.** *(Annual visitor figures were not found — the searches returned
+pollution research, not tourism statistics — so Crowd is numerically unproven.
+Access and Build settle it without Crowd.)*
+
+> **3 + 5 = 8.** **Seven points below the bar.** Not added.
+
+⭐ **Worth stating why this is a useful result rather than an obvious one.**
+`CLAUDE.md`'s Discovery question 4 asks *"is it famous? If it is, and you have
+found no crowds, you have not looked hard enough."* **Toba is the inverse test:
+the most famous lake in the country, and the scale puts it at 8.** Fame does not
+convert, and a scale that flattered Toba would be measuring the wrong thing.
+
+*(The Toba basin is not empty, though: **Air Terjun Limbong**, on Samosir, is
+already in the catalogue at **15** — the one thing in the caldera that clears.)*
+
+### Rule
+
+> **71. Check the supplied name against the index before researching it, not
+> after.** "Goa Maobu" was researched as a new place and turned out to be
+> **Danau Maobu**, already held at 16 — the same karst basin at Lalibo, described
+> with a different noun. Thirty minutes of searching would have been a grep.
+> **The index is the first search, every time**, and the check has to be on the
+> *water*, not the name: *goa*, *gua*, *danau*, *pemandian* and *telaga* are used
+> interchangeably across Indonesian sources for the same body of water.

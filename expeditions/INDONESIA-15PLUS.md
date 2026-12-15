@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**178 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-15.
+**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-15.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -17,11 +17,11 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 7 |
 | **17** | 21 |
-| **16.5** | 40 |
+| **16.5** | 39 |
 | **16** | 34 |
 | **15.5** | 39 |
 | **15** | 32 |
-| **TOTAL** | **178** |
+| **TOTAL** | **177** |
 
 ---
 
@@ -67,7 +67,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben Kecil  —  *Yeben, Raja Ampat*
 
-## 16.5 — 40
+## 16.5 — 39
 
 - Atauro  —  *Atauro, Timor-Leste*
 - Batu Dinding  —  *Kampar, Riau*
@@ -81,7 +81,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Palambak  —  *Pulau Banyak*
 - Pantai Ena Bhala  —  *Keo Tengah, Nagekeo*
 - Pantai Harlem  —  *Jayapura, Papua*
-- Pantai Kekeo  —  *below the cliff between Lombonga and Walandano, Balaesang Tanjung*  ⚠️ **flagged — see the pass that scored it**
 - Pantai Komang  —  *Enggano, Bengkulu*
 - Pantai Metro / Madwaer  —  *Pulau Kisar*
 - Pantai Oirata  —  *Pulau Kisar*
