@@ -13718,3 +13718,82 @@ this trip is not a finding that the Togeans are poor.*
 > standing** — one scored place, five unscored lines and a crocodile population.
 > **A recommendation that survives its own correction was argued on the right
 > grounds; one that does not was argued on the convenient ones.**
+
+---
+
+## PASS 152 — ⭐ THE KARST HE LOVES IS SOMBORI. BOLILANGA HAS A RESORT ON IT
+
+Zac: ***"i feel i should remove it but i love how one bit of it looks like raja
+ampat and sombori."***
+
+**The instinct was pointing at the right part of the sheet.** The Raja-Ampat
+bit of the Togeans is the karst — **Katupat & Bolilanga** and the *"deep
+turquoise cliff and cave spots between Katupat and Bolilanga"* — and those are
+**exactly the lines the scale had never looked at.** So they were looked at.
+
+### 🔴 Pulau Bolilanga — Discovery ~4. There is a resort on it
+
+**Bolilanga Island Resort**, address *"Bolilanga Island, Togean Islands,
+Katupat, Kabupaten Tojo Una-Una"*. **Restaurant and café, beach access, garden,
+sea-view rooms with balconies and private bathrooms. $46–133 a night**, listed
+on Booking, Tripadvisor, Tiket, Skyscanner and Google Hotels, with 2025–26
+prices.
+
+> **It is a small island with a resort on it.** That is Build 3–4 and it is the
+> **Bawe** shape exactly — and the **Malenge ruling** in the same breath:
+> ***"a place people stay, not a place you find."*** **By rule 72 Colour was not
+> researched: at Discovery 4 even a perfect 9 gives 13.** Not added.
+
+⚠️ **And the water evidence contradicts itself.** One review calls the
+snorkelling *"sangat bagus, dengan banyak ikan dan terumbu berwarna-warni"*;
+another says the location is beautiful **but *"tidak ada terumbu karang di
+dekatnya"*** — no reef nearby — and that staff offered no boat trips to other
+spots.
+
+### 🔴 Katupat — a village with hotels, from $56
+
+Tripadvisor runs a *"Hotels in Katupat"* page. It is the **departure village for
+the lake boats** and the resort's own postal address. **Build 3. Not added.**
+
+### ⚪ The cliff-and-cave spots — unscorable, not cut
+
+The *"mini Raja Ampat"* claim traces to **one blogger**, describing ***"sebuah
+teluk kecil yang berisikan pulau-pulau karst kecil tersebar"*** — a small bay
+with scattered karst islets — plus a view *"dari atas pulau"*. **One sentence,
+one source.** This file's own history says a single undated sentence no longer
+*cuts* anything; it does not *create* an entry either. **Kabalutan treatment:
+unscorable, not cut.**
+
+### ⭐ And here is the finding that actually answers him
+
+**The same sources that call a Togean bay "mini Raja Ampat" use the identical
+words for two places already on his list.**
+
+| | What the Indonesian travel press calls it |
+|---|---|
+| **Pulau Sombori 18** | ***"Raja Ampat dari Sulawesi"*** — *"pulau-pulau kecil berbatu karst yang tersebar di atas laut jernih"* |
+| **Pulau Labengki 17.5** | ***"Mini Raja Ampat"*** — *"gugusan batu karangnya dan pulau-pulau kecil yang muncul seperti lukisan di atas air"* |
+| **A small bay in the Togeans** | *"sekilas tempat ini mirip Raja Ampat"* — **one blog** |
+
+🔴 **He is not choosing between the karst and dropping Togean. The karst he
+loves is the 18 and the 17.5 he already has** — from Kendari, with nothing built
+on them, no fee, and no crocodile population. **Sombori scores 18 because it is
+that landscape with none of the things the Togean version comes with.**
+
+> **The recommendation: remove it.** Not because the Togeans are poor, and not
+> on travel time — **because the one thing he named as the reason to keep it is
+> the thing Sombori and Labengki already are, better, closer and safer.**
+> **`Pantai Karina 15.5` is still in the index and still his call** — pass 148
+> said *"it is not being removed on my say-so"* and that stands.
+
+### Rule
+
+> **84. When he says he loves one specific thing about a place, score that
+> thing — and then check whether something already on the list is the same
+> thing.** Four passes argued about Togean on Karina, the crocodiles and the
+> boat times, and **not one of them looked at the karst**, which is the only
+> part he ever said he wanted. Scoring it took two searches and produced a
+> resort on Bolilanga, a hotel page for Katupat, and the discovery that
+> ***"mini Raja Ampat" is the stock phrase for Sombori and Labengki too.***
+> **The question was never "is Togean good enough" — it was "is Togean giving
+> him anything he has not already got."**

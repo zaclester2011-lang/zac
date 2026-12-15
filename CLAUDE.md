@@ -819,6 +819,26 @@ Togeans are poor.
 > survives its own correction was argued on the right grounds; one that does not
 > was argued on the convenient ones.
 
+⭐ **Pass 152 scored the Togean karst — the one thing Zac said he loved about
+it — and it settles the question.** **`Pulau Bolilanga` has a resort on it**:
+Bolilanga Island Resort, restaurant and café, sea-view rooms, **$46–133 a
+night**, on Booking, Tripadvisor, Tiket and Google Hotels with 2025–26 prices.
+**Discovery ~4 — the Bawe shape and the Malenge ruling**, *"a place people stay,
+not a place you find"*; by rule 72 Colour was not researched. **`Katupat` is a
+village with hotels from $56.** The *"cliff and cave spots"* trace to **one blog
+sentence** and are **unscorable, not cut** — the Kabalutan treatment. 🔴 **And
+the phrase "mini Raja Ampat" is the stock description of `Sombori 18` (*"Raja
+Ampat dari Sulawesi"*) and `Labengki 17.5` (*"Mini Raja Ampat"*)** — both on his
+sheet, from Kendari, nothing built, no crocodile population. **Sombori scores 18
+because it is that landscape without what the Togean version comes with.**
+
+> **84. When he says he loves one specific thing about a place, score that
+> thing — and then check whether something already on the list is the same
+> thing.** Four passes argued Togean on Karina, crocodiles and boat times and
+> **none looked at the karst**, the only part he ever said he wanted. **The
+> question was never "is Togean good enough" but "is Togean giving him anything
+> he has not already got."**
+
 **Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
 pass 126 — all three his call. **The rows are never deleted, only relabelled.**
 Paisu Pok stays counted.
