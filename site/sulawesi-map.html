@@ -43,7 +43,10 @@ svg{display:block;width:100%;height:auto;max-width:100%}
 .t-out{background:color-mix(in srgb,var(--dead) 22%,transparent);color:var(--dead)}
 .t-lead{background:color-mix(in srgb,var(--flag) 20%,transparent);color:var(--flag)}
 .t-bar{background:color-mix(in srgb,var(--muted) 18%,transparent);color:var(--muted)}
-h2{font-family:var(--display);font-size:1rem;font-weight:600;letter-spacing:.02em;margin:0 0 .5rem}
+h2{font-family:var(--display);font-size:1rem;font-weight:600;letter-spacing:.02em;margin:0 0 .3rem}
+.hint{color:var(--muted);font-size:.78rem;margin:0 0 .6rem;max-width:56ch;line-height:1.45}
+.nm small em{font-style:normal;color:var(--flag)}
+.nm small b{font-weight:600;color:var(--fg)}
 .note{margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;max-width:72ch}
 .note b{color:var(--fg);font-weight:600}
 text{font-family:var(--body)}
@@ -52,14 +55,14 @@ text{font-family:var(--body)}
 
 <div class="wrap">
   <h1>Sulawesi must-visit map</h1>
-  <p class="sub">Every water body on Zac's handwritten list, placed on the island and weighted by its score on the /20 scale. Kadadima and Patokan removed.</p>
+  <p class="sub">Everything on Zac's handwritten sheet, placed on the island and weighted by its score on the /20 scale — the named places in one run, highest first, and the Togean block kept separate because he wrote it as a route with no scores. Kadadima and Patokan removed.</p>
 
   <div class="stats">
-    <div class="stat"><b>24</b><span>places listed</span></div>
+    <div class="stat"><b>24</b><span>named places</span></div>
     <div class="stat"><b>18</b><span>in the catalogue</span></div>
     <div class="stat"><b>6</b><span>at 17 or above</span></div>
-    <div class="stat"><b>11</b><span>within reach of Kendari</span></div>
-    <div class="stat"><b>3</b><span>clusters hold 14</span></div>
+    <div class="stat"><b>9</b><span>Togean lines</span></div>
+    <div class="stat"><b>1</b><span>of those scored</span></div>
   </div>
 
   <div class="grid">
@@ -146,7 +149,7 @@ text{font-family:var(--body)}
             <!-- TOGEAN -->
             <circle cx="350" cy="258" r="5" fill="#1b8a93"/>
             <text x="350" y="243" text-anchor="middle" font-weight="600">Karina 15.5</text>
-            <text x="350" y="230" text-anchor="middle" fill="#8fb3b8" font-size="11">+ Togean boat route</text>
+            <text x="350" y="230" text-anchor="middle" fill="#8fb3b8" font-size="11">Togean block — 9 lines, 1 scored</text>
 
             <!-- TORAJA / ENREKANG -->
             <circle cx="148" cy="520" r="5" fill="#c2703c"/>
@@ -180,7 +183,8 @@ text{font-family:var(--body)}
     </div>
 
     <div>
-      <h2>The list, as it stands</h2>
+      <h2>Everything you wrote, in order</h2>
+      <p class="hint">Twenty-four named places, ranked on the catalogue's number — not the one on the sheet. Where the two disagree, the sheet's figure is shown underneath.</p>
       <div class="lst">
         <div class="row"><div class="sc">18</div><div class="nm"><b>Sombori</b><small>Morowali</small></div><div class="pt">Central</div></div>
         <div class="row"><div class="sc">17.5</div><div class="nm"><b>Laguna Tobelo</b><small>Labengki</small></div><div class="pt">South East</div></div>
@@ -194,29 +198,37 @@ text{font-family:var(--body)}
         <div class="row"><div class="sc">15.5</div><div class="nm"><b>Pantai Lakadao</b><small>Buton Selatan</small></div><div class="pt">South East</div></div>
         <div class="row"><div class="sc">15.5</div><div class="nm"><b>Goa Berlian</b><small>Sombori</small></div><div class="pt">Central</div></div>
         <div class="row"><div class="sc">15.5</div><div class="nm"><b>Pulo Dua</b><small>Banggai</small></div><div class="pt">Central</div></div>
-        <div class="row"><div class="sc">15.5</div><div class="nm"><b>Pantai Karina</b> <span class="tag t-bar">⚠ 6-yr sources</span><small>Pulau Carina, Togean</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">15.5</div><div class="nm"><b>Pantai Karina</b> <span class="tag t-bar">⚠ 6-yr sources</span><small>Pulau Carina, Togean — also in the Togean block below</small></div><div class="pt">Central</div></div>
         <div class="row"><div class="sc">15</div><div class="nm"><b>Danau Moko</b> <span class="tag t-bar">⚠ crocodile</span><small>Tongkuno, Muna — the resident turtle</small></div><div class="pt">South East</div></div>
         <div class="row"><div class="sc">15</div><div class="nm"><b>Danau Ubur-Ubur Lohia</b><small>Muna — jellyfish lake</small></div><div class="pt">South East</div></div>
         <div class="row"><div class="sc">15</div><div class="nm"><b>Gua Kolam Renang</b><small>Labengki Kecil</small></div><div class="pt">South East</div></div>
         <div class="row"><div class="sc">15</div><div class="nm"><b>Pusentasi</b><small>Towale, Donggala</small></div><div class="pt">Central</div></div>
-        <div class="row"><div class="sc">13</div><div class="nm"><b>Danau Paisu Pok</b> <span class="tag t-bar">below bar</span><small>Banggai Kepulauan — carried on your say-so</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">15?</div><div class="nm"><b>Kolam Alam Tilanga</b> <span class="tag t-lead">lead</span><small>Tana Toraja — found in the South Sulawesi search, never scored</small></div><div class="pt">South</div></div>
+        <div class="row"><div class="sc">15?</div><div class="nm"><b>Air Terjun Lagandang</b> <span class="tag t-lead">lead</span><small>Enrekang — found in the South Sulawesi search, never scored</small></div><div class="pt">South</div></div>
+        <div class="row"><div class="sc">15?</div><div class="nm"><b>Air Terjun Biara</b> <span class="tag t-lead">lead</span><small>not in the catalogue at all — yours</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">15?</div><div class="nm"><b>Air Terjun Laumarang</b> <span class="tag t-lead">lead</span><small>not in the catalogue at all — yours</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">13.5</div><div class="nm"><b>Air Terjun Kamumu</b> <span class="tag t-out">cut</span><small>Luwuk Utara — “may fail the gate”. <em>You wrote 15</em></small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">13</div><div class="nm"><b>Danau Paisu Pok</b> <span class="tag t-bar">below bar</span><small>Banggai Kepulauan — carried on your say-so. <em>You wrote 15</em></small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">—</div><div class="nm"><b>Air Terjun Moramo</b> <span class="tag t-out">not in</span><small>“tidak semua kolam di Moramo aman untuk berenang”. <em>You wrote 15</em></small></div><div class="pt">South East</div></div>
       </div>
 
-      <h2 style="margin-top:1.8rem">Unscored leads — you wrote “15?”</h2>
+      <h2 style="margin-top:2rem">The Togean block</h2>
+      <p class="hint">The fourth sheet, written as a boat route with no scores beside it. Nine lines; one is a catalogue entry. In the order you wrote them.</p>
       <div class="lst">
-        <div class="row"><div class="sc">?</div><div class="nm"><b>Kolam Alam Tilanga</b> <span class="tag t-lead">lead</span><small>Tana Toraja</small></div><div class="pt">South</div></div>
-        <div class="row"><div class="sc">?</div><div class="nm"><b>Air Terjun Lagandang</b> <span class="tag t-lead">lead</span><small>Enrekang</small></div><div class="pt">South</div></div>
-        <div class="row"><div class="sc">?</div><div class="nm"><b>Air Terjun Biara</b> <span class="tag t-lead">lead</span><small>not in the catalogue at all</small></div><div class="pt">Central</div></div>
-        <div class="row"><div class="sc">?</div><div class="nm"><b>Air Terjun Laumarang</b> <span class="tag t-lead">lead</span><small>not in the catalogue at all</small></div><div class="pt">Central</div></div>
-      </div>
-
-      <h2 style="margin-top:1.8rem">On your list, rejected by the scale</h2>
-      <div class="lst">
-        <div class="row"><div class="sc">—</div><div class="nm"><b>Air Terjun Moramo</b> <span class="tag t-out">not in</span><small>“tidak semua kolam di Moramo aman untuk berenang”</small></div><div class="pt">South East</div></div>
-        <div class="row"><div class="sc">13.5</div><div class="nm"><b>Air Terjun Kamumu</b> <span class="tag t-out">cut</span><small>Luwuk Utara — “may fail the gate”</small></div><div class="pt">Central</div></div>
+        <div class="row"><div class="sc">14.5</div><div class="nm"><b>Talatako &amp; Malenge island maze</b> <span class="tag t-out">cut</span><small>Malenge cut on cottages and village homestays; the 1,800 m walkway is a village causeway</small></div><div class="pt">Togean</div></div>
+        <div class="row"><div class="sc">—</div><div class="nm"><b>Pulau Papan</b> <span class="tag t-lead">unscored</span><small>the causeway village itself</small></div><div class="pt">Togean</div></div>
+        <div class="row"><div class="sc">—</div><div class="nm"><b>Katupat &amp; Bolilanga karst islets</b> <span class="tag t-lead">unscored</span><small>never looked at</small></div><div class="pt">Togean</div></div>
+        <div class="row"><div class="sc">14</div><div class="nm"><b>Mariona jellyfish lake</b> <span class="tag t-out">cut</span><small>“ditumbuhi pepohonan mangrove, membuat warna <b>hijau menjadi sangat dominan</b>”</small></div><div class="pt">Togean</div></div>
+        <div class="row"><div class="sc">15.5</div><div class="nm"><b>Karina beach</b><small>the only entry in the block — same island as Mariona</small></div><div class="pt">Togean</div></div>
+        <div class="row"><div class="sc">—</div><div class="nm"><b>Pasir Timbul</b> <span class="tag t-lead">unscored</span><small>a <em>fourth</em> Pasir Timbul — the catalogue's three are Raja Ampat, Minahasa Utara and Labuan Bajo</small></div><div class="pt">Togean</div></div>
+        <div class="row"><div class="sc">—</div><div class="nm"><b>Turquoise cliff &amp; cave spots</b> <span class="tag t-lead">unscored</span><small>between Katupat and Bolilanga</small></div><div class="pt">Togean</div></div>
+        <div class="row"><div class="sc">—</div><div class="nm"><b>California reef hotel</b> <span class="tag t-out">removed</span><small>Pulau California — struck out, it held a 15 the file says it never earned</small></div><div class="pt">Togean</div></div>
+        <div class="row"><div class="sc">—</div><div class="nm"><b>Wakai rainforest waterfall hike</b> <span class="tag t-lead">unscored</span><small>the arrival port</small></div><div class="pt">Togean</div></div>
       </div>
     </div>
   </div>
+
+  <p class="note"><b>The Togean block is a route, not a score list</b> — and that is a legitimate way to treat an archipelago, but it should be said out loud that <b>the scale rejected three of the nine lines</b>: Malenge on cottages and homestays, Mariona on mangrove-green water, and Pulau California because it was carrying a score the file says it never earned. The <b>Pasir Timbul</b> you wrote is a fourth one — the catalogue holds three, and none of them is in the Togeans. About twenty resorts sit across that group.</p>
 
   <p class="note"><b>What the map shows.</b> Three clusters hold fourteen of the eighteen scored places. <b>Labengki</b> and <b>Sombori</b> sit an hour apart by speedboat and carry seven between them, including the 18 and the 17.5. <b>Wawonii</b>, <b>Muna</b> and <b>Buton</b> add five more, all from Kendari. Everything else is single points: Banggai and Pulo Dua need a flight to Luwuk, Pusentasi is a Palu trip, Karina is the Togeans, and Toraja is the far south-west. <b>Positions are approximate and the outline is schematic</b> — this is for seeing the shape of the trip, not for navigating.</p>
 </div>

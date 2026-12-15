@@ -13414,3 +13414,47 @@ act on or ignore.**
 > **the file cannot tell which.** Say what the pattern would imply if it is one,
 > name what is left, and leave the decision where it belongs — but **do not
 > quietly extend one instruction into a region.**
+
+---
+
+## PASS 147 — THE SHEET, ORDERED. ⭐ A FOURTH PASIR TIMBUL
+
+Zac: ***"put everything i wrote in order and a separate subtitle for togean."***
+
+The must-visit map now carries **all twenty-four named places in one run**, ranked
+on **the catalogue's number and not the sheet's** — Kamumu at 13.5, Paisu Pok at
+13 and Moramo unscored all fall to the bottom with *"you wrote 15"* printed
+underneath, which is rule 79 applied in the layout rather than only in prose.
+
+### ⭐ The Togean block has its own section, because it is not a score list
+
+Nine lines, in the order he wrote them, and **one of them is a catalogue entry**:
+
+| Line | |
+|---|---|
+| Talatako & Malenge island maze | ❌ **Malenge cut 14.5** |
+| Pulau Papan | ⚪ unscored |
+| Katupat & Bolilanga karst islets | ⚪ unscored |
+| Mariona jellyfish lake | ❌ **cut 14** on mangrove-green water |
+| **Karina beach** | ⭐ **15.5 — the only entry** |
+| Pasir Timbul | ⚪ unscored — **see below** |
+| Turquoise cliff & cave spots | ⚪ unscored |
+| *(California reef hotel)* | 🔴 **removed in pass 141** |
+| *(Wakai rainforest waterfall hike)* | ⚪ unscored |
+
+**Three of nine were rejected by the scale.** That is the fact worth printing on
+the page, and pass 144 had it in prose where nobody would read it again.
+
+### ⭐ The finding: his Pasir Timbul is a fourth one
+
+The index holds **three** places of that name — **Pasir Timbul 16** *(Mansuar,
+Raja Ampat)*, **Pasir Timbul Nain 15.5** *(Minahasa Utara)* and **Pasir Timbul
+Rangko 15** *(Labuan Bajo)*. **None is in the Togeans.** `pasir timbul` is a
+common noun — *a sandbar that surfaces at low tide* — so the name says what it
+is and nothing about where.
+
+⭐ **This is rule 78 and rule 71 meeting.** Pass 141's fuzzy-duplicate check
+cleared Pasir Timbul against Pasir Timbul Nain as *"genuinely separate"* and was
+right, but it was checking the index against itself. **A name supplied from
+outside the index needed the same check and did not get one until the list was
+laid out beside the catalogue.**
