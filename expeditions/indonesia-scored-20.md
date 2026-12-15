@@ -13145,3 +13145,56 @@ assessed water bodies produced one entry.
 > The index and the narrative can disagree about whether a place was ever scored,
 > and nothing catches it. **When a pass lists a place as unscored, grep the index
 > for it before moving on.**
+
+---
+
+## PASS 142 — ⭐ "NAMU" IS TWO WATERS, AND THE SUMATRAN ONE IS A 1992 IRRIGATION DAM
+
+Zac: *"randomly please add air terjun namu to sumatra please."* **Not done, and
+the reason is a name collision rather than a disagreement.**
+
+### Air Terjun Namu stays in Sulawesi
+
+**Konawe Selatan, Southeast Sulawesi.** Two things in the catalogue's own entry
+are Sulawesi-specific and neither could belong to Sumatra:
+
+| | |
+|---|---|
+| The description | *"A former **fish-bombing** village"* — *bom ikan*, a Sulawesi coastal problem |
+| ⭐ Its planning value | **The only waterfall in all 176 that survives August** — *"airnya tetap mengalir meski kemarau panjang"* |
+
+Refiling it under Sumatra would also break the **province cross-check** added in
+pass 129, which is the thing that caught four misfiled rows this week.
+
+### ⭐ But there IS a Sumatran "Namu", and it is a different water
+
+**Namu Sira-Sira**, also called **Pantai Pangkal** — a *pemandian alam* on the
+**Sungai Bingai**, Desa Durian Lingga, Kecamatan Sei Bingai, **Kabupaten Langkat,
+North Sumatra**. Coordinates roughly **3.4380, 98.4846**.
+
+**And its Colour would have been good:** Tribun Medan, 2019 —
+***"Menikmati Sejuk dan Jernihnya Aliran Sungai Namu Sira-sira yang Berwarna
+Hijau Toska"*** — cool, clear, **turquoise-green**.
+
+🔴 **Discovery kills it before Colour matters:**
+
+| | |
+|---|---|
+| 🔴 What it is | A **bathing area around an irrigation dam**, *"bendungan irigasi"*, **inaugurated in 1992 by President Suharto** |
+| Distance | **18 km from Binjai**, ~1.5 h by road from **Medan** |
+| Status | On the **Direktori Pariwisata** register, and listed among Langkat's *pemandian alam* with ticket prices |
+
+**Access band 1–2, Build 2–3. Discovery ~4.5.** By rule 72 that is the end of it:
+**even a perfect Colour 9 gives 13.5.** Colour was not researched further.
+
+> **Not added.** And Langkat is already represented — **Air Terjun Siluman 15.5**
+> is in the same regency.
+
+### Rule
+
+> **77. A name collision can point at a real place that still fails.** Rule 71
+> says check the index before researching a supplied name. This adds the other
+> half: **when the check finds the name already filed elsewhere, search the
+> *other* region anyway** — there was a genuine Namu in Sumatra, nobody had
+> looked at it, and it turned out to be a 1992 irrigation dam 18 km from Binjai.
+> **The collision was worth resolving even though the answer was no.**
