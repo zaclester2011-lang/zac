@@ -152,7 +152,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Kadadima  —  *Sangihe, N Sulawesi*
 - Air Terjun Lapopu  —  *Sumba Barat, NTT*
 - Air Terjun Oehala  —  *Timor Tengah Selatan, NTT*
-- Air Terjun Siluman  —  *Langkat, N Sumatra*
+- Air Terjun Siluman  —  *Sei Bingai, Langkat, N Sumatra*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Waeroa  —  *Bajawa Utara, Ngada*
 - Air Terjun Wafsarak  —  *Biak*
 - Akrema  —  *Biqueli, Atauro, Timor-Leste*

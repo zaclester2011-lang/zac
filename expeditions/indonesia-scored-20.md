@@ -7364,7 +7364,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 15.5 — 39
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Pulau Carina, Togean)* ⚠️ · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Pulau Carina, Togean)* ⚠️ · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
 ### 15 — 31
 
@@ -13198,3 +13198,76 @@ Hijau Toska"*** — cool, clear, **turquoise-green**.
 > *other* region anyway** — there was a genuine Namu in Sumatra, nobody had
 > looked at it, and it turned out to be a 1992 irrigation dam 18 km from Binjai.
 > **The collision was worth resolving even though the answer was no.**
+
+---
+
+## PASS 143 — 🔴 AIR TERJUN SILUMAN DISAPPEARS, AND THE NAME SAID SO
+
+Zac: *"siluman."* In the index at **15.5** *(Discovery 8 · Colour 7.5)*, Langkat.
+**The score holds. The reason it holds was nearly the reason it should not.**
+
+### 🔴 *Siluman* means ghost. The waterfall is named for vanishing
+
+> **detikTravel:** *"Air Terjun di Langkat yang Konon **Bisa Menghilang**"*
+>
+> *"Air terjun ini dikenal **musiman**, sehingga biasanya hanya ramai saat
+> **musim hujan**, dan sebagian masyarakat percaya ia **bisa menghilang**."*
+
+**Seasonal. Busy only in the wet season. Locally believed to disappear.** Two
+*detik* titles and a third outlet lead on it. **The catalogue scored it 15.5 on
+the words *"jernih kehijauan"* and never asked why a waterfall is called *the
+ghost*.**
+
+⭐ **This is Lemelu five days later** — a place whose own local name announced the
+defining fact about its water, scored without the question being asked. **Lembah
+Lemelu** is Lemelu *Valley*, and it is a polje that empties for six months.
+**Siluman** is *the ghost*, and it vanishes.
+
+### The score holds, and it is a season rule not a gate failure
+
+**Discovery 8 — confirmed, and better evidenced than before.** A **steep
+descending path through dense forest**, guide recommended; *"kawasan bawah air
+terjun cukup sulit dicapai"*; and it sits **about an hour's trek beyond Kolam
+Abadi**, itself an established Langkat attraction. Nothing is built at the fall.
+⚠️ A ticket exists — **Rp 35,000 including a guide** *(09:00–18:00)*, or Rp 50,000
+on another source, so neither figure carries weight — which is a fee booth, Build 2.
+
+**Colour 7.5 — holds, and the two words now have support.** *"Jernih kehijauan"*
+gains ***"cahaya matahari menembus dasarnya"*** — in bright conditions sunlight
+reaches the bottom of the pool. Clear, greenish, bottom visible: that is the 7.5
+rung, not higher.
+
+> **15.5 stands. But it exists on a schedule**, and the catalogue did not say so.
+
+### ⚠️ Flag added — the seventh in five days
+
+Pass 95 had already written *"⚠️ Air Terjun Siluman 15.5 — **Colour 7.5 off two
+words**"* and **`flag=NONE` on the row.** Added now, carrying both facts: the
+thin Colour basis *and* the seasonality. **Seventh flag found in prose and
+missing from the row**, after Haji Buang, the pass-132 heading, Kekeo, Maobu,
+Lemelu and Karina.
+
+### ⚠️ And the village is disputed
+
+| | |
+|---|---|
+| **Desa Rumah Galuh** | The majority reading — and consistent with the Kolam Abadi trek |
+| **Desa Garunggung / Garunggang** | *detikTravel*, *detik Sumut* and *Zawiyah News* |
+
+Both put it in **Kecamatan Sei Bingai, Langkat**, which is pinned. Distance from
+Medan ranges **55 km / 90 min** to **3 hours** across sources. ⭐ **Note what else
+is in Sei Bingai: Namu Sira-Sira**, rejected one pass ago at Discovery ~4.5. Same
+kecamatan, opposite verdicts — the dam at the roadside, the ghost down a forest
+descent.
+
+### Rule
+
+> **78. Read the name — Indonesian place names often state the defining physical
+> fact.** The catalogue has now been caught twice by names it did not translate:
+> **Siluman** *(ghost — it disappears)* and ***Lembah* Lemelu** *(valley — it is a
+> polje)*. It got the lesson right elsewhere without noticing it was a method:
+> **Lubuk Hitam** was cut at 12.5 and *lubuk hitam* means **black pool**; **Tembok
+> Barak** was rejected and it means **red wall**; **Danau Biru**, **Kali Biru**,
+> **Air Terjun Lubuk Bulan** all name their own water. ⭐ **Translate the name
+> before scoring the place.** It is the cheapest evidence available and it is
+> sitting in the entry already.
