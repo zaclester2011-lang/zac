@@ -746,7 +746,7 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 134
+### The Indonesia list, as of pass 136
 
 ⭐ **180 rows, 172 of them plannable.** 179 at 15+ — **5 at 18 · 8 at 17.5 · 21 at 17 · 40 at 16.5 · 34 at 16 · 39 at 15.5 · 32 at 15** — plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else.
@@ -800,6 +800,34 @@ Paisu Pok stays counted.
   any source searched.** **Rule 69: routing a region audits it in a way scoring
   never did** — Moromaho survived 134 passes and four flag reviews because every
   one asked *how good is this place* and none asked *how do we get in*.
+
+  🔴 **FOUR flags have been found recorded in prose and missing from the row**,
+  in two days: `Danau Haji Buang` *(pass 125)*, the pass-132 table heading,
+  `Pantai Kekeo` *(pass 135)* and `Danau Maobu` *(pass 136)*. **Three of the four
+  were crocodile or water-gate flags** — the worst category for this failure. The
+  generator verifies eight properties of the index and **cannot see a pass
+  narrative**, so a flag written only in prose is not a flag. ⭐ **When a pass says
+  it is flagging something, put the ⚠️ on the row in the same edit.**
+
+  ⭐ **`Pantai Kekeo 16.5` was REMOVED in pass 136.** One 2015 blog unduplicated;
+  the Dinas Pariwisata of Central Sulawesi listing Labuana, Opa and Walandano
+  either side of it and not Kekeo; unfindable on a map; and its two reference
+  villages in *different districts* — Walandano is Balaesang Tanjung, Lombonga is
+  Balaesang. **Rule 70: the negative that matters is the source that should have
+  known.**
+
+  ⭐ **`Danau Maobu` and `Goa Maobu` are the same water** — a karst basin 20–30 m
+  across at Desa Lalibo, Mawasangka Tengah, brackish with the Flores Sea. One
+  entry at 16. **Rule 71: check the supplied name against the index before
+  researching it, and check on the *water*, not the name** — *goa*, *gua*,
+  *danau*, *pemandian* and *telaga* are used interchangeably in Indonesian
+  sources. ⚠️ A lead, not an entry: **"Gua Maobu Besar"**, reportedly reached by a
+  **25 m vertical descent on rope**.
+
+  🔴 **`Danau Toba` scores 8** *(Discovery 3 + Colour 5)* and is not added —
+  ~10,000 floating fish cages against LIPI's carrying capacity of **543**, high
+  BOD/COD, 505 m deep. **The most famous lake in Indonesia, seven points below the
+  bar.** Fame does not convert.
 
   ⭐ **Timor-Leste is mostly one island.** `Akrema` and `Atecru` are both on
   **Atauro**, which is itself an entry at 16.5 — three of six Timor-Leste rows on

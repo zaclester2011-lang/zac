@@ -123,7 +123,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Danau Gunung Tujuh  —  *Kerinci Seblat, Jambi*
 - Danau Lemelu  —  *Banggai Kepulauan*
 - Danau Lenkafal  —  *Misool*
-- Danau Maobu  —  *Buton Tengah*
+- Danau Maobu / Goa Maobu  —  *Desa Lalibo, Mawasangka Tengah, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Dodola  —  *Morotai*
 - Kali Biru  —  *Waigeo, Raja Ampat*
 - Kolam Sisir  —  *Kampung Masri, Kaimana*
