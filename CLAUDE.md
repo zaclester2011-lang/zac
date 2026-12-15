@@ -746,9 +746,9 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 136
+### The Indonesia list, as of pass 138
 
-⭐ **180 rows, 172 of them plannable.** 179 at 15+ — **5 at 18 · 8 at 17.5 · 21 at 17 · 40 at 16.5 · 34 at 16 · 39 at 15.5 · 32 at 15** — plus **Danau Paisu Pok 13**,
+⭐ **178 rows, 170 of them plannable.** 177 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 39 at 16.5 · 34 at 16 · 39 at 15.5 · 32 at 15** — plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else.
 
 **Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
@@ -757,8 +757,8 @@ Paisu Pok stays counted.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 11 places** carrying a crocodile, water-gate or evidence
-  warning *(10 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
+- **⚠️ `flagged` — 14 places** carrying a crocodile, water-gate or evidence
+  warning *(13 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
   researched all seven evidence flags and **the direction was not predictable** —
   three resolved, two got materially worse.
 
@@ -801,10 +801,16 @@ Paisu Pok stays counted.
   never did** — Moromaho survived 134 passes and four flag reviews because every
   one asked *how good is this place* and none asked *how do we get in*.
 
-  🔴 **FOUR flags have been found recorded in prose and missing from the row**,
-  in two days: `Danau Haji Buang` *(pass 125)*, the pass-132 table heading,
-  `Pantai Kekeo` *(pass 135)* and `Danau Maobu` *(pass 136)*. **Three of the four
-  were crocodile or water-gate flags** — the worst category for this failure. The
+  🔴 **FIVE flags have been found recorded in prose and missing from the row**,
+  in three days: `Danau Haji Buang` *(125)*, the pass-132 heading, `Pantai Kekeo`
+  *(135)*, `Danau Maobu` *(136)* and 🔴 **`Danau Lemelu` *(138)*, the worst of
+  them** — pass 60 called its six-monthly drainage *"the single most important
+  unresolved fact about any entry added since pass 50"* and then left the row
+  clean for 78 passes. ⭐ **Lemelu's polje is now CONFIRMED by Kompas: six months
+  of water, six months of dry grassland. The 16 holds — it is a season rule, not
+  a gate failure — but WHICH six months is still unknown and must be settled
+  before any east-arm trip.** **Three of the five were crocodile or water-gate
+  flags** — the worst category for this failure. The
   generator verifies eight properties of the index and **cannot see a pass
   narrative**, so a flag written only in prose is not a flag. ⭐ **When a pass says
   it is flagging something, put the ⚠️ on the row in the same edit.**
@@ -828,6 +834,14 @@ Paisu Pok stays counted.
   ~10,000 floating fish cages against LIPI's carrying capacity of **543**, high
   BOD/COD, 505 m deep. **The most famous lake in Indonesia, seven points below the
   bar.** Fame does not convert.
+
+  🔴 **`Pantai Meleura` was scored in pass 138 and NOT added — Discovery 4.5.**
+  Desa Lakarinta, Lohia, Muna, 15–20 km from Raha: gazebos, toilets, mushola,
+  changing rooms, paved walkway and **villas rented for overnight stays**, a
+  *Desa Wisata* on Kemenparekraf's register, marketed as *"Bak Raja Ampat"*. By
+  rule 72 Colour was not researched — at Discovery 4.5 even a perfect 9 gives
+  13.5. ⚠️ Knock-on: **`Danau Ubur-Ubur Lohia 15` is in the same kecamatan**, so
+  Lohia's development is a trajectory risk on it. Noted, not scored.
 
   ⭐ **Timor-Leste is mostly one island.** `Akrema` and `Atecru` are both on
   **Atauro**, which is itself an entry at 16.5 — three of six Timor-Leste rows on
@@ -860,14 +874,14 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13)* | **51** | 11 | 1 |
+| **Sulawesi** *(incl. Paisu Pok 13)* | **49** | 10 | 4 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
 | **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 0 |
-| **PLANNABLE** | ⭐ **172** | **34** | **10** |
+| **PLANNABLE** | ⭐ **170** | **33** | **13** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *180* | *34* | *11* |
+| *all rows* | *178* | *33* | *14* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own

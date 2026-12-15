@@ -121,7 +121,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Tanggedu  —  *Sumba Timur*
 - Danau Ayamaru  —  *Maybrat, Papua Barat*
 - Danau Gunung Tujuh  —  *Kerinci Seblat, Jambi*
-- Danau Lemelu  —  *Banggai Kepulauan*
+- Danau Lemelu  —  *Desa Lemelu, Bulagi Selatan, Banggai Kepulauan*  ⚠️ **flagged — see the pass that scored it**
 - Danau Lenkafal  —  *Misool*
 - Danau Maobu / Goa Maobu  —  *Desa Lalibo, Mawasangka Tengah, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Dodola  —  *Morotai*

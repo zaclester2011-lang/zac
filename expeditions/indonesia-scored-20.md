@@ -7360,7 +7360,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 16 — 34
 
-**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Mungka, Lima Puluh Kota, W Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Banggai Kepulauan)* · **Danau Lenkafal** *(Misool)* · **Danau Maobu / Goa Maobu** *(Desa Lalibo, Mawasangka Tengah, Buton Tengah)* ⚠️ · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Biluhu Timur, Batudaa Pantai, Kab. Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Boki** *(Lunguto, Paleleh Barat, Buol)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
+**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Mungka, Lima Puluh Kota, W Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Desa Lemelu, Bulagi Selatan, Banggai Kepulauan)* ⚠️ · **Danau Lenkafal** *(Misool)* · **Danau Maobu / Goa Maobu** *(Desa Lalibo, Mawasangka Tengah, Buton Tengah)* ⚠️ · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Biluhu** *(Biluhu Timur, Batudaa Pantai, Kab. Gorontalo)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Boki** *(Lunguto, Paleleh Barat, Buol)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
 ### 15.5 — 39
 
@@ -12828,3 +12828,92 @@ cannot clear the bar on any Colour the evidence could plausibly produce.**
 > look thorough**, and it carries the Vundwe risk for nothing. Check whether
 > either column already decides it, and if it does, leave the other unproven and
 > say which one carried the decision.
+
+---
+
+## PASS 138 — "MELELU" · 🔴 LEMELU'S POLJE CONFIRMED, AND ITS FLAG WAS THE FIFTH MISSING ONE
+
+Zac: *"melelu."* **No place of that name exists.** Searching the bare name
+returned two candidates, and both were worth the search.
+
+### 🔴 1 · Danau Lemelu 16 — the polje is CONFIRMED, and the flag was never on the row
+
+Pass 60 flagged this in the strongest terms the file contains:
+
+> *"A single source says **the lake drains every six months**, with grass growing
+> on the bottom before it refills… **If it is a polje, the trip date decides
+> whether there is any water at all**, and the Water gate is 10 or nothing.
+> **Verify before this goes in an itinerary.** It is the single most important
+> unresolved fact about any entry added since pass 50."*
+
+⭐ **It is now verified.** A second source, and it is **Kompas** — a national
+newspaper, not a blog:
+
+> *"Keunikannya adalah sifatnya yang **musiman**. Air pasang selama **enam
+> bulan** dan surut sepenuhnya menjadi **padang rumput hijau** pada enam bulan
+> berikutnya."*
+
+**Six months of water, six months of dry green grassland.** The local name
+***Lembah* Lemelu** — Lemelu *Valley* — and the limestone of Pulau Peling both
+predicted it, as pass 60 reasoned.
+
+🔴 **And the ⚠️ was never put on the row.** `flag=NONE`. **That is the fifth
+missing flag in three days** — after Danau Haji Buang, the pass-132 heading,
+Pantai Kekeo and Danau Maobu — and **it is the worst of the five, because the
+file itself called it the most important unresolved fact in the catalogue.** A
+reader of the CSV had no way to know. It is on the row now, with the location
+pinned to Desa Lemelu, Bulagi Selatan.
+
+**The score holds at 16.** This is a **season rule, not a gate failure** — you can
+get in, for half the year. It sits with Wawonii's Nov–Mar flow, not with Moromaho.
+
+🔴 **What is still unknown, and it is the whole planning question: *which* six
+months.** A polje on a limestone island fills in the wet season and drains in the
+dry, so **water is most likely Nov–Apr and grassland May–Oct** — but **no source
+states it** and that inference is not evidence. Lemelu is in **Banggai**, which is
+not on the Sulawesi route, so nothing is blocked today. **Settle it before any
+east-arm trip is built.**
+
+### 🔴 2 · Pantai Meleura — Discovery 4.5, and it is 15 km from Raha
+
+The closest spelling to "melelu", and a genuine new candidate: **Desa Lakarinta,
+Kecamatan Lohia, Muna**, 15–20 km from **Raha** — which *is* on the Sulawesi
+route, days 9–13. Clear sea, karst rock ringing the bay, wide white sand.
+
+**It fails on Build, comprehensively:**
+
+| | |
+|---|---|
+| Facilities | **Gazebos · toilets · mushola · changing rooms · car park · paved walkway** |
+| 🔴 **Villas** | **Rented for overnight stays**, on the rock hill, with generator power and piped water — reached by a villagers' boat at ~Rp10,000 a head |
+| Fee | Rp10,000 entry, or Rp10,000–20,000 parking — sources disagree, so neither carries weight |
+| Status | A **Desa Wisata**, listed on Kemenparekraf's own *jadesta* register |
+| 🔴 Marketing | Sold as ***"Bak Raja Ampat"*** — *like Raja Ampat* |
+
+**Build 3. Access band 1–2.** `CLAUDE.md` names both failures outright:
+*"A place being marketed as 'the next Raja Ampat' is about to get busier, so
+discount it now"*, and the flagship rule — *a regency's official flagship is the
+worst place in it to look.* **Gua Susundeng was cut at 14.5 on exactly this**, for
+photo swings and a restaurant in a *Desa Wisata* village.
+
+> **Discovery 4.5.** By rule 72 that is the end of it: **at Discovery 4.5 even a
+> perfect Colour 9 gives 13.5**, so Colour was not researched. **Not added**, and
+> it also fails the weak-link rule outright.
+
+⭐ **Worth having as a negative, because the route drives past it.** Days 9–13 are
+based at Raha. Meleura is the obvious thing to be pointed at there, and it is a
+villa development with a paved walkway.
+
+⚠️ **One knock-on: `Danau Ubur-Ubur Lohia 15` is in the same kecamatan** as
+Meleura. If Lohia is being developed as a tourism area, that is a trajectory risk
+on the jellyfish lake too. **Noted, not scored** — no evidence yet.
+
+### Rule
+
+> **73. The strongest words in a pass narrative are the likeliest to be lost.**
+> Pass 60 wrote that Lemelu's drainage was *"the single most important unresolved
+> fact about any entry added since pass 50"* — and then did not put a ⚠️ on the
+> row, so **78 passes went by with the CSV showing a clean 16.** The more a
+> finding is argued in prose, the less likely it is to have been encoded; a long
+> justification *feels* like it has done the work. **Five missing flags in three
+> days, and the one the file shouted loudest about was the last to be found.**
