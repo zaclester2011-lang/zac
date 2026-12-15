@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**176 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-15.
+**175 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-15.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -20,8 +20,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **16.5** | 39 |
 | **16** | 33 |
 | **15.5** | 39 |
-| **15** | 32 |
-| **TOTAL** | **176** |
+| **15** | 31 |
+| **TOTAL** | **175** |
 
 ---
 
@@ -165,7 +165,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Laguna Gayau  —  *Teluk Kiluan, Tanggamus, Lampung*
 - Mursala  —  *Tapanuli Tengah, N Sumatra*
 - Pantai Abadi  —  *Boltim, N Sulawesi*
-- Pantai Karina  —  *Togean, Central Sulawesi*
+- Pantai Karina  —  *Pulau Carina, Togean*  ⚠️ **flagged — see the pass that scored it**
 - Pantai Labobo  —  *Buton Tengah*
 - Pantai Lakadao  —  *Buton Selatan*
 - Pantai Lambu / Pink Lambu  —  *Bima*
@@ -187,7 +187,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 32
+## 15 — 31
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
@@ -215,7 +215,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Watotena  —  *Adonara*
 - Pasir Timbul Rangko  —  *Labuan Bajo*
 - Pulau Bitila  —  *Boalemo, Gorontalo*
-- Pulau California  —  *Togean, Central Sulawesi*
 - Pulau Indo  —  *Tiworo, Muna Barat*
 - Pulau Temawan  —  *Anambas, Kep. Riau*
 - Pusentasi  —  *Towale, Donggala*

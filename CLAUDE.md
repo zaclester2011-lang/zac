@@ -746,9 +746,9 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 139
+### The Indonesia list, as of pass 141
 
-⭐ **177 rows, 169 of them plannable.** 176 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 39 at 16.5 · 33 at 16 · 39 at 15.5 · 32 at 15** — plus **Danau Paisu Pok 13**,
+⭐ **176 rows, 168 of them plannable.** 175 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 39 at 16.5 · 33 at 16 · 39 at 15.5 · 31 at 15** — plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else.
 
 **Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
@@ -757,10 +757,29 @@ Paisu Pok stays counted.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 14 places** carrying a crocodile, water-gate or evidence
-  warning *(13 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
+- **⚠️ `flagged` — 15 places** carrying a crocodile, water-gate or evidence
+  warning *(14 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
   researched all seven evidence flags and **the direction was not predictable** —
   three resolved, two got materially worse.
+
+  🔴 **`Pulau California 15` was REMOVED in pass 141 — it was carrying a score the
+  file says it never had.** The catalogue listed it under *"still unscored in the
+  Togeans"* and under *"register entry with no description, logged and not scored
+  further"*, **and carried 15 in the index the whole time**, on a guess that it is
+  *"a reef, probably not a shore"* — so it may not even pass the water gate. ⭐
+  **Rule 76: a place can hold a score the file says it never earned**, and nothing
+  in `save_15plus.py` asks whether a scored row has any evidence at all. **When a
+  pass lists a place as unscored, grep the index for it.**
+
+  ⭐ **The Togeans are sorted (pass 141) and they are not a hole — they were
+  worked.** `Pantai Karina 15.5` is the only entry, now ⚠️-flagged and pinned to
+  **Pulau Carina**: its sources are **~2,200 days old** and it **shares its island
+  with Danau Mariona**, which boats visit for the jellyfish lake. `Danau Mariona
+  14` was cut on **mangrove-green water** and `Pulau Malenge 14.5` on cottages and
+  homestays. ⭐ **The structural reason: ~20 resorts across the group as of early
+  2023, Kadidiri as the entry point, and 19 islands designated *destinasi
+  andalan*.** Remaining lead: **Pulau Una-Una** — Gunung Colo and a barracuda
+  parade, but *"a dive site is not yet a swimmable shore."*
 
   ⭐ **`Air Terjun Waeremat 15` is now the least certain entry in the file**:
   everything known about it comes from a single aggregator page with no height,
@@ -883,14 +902,14 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13)* | **48** | 10 | 4 |
+| **Sulawesi** *(incl. Paisu Pok 13)* | **47** | 10 | 5 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
 | **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 0 |
-| **PLANNABLE** | ⭐ **169** | **33** | **13** |
+| **PLANNABLE** | ⭐ **168** | **33** | **14** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *177* | *33* | *14* |
+| *all rows* | *176* | *33* | *15* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own

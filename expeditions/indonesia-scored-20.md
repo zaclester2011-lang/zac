@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **176 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **175 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **176 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **175 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7364,13 +7364,13 @@ scores corrected by hand — all six stated below the table.
 
 ### 15.5 — 39
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Togean, Central Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Kadadima** *(Sangihe, N Sulawesi)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Langkat, N Sumatra)* · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Pulau Carina, Togean)* ⚠️ · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
-### 15 — 32
+### 15 — 31
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau California** *(Togean, Central Sulawesi)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 176**
+### **TOTAL: 175**
 
 ### Below the bar, carried on Zac's instruction — 1
 
@@ -13050,3 +13050,98 @@ all.**
 > **Before stating a regional pattern, check which parts of the region were ever
 > searched** — South Sulawesi held one place in 45,331 km² and nobody had asked
 > why.
+
+---
+
+## PASS 141 — TOGEAN SORTED. 🔴 PULAU CALIFORNIA WAS CARRYING A SCORE THE FILE SAYS IT NEVER HAD
+
+Zac: *"we need to sort out togean."*
+
+### 🔴 First, I was wrong about the premise and should say so
+
+I opened this by calling the Togeans *"the South Sulawesi pattern again"* — an
+unsearched hole. **They are not.** The catalogue worked them properly and the
+record is there:
+
+| | | |
+|---|---|---|
+| **Pantai Karina** *(Pulau Carina)* | **7.5 · 8 = 15.5** | ✅ IN |
+| **Danau Mariona** *(the jellyfish lake)* | **8.5 · 5.5 = 14** | ❌ **Cut on the water** — *"ditumbuhi pepohonan mangrove, membuat warna **hijau menjadi sangat dominan**"* |
+| **Pulau Malenge** | **6 · 8.5 = 14.5** | ❌ Cut — cottages and village homestays; the 1,800 m walkway is a **village causeway** between Papan and Kadoda |
+
+**Both cuts are correct and well-reasoned.** Mariona in particular is a good
+decision: a stingless jellyfish lake is the most tempting thing in the Togeans
+and it was cut on mangrove-green water, which is the Colour column doing exactly
+its job.
+
+### 🔴 The actual problem: Pulau California 15 — REMOVED
+
+The file contradicts itself about this place, in two separate sections:
+
+> *"**Still unscored in the Togeans** — **Pulau California**: a designated
+> *andalan*; **a reef, probably not a shore**"*
+>
+> *"…plus **Pulau California**. **Every one is a register entry with no
+> description**, so on rule 21 they are **logged and not scored further**."*
+
+**And it has been sitting in the master index at 15.** The catalogue lists it as
+unscored *and* carries a number for it.
+
+⭐ **This is a worse defect than a thin score.** Kekeo rested on a weak source;
+Waeremat rests on a weak source. **California rests on a register line and the
+file's own guess that it is "probably not a shore"** — so it may not even pass
+the water gate. On top of that it is a **designated *destinasi andalan***, one of
+nineteen the local government flagged, and this file's own flagship rule says a
+designated flagship is the worst place in a region to look.
+
+> **Removed. 176 → 175 at 15+.** ⭐ **And `Air Terjun Waeremat` is no longer the
+> least-evidenced entry in the file — it never was, while California was in.**
+> Waeremat at least has a page describing it.
+
+### ⚠️ Pantai Karina — flagged and pinned. The sixth missing flag
+
+Karina keeps its **15.5**, and the reasons are real: *"pantai yang sangat sepi
+pengunjung"* with **coral visible from the shore.** But the file had already
+recorded two serious caveats and **put neither on the row:**
+
+1. ⚠️ **The sources are ~2,200 days old — about six years.** Pass 62 explicitly
+   gave it *"the Niamembe treatment"*, which means *carried with its thinness
+   flagged in writing.* **It was not flagged.**
+2. 🔴 ***"Pantai Karina and Danau Mariona are the same island."*** The Karina
+   sources place the beach near the jellyfish lake, and **boats come to that
+   island for the lake.** Pass 62 said outright: *"Karina cannot be scored as
+   though nothing brings people there."* Its Discovery 7.5 already reflects that.
+
+**Flag added, region pinned to Pulau Carina. That is the sixth flag found in
+prose and missing from the row in four days** — after Haji Buang, the pass-132
+heading, Kekeo, Maobu and Lemelu.
+
+### What is genuinely left in the Togeans
+
+| | |
+|---|---|
+| ⭐ **Pulau Una-Una** | **Gunung Colo**, and a dive site famous for a **barracuda parade**. **The real remaining lead** — but *"a dive site is not yet a swimmable shore"* and that needs settling first |
+| **Pantai Marina** *(Una-Una)* · **Karang Lestari** · **Tipae** · **Tanjung Capurang** | Named in official and travel listings, **no detail on any of the four** |
+| **Pasir Putih Matako · Keke · Lindo · Tampo · Bambu** | Register entries with no description, *"one hour by motorboat from Tojo Una-Una"* |
+
+### ⭐ And the structural reason the Togeans do not produce
+
+**About twenty resorts across the group as of early 2023**, with **Kadidiri the
+entry point for most visitors, carrying several dive resorts and homestays on the
+beach.** The jellyfish lake is reached on a **shared organised snorkelling trip
+at Rp 900,000–1,200,000.** The local government has designated **nineteen islands
+as *destinasi andalan*.**
+
+**That is a dive-and-homestay archipelago, not a hidden one** — and it is why four
+assessed water bodies produced one entry.
+
+### Rule
+
+> **76. A place can hold a score the file says it never earned.** Pulau
+> California was listed under *"still unscored"* and under *"register entry with
+> no description, logged and not scored further"* — **and carried 15 in the master
+> index the whole time.** `save_15plus.py` verifies eight properties of the index
+> and **none of them asks whether a scored row has any evidence behind it at all.**
+> The index and the narrative can disagree about whether a place was ever scored,
+> and nothing catches it. **When a pass lists a place as unscored, grep the index
+> for it before moving on.**
