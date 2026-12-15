@@ -12753,3 +12753,78 @@ already in the catalogue at **15** — the one thing in the caldera that clears.
 > **The index is the first search, every time**, and the check has to be on the
 > *water*, not the name: *goa*, *gua*, *danau*, *pemandian* and *telaga* are used
 > interchangeably across Indonesian sources for the same body of water.
+
+---
+
+## PASS 137 — THE TWO LEADS SCORED. 🔴 ONE FAILS THE GATE, ONE IS CAPPED BY DISCOVERY
+
+Zac: *"score them."* The two leads carried out of passes 135–136. **Neither is
+added, and 177 at 15+ is unchanged.**
+
+### 🔴 Gua Maobu Besar — UNSCORABLE. The water gate is unanswered
+
+The lead was a **25-metre vertical rope descent**, which would be an Access band
+4–5 arrival. Researched, the account collapses:
+
+| | |
+|---|---|
+| Source | **One 2021 travel blog** |
+| What it saw | **Maobu *Kecil*.** The blogger did not go to Besar |
+| What it reports | *"Kata seorang teman yang tinggal di Buton Tengah, masih ada Gua Maobu Besar"* — **a friend told them it exists.** Hearsay, second-hand |
+| Position | ~50 m from the Maobu Kecil road, 25 m down on rope |
+| 🔴 **Water** | **Nothing. No depth, no colour, no statement that there is swimmable water in it at all** |
+
+The depth figures that exist — 3–8 m, 4–8 m, "up to 8 m" — attach to *"kolam
+Maobu"* generally, and **no source says whether they describe Kecil or Besar.**
+
+**Rule 35 settles it: *before a name enters the index, confirm there is water you
+can get into.*** There is no evidence Gua Maobu Besar contains any. **It gets no
+number** — `CLAUDE.md`: *"if you find nothing, say the score is unproven rather
+than inventing one."*
+
+⭐ **Kept as a named lead, not an entry**, because 25 m of rope is a genuine
+prospect if anybody ever confirms there is water at the bottom. **This is the
+Kabalutan treatment — unscorable, not cut.**
+
+### 🔴 Pantai Opa — Discovery 6, which caps it below the bar whatever Colour is
+
+**Desa Lombonga, Kecamatan Balaesang, Donggala.** The village's own tourism page
+is the only source; no reviews, no visitor data.
+
+**Discovery 6.** The five Access facts, answered:
+
+| | |
+|---|---|
+| Buildings in view from the water? | 🔴 **Yes — it is a small bay *where the local fishermen live*,** with their boats in the frame |
+| Enclosed? | A small bay, but *"laut terbuka"* — open sea |
+| Distance from a vehicle | A local road, **Poros Labean–Manimbaya**, reaches it |
+| Coach? | Likely, on that road |
+| Boat required? | No |
+
+Nothing is *sold* — no toilets, no warung, bring your own supplies — which keeps
+it off band 1. But **nothing is earned either**: no descent, no walk, no
+concealment, the road arrives at the bay. And it is **the village's public
+space**, used for the **17 August** Independence Day ceremonies. That is a
+community beach, not a hidden one. **6 — "car park on a beach"** is the honest
+rung.
+
+**Colour: unproven, and deliberately not guessed.** The single source says
+*"berpasir lembut"* and *"laut terbuka"* — **soft sand and open sea, and not one
+colour word.** No clarity figure, no blue, no turquoise. Inferring a colour from
+"white sand on the Makassar Strait" is the **Vundwe error** exactly.
+
+⭐ **And it does not matter, which is the useful part.** **Discovery 6 caps the
+total at 15 even if Colour were a perfect 9** — and at the 8 or 8.5 that soft
+sand and open sea would realistically support, it is **14–14.5**. **Pantai Opa
+cannot clear the bar on any Colour the evidence could plausibly produce.**
+
+> **Not added. No Colour invented to justify it.**
+
+### Rule
+
+> **72. When one column caps the total, say so and stop.** Pantai Opa took one
+> paragraph to settle because Discovery 6 puts the ceiling at 15 before Colour is
+> asked. **Researching a colour that cannot change the answer is work done to
+> look thorough**, and it carries the Vundwe risk for nothing. Check whether
+> either column already decides it, and if it does, leave the other unproven and
+> say which one carried the decision.
