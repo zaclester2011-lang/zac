@@ -37,12 +37,28 @@ years** at Danau Tuadale, Kupang; and a **twelve-year-old killed bathing in
 Danau Kabau, Kepulauan Sula, in December 2026** — Jacob's age, which is what
 makes this the clearest case of *who is going* in the file.
 
-The pattern is consistent: **all four were lakes, and three involved wading,
-bathing or fishing in the shallows.** None was on a reef or an offshore
-sandbar. So it is reassuring for most of the scale and pointed at one part of
-it — **ask it of every freshwater and brackish lake, and of any mangrove-edged
-bay or river mouth.** Northern Australia, Palawan, Borneo and the Solomons
-carry the same question.
+For four cases the pattern looked consistent: **all four were lakes, and three
+involved wading, bathing or fishing in the shallows.** None was on a reef or an
+offshore sandbar. That was reassuring for most of the scale and pointed at one
+part of it — *ask it of every freshwater and brackish lake, and of any
+mangrove-edged bay or river mouth.*
+
+🔴 **Pass 148 broke it. The Togean Islands are the fifth case and the first on
+open coast.** A man was killed at the shore beside the village dock at **Desa
+Tobil, Kecamatan Togean, on 29 June 2023** — the police's own outlet reported it,
+the animal was caught at 3–4 m, and the body came off the seabed 40 m out. Local
+media carry a second Togean fatality, a reference to a third, calls for BKSDA and
+the national park to act on human–crocodile conflict, and two tourists at
+*different* resorts reporting villagers feeding wild crocodiles — denied by
+operators who **did not dispute that the crocodiles are there.** No lake, no
+wading in the shallows: a village dock and open sea.
+
+> **81. Ask the gate question of the island group, not only of the water body.**
+> **Pantai Karina is a reef beach, so by the letter of the old scope it was never
+> due the question** — and the Togeans went eighty-six passes without anyone
+> asking. **A population lives in a place, not in a category of water.** Ask it
+> of the kecamatan, the island and the group. Northern Australia, Palawan, Borneo
+> and the Solomons carry the same question.
 
 **Zac's calibration, and it is the part that stops this becoming a purge:
 remove only on a *population*, never on an odd sighting.** A crocodile caught
@@ -770,6 +786,15 @@ Paisu Pok stays counted.
   **Rule 76: a place can hold a score the file says it never earned**, and nothing
   in `save_15plus.py` asks whether a scored row has any evidence at all. **When a
   pass lists a place as unscored, grep the index for it.**
+
+  🔴 **The Togeans carry a crocodile population — pass 148.** Two or three
+  fatalities, the police's own report on the 29 June 2023 death at **Desa Tobil,
+  Kecamatan Togean**, calls for BKSDA and the national park to act, and operators
+  who deny the feeding but not the animals. **That is the Danau Fotu standard
+  met.** The precedent is **Kepulauan Sula — a region not to add from.** `Pantai
+  Karina 15.5` is already in and **is flagged, not removed; whether it stays is
+  Zac's call.** ⚠️ Its pin is also unsatisfied: the only published coordinate for
+  it, ≈ −1.137 / 121.323, **falls on the mainland, not in the islands.**
 
   ⭐ **The Togeans are sorted (pass 141) and they are not a hole — they were
   worked.** `Pantai Karina 15.5` is the only entry, now ⚠️-flagged and pinned to

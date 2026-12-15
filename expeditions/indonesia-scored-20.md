@@ -13458,3 +13458,93 @@ cleared Pasir Timbul against Pasir Timbul Nain as *"genuinely separate"* and was
 right, but it was checking the index against itself. **A name supplied from
 outside the index needed the same check and did not get one until the list was
 laid out beside the catalogue.**
+
+---
+
+## PASS 148 — 🔴 CROCODILES IN THE TOGEANS. THE GATE WAS NEVER ASKED OF THE GROUP
+
+Three instructions and a question: ***"only put karina in togean. add piala
+waterfall in luwuk and my apologies it is california reef not hotel. are there
+any problems i should know abt with togean."***
+
+### 🔴 The answer to the question, and it is the gate
+
+Searched in Indonesian. **The Togean Islands have a crocodile problem that this
+catalogue has never recorded.**
+
+| | |
+|---|---|
+| **29 June 2023** | A man killed at the shore by the village dock, **Desa Tobil, Kecamatan Togean**. **Tribratanews Polri Sulteng** — the police's own outlet — attended the scene. The animal was caught at **3–4 m**; the body was recovered from the seabed **40 m from the Tobil dock** |
+| **A second fatality** | Hamkan, 21, taken while walking home. Body found after two days, **50 m from the attack site.** No date given in the results |
+| **A third reference** | Metro Sulteng's tag page carries **a woman killed while fetching water**, headline only |
+| **Agency pressure** | The same coverage carries **calls for BKSDA and the national park (TNKT) to act on human–crocodile conflict in the Togeans** |
+| **Two tourists, two resorts** | A Canadian visitor wrote in the SCMP (Aug 2023) that **villagers were feeding wild crocodiles** in water near his resort, citing a Tripadvisor review of **a different resort** saying the same |
+| **The local rebuttal** | Tutura.id quotes two operators denying the feeding — but *"walau tak menampik adanya buaya"*: **they do not dispute that the crocodiles are there** |
+
+⭐ **Against Zac's own calibration this is a population, not a sighting.** The
+standard in `CLAUDE.md` is *"villagers saying they appear often, a police
+statement that habitat is nearby, and an attack — together."* Here there are
+**two or three fatalities, the police report, agency escalation, and residents
+confirming the animals live there.** That is the **Danau Fotu** standard met and
+exceeded — Fotu is one bite and filmed sightings.
+
+🔴 **And it breaks the one reassuring pattern in the file.** `CLAUDE.md` records
+that *"all four were lakes, and three involved wading, bathing or fishing in the
+shallows. None was on a reef or an offshore sandbar."* **Tobil was open coast at
+a village dock, and the animal dragged the victim out to sea.** The pattern that
+made the gate feel narrow does not hold here.
+
+### ⚠️ What this does to Pantai Karina 15.5 — flagged, not removed
+
+Karina is already ⚠️ and **the flag's reason is now three things, not one**:
+sources *roughly 2,200 days old*; **the same island as Danau Mariona**, which
+boats visit for the jellyfish lake and which the scale **cut at 14**; and now a
+**crocodile population in its own kecamatan.** One more: the only published
+coordinate found for the beach — **≈ −1.137, 121.323** — **does not plot in the
+Togeans at all**, it falls on the mainland south-west of Ampana. Rule 67 is
+unsatisfied.
+
+> **The recommendation, and it is Zac's call.** The precedent for this evidence
+> is **Kepulauan Sula — a region not to add from.** Karina is *already in*, so
+> the parallel action is to stop treating the Togeans as a source of entries and
+> to weigh whether **the second-thinnest entry in the catalogue, on six-year-old
+> sources, unpinned, in a group with a crocodile population** is worth the
+> 3–4 h boat from Ampana. **It is not being removed on my say-so.**
+
+### The smaller problems, for completeness
+
+**Boats:** Ampana → Wakai **3–4 h and not daily**; Gorontalo → Wakai **~12 h
+overnight, Tuesdays and Fridays.** **Power:** resort diesel, typically **18:00
+to midnight**, fuel barged from Wakai. **Reef:** the 2023 visitor claimed much
+of the coral was dead; operators disputed it. **Crowds are not a problem** —
+Dispar Touna recorded **5,000 foreign visitors January–July 2023**, about 24 a
+day, firmly band 1. **Malaria: searched for and nothing found either way** —
+rule 61, that is not evidence of absence.
+
+### ⭐ Air Terjun Piala — added to his list at 12.5, cut
+
+He asked for it; **the catalogue cut it in pass 61 at 12.5** *(Discovery 5 ·
+Colour 7.5)* — **the worst Discovery in Banggai**, 4 km from central Luwuk,
+*"wisata favorit di Luwuk Banggai"*, Rp5,000 ticket, 07:30–17:00, *"kian diminati
+wisatawan."* Rule 79: **it goes on the sheet with its number showing.** The one
+genuine point in its favour is routing — **Mokokawa, Pulo Dua, Tanjung Gundul and
+Paisu Pok all need the same Luwuk flight**, so Piala costs an afternoon.
+
+### ✅ "California reef", not "California reef hotel"
+
+His correction, and it **strengthens the pass-141 removal** rather than
+softening it. `Pulau California 15` came out because it was carrying a score on
+a guess that it is ***"a reef, probably not a shore"*** — so it may not pass the
+water gate at all. **His own sheet calls it a reef.** Second independent reading,
+same conclusion.
+
+### Rule
+
+> **81. Ask the gate question of the island group, not only of the water body.**
+> `CLAUDE.md` scopes the crocodile question to *"every freshwater and brackish
+> lake, and of any mangrove-edged bay or river mouth."* **Pantai Karina is a reef
+> beach, so by the letter of that scope it was never due the question** — and the
+> Togeans went eighty-six passes without anyone asking. The Tobil attack was on
+> open coast at a village dock. **A population lives in a place, not in a
+> category of water**, so the question belongs to the kecamatan, the island and
+> the group.
