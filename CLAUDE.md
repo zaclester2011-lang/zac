@@ -746,9 +746,9 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 138
+### The Indonesia list, as of pass 139
 
-⭐ **178 rows, 170 of them plannable.** 177 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 39 at 16.5 · 34 at 16 · 39 at 15.5 · 32 at 15** — plus **Danau Paisu Pok 13**,
+⭐ **177 rows, 169 of them plannable.** 176 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 39 at 16.5 · 33 at 16 · 39 at 15.5 · 32 at 15** — plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else.
 
 **Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
@@ -843,6 +843,15 @@ Paisu Pok stays counted.
   13.5. ⚠️ Knock-on: **`Danau Ubur-Ubur Lohia 15` is in the same kecamatan**, so
   Lohia's development is a trajectory risk on it. Noted, not scored.
 
+  🔴 **`Pantai Biluhu 16` was REMOVED in pass 139 on Zac's instruction — and it
+  was Gorontalo's highest entry.** What is left there is **Taman Laut Olele 15.5**
+  and **Pulau Bitila 15**: two places, nothing at 16+, nothing at 17+, in a
+  province of 12,025 km². That is the Kalimantan condition stated exactly.
+  Gorontalo is **not dropped** — it is part of Sulawesi's north arm, not a separate
+  planning region — **but it contributes two places at 15–15.5 to any north-arm
+  trip and that is the whole of it.** ⭐ **Rule 74: removing one row can hollow out
+  a region, and no check in this file watches for it.**
+
   ⭐ **Timor-Leste is mostly one island.** `Akrema` and `Atecru` are both on
   **Atauro**, which is itself an entry at 16.5 — three of six Timor-Leste rows on
   one small island. Good for routing, and a duplicate risk Zac has already caught
@@ -874,14 +883,14 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13)* | **49** | 10 | 4 |
+| **Sulawesi** *(incl. Paisu Pok 13)* | **48** | 10 | 4 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
 | **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 0 |
-| **PLANNABLE** | ⭐ **170** | **33** | **13** |
+| **PLANNABLE** | ⭐ **169** | **33** | **13** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *178* | *33* | *14* |
+| *all rows* | *177* | *33* | *14* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own
@@ -934,7 +943,7 @@ CC BY-SA or CC BY and **require the photographer to be credited**; a small numbe
 are CC0 or public domain and require nothing. Do not source copyrighted images
 from elsewhere.
 
-### Rule 58 is implemented, and it covers thirteen rows out of 180
+### Rule 58 is implemented, and it covers thirteen rows out of 177
 
 A score is three numbers and the catalogue stored one of them. Since pass 122 the
 master index carries a **`### 🔢 Columns`** block holding Discovery and Colour for
@@ -951,7 +960,7 @@ the pair was internally consistent and four passes out of date. **Pass 122's own
 twelve rows were never checked against the narratives they came from, and one was
 wrong on arrival.** Find the pass that set a column before trusting it.
 
-🔴 **Thirteen of 180. The other 167 store a total and nothing else, so their
+🔴 **Thirteen of 177. The other 164 store a total and nothing else, so their
 arithmetic is still unverifiable.** They get their columns when the route lands on
 them, which is what rule 32 already says: build the route, then audit the names it
 touches.

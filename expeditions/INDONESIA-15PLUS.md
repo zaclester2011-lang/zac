@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-15.
+**176 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-15.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -18,10 +18,10 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **17.5** | 7 |
 | **17** | 21 |
 | **16.5** | 39 |
-| **16** | 34 |
+| **16** | 33 |
 | **15.5** | 39 |
 | **15** | 32 |
-| **TOTAL** | **177** |
+| **TOTAL** | **176** |
 
 ---
 
@@ -109,7 +109,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor  —  *Fakfak*
 - Urbinasi  —  *Supiori*
 
-## 16 — 34
+## 16 — 33
 
 - Air Terjun Harangur  —  *Desa Harangur, Kei Besar*
 - Air Terjun Karawawi  —  *Kaimana*
@@ -129,7 +129,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Kolam Sisir  —  *Kampung Masri, Kaimana*
 - Ngurtafur  —  *Kei, Maluku Tenggara*
 - Pantai Batu Cincin  —  *Ende, Flores*
-- Pantai Biluhu  —  *Biluhu Timur, Batudaa Pantai, Kab. Gorontalo*
 - Pantai Diule  —  *Tolitoli Utara*
 - Pantai Ilmarang  —  *Mdona Hiera, MBD*
 - Pantai Mandorak  —  *Kodi Utara, Sumba Barat Daya*
