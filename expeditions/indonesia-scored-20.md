@@ -7372,7 +7372,7 @@ scores corrected by hand — all six stated below the table.
 
 ### **TOTAL: 173**
 
-### Below the bar, carried on Zac's instruction — 1
+### Below the bar, carried on Zac's instruction — 2
 
 **Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
 
@@ -7381,6 +7381,16 @@ scores corrected by hand — all six stated below the table.
 > to."*** **Carried on his instruction, with its number unchanged** — a planning
 > decision, not a re-score. ⚠️ It is also on the freshwater-and-brackish-lake
 > crocodile list, so ask the question before swimming.
+
+**Kolam Alam Tilanga** *(Sarira, Makale Utara, Tana Toraja)* — **13.5**
+
+> Scored **Discovery 6 + Colour 7.5 = 13.5** in pass 150 and not added. Zac, on
+> being shown it against Lagandang: ***"keep them both."*** **Carried on his
+> instruction, with its number unchanged.** Discovery 6 is the Elafonissi
+> shape — drive, short walk, Rp10,000, a *pengelola*, changing rooms, and a place
+> on every *wisata di Tana Toraja* listicle. Colour 7.5 is *mata air jernih*,
+> clear spring water that **nobody calls turquoise**; the draw in every source is
+> the myth of the *belut masapi*, the eared eels, not the pool.
 
 ### 🔢 Columns — verified Discovery and Colour
 
@@ -13510,11 +13520,11 @@ unsatisfied.
 > the parallel action is to stop treating the Togeans as a source of entries and
 > to weigh whether **the second-thinnest entry in the catalogue, on six-year-old
 > sources, unpinned, in a group with a crocodile population** is worth the
-> 3–4 h boat from Ampana. **It is not being removed on my say-so.**
+> boat from Ampana. **It is not being removed on my say-so.**
 
 ### The smaller problems, for completeness
 
-**Boats:** Ampana → Wakai **3–4 h and not daily**; Gorontalo → Wakai **~12 h
+**Boats:** Ampana → Wakai **1.5 h by speedboat, 4 h by public ferry, not daily** *(corrected in pass 151 — pass 148 gave the ferry time as though it were the only one)*; Gorontalo → Wakai **~12 h
 overnight, Tuesdays and Fridays.** **Power:** resort diesel, typically **18:00
 to midnight**, fuel barged from Wakai. **Reef:** the 2023 visitor claimed much
 of the coral was dead; operators disputed it. **Crowds are not a problem** —
@@ -13649,3 +13659,62 @@ agree with the province* and an empty group disagrees with nothing.
 > all is the same failure one step earlier**, and it took a new province to
 > expose it. **When a check compares two fields, assert that both are there
 > first.**
+
+---
+
+## PASS 151 — TILANGA CARRIED BELOW THE BAR. ⭐ AND THE ANSWER ON TOGEAN IS NO
+
+Zac: ***"keep them both but do i need togean."***
+
+### ✅ Kolam Alam Tilanga 13.5 — carried below the bar
+
+**Second row in that block, beside Danau Paisu Pok 13.** Same treatment, same
+reason: *carried on his instruction, with its number unchanged.* `13.5` is the
+highest thing in the catalogue that sits under the bar, and **it is now counted
+and therefore checked** — which is the whole point of the carry block rather than
+leaving a place alive only on a web page. **Lagandang 15 stays in the index
+proper.**
+
+### 🔴 Do you need Togean? No. And the reason is not the distance
+
+**First, a correction to pass 148, and it goes in Togean's favour.** That pass
+said *"Ampana → Wakai 3–4 h and not daily"*. The crossing is **1.5 h by
+speedboat and 4 h by public ferry** — pass 148 reported the ferry time as though
+it were the only one. And **Ampana is 5 h by road from Luwuk**, which he is
+already flying to for Mokokawa, Pulo Dua, Tanjung Gundul, Piala, Kamumu and
+Paisu Pok. ⭐ **So the Togeans are not a separate expedition. They are a 5 h
+drive and an overnight from a town already on the route.**
+
+That makes the honest case *against* a different one:
+
+| | |
+|---|---|
+| **What the scale has there** | **One place. `Pantai Karina 15.5`** — the second-thinnest entry in the file, on ~2,200-day-old sources, **with no pin**, on the same island as a lake the scale cut |
+| **Where it ranks on his own sheet** | **Joint-bottom.** He has an 18, a 17.5 and four 17s. Karina is the weakest scored thing he has written down |
+| **What the other eight lines are** | **Two cut** *(Malenge 14.5, Mariona 14)*, **one removed** *(Pulau California)*, **five never scored** |
+| **The group's character** | ~20 resorts, **19 islands designated *destinasi andalan***, a 2023 ministerial intervention over a tourist's complaint. **Not undiscovered in the DNA sense** |
+| **The gate** | **A crocodile population** — two or three fatalities, the police's own report, agency escalation, and the first open-coast case in the file |
+| **The time** | Luwuk → Ampana 5 h · overnight · 1.5 h boat · and the guides say **leave one or two spare days** before any onward flight. **Four travel days minimum, bracketing whatever is spent there** |
+
+> **The verdict: no, not on this trip.** Four travel days and a crocodile
+> population buy **one 15.5 that cannot be located on a map.** The same four days
+> on the east coast are a second run at Labengki and Sombori, where the 18 and
+> the 17.5 are.
+
+⭐ **But be precise about what that does and does not say.** It is a judgement
+about **what the scale currently knows**, and the scale has **never looked at
+five of the nine things he wrote down** — Papan, Katupat, Bolilanga, the
+Pasir Timbul that is a fourth one, and the cliff-and-cave spots between Katupat
+and Bolilanga. **If the Togeans ever go in, it is as a boat week of its own**,
+and the right order is: score those five first, then decide. *Dropping it from
+this trip is not a finding that the Togeans are poor.*
+
+### Rule
+
+> **83. Correct a travel figure before arguing from it.** Pass 148 built *"the
+> second-thinnest entry in the catalogue is 3–4 h by boat"* into a
+> recommendation, and the 3–4 h was the slow option quoted as the only option.
+> The corrected figures **weaken the distance argument and leave the real one
+> standing** — one scored place, five unscored lines and a crocodile population.
+> **A recommendation that survives its own correction was argued on the right
+> grounds; one that does not was argued on the convenient ones.**

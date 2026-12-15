@@ -178,6 +178,14 @@ with open(MD, 'w') as f:
                     + ('  ⚠️ **flagged — see the pass that scored it**' if fl else '')
                     + ('  ⛔ **scored but not in the buildable set**' if bl else '') + '\n')
         f.write('\n')
+    # The CSV carries the below-bar rows, so this file must too, or the two
+    # generated outputs disagree about what the catalogue holds (pass 151).
+    if CARRIED:
+        f.write(f'## Below the bar, carried on Zac\'s instruction — {len(CARRIED)}\n\n')
+        for n, rg, sc in sorted(CARRIED, key=lambda c: -float(c[2])):
+            f.write(f'- **{sc}** — {n.strip()}' + (f'  —  *{rg}*' if rg else '')
+                    + '  *(below 15; a planning decision, not a re-score)*\n')
+        f.write('\n')
 
 print(f'wrote {MD} and {CSV}')
 print(f'counted {counted} places across {len(bands)} bands')

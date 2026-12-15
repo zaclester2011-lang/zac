@@ -126,7 +126,7 @@ first case in the file on open coast rather than in a lake. **The precedent is
 Kepulauan Sula, a region not to add from.** Karina is flagged, not removed:
 *that call is Zac's.*
 
-**Smaller problems:** Ampana → Wakai **3–4 h, not daily**; Gorontalo → Wakai
+**Smaller problems:** Ampana → Wakai **1.5 h by speedboat, 4 h by public ferry, not daily** — and **Ampana is 5 h by road from Luwuk**; Gorontalo → Wakai
 **~12 h overnight, Tuesdays and Fridays.** Resort power is diesel, roughly
 **18:00 to midnight.** ~20 resorts across the group. **Crowds are not a
 problem** — 5,000 foreign visitors January–July 2023, about 24 a day.

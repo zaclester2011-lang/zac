@@ -765,7 +765,8 @@ measured since.
 ### The Indonesia list, as of pass 150
 
 ⭐ **174 rows, 166 of them plannable.** 173 at 15+, plus **Danau Paisu Pok 13**,
-carried below the bar on Zac's instruction and counted with everything else.
+carried below the bar on Zac's instruction and counted with everything else, **and
+`Kolam Alam Tilanga` 13.5 beside it since pass 151.**
 
 🔴 **`Pusentasi 15` was REMOVED in pass 150** on Zac's instruction — *"everything
 else is on the east."* He is right: 30 km from Palu, two flights each way from
@@ -783,7 +784,9 @@ and three outlets leading with ***"hijau ke biru-biruan dan sangat jernih."***
 **Flagged twice:** the dry season takes much of the water *(which months is
 unknown — a season rule like Lemelu's)*, and most articles reuse the same
 description, so three outlets may be one account propagated. **`Kolam Alam
-Tilanga` was scored 13.5 and NOT added** *(D6 · C7.5)* — ticketed, changing
+Tilanga` is carried BELOW THE BAR at 13.5** on Zac's *"keep them both"* — the
+second row in that block beside Paisu Pok, and the highest thing in the file
+under the bar *(D6 · C7.5)* — ticketed, changing
 rooms, on every Toraja listicle, and the draw is the eared eels, not the water.
 ⭐ **South Sulawesi's best entry, `Pulau Harapan 16.5` (Jeneponto), is not on the
 sheet either.**
@@ -799,6 +802,22 @@ nine asserts that every row has a group.** Tested: it fires and names the row.
 
 > **82. A check that validates a value does not notice its absence.** When a
 > check compares two fields, **assert that both are there first.**
+
+🔴 **Togean: the answer to "do i need togean" is no, pass 151 — and not on
+distance.** Pass 148 said *"Ampana → Wakai 3–4 h"*; it is **1.5 h by speedboat,
+4 h by public ferry**, and **Ampana is 5 h by road from Luwuk**, already on the
+route. So the Togeans are an overnight from a town he is flying to anyway. **The
+case against is what the scale knows:** one entry, `Pantai Karina 15.5`, the
+second-thinnest in the file, unpinned, joint-bottom of his own sheet · two of his
+nine lines cut and one removed · **five never scored** · ~20 resorts and 19
+islands designated *destinasi andalan* · **and a crocodile population.** ⭐ **If
+the Togeans ever go in it is as a boat week of its own, and the five unscored
+lines get scored first.** Dropping it from this trip is not a finding that the
+Togeans are poor.
+
+> **83. Correct a travel figure before arguing from it.** A recommendation that
+> survives its own correction was argued on the right grounds; one that does not
+> was argued on the convenient ones.
 
 **Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
 pass 126 — all three his call. **The rows are never deleted, only relabelled.**
