@@ -746,9 +746,9 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 141
+### The Indonesia list, as of pass 144
 
-⭐ **176 rows, 168 of them plannable.** 175 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 39 at 16.5 · 33 at 16 · 39 at 15.5 · 31 at 15** — plus **Danau Paisu Pok 13**,
+⭐ **175 rows, 167 of them plannable.** 174 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 39 at 16.5 · 33 at 16 · 38 at 15.5 · 31 at 15** — plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else.
 
 **Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
@@ -757,8 +757,8 @@ Paisu Pok stays counted.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 15 places** carrying a crocodile, water-gate or evidence
-  warning *(14 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
+- **⚠️ `flagged` — 16 places** carrying a crocodile, water-gate or evidence
+  warning *(15 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
   researched all seven evidence flags and **the direction was not predictable** —
   three resolved, two got materially worse.
 
@@ -871,6 +871,17 @@ Paisu Pok stays counted.
   trip and that is the whole of it.** ⭐ **Rule 74: removing one row can hollow out
   a region, and no check in this file watches for it.**
 
+  ⭐ **`Air Terjun Kadadima 15.5` was REMOVED in pass 144** on Zac's instruction
+  — *"out of the way."* It took all three falls with it *(Nahepese, Elong,
+  Matei)* and **it empties Sangihe**: there is now nothing in Sangihe or Talaud,
+  and `Pulau Mahoro 17` is Sitaro, a different group. ⭐ **Pass 144 also audited
+  Zac's handwritten must-visit list against the index** — three names on it are
+  places the catalogue rejected *(`Kamumu` cut at 13.5, `Moramo` not in on
+  *"tidak semua kolam di Moramo aman untuk berenang"*, `Paisu Pok` is 13 not 15)*
+  and four places at 17+ are absent from it *(Salando 17.5, Anano 17.5, Oyama 17,
+  Mahoro 17)*. **Rule 79: a list from Zac is a decision about where to go, not a
+  claim about scores** — fix the numbers, leave the choices alone.
+
   ⭐ **Timor-Leste is mostly one island.** `Akrema` and `Atecru` are both on
   **Atauro**, which is itself an entry at 16.5 — three of six Timor-Leste rows on
   one small island. Good for routing, and a duplicate risk Zac has already caught
@@ -902,14 +913,14 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13)* | **47** | 10 | 5 |
+| **Sulawesi** *(incl. Paisu Pok 13)* | **46** | 10 | 5 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
-| **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 0 |
-| **PLANNABLE** | ⭐ **168** | **33** | **14** |
+| **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 1 |
+| **PLANNABLE** | ⭐ **167** | **33** | **15** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *176* | *33* | *15* |
+| *all rows* | *175* | *33* | *16* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own
