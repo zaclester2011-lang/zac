@@ -12960,3 +12960,93 @@ drawn, Gorontalo contributes two places at 15–15.5, and that is the whole of i
 > looks at that — `save_15plus.py` verifies eight properties of the index and
 > **not one of them notices a region losing its ceiling.** When a removal takes
 > a part's top entry, say which part and what is left.
+
+---
+
+## PASS 140 — 🔴 SIXTEEN MORE SULAWESI WATERFALLS, AND A SYSTEMATIC HOLE IN SOUTH SULAWESI
+
+Zac: *"any more waterfalls."* **Yes — sixteen named ones the catalogue has never
+touched**, found in three searches of the under-covered parts. **None is scored
+here. They are leads, under rule 34.**
+
+### 🔴 The finding behind the finding: South Sulawesi was never searched
+
+**South Sulawesi holds ONE place in this catalogue** — Pulau Harapan 16.5 — **in
+45,331 km²**, the second-largest province on the island. It contains **Tana
+Toraja, Enrekang and Luwu**: mountainous, wet, and the most-visited interior in
+Sulawesi. **One search produced six waterfall candidates there.**
+
+That is not a thin patch, it is a **hole**. The catalogue went deep on Banggai,
+Sangihe, Wawonii, Buol, Tolitoli and Morowali and **never worked South Sulawesi
+at all**.
+
+### ⭐ The standout — and it is a long way clear
+
+| ⭐⭐ | **Air Terjun Mengkang** *(Dumoga Timur, Bolaang Mongondow)* |
+|---|---|
+| What | **30 m, FIVE TIERS** |
+| Where | **Inside Taman Nasional Bogani Nani Wartabone** |
+| Access | 45 min from Kotamobagu, then ⭐ **~3 hours on foot** — *"cocok untuk pencari tantangan trekking"* |
+
+**Three hours' walk to a five-tier fall inside a national park** is the profile
+that produced Tumburano 17 and Riam Bedawan 16.5. **This is the first thing to
+score.**
+
+### The other fifteen, with what is known
+
+**South Sulawesi — six, all new:**
+
+| | |
+|---|---|
+| ⭐ **Talondo Tallu** *(Malimbong Balepe, Tana Toraja)* | *"Percabangan dari air terjunnya yang membentuk **kolam alam** dengan air yang **sangat jernih**"* — branching falls forming a natural pool |
+| **Sarambu** *(Desa Kadingeh, Baraka, Enrekang)* | *"Sangat jernih dan dingin"*, swimming stated, route **through forest and "cukup menantang"**. ⚠️ Two problems: **the location is contested** across Enrekang, Luwu *and* Tana Toraja, and Kadingeh is a ***Desa Wisata*** |
+| **Tilanga Natural Pool** *(Tana Toraja)* | Spring-fed, bottom visible, cold, **never dries** |
+| **Lewaja** *(Enrekang)* | 30 m, clear pool — 🔴 **10 km from the town centre** |
+| **Buttu Macca** · **Lagandang** *(Enrekang)* | Clear pools claimed, no detail |
+
+**Central Sulawesi — five:**
+
+| | |
+|---|---|
+| **Tompaika / Air Terjun Sampala** *(Morowali)* | Natural pool, calmer current; **Sampala is a 1.5 km trek** |
+| **Muara Anca** *(Lindu, Sigi)* | *"Belum terjamah"* — untouched, beside Danau Lindu. No pool detail |
+| 🔴 **Veranomata** *(Desa Ipi, Bungku Tengah, Morowali)* | 40 m with a pool, but **the road is mostly asphalt** and it is ***"memang ramai"*** — it IS busy |
+| 🔴 **Parapa** *(Lore Lindu, Sigi)* | ***"Tak ada kolam atau lubuk yang terbentuk di ujung pancuran"*** — **no pool forms at the base.** People shower under the spout. **This one fails the water gate** |
+| **Wera** *(Balumpewa, Dolo Barat, Sigi)* | No pool mentioned in any source found |
+
+**North Sulawesi — five:**
+
+| | |
+|---|---|
+| **Muntoi** *(Passi Barat, Bolmong)* | Clear pool, water falling over **tiered rock "like stairs"** |
+| **Timbukar** | *"In the middle of Bolaang Mongondow forest"*, challenging trek — **no location given** |
+| 🔴 **Pomoman** *(Poigar)* | Pool ~**4 m deep**, steep and slippery — but **100 m behind the village** |
+| 🔴 **Toluntung** *(Bolaang Timur)* | Natural pool **at the top, facing the sea** — but **5–7 minutes from motorbike parking** |
+
+### 🔴 And one source error worth recording
+
+A travel site places **"Air Terjun Tesbatan" in Toraja Utara.** **Tesbatan is in
+Kupang, NTT** — the other end of the country. **Rule 33 and rule 59 both apply:
+suspect the province, and suspect the country.** It is not a Sulawesi waterfall
+and must not enter as one.
+
+### What this does and does not change
+
+**Nothing is scored and no count moves.** 176 at 15+. ⭐ **But the Sulawesi
+waterfall picture from pass 139 — "five in, seven out, one merged" — was drawn
+from a catalogue that had never looked at a third of the island.** The pattern
+stated there, *every cut was on Discovery because Sulawesi's waterfalls are
+roadside*, survives this: **Veranomata, Pomoman, Lewaja and Toluntung all fail
+the same way.** But **Mengkang, Talondo Tallu and Sampala do not look roadside at
+all.**
+
+### Rule
+
+> **75. A pattern drawn from a catalogue is a pattern in the searching, not in
+> the world.** Pass 139 concluded that Sulawesi's waterfalls are overwhelmingly
+> roadside, from thirteen entries. **Three searches later there are twenty-nine,
+> and the new ones include a five-tier fall three hours' walk inside a national
+> park.** The conclusion was true of what had been found and false of the island.
+> **Before stating a regional pattern, check which parts of the region were ever
+> searched** — South Sulawesi held one place in 45,331 km² and nobody had asked
+> why.
