@@ -746,9 +746,9 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 144
+### The Indonesia list, as of pass 145
 
-⭐ **175 rows, 167 of them plannable.** 174 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 39 at 16.5 · 33 at 16 · 38 at 15.5 · 31 at 15** — plus **Danau Paisu Pok 13**,
+⭐ **174 rows, 166 of them plannable.** 173 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 38 at 16.5 · 33 at 16 · 38 at 15.5 · 31 at 15** — plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else.
 
 **Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
@@ -882,6 +882,14 @@ Paisu Pok stays counted.
   Mahoro 17)*. **Rule 79: a list from Zac is a decision about where to go, not a
   claim about scores** — fix the numbers, leave the choices alone.
 
+  ⭐ **`Pantai Patokan 16.5` was REMOVED in pass 145** on Zac's instruction.
+  **Two consecutive removals, both North arm and both Manado-gated** — Kadadima
+  *(Sangihe)* and Patokan *(Boltim)*. What remains on the north arm including
+  Gorontalo is **eight places with only two above 15.5**: Mahoro 17, Laga 16.5,
+  then six at 15–15.5. **It is not cut** — Zac removed two named places, not a
+  region. **Rule 80: two removals in the same direction are a question, not a
+  conclusion. Do not quietly extend one instruction into a region.**
+
   ⭐ **Timor-Leste is mostly one island.** `Akrema` and `Atecru` are both on
   **Atauro**, which is itself an entry at 16.5 — three of six Timor-Leste rows on
   one small island. Good for routing, and a duplicate risk Zac has already caught
@@ -913,14 +921,14 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13)* | **46** | 10 | 5 |
+| **Sulawesi** *(incl. Paisu Pok 13)* | **45** | 10 | 5 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
 | **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 1 |
-| **PLANNABLE** | ⭐ **167** | **33** | **15** |
+| **PLANNABLE** | ⭐ **166** | **33** | **15** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *175* | *33* | *16* |
+| *all rows* | *174* | *33* | *16* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own
