@@ -81,7 +81,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Palambak  —  *Pulau Banyak*
 - Pantai Ena Bhala  —  *Keo Tengah, Nagekeo*
 - Pantai Harlem  —  *Jayapura, Papua*
-- Pantai Kekeo  —  *Balaesang Tanjung, Donggala*
+- Pantai Kekeo  —  *below the cliff between Lombonga and Walandano, Balaesang Tanjung*  ⚠️ **flagged — see the pass that scored it**
 - Pantai Komang  —  *Enggano, Bengkulu*
 - Pantai Metro / Madwaer  —  *Pulau Kisar*
 - Pantai Oirata  —  *Pulau Kisar*

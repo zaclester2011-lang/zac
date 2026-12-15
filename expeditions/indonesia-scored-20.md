@@ -7356,7 +7356,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 16.5 — 40
 
-**Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(Balaesang Tanjung, Donggala)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Kekeo** *(below the cliff between Lombonga and Walandano, Balaesang Tanjung)* ⚠️ · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Patokan** *(Boltim, N Sulawesi)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
 ### 16 — 34
 
@@ -12577,3 +12577,72 @@ Raja Ampat and Weda Bay.**
 > one search.** That is rule 32 working exactly as written — build the route, then
 > audit the names it lands on — and the corollary is sharper than the rule:
 > **a place nobody has tried to reach has not really been checked.**
+
+---
+
+## PASS 135 — PANTAI KEKEO RESEARCHED. 16.5 HOLDS · 🔴 ITS FLAG WAS NEVER PUT ON THE ROW
+
+Zac: *"what is pantai kekeo."*
+
+**A beach directly below a cliff, between Lombonga and Desa Walandano, in
+Balaesang Tanjung — the peninsula north-west of Palu, Donggala, Central
+Sulawesi.** You reach it by **climbing down the cliff**, or by walking **around
+behind the rocks from Pantai Walandano**:
+
+> ***"Cukup tersembunyi… kita bisa turun dari tebing atau jalan memutar dari
+> balik batu di Pantai Walandano"*** · *"banyak sekali ikan warna-warni dan
+> bintang laut"*
+
+**Discovery 8.5 · Colour 8 · 16.5 — all three hold**, and the research
+strengthens Discovery rather than weakening it. But three facts came out of it.
+
+### 🔴 1 · The flag was recorded in pass 46 and never put on the row
+
+Pass 46 wrote: *"⚠️ Its only source is a travel blog from 2015 — eleven years
+old… **The Bawe pattern, flagged rather than discounted.**"* **The index row
+carried no mark.**
+
+⭐ **This is the third time: Danau Haji Buang, the pass-132 heading, and now
+Kekeo.** A flag that lives only in a pass narrative is not a flag. `CLAUDE.md`
+names the paper trail for exactly this — rule 56, *the columns must live in the
+data* — and the flag is now on the row.
+
+### 🔴 2 · The negative evidence is stronger than "one old blog"
+
+The **Dinas Pariwisata of Central Sulawesi** publishes Donggala's attractions and
+**does not list Pantai Kekeo at all.** `CLAUDE.md` names the regional tourism
+department as *the* official source to search. **Its silence is not proof of
+absence — rule 61 — but it is the one source that would have resolved the
+eleven-year-old blog, and it has nothing.** Kekeo rests on a single 2015 page,
+unduplicated after two searches.
+
+### 🔴 3 · There is a hazard nobody had recorded, and it is at the beach
+
+From the same blog: ***"tebing-tebing yang sering longsor"*** — **cliffs that
+landslide frequently**, at the beach you descend. And the approach is worse than
+the entry implied:
+
+- The Walandano–Malei–Manimbaya road is *"jalur berkelok curam dengan tanjakan
+  tajam dan tebing-tebing terjal"* — steep, winding, sharp climbs, sheer cliffs
+- **A 2021 landslide severed the road link** to Walandano and its neighbouring
+  villages outright
+- An aid charity describes reaching Walandano as *"menembus tebing terjal"*
+
+**None of this moves the score.** *The drive does not count*, and a cliff descent
+is what Discovery 8.5 is awarded for. **But a frequently-collapsing cliff above
+the swim is a fact for the itinerary**, in the same class as *"Ieranto before
+mid-afternoon"* — and it had not been written down.
+
+### Where it sits for planning
+
+**Not on the Sulawesi route.** Kekeo is **Central**, reached from **Palu**, and
+the route runs from Kendari. It belongs with Salando 17.5 and the Tolitoli group
+in a north-west trip that this catalogue has not built.
+
+### Rule
+
+> **70. The negative that matters is the source that should have known.** Two
+> searches failing to duplicate a blog is weak. **The provincial tourism
+> department publishing that regency's attractions and not listing the place is
+> specific** — it is the one body whose silence is informative, because listing
+> it is its job. Say *which* source is silent, never just that nothing was found.
