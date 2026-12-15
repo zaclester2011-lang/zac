@@ -191,6 +191,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
 - Air Terjun Hoko  —  *Kei Besar, Maluku Tenggara*
 - Air Terjun Kedebodu  —  *Ende*
+- Air Terjun Lagandang  —  *Bambapuang, Anggeraja, Enrekang*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Limbong  —  *Samosir, N Sumatra*
 - Air Terjun Lodovavo  —  *Lembata*
 - Air Terjun Mataru  —  *Alor*
@@ -215,7 +216,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Bitila  —  *Boalemo, Gorontalo*
 - Pulau Indo  —  *Tiworo, Muna Barat*
 - Pulau Temawan  —  *Anambas, Kep. Riau*
-- Pusentasi  —  *Towale, Donggala*
 - Swimming Pool Cave  —  *Labengki Kecil*
 - Valu Beach  —  *Lautém, Timor-Leste*
 

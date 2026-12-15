@@ -759,13 +759,46 @@ measured since.
 | `expeditions/indonesia-scored-20.md` | **The Indonesia catalogue — 103 passes.** `## 📋 THE MASTER INDEX` at the foot is the authoritative list; everything above it is the evidence |
 | **`data/indonesia-15plus.csv`** | ⭐ **Start here for anything Indonesian.** Every place at 15+, one row each: `score, place, region, flagged, blocked`. **Generated — never edit it** |
 | `expeditions/INDONESIA-15PLUS.md` | The same list, readable. Also generated |
-| `tools/save_15plus.py` | Regenerates both from the master index and **verifies five things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, and every name in the columns table exists in the index. Run it after any index edit |
+| `tools/save_15plus.py` | Regenerates both from the master index and **verifies nine things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, the columns table agrees with the band, every name in that table exists in the index, no flagged row hides in a dropped group, every row’s group matches its province, and **every row has a group at all**. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 145
+### The Indonesia list, as of pass 150
 
-⭐ **174 rows, 166 of them plannable.** 173 at 15+ — **5 at 18 · 7 at 17.5 · 21 at 17 · 38 at 16.5 · 33 at 16 · 38 at 15.5 · 31 at 15** — plus **Danau Paisu Pok 13**,
+⭐ **174 rows, 166 of them plannable.** 173 at 15+, plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else.
+
+🔴 **`Pusentasi 15` was REMOVED in pass 150** on Zac's instruction — *"everything
+else is on the east."* He is right: 30 km from Palu, two flights each way from
+Kendari, joint-lowest on his list, and **the only entry in the whole catalogue in
+the Palu / Donggala / Sigi / Parigi corner.** ⭐ **Rule 74 check: the corner is
+empty but the direction is not.** Tolitoli and Buol hold six places including
+**`Pulau Salando 17.5`, the second-highest score in Sulawesi** — Salando 17.5 ·
+Durai 16.5 · Dolangan 16.5 · Boki 16 · Diule 16 · Busak 15.5 — **and none of the
+six is on his must-visit sheet.** The whole north-west is now unrouted.
+
+⭐ **`Air Terjun Lagandang 15` was ADDED in pass 150** ⚠️ *(Discovery 7 · Colour
+8, stored)* — Bambapuang, Anggeraja, Enrekang. A **farm track** impassable in the
+rains, **half a km on foot**, a steep descent, a **3–4 m pool you can swim in**,
+and three outlets leading with ***"hijau ke biru-biruan dan sangat jernih."***
+**Flagged twice:** the dry season takes much of the water *(which months is
+unknown — a season rule like Lemelu's)*, and most articles reuse the same
+description, so three outlets may be one account propagated. **`Kolam Alam
+Tilanga` was scored 13.5 and NOT added** *(D6 · C7.5)* — ticketed, changing
+rooms, on every Toraja listicle, and the draw is the eared eels, not the water.
+⭐ **South Sulawesi's best entry, `Pulau Harapan 16.5` (Jeneponto), is not on the
+sheet either.**
+
+🔴 **`save_15plus.py` now runs NINE checks, because eight were satisfied by a
+blank.** Lagandang was emitted with an **empty `group`** and every check passed:
+`group_of()` returns `''` on no match, *"Bambapuang, Anggeraja, Enrekang"*
+matched nothing *(the Sulawesi pattern held Makassar, Maros, Mamuju and
+Jeneponto and none of the inland South Sulawesi regencies)*, and the province
+cross-check asks whether the group **agrees** with the province — an empty group
+disagrees with nothing. Fourteen regencies added to the pattern, and **check
+nine asserts that every row has a group.** Tested: it fires and names the row.
+
+> **82. A check that validates a value does not notice its absence.** When a
+> check compares two fields, **assert that both are there first.**
 
 **Kalimantan's 8 are retained but not routed.** Zac dropped Kalimantan in pass 104, restored it in pass 125 and dropped it again in
 pass 126 — all three his call. **The rows are never deleted, only relabelled.**
@@ -773,8 +806,8 @@ Paisu Pok stays counted.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 16 places** carrying a crocodile, water-gate or evidence
-  warning *(15 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
+- **⚠️ `flagged` — 18 places** carrying a crocodile, water-gate or evidence
+  warning *(17 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
   researched all seven evidence flags and **the direction was not predictable** —
   three resolved, two got materially worse.
 
@@ -855,7 +888,7 @@ Paisu Pok stays counted.
   a gate failure — but WHICH six months is still unknown and must be settled
   before any east-arm trip.** **Three of the five were crocodile or water-gate
   flags** — the worst category for this failure. The
-  generator verifies eight properties of the index and **cannot see a pass
+  generator verifies nine properties of the index and **cannot see a pass
   narrative**, so a flag written only in prose is not a flag. ⭐ **When a pass says
   it is flagging something, put the ⚠️ on the row in the same edit.**
 
@@ -946,14 +979,14 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13)* | **45** | 10 | 5 |
+| **Sulawesi** *(incl. Paisu Pok 13)* | **45** | 10 | 7 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
 | **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 1 |
-| **PLANNABLE** | ⭐ **166** | **33** | **15** |
+| **PLANNABLE** | ⭐ **166** | **33** | **17** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *174* | *33* | *16* |
+| *all rows* | *174* | *33* | *18* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own

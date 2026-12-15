@@ -7368,7 +7368,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 15 — 31
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Pusentasi** *(Towale, Donggala)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
 ### **TOTAL: 173**
 
@@ -7393,6 +7393,7 @@ mistake pass 120 made with Mokokawa.
 | Place | D | C | /20 | Set in |
 |---|---:|---:|---:|---|
 | Pulau Salando | 8.5 | 9 | 17.5 | 99, 119 |
+| Air Terjun Lagandang | 7 | 8 | 15 | 150 |
 | Batu Dinding | 9 | 7.5 | 16.5 | 117 |
 | Riam Bedawan | 9 | 7.5 | 16.5 | 116 |
 | Suwehan | 8 | 8.5 | 16.5 | 78, 127 |
@@ -13548,3 +13549,103 @@ same conclusion.
 > open coast at a village dock. **A population lives in a place, not in a
 > category of water**, so the question belongs to the kecamatan, the island and
 > the group.
+
+---
+
+## PASS 150 — PUSENTASI REMOVED, LAGANDANG IN AT 15. 🔴 A ROW WITH NO GROUP PASSED EVERY CHECK
+
+Zac: ***"i think we have to remove pusentasi do you everything else is on the
+east and we can do the south as an excersion."***
+
+### ✅ He is right about Pusentasi, and the map makes the case
+
+**`Pusentasi 15` is REMOVED.** *(Towale, Donggala.)* It sat **30 km from Palu, on
+the west coast of the neck** — the only place on his list west of the Tolitoli
+arm, and the only one in the whole catalogue in the **Palu / Donggala / Sigi /
+Parigi** corner. From Kendari it is two flights each way via Makassar. **It is
+also joint-lowest on his list at 15.** The standing rule covers it exactly:
+*if a place is unreachable or extremely inconvenient, it comes out.*
+
+⭐ **Rule 74 check, and the answer is worth knowing.** Removing it empties the
+Palu corner completely — but the direction is not empty. **Tolitoli and Buol
+hold six places**, including ⭐ **`Pulau Salando 17.5`, the second-highest score
+in Sulawesi**: Salando 17.5 · Durai 16.5 · Dolangan/Panjang 16.5 · Boki 16 ·
+Diule 16 · Busak 15.5. 🔴 **Not one of the six is on his sheet.** So the whole
+north-west — Palu, Donggala, Tolitoli, Buol — is now **unrouted**, and what
+would ever bring Pusentasi back is a Salando trip, not an east-coast one.
+
+### The south as an excursion — both leads researched
+
+He wrote *"15?"* beside each. **They do not land in the same place.**
+
+#### 🔴 Kolam Alam Tilanga — 13.5, NOT ADDED *(Discovery 6 · Colour 7.5)*
+
+Desa Sarira, Makale Utara, Tana Toraja. **A managed site:** Rp10,000 ticket, a
+*pengelola*, toilets and changing rooms *(one source calls the facilities
+minimal — they disagree)*, no lifeguard, slippery rock, and a rule against soap
+or shampoo to protect the pool. It is on **every "wisata di Tana Toraja"
+listicle**, including detik's, and carries a formal tourism name — *Tilanga
+Natural Pool* — in 2026 articles.
+
+**Colour 7.5:** *"mata air jernih"*, repeatedly — clear spring water, and
+**nothing calls it turquoise.** The draw in every source is the myth of the
+*belut masapi*, the eared eels, not the water.
+
+> **Discovery 6 is the Elafonissi shape** — drive, short walk, fee booth,
+> changing rooms, on every itinerary in the region. **13.5.** By rule 72 that
+> was enough to stop: even Colour 9 would give 15, and nothing here supports 9.
+
+#### ✅ Air Terjun Lagandang — 15, ADDED ⚠️ *(Discovery 7 · Colour 8)*
+
+Dusun Benteng Banua, **Desa Bambapuang, Kecamatan Anggeraja, Enrekang.**
+
+| | |
+|---|---|
+| **Arrival** | ⭐ The road in is a ***jalan tani*** — a farm track — and in the rainy season **vehicles struggle to pass.** Then **half a kilometre on foot**, and the descent to the falls is ***cukup curam***, steep enough to be called so |
+| **The water** | **A pool 3–4 m deep, and you can swim in it.** The fall is 15 m or 40 m depending on the source |
+| **Colour** | 🔴 **Three independent outlets lead with the colour**, which is unusual. Liputan6 quotes a named visitor: ***"airnya berwarna hijau ke biru-biruan dan sangat jernih"*** — green going blue, and very clear. One source makes the contrast explicit: most waterfalls run *biru jernih* or *coklat keruh*, and this one does not |
+| **Build** | Rp10,000, and facilities ***belum banyak dibangun pemerintah daerah*** |
+| **Distance** | 8 km from Enrekang town, 30–45 minutes |
+
+> **Colour 8, not 9.** *Green going blue and very clear* is the **Preveli** rung
+> — *"clear but not turquoise"* — not the Wayag one. **Discovery 7:** the farm
+> track, the walk and the steep descent are real, and 8 km from the regency town
+> with a ticket is what holds it off 7.5. **15, and it clears the bar.**
+
+⚠️ **Flagged, two reasons.** ***"Pada musim kemarau airnya bisa berkurang
+banyak"*** — the dry season takes much of the water, which is a **season rule**
+like Lemelu's, and **which months is not established.** And the evidence is
+thin in the Niamembe way: *most of the articles reuse the same description*, so
+three outlets may be one first-hand account propagated. **Carried at 15 with
+that in writing.**
+
+⭐ **And the south already had a better entry than either.** **`Pulau Harapan
+16.5`, Jeneponto** — on the south coast, not eight hours inland — **is not on his
+sheet.** If the south is an excursion, that is the place to ask about.
+
+### 🔴 The real find: a row with no group at all passed every check
+
+Lagandang was written into the index and `save_15plus.py` emitted it with an
+**empty `group` column** — and **printed eight passes.** `group_of()` returns
+`''` when no pattern matches, and *"Bambapuang, Anggeraja, Enrekang"* matched
+nothing: **the Sulawesi pattern had Makassar, Maros, Mamuju and Jeneponto and
+not one of the fourteen inland South Sulawesi regencies.**
+
+The province cross-check could not catch it, because it asks *does the group
+agree with the province* and an empty group disagrees with nothing.
+
+**Fixed, both halves.** `enrekang|toraja|\bluwu\b|palopo|pinrang|sidrap|barru|
+\bbone\b|sinjai|gowa|takalar|soppeng|wajo` added to the Sulawesi pattern, and a
+**ninth check** added: *every row has a group*, asserted, not merely printed.
+**Tested by renaming the region to nonsense — it fires and names the row.**
+
+### Rule
+
+> **82. A check that validates a value does not notice its absence.** Eight
+> checks verified that stored columns sum, that bands match their headings, that
+> names exist, and that a group agrees with its province — **and all eight were
+> satisfied by a blank.** `WARNING - flagged rows inside a dropped group` exists
+> because *a row nobody counts is a row nobody checks*; **a row in no group at
+> all is the same failure one step earlier**, and it took a new province to
+> expose it. **When a check compares two fields, assert that both are there
+> first.**

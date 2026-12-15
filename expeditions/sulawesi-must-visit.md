@@ -4,7 +4,7 @@ Written out from the handwritten sheet of December 2026, as amended: **Kadadima
 and Patokan removed on his instruction, Air Terjun Piala added on his
 instruction.** Scores are the catalogue's, not the sheet's.
 
-**25 named places + 8 further Togean route lines.** The map that goes with this
+**24 named places + 8 further Togean route lines.** Pusentasi removed in pass 150. The map that goes with this
 is `site/sulawesi-map.html`.
 
 ---
@@ -14,8 +14,8 @@ is `site/sulawesi-map.html`.
 | Region | On his list |
 |---|---:|
 | **South East** *(Sulawesi Tenggara)* | **10** |
-| **Central** *(Sulawesi Tengah)* | **12** |
-| **South** *(Sulawesi Selatan)* | **2** |
+| **Central** *(Sulawesi Tengah)* | **11** |
+| **South** *(Sulawesi Selatan)* | **2** — one in, one out |
 | **Togean** *(Tojo Una-Una — administratively Central)* | **9 lines** |
 | **North** *(Sulawesi Utara)* | **0** |
 | **Gorontalo** | **0** |
@@ -66,7 +66,6 @@ Splits in two: **Morowali** *(Sombori, reachable from Kendari)* and **Banggai**
 | **16** | Air Terjun Mokokawa | Banggai | |
 | **15.5** | Goa Berlian | Sombori | |
 | **15.5** | Pulo Dua | Banggai | |
-| **15** | Pusentasi | Towale, Donggala | **Palu** — on its own, 700 km from everything else here |
 | **15?** | Air Terjun Biara | Central | ⚪ **Lead — not in the catalogue at all.** His own find |
 | **15?** | Air Terjun Laumarang | Central | ⚪ **Lead — not in the catalogue at all.** His own find |
 | **13.5** | Air Terjun Kamumu | Luwuk Utara, Banggai | ❌ **Cut** — *"and it may fail the gate."* He wrote 15 |
@@ -84,18 +83,16 @@ with Tanjung Gundul 17 and Paisu Pok 13 out in the Banggai islands beyond it.
 
 ## South — Sulawesi Selatan
 
-| | Place | Where | Note |
+**Both leads researched in pass 150. They did not land in the same place.**
+
+| | Place | Where | |
 |---:|---|---|---|
-| **15?** | Kolam Alam Tilanga | Tana Toraja | ⚪ Lead — came out of the pass-140 South Sulawesi search, never scored |
-| **15?** | Air Terjun Lagandang | Enrekang | ⚪ Lead — same search, never scored |
+| **15** | **Air Terjun Lagandang** | Bambapuang, Anggeraja, Enrekang | ✅ **IN.** D7 · C8. Farm track, half a km on foot, a steep descent, a 3–4 m pool. ⚠️ dry season takes much of the water |
+| **13.5** | Kolam Alam Tilanga | Sarira, Makale Utara, Tana Toraja | ❌ **Not in.** D6 · C7.5 — ticket, changing rooms, on every Toraja listicle; the draw is the eared eels, not the water |
 
-🔴 **Both are unscored, and South Sulawesi has nothing scored on his list at
-all.** Makassar is the country's best-connected eastern airport and **the entire
-southern peninsula contributes two question marks.** If either is worth having,
-it needs researching before it can be routed; if neither is, the south arm
-drops out and the trip is Kendari plus one Luwuk flight.
-
----
+⭐ **And the south's best entry is not on the sheet: `Pulau Harapan 16.5`,
+Jeneponto** — on the coast, not eight hours inland. **If the south is an
+excursion, that is the place to ask about.**
 
 ## Togean — Tojo Una-Una
 
@@ -142,5 +139,6 @@ problem** — 5,000 foreign visitors January–July 2023, about 24 a day.
 |---|---|
 | **One hub does most of it** | **Kendari** reaches 10 South East places *and* the 3 at Sombori — **13 of 25** |
 | **One flight adds six** | **Luwuk** for Mokokawa, Pulo Dua, Kamumu, Piala, and the boats to Tanjung Gundul and Paisu Pok |
-| **Three places are orphans** | **Pusentasi** needs Palu · **Tilanga and Lagandang** need Makassar and Toraja · **Karina** needs Ampana and the Togeans |
+| **Two places are orphans** | **Lagandang** needs Makassar and Enrekang · **Karina** needs Ampana and the Togeans. *Pusentasi needed Palu and is gone* |
 | **Three regions are empty** | North, Gorontalo and West. Not an oversight — he deleted their only two entries |
+| **And now a fourth direction** | **Palu, Donggala, Tolitoli and Buol are unrouted** — six places there including **Salando 17.5**, the second-highest in Sulawesi, none of them on the sheet |

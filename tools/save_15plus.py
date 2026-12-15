@@ -39,7 +39,8 @@ GROUPS = [
                  r'peling|peleng|togean|tojo|morowali|sombori|labengki|poso|luwuk|'
                  r'tolitoli|buol|donggala|parigi|wakatobi|buton|muna|wawonii|kendari|'
                  r'konawe|kolaka|selayar|bira|bulukumba|makassar|maros|pangkep|mamuju|'
-                 r'jeneponto'),
+                 r'jeneponto|enrekang|toraja|\bluwu\b|palopo|pinrang|sidrap|'
+                 r'barru|\bbone\b|sinjai|gowa|takalar|soppeng|wajo'),
     ('Nusa Tenggara', r'\bbali\b|penida|ceningan|menjangan|lombok|sumbawa|bima|dompu|'
                       r'moyo|gili|flores|komodo|labuan bajo|ende|sikka|manggarai|ngada|'
                       r'nagekeo|riung|alor|lembata|adonara|pantar|buyasuri|sumba|rote|'
@@ -218,6 +219,14 @@ PROV = [('Sulawesi', r'sulawesi|gorontalo|wakatobi|banggai|tolitoli|buol|morowal
                     r'simeulue|anambas|enggano|samosir|langkat|padang|kampar|java|'
                     r'banten|kerinci|tapanuli|kuantan'),
         ('Kalimantan', r'kalimantan|kalbar|kotabaru|berau|maratua|landak|barito|sebatik')]
+ungrouped = [f'{n0} ({rg0})' for _s, _c, nm0 in bands for n0, _f, _b, rg0 in nm0
+             if not group_of(n0, rg0)]
+print('every row has a group'
+      if not ungrouped else
+      'FAIL - rows with NO group (nobody counts them, so nobody checks them): '
+      + '; '.join(ungrouped))
+assert not ungrouped, ungrouped
+
 wrong = []
 for sc0, _, nm0 in bands:
     for n0, _f, _b, rg0 in nm0:
