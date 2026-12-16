@@ -14805,3 +14805,65 @@ every one of them there because he put it there.
 > part of it.** Three gate over-applications in one week — Teluk Cinta's shape,
 > Kayangan's summit, Moramo's pools — **and in all three the water was there the
 > whole time.** **Read the quantifier before applying the gate.**
+
+---
+
+## PASS 170 — THE LIST, DEFINED BY ITS OWN PROVENANCE. READY TO ROUTE
+
+Zac: ***"now show everything in my 4 pictures remove patokan and pusentasi and
+togeans and add evrything that wasnt already in there from lambengki and sombori
+then we can start the organisation process."***
+
+⭐ **Checked against that definition exactly — and the list already satisfies
+it.** Twenty-seven places, and nothing had to change:
+
+| | |
+|---|---|
+| 📄 **22** | On the four handwritten sheets |
+| 🆕 **4** | Labengki & Sombori places that were **not** on them — **Mauwang 17.5 · Air Kiri 16.5 · Laguna Sombori 16.5 · Teluk Cinta 15** |
+| ➕ **1** | **Air Terjun Piala 12.5** — ⚠️ **not on the sheets and not in Labengki or Sombori.** He asked for it by name in pass 148 and again in 169, **so it is kept and marked rather than dropped on a strict reading.** *That is pass 165's lesson applied in the other direction* |
+
+**Removed as instructed, and all four are out of the catalogue rather than just
+off the sheet:** Patokan 16.5 *(145)* · Pusentasi 15 *(150)* · the Togean block
+incl. Karina 15.5 *(153)* · Kadadima 15.5 *(144, and he did not name it this
+time — it was already gone)*.
+
+**22 over the bar, 5 carried below it.** `expeditions/ZAC-LIST.md` now carries a
+**provenance mark on every row**, so the next pass can see *why* each place is
+there without re-reading six days of narrative.
+
+### 🗺 And the routing shape, which is where the organisation starts
+
+| Base | Places |
+|---|---:|
+| ⭐ **Kendari** | **14** — Labengki 6 · Sombori 5 · Wawonii 1 · Muna 2, **and Moramo is an hour from the city** |
+| **Luwuk** *(one internal flight)* | **6** — Mokokawa · Pulo Dua · Tanjung Gundul · Paisu Pok · Kamumu · Piala |
+| **Makassar → Toraja road** | **2** — Lagandang *(Enrekang)* · Tilanga *(Tana Toraja)* |
+| **Kolaka / Buton** | **2** — Danau Biru Kolaka · Pantai Lakadao |
+| ⚠️ **Unplaced** | **2** — **Biara** and **Laumarang**, *"Central Sulawesi"* and nothing more |
+
+> ⭐ **Fourteen of twenty-seven sit behind one airport**, and **twenty of
+> twenty-seven behind Kendari plus one flight to Luwuk.** The south arm is two
+> places off a Makassar–Toraja drive. **That is a three-leg trip, not five.**
+
+### 🔴 Four things must be settled before a day can be written
+
+1. 🌊 **Laguna Tobelo's tide.** *"Low tide only, and the timing may be optimal
+   one week each month."* **A day in the wrong week does not get in.** It is the
+   joint-highest Labengki entry.
+2. ⏰ **Mahumalalang is 10:00–13:00**, and tidal. **Two Labengki waters with
+   clocks on them, on the same boat day.**
+3. ☀️ **The season.** Tumburano is clearer in the dry; **Lagandang loses much of
+   its water in the dry and nobody says which months**; Labengki–Sombori is
+   **May–October**.
+4. 📍 **Biara and Laumarang have no location at all.** They cannot be put in a
+   day until he says where they are.
+
+### Rule
+
+> **97. Define the list by provenance, not just by contents.** Six days of
+> adding, removing, renaming and re-scoring produced a list nobody could audit
+> without reading every pass — which is how pass 165 managed to swell it to 47
+> and pass 168 to swell it back. ⭐ **Every row now says whether it came off his
+> sheets, out of an audit, or from a separate instruction.** **A list that
+> records where each entry came from cannot be silently widened.**
