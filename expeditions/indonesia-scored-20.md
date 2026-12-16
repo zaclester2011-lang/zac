@@ -7404,6 +7404,7 @@ mistake pass 120 made with Mokokawa.
 |---|---:|---:|---:|---|
 | Pulau Salando | 8.5 | 9 | 17.5 | 99, 119 |
 | Air Terjun Lagandang | 7 | 8 | 15 | 150 |
+| Laguna Mahumalalang | 8 | 9 | 17 | 36 |
 | Batu Dinding | 9 | 7.5 | 16.5 | 117 |
 | Riam Bedawan | 9 | 7.5 | 16.5 | 116 |
 | Suwehan | 8 | 8.5 | 16.5 | 78, 127 |
@@ -13846,3 +13847,106 @@ score was right and none asked whether the place was wanted.**
 > the list for something that already does its job.** Had that been asked at
 > pass 141, Karina would have come out then — it was always a 15.5 standing next
 > to an 18 of the same kind.
+
+---
+
+## PASS 154 — ⭐ BLUE LAGOON IS ALREADY IN. LABENGKI PINNED, AND COMMONS HAS NOTHING
+
+Zac: ***"now lambengki what part is the raja ampat and please add blue lagoon
+lambengki and i want to see a clear birdseye picture of desa lambengki."***
+
+### ⭐ "Blue Lagoon Labengki" is `Laguna Mahumalalang 17` — already in the index
+
+**Not added. It is the same water under a different name**, and the catalogue
+has carried it since pass 36. Confirmed by three independent sources this pass:
+*"Blue Lagoon… juga disebut Laguna Mahumalalang"*, *"Blue Lagoon ini juga
+memiliki penamaan Dana Mahumalalang"*, and a third giving a fourth name,
+***Danau Biru Wolo.*** The description matches the entry exactly — *"dikelilingi
+barisan karang tajam berwarna hitam keabuan dengan air berwarna hijau toska"*,
+which is pass 36's sharp coral and its *hijau toska*.
+
+🔴 **Rule 71 for the second time in four days** *(Goa Maobu / Danau Maobu was the
+first)*: **check the supplied name against the index before researching it, and
+check on the water, not the name.** **Five names for one lagoon** — Blue Lagoon,
+Green Lagoon, Laguna Mahumalalang, Danau Mahumalalang, Danau Biru Wolo.
+
+⭐ **Its columns are now stored** — **Discovery 8 · Colour 9**, set in pass 36,
+sixteen rows in the Columns block. It remains **the best colour evidence set in
+the catalogue**: explicit *hijau toska*, fish visible from the surface, a sand
+bottom at the shallow edges, and a depth figure of 6–8 m across 150 m.
+
+### The Raja Ampat part of Labengki is a VIEWPOINT, and it fails the water gate
+
+Labengki is *"Miniatur Raja Ampat"* / *"Raja Ampat mini"* in ANTARA, Tribun and
+the rest — and **the thing being described is the karst cluster seen from a
+hilltop, not from the water.** Two named summits:
+
+| | |
+|---|---|
+| ⭐ **Puncak Kimaboe** | The one every source names. ⚠️ **They disagree on the climb:** one says *"hanya memakan sekitar 5 menit"* with **stone steps**, another says the route is *"cukup menantang, melewati bebatuan karst yang tajam"* with **fixed ropes** provided. Reached by trekking **from Nirwana Resort** |
+| **Puncak Kayangan** | *"sudut pandang yang sedikit lebih tinggi dan berbeda"* — higher, different angle |
+| **Teluk Cinta** | A bay that reads as a heart **only from height** — *"bentuk hati hanya bisa dilihat dari ketinggian, dengan trekking ke puncak bukit atau menggunakan drone"* |
+
+🔴 **None of these is scorable.** A summit is not water, and Teluk Cinta's whole
+point is *"only visible from above"* — **that is the Kelimutu clause verbatim**,
+*"never something you can only look at from above."* **They go in the itinerary
+as facts about the day, not as entries** — the same treatment the file already
+gives the cave walk at Niamembe and the jumping rock at Seitan. **Do not add an
+Adventure column to catch them.**
+
+⚠️ **One thing worth recording: there is a Nirwana Resort on Labengki.** Pass 36
+scored Mahumalalang **Build 0**, which still holds — the lagoon is **13 minutes
+by boat** from Labengki Kecil and the resort is not in its frame — but *"a resort
+on the island you stage from"* is a trajectory risk on **all four Labengki
+entries** *(Tobelo 17.5, Mahumalalang 17, Twin Lagoon 16, Swimming Pool Cave
+15)*. **Noted, no score moved.**
+
+### ⭐ Labengki is PINNED, and the first pin I used was 35 km wrong
+
+Rule 67 bit in real time. The first Commons search this pass ran at
+**−3.27 / 122.73**, reasoned from the regency rather than looked up, and
+concluded there were no photographs. **OpenStreetMap gives the real thing:**
+
+| | |
+|---|---|
+| ⭐ **Desa Labengki** *(the village)* | **−3.4813794, 122.4844160** — an OSM `village` node |
+| **Pulau Labengke** *(Besar)* | −3.4527357, 122.4287232 |
+| **Pulau Labengke Kecil** | −3.4840456, 122.4849495 |
+
+**The village sits on Labengki Kecil**, 300 m from that islet's node — which
+confirms the sources: *"Desa ini juga disebut Labengki Kecil… suku Bajo menempati
+Labengki Kecil."* **A Bajo village, and the first hard coordinates any Labengki
+entry has had in 154 passes.**
+
+### 🔴 Wikimedia Commons has no photograph of Labengki. Checked properly
+
+Re-run at the corrected pin:
+
+| Check | Result |
+|---|---|
+| Commons geosearch, 10 km of **Desa Labengki** | **0 files** |
+| Commons geosearch, 10 km of **Pulau Labengki** | **1 file** — `File:ISS055-E-6023 - View of Earth.jpg`, **6.7 km away and taken from the Space Station** |
+| `Category:Labengki` | **404 — does not exist** |
+| `Category:North Konawe Regency` | **Exists, 15 members** — maps, flags, logos, the bupati's office, a regent's portrait, and one panoramio shot of **Boinaga**, which is on the mainland. **Nothing of Labengki** |
+| Indonesian Wikipedia, *Pulau Labengki* | **No article** |
+
+⭐ **The orbital frames are known hole #4 in person** — *"proximity never
+establishes identity."* Three ISS and Shuttle Earth-observation photographs sit
+geotagged across this part of Sulawesi, they are genuinely bird's-eye, and at
+orbital scale **the village is not resolvable.**
+
+**So the request cannot be met from Commons, and the drone shots on the operator
+pages are copyrighted** — `CLAUDE.md` says photographs come from Commons and
+nothing is sourced from elsewhere. **What he gets instead is the pin**, which is
+better than a borrowed picture: it opens the real satellite imagery at full
+resolution in any mapping app.
+
+### Rule
+
+> **86. A clear negative needs a correct pin first.** This pass produced *"there
+> are no Commons photographs of Labengki"* **twice** — once from coordinates
+> reasoned out of the regency name and 35 km off the island, and once from an
+> OSM node. **Only the second one was worth anything, and they agreed by luck.**
+> Before reporting that something does not exist, check that the search was
+> pointed at the right place. Rule 67 said *pin the location before trusting the
+> score*; this adds: **and before trusting the absence.**

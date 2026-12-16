@@ -884,6 +884,35 @@ Paisu Pok stays counted.
   > 141, Karina would have come out then — it was always a 15.5 standing next to
   > an 18 of the same kind.
 
+  ⭐ **"Blue Lagoon Labengki" is `Laguna Mahumalalang 17` — pass 154, NOT added
+  as a new entry.** **Five names for one lagoon**: Blue Lagoon · Green Lagoon ·
+  Laguna Mahumalalang · Danau Mahumalalang · Danau Biru Wolo. **Rule 71 for the
+  second time in four days.** Its columns are now stored — **D8 · C9**, set in
+  pass 36. 🔴 **And the "Raja Ampat" part of Labengki is a VIEWPOINT** — *Puncak
+  Kimaboe* *(sources disagree: five minutes on stone steps, or sharp karst with
+  fixed ropes)*, *Puncak Kayangan*, and *Teluk Cinta*, a bay that reads as a
+  heart **only from height**. **None is scorable — that is the Kelimutu clause.**
+  They go in the itinerary as facts, never as entries, and **no Adventure column
+  is added to catch them.** ⚠️ **There is a Nirwana Resort on Labengki**: pass
+  36's Build 0 for Mahumalalang holds *(the lagoon is 13 min by boat away)*, but
+  it is a trajectory risk on **all four Labengki entries.**
+
+  ⭐ **LABENGKI IS PINNED — the first hard coordinates in 154 passes.**
+  **Desa Labengki −3.4813794 / 122.4844160** *(an OSM village node, on Labengki
+  Kecil, the Bajo village)* · Pulau Labengke −3.4527 / 122.4287 · Labengke Kecil
+  −3.4840 / 122.4849. 🔴 **Wikimedia Commons holds no photograph of it** —
+  0 files within 10 km of the village, 1 within 10 km of the island and it is an
+  **ISS Earth-observation frame**, `Category:Labengki` 404s, `Category:North
+  Konawe Regency` has 15 members and none is Labengki, and **id.wikipedia has no
+  article.** The operator drone shots are copyrighted and are not used.
+
+  > **86. A clear negative needs a correct pin first.** Pass 154 produced *"no
+  > Commons photographs of Labengki"* **twice** — once from coordinates reasoned
+  > out of the regency name and **35 km off the island**, once from an OSM node.
+  > **Only the second was worth anything, and they agreed by luck.** Rule 67 says
+  > pin the location before trusting the score; this adds: **and before trusting
+  > the absence.**
+
   ⭐ **`Air Terjun Waeremat 15` is now the least certain entry in the file**:
   everything known about it comes from a single aggregator page with no height,
   trail or facilities, and every other search result returns a *different*
