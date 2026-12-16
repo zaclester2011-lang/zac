@@ -16826,3 +16826,71 @@ of him at every step — **the decision is his and it is taken.**
 | **Days** | **19–23** |
 
 **177 at 15+ · Sulawesi 52. No score changed; nothing added or removed.**
+
+---
+
+## PASS 204 — ❌ SAMPARONA ~14 · TIRTA RIMBA ~12.5 · "PELANGA" UNRESOLVED. NONE ADDED
+
+Three names, none in the catalogue, **and two of them are spelled differently in
+the sources** — rule 78, read the name.
+
+### ❌ 1. `Air Terjun Samparona` ~14 — the best of the three *(he wrote "Samporano")*
+
+**Kaisabu Baru, Sorawolio, Kota Baubau** ⚠️ *(sources also claim Sampolawa in
+Buton Selatan, and Kondowa and Wakinamboro in Buton — **the administrative
+location is genuinely disputed**)*.
+
+| | |
+|---|---|
+| **Arrival** | ⭐ **20 minutes from Baubau**, then a forest footpath — **and when the flow is low you descend further down a cliff using rattan ropes.** Pine forest |
+| **The water** | A natural pool under the fall, *"cukup dangkal"* in one source and *"kedalaman bervariasi… cocok untuk berenang atau berendam"* in another. **It passes the gate** |
+| **Height** | 30–50 m depending on source |
+| **Colour** | 🔴 **No source found names a colour at all** |
+
+**Discovery ~7** — the rope descent is real and the file rewards that, but it is
+**20 minutes from a city of ~160,000** and on every Baubau listicle.
+**Colour unproven; ~7 if clear.** **≈14, below the bar.**
+
+### ❌ 2. `Air Terjun Tirta Rimba` ~12.5 *(he wrote "Tirta Rumba")*
+
+**Kelurahan Lakologou, Wolio — about 6 km west of the centre of Baubau city.**
+
+| | |
+|---|---|
+| **What it is** | A **Taman Wisata Alam**, listed on **`sultra.jadesta.com`** — the Desa Wisata register — and described as *"tak kalah hits di Kota Baubau"* |
+| **The pool** | **10 × 7 m** under the fall, *"air yang sangat jernih"* |
+| **Colour** | 🔴 **Sources contradict each other.** One says *"airnya yang biru"*; another says it looks **dark**, and in the rainy season ***"warna airnya sangat kecoklatan"*** — brown, like mud |
+
+🔴 **Discovery ~4.5–5.** Six km from a city centre, a gazetted tourism park, on
+the register that cost `Pantai Meleura` its score. **By rule 72 that caps it:
+even Colour 9 gives 14.** **≈12.5. Stopped there.**
+
+### ⚠️ 3. `"Air Terjun Pelanga"` — NOT RESOLVED, four candidates and no exact match
+
+**No Sulawesi waterfall is spelled `Pelanga` or `Pelangga` in any result.** Four
+`Pelangi` falls exist and **they are in different provinces**:
+
+| | | |
+|---|---|---|
+| ⭐ **`Pelangi Tinuna`** | **Kolaka Utara, SE Sulawesi** | **The contextual fit — the regency he has just routed for Danau Biru.** Swimming confirmed. But it is a **Desa Wisata** and **no access detail exists at all** |
+| **`Pelangi Jonjo Parigi`** | Gowa, S Sulawesi | **5 minutes from the road**, Rp 5,000, **huts for rent and float hire** — Discovery ~4 |
+| **`Pelangi Lembah Impian`** | Jeneponto, S Sulawesi | 25–27 km from town, 1 km through a village, **a steep descent** — ⚠️ **but no pool is mentioned, so it may fail the water gate** |
+| **`Waesai`** *("Pelangi Abadi")* | Barru, S Sulawesi | 25 m, on the Waruwue river |
+
+**Not scored.** ⭐ **Rule 61: a search returning nothing has not proved nothing
+exists** — and four names this session looked like typos and were real. **Which
+island or regency does he mean?**
+
+### The ranking he asked for
+
+| | | |
+|---|---|---|
+| **1** | **`Air Terjun Samparona`** | **~14** — the only one with an earned arrival |
+| **2** | **`"Pelanga"`** | **unresolved** — best candidate `Pelangi Tinuna`, Kolaka Utara |
+| **3** | **`Air Terjun Tirta Rimba`** | **~12.5** — a city park 6 km from Baubau centre, brown in the rains |
+
+🔴 **None added. None clears 15.** ⭐ **Both scored ones are on Buton**, which is
+already on the route for `Pantai Lakadao 15.5` — so if either is wanted it is a
+trip decision, not a score one, and rule 100 allows that.
+
+**177 at 15+ · Sulawesi 52. Nothing added.**
