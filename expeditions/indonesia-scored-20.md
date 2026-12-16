@@ -16476,3 +16476,61 @@ round trip from Kendari.
 whole trade, stated once and not raised again. **His call.**
 
 **177 at 15+ · Sulawesi 52. No score changed.**
+
+---
+
+## PASS 198 — ❓ "IS IT WORTH 3 DAYS OF TRAVEL" — 🔴 NO, AND IT IS NOT CLOSE
+
+He asked for the judgement rather than the trade, so here it is as a judgement.
+
+### The comparison, same days either way
+
+| **KEEP the Toraja leg** | | **DROP it — same days, boats already booked** | |
+|---|---:|---|---:|
+| `Danau Biru Kolaka` | **15.5** | `Pantai Oyama` | **17** |
+| `Kolam Alam Tilanga` | **13** | `Pulau Bandang Besar` | **16.5** |
+| | | `Pulau Gala Kecil` | **16.5** |
+| | | `Danau Lemelu` ⚠️ | **16** |
+| | | `Danau Maobu` ⚠️ | **16** |
+| | | `Pantai Labobo` | **15.5** |
+| **2 places · 1 above the bar** | **mean 14.25** | **6 available, 3–4 fit · all above the bar** | **mean 16.25** |
+
+🔴 **Two points of mean score, half the places, and the only thing above the bar
+on the keep side is below every single thing on the drop side.** It is not a
+close call and dressing it as one would be dishonest.
+
+### Three further facts, all pointing the same way
+
+1. ⭐ **The alternatives cost no new transport.** Oyama and Bandang Besar are on
+   the Banggai Laut night ferry he is **already taking** for Tanjung Gundul.
+   Lemelu is on the Peleng ferry he is **already taking** for Paisu Pok. **Rule
+   112: the route decides the price, and these are already paid for.**
+2. 🔴 **The Toraja leg is two long driving days**, not three travel days in the
+   abstract — Makassar to Toraja, then **Lasusua to Kendari alone is 298 km and
+   7–8 hours.** With a nine-year-old and a thirteen-year-old, inside a trip
+   already costed at **21–27 days.**
+3. ⭐ **`Danau Biru` is not an argument for the leg** — it is a *consequence* of
+   it. **Rule 116.** Nobody chose it; it fell out of the road.
+
+### ✅ The one reason that survives, and it is a real one
+
+**Toraja itself.** Tongkonan, the cliff graves, the funeral rites — **a
+world-famous cultural destination, and this file cannot see any of it.** The
+scale measures water. If the family wants Toraja for Toraja, **that is a
+complete answer and the arithmetic above is irrelevant to it.**
+
+> **125. Answer the question that was asked, then name the reason that would
+> overturn you.** *"Is it worth it"* is a request for a verdict, not for the
+> inputs again. **Give the verdict — and then say plainly what would change it,
+> so the decision stays his and he can see exactly which lever he is pulling.**
+
+**So: no, not for the water. Yes, if you want Toraja.** Those are different
+trips and only one of them is in this file.
+
+### If it goes
+
+**Fly Makassar → Kendari** *(AirAsia, 2× daily)*. Trip becomes **two bases**,
+**23 places**, **4–5 days freed**, and the freed days land on **16s and 17s** he
+is already sailing past.
+
+**177 at 15+ · Sulawesi 52. No score changed; nothing removed.**
