@@ -9,6 +9,30 @@ inconsistent between sources and change — confirm at the port the day before.
 
 ---
 
+## ⭐ THE SHAPE: one way, Makassar in, Luwuk out
+
+**Zac's call, and it is right** — *"we can go south to north."* Going one way
+removes the backtrack through Makassar that the hub otherwise forces.
+
+| | | |
+|---|---|---|
+| **1** | Fly into **Makassar** | |
+| **2** | Makassar → **Enrekang** → **Tana Toraja** → Palopo | **Group 3** — Lagandang, Tilanga |
+| **3** | Palopo → Lasusua → **Danau Biru** *(1 h 20 off the road)* → Kolaka → **Kendari** | **Group 6** · Lasusua–Kendari **298 km, 7–8 h** |
+| **4** | **Kendari base** | **Groups 1 and 5** — 17 places |
+| **5** | ✈ Kendari → Makassar → **Luwuk** | **Groups 4 and 2** — 7 places |
+| **6** | Fly out of **Luwuk** | |
+
+🔴 **One correction to the premise, and it does not change the answer.** It is
+not literally south to north — **Sulawesi is a K.** The route runs south-west →
+**north** to Toraja → **south-east** to Kendari → **east** to Luwuk. The part
+that is right is *one-way, no backtracking*, and that is the part that saves a
+day.
+
+🔴 **And one leg must be flown, not driven.** See *Kendari to Luwuk* below.
+
+---
+
 ## The one fact that shapes everything: Makassar is the hub
 
 **There is no useful direct flight from Jakarta to Kendari or Luwuk.** AirAsia's
@@ -27,6 +51,24 @@ it is a stop.
 
 🔴 **But it means moving between Kendari and Luwuk burns most of a day** —
 two flights and a connection, not one hop across the peninsula.
+
+### 🔴 Kendari to Luwuk: fly it. Overland is 18–22 hours.
+
+The road exists and it is the one leg of the south-to-north idea that does not
+pay:
+
+| | |
+|---|---|
+| **Kendari → Bungku** *(Morowali)* | **300–340 km, 7–10 h** — through mining country; a bus runs it from Terminal Puuwatu in **9–10 h** |
+| **Bungku / Morowali → Luwuk** | **~220 km**, including **a car ferry at Desa Siliti, Bungku Utara** — Rome2rio puts Morowali Regency → Luwuk at **11¾ h** |
+| **Total** | 🔴 **roughly 18–22 h**, plus a ferry and rest |
+
+**Flying is Kendari → Makassar → Luwuk — about half a day.** Take the flights.
+
+⭐ **One thing the road does say:** it runs through **Morowali, which is where
+Sombori is** *(Menui, Morowali)*. Every packaged trip leaves from Kendari, but
+the island group is administratively Morowali. **If a Morowali-side boat exists
+it has not been found** — worth one search before the boat is booked.
 
 ---
 
@@ -143,9 +185,21 @@ flag as a common mistake.
 
 ## Group 6 — Kolaka · 1 place
 
-`Danau Biru Kolaka` is at **Walasiho, Kolaka Utara — 200 km north of Kolaka
-town**, on the Trans-Sulawesi road. The only place on the list reached entirely
-by road from Kendari, and a long one.
+⭐ **`Danau Biru Kolaka`** *(also **Danau Matandahi**)* is at **Desa Walasiho,
+Kecamatan Wawo**, in **southern** Kolaka Utara, right on the Kolaka border.
+
+| from | |
+|---|---|
+| **Lasusua** *(Kolaka Utara capital, on the Trans-Sulawesi)* | **51.8 km, ~1 h 20** |
+| **Kendari** | **249 km, 6–7 h** |
+
+**Car park 200 m from the water, then hundreds of steps down.** Road mostly
+paved, with older sources describing gravel — check before the rains.
+⚠️ A Tribun Sultra report has visitors finding damaged barriers at the site.
+
+🔴 **Which way you come decides whether this place is cheap or expensive.** From
+Kendari it is a **12–14 hour round trip for one lake.** On the overland link
+south from Palopo it is **an 80-minute detour you were driving past anyway.**
 
 ---
 
