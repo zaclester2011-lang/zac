@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7372,11 +7372,11 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Pasir Merah** *(Labengki, Konawe Utara)* ⚠️ · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
-### 15 — 32
+### 15 — 33
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kalata** *(Suka Maju, Wolowa, Buton)* ⚠️ · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 177**
+### **TOTAL: 178**
 
 ### Below the bar, carried on Zac's instruction — 4
 
@@ -7434,6 +7434,7 @@ mistake pass 120 made with Mokokawa.
 | Place | D | C | /20 | Set in |
 |---|---:|---:|---:|---|
 | Pulau Salando | 8.5 | 9 | 17.5 | 99, 119 |
+| Air Terjun Kalata | 7.5 | 7.5 | 15 | 207 |
 | Laguna Mahumalalang | 8 | 9 | 17 | 36 |
 | Pulau Kayangan | 9 | 9 | 18 | 157, 158 |
 | Air Kiri | 8.5 | 8 | 16.5 | 156 |
@@ -17019,3 +17020,81 @@ the route for `Pantai Lakadao 15.5`** — so if Kalata or Lagawuna is wanted it 
 a trip decision under rule 100, and **Lagawuna needs its pool confirmed first.**
 
 **177 at 15+ · Sulawesi 52. Nothing added.**
+
+---
+
+## PASS 207 — ✅ `AIR TERJUN KALATA 15` ADDED. 🔴 `LAGAWUNA` STILL CANNOT BE SCORED
+
+Zac: *"Score the two question marks."* **One resolved up, one did not resolve at
+all, and the research found the real answer somewhere else entirely.**
+
+### ✅ `Air Terjun Kalata` — **Discovery 7.5 · Colour 7.5 = 15. ADDED** ⚠️
+
+*(Suka Maju, Wolowa, Buton · columns stored)*
+
+**Colour is now evidenced rather than guessed, and two independent accounts
+agree:**
+
+| | |
+|---|---|
+| A visitor account | ***"cukup jernih, berwarna sedikit kehijauan"*** — fairly clear, slightly greenish |
+| A travel blog | ***"warna putih kehijau-hijauan"*** — whitish-green |
+| ⭐ **The bottom** | ***"batuan yang ada di air terjun didominasi batu kapur"*** — **dominated by limestone**, which is the pale bottom the Colour chapter asks for |
+| 🔴 | **Neither source says blue or toska.** The *hijau tosca* in these results belongs to **Kabura-Burana**, a different fall |
+
+**Colour 7.5** — above `Santa Cruz Island` 7 *(blue-green over **kelp and dark
+rock**)* because the bottom is pale limestone and the water is clear; below
+`Preveli` 8 because two independent readings call it green and whitish-green,
+not clear-blue. **The estimate from pass 206 is confirmed, not moved.**
+
+**Discovery 7.5 holds**: ~1.5 km off the Lasalimu–Pasarwajo road, then **1 km by
+motorbike with cars parked back in a teak wood**, a **narrow slippery path**, and
+one source describing a **40-minute walk from the village**. Two tiers, and the
+pool under the first is **deep, between a steep cliff on one side and a gentler
+slope on the other.**
+
+⚠️ **Flagged, and for three reasons:** it is a **Desa Wisata on jadesta** *(Suka
+Maju)* with **Trans TV and Kompas** coverage; every source is **2016–2023**; and
+🔴 **the water is only at its clearest in the dry season — *"Musim kemarau mulai
+bulan Juni hingga September adalah waktu yang tepat untuk berkunjung."*** **That
+is a season rule like Lemelu's and Tumburano's, on the row from the start.**
+
+**178 at 15+ · Sulawesi 53.**
+
+### 🔴 `Air Terjun Lagawuna` — STILL UNSCORABLE, and now with a name problem
+
+A second targeted search found **no height, no pool, no depth and no mention of
+swimming.** Everything that exists is the same two sentences: **24 km from
+Baubau, ~4 km on foot, Rp 10,000.**
+
+🔴 **And a collision: *"Beberapa artikel menyebut Lagawuna dan Kogawuna sebagai
+nama yang sama, tetapi lokasi dan jaraknya berbeda."*** Some articles treat
+**Lagawuna and Kogawuna as the same place** while giving different locations and
+distances. **Rule 71 — check on the water, not the name.**
+
+**It has the best arrival in the set at Discovery 8 and no evidence it holds
+water. Not scored, not added, and it stays the strongest unresolved lead on
+Buton.**
+
+### ⭐ And the search answered a different question: `Kogawuna` is properly described
+
+*(Limbo Bungi, Kokalukuna, Baubau — **not added**, Discovery 6)*
+
+| | |
+|---|---|
+| **Structure** | **7 metres high, SEVEN tiers** |
+| **The water** | ⭐ **Every tier has its own pool, formed naturally from limestone deposits.** The first tier is ***more than 2 m deep***, and it is where people swim |
+| **Warning** | Visitors are told the pools are **quite deep** |
+| 🔴 **Season** | ***"Di musim hujan, air terjun tampak kecoklatan"*** — brown in the rains |
+| **Access** | **100 m from the car park** |
+
+**That is the `Air Terjun Mokokawa 16` shape — turquoise pool over limestone
+terraces — with the arrival removed.** 100 m from parking is **Discovery 6**, and
+**~13.5 is the ceiling.** By rule 72 Colour was not researched further.
+
+> **132. The two places worth anything in a region's list were the one nobody
+> writes about and the one that was not on the list.** `Lagawuna` has the best
+> arrival and no provable water; `Kogawuna` has the best water and no arrival.
+> **Between them they would be a 17, and neither is one.**
+
+**178 at 15+ · Sulawesi 53. One added, one unscorable.**
