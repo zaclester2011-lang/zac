@@ -7378,7 +7378,7 @@ scores corrected by hand — all six stated below the table.
 
 ### **TOTAL: 178**
 
-### Below the bar, carried on Zac's instruction — 5
+### Below the bar, carried on Zac's instruction — 4
 
 **Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
 
@@ -7388,15 +7388,6 @@ scores corrected by hand — all six stated below the table.
 > decision, not a re-score. ⚠️ It is also on the freshwater-and-brackish-lake
 > crocodile list, so ask the question before swimming.
 
-**Kolam Alam Tilanga** *(Sarira, Makale Utara, Tana Toraja)* — **13.5**
-
-> Scored **Discovery 6 + Colour 7.5 = 13.5** in pass 150 and not added. Zac, on
-> being shown it against Lagandang: ***"keep them both."*** **Carried on his
-> instruction, with its number unchanged.** Discovery 6 is the Elafonissi
-> shape — drive, short walk, Rp10,000, a *pengelola*, changing rooms, and a place
-> on every *wisata di Tana Toraja* listicle. Colour 7.5 is *mata air jernih*,
-> clear spring water that **nobody calls turquoise**; the draw in every source is
-> the myth of the *belut masapi*, the eared eels, not the pool.
 
 **Air Terjun Kamumu** *(Luwuk Utara, Banggai)* — **13.5**
 
@@ -16014,3 +16005,61 @@ the bar at 13.5 on his instruction.
 cannot see it.** It is just not a reason the water gives.
 
 **178 at 15+ · Sulawesi 54. No score changed, nothing added or removed.**
+
+---
+
+## PASS 191 — ❌ GROUP 3 REMOVED. 🔴 AND IT DECIDES DANAU BIRU WITHOUT MENTIONING IT
+
+Zac: *"theres 2 kolam alang and air terjun lagandang which we dont need."*
+**Correct — those are the two, and both are out.**
+
+### The two, treated differently, because they are different things
+
+| | | |
+|---|---|---|
+| ❌ **`Kolam Alam Tilanga` 13.5** | **removed from the catalogue** | It sat below the bar **only because he wanted to go** — *"keep them both"*, pass 151. **With the trip reason gone, the carry has no reason.** A below-bar row is a planning decision, and this is the planning decision reversing |
+| ⚪ **`Air Terjun Lagandang` 15** | **off the trip, kept in the catalogue** | It cleared the bar on its own evidence *(D7 · C8, three outlets on "hijau ke biru-biruan dan sangat jernih")*. **Not routed is not the same as not scored** |
+
+> **117. A below-bar carry dies with the reason that created it.** Rows under 15
+> exist in this file only on Zac's instruction, so when the instruction is
+> withdrawn the row goes with it. **A row above the bar does not** — it stands on
+> its evidence whether anyone visits it or not. **Two removals in one sentence,
+> two different operations.**
+
+**Below-bar block: 5 → 4** *(Paisu Pok 13 · Kamumu 13.5 · Moramo 13.5 · Piala
+12.5)*. **178 at 15+ · Sulawesi 53.** Lagandang stays counted; Tilanga does not.
+
+### 🔴 The thing he did not say, which this decides anyway
+
+**Group 3 was the reason for the Makassar → Toraja overland leg.** With it gone
+there is no drive north, and **with no drive north there is no Lasusua.**
+
+| `Danau Biru Kolaka` **15.5** | |
+|---|---|
+| from **Lasusua**, on the drive | **51.8 km, ~1 h 20** |
+| from **Kendari**, flying straight in | **249 km, 6–7 h — a 12–14 hour round trip** |
+
+**Pass 190 said these three stand or fall together and rule 116 said a place
+rescued by a route dies with that route. One pass later it is happening.**
+
+⚠️ **Danau Biru is NOT removed.** He took out two named places, not a region —
+**rule 80: two removals in one direction are a question, not a conclusion.**
+What has changed is the price, and it is now a two-day round trip from Kendari
+for one lake at 15.5. **His call.**
+
+### Where the trip stands
+
+| | |
+|---|---|
+| **Trip list** | **27 → 25** |
+| **Groups** | **6 → 5** *(Group 3 dissolved)* |
+| **Days saved** | **2–3** — block 1 goes entirely; block 2 survives only if Danau Biru does |
+| **Arrival** | 🔴 **Makassar is no longer needed as a start.** Fly **Makassar → Kendari** *(AirAsia, 2× daily)*, or reconsider the arrival airport altogether |
+
+⭐ **And the one southern place worth keeping is still not on the list:**
+`Pulau Harapan 16.5` *(= Pulau Libukang, Jeneponto)* — **1–2 h from Makassar
+then a 15–20 min boat**, higher than either place just removed. ⚠️ Flagged in
+pass 190: a registered *Desa Wisata*, and the boats across carry seaweed.
+**Unresearched, and not proposed again unless he asks.**
+
+**178 at 15+ · Sulawesi 53. One row removed, one kept and unrouted.**

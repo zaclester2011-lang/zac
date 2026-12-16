@@ -224,9 +224,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Cinta  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Valu Beach  —  *Lautém, Timor-Leste*
 
-## Below the bar, carried on Zac's instruction — 5
+## Below the bar, carried on Zac's instruction — 4
 
-- **13.5** — Kolam Alam Tilanga  —  *Sarira, Makale Utara, Tana Toraja*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Kamumu  —  *Luwuk Utara, Banggai*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Moramo  —  *Desa Sumber Sari, Moramo, Konawe Selatan*  *(below 15; a planning decision, not a re-score)*
 - **13** — Danau Paisu Pok  —  *Luk Panenteng, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*

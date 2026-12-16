@@ -70,16 +70,24 @@ Paisu Pok is at Luk Panenteng on Peling; Tanjung Gundul is a further ferry south
 
 ---
 
-## Group 3 — South Sulawesi · 2
+## Group 3 — South Sulawesi · ~~2~~ 0 — REMOVED
 
-| Place | Score | Where |
-|---|---:|---|
-| Kolam Alam Tilanga | 13.5 † | Sarira, Makale Utara, Tana Toraja |
-| Air Terjun Lagandang | 15 ⚠️ | Bambapuang, Anggeraja, Enrekang |
+| Place | Score | Where | |
+|---|---:|---|---|
+| ~~Air Terjun Lagandang~~ | 15 | Bambapuang, Anggeraja, Enrekang | ❌ pass 191 |
+| ~~Kolam Alam Tilanga~~ | 13.5 | Sarira, Makale Utara, Tana Toraja | ❌ pass 191 |
 
-✅ **Correct, and they route together** — Enrekang is on the road from Makassar to
-Toraja. ⚠️ Lagandang loses much of its water in the dry season; which months is
-still unknown.
+❌ **Both removed on Zac's instruction — *"theres 2 kolam alang and air terjun
+lagandang which we dont need."*** The Makassar–Toraja overland leg goes with
+them.
+
+**`Kolam Alam Tilanga` is out of the catalogue too.** It sat below the bar at
+13.5 purely because he wanted to go; with the trip reason gone there is no
+reason to carry it. **`Air Terjun Lagandang` keeps its 15 in the catalogue** —
+it earned that on its own evidence — but it is not routed.
+
+🔴 **This decides `Danau Biru Kolaka` as well, and that is the open question.**
+See Group 6.
 
 ---
 
@@ -154,8 +162,21 @@ beside it.
 |---|---:|---|
 | Danau Biru Kolaka | 15.5 | Walasiho, Kolaka Utara |
 
-✅ Correct. **Kolaka Utara is 200 km north of Kolaka town** — the Trans-Sulawesi
-road, not a boat.
+🔴 **Re-pinned, and now the open question.** `Danau Biru Kolaka` is also
+**`Danau Matandahi`**, at **Desa Walasiho, Kecamatan Wawo — southern Kolaka
+Utara**, on the Kolaka border. Car park 200 m out, then hundreds of steps down.
+
+| from | |
+|---|---|
+| **Lasusua** *(on the Toraja → Kendari drive)* | **51.8 km, ~1 h 20** |
+| **Kendari** *(if you fly straight in)* | **249 km, 6–7 h — a 12–14 h round trip** |
+
+**With Group 3 removed there is no Toraja drive, so there is no Lasusua.** The
+80-minute detour becomes a two-day round trip from Kendari for one lake at 15.5.
+**Rule 116: a place rescued by a route dies with that route.**
+
+⚠️ **Not removed — Zac took out two named places, not a region (rule 80).** The
+decision is his and the cost has simply changed.
 
 ---
 
