@@ -16640,3 +16640,85 @@ nothing in this correction touches either.
 
 **177 at 15+ · Sulawesi 52. No score changed; one place un-struck from the trip
 and returned to open.**
+
+---
+
+## PASS 201 — ✈ HIS AIRPORT IS REAL, AND IT TURNS KOLAKA FROM AN EXCURSION INTO AN ARRIVAL
+
+Zac: *"there is an airport 3 hours from biru."* **There is, and it gained a jet
+service two months ago.**
+
+### `Bandara Sangia Nibandera` (KXB), Tanggetada, Kolaka — Sulawesi Tenggara
+
+| | |
+|---|---|
+| **Sriwijaya Air, Makassar ↔ Kolaka** | ⭐ **4× a week — Monday, Wednesday, Friday, Sunday.** Inaugural flight **16 October 2026**, Boeing 737-500 |
+| **Times** | **UPG 13:45 → KXB 14:25** *(40 minutes)* · return **KXB 15:00 → UPG 15:45** |
+| **Fare** | **Rp 700,000–800,000 one way** ≈ £35–40 |
+| **Also** | **Wings Air** *(Lion Group)* has flown Makassar–Kolaka for years, ~1 h |
+
+⚠️ *A Kolaka–Manado TransNusa charter is reported; whether it is scheduled is
+not established.*
+
+### 🔴 What this does to pass 200's arithmetic — which was already a correction
+
+| | |
+|---|---|
+| **Pass 200** | Kolaka Utara = **2–3 dedicated days**, 249 km and **6–7 h each way** from Kendari |
+| **Pass 201** | ⭐ **Fly Makassar → Kolaka in 40 minutes**, then road to Danau Biru |
+
+**And the drive out is not a return leg — it is a transfer he needs anyway:
+Kolaka → Kendari is ~4.5 h.** So the block stops being a round trip and becomes
+a **one-way leg that ends where the trip was going.**
+
+> **128. A round trip and a one-way leg costing the same hours are not the same
+> cost.** Pass 200 priced Kolaka Utara at 13 hours of driving because it assumed
+> you come back. **With an airport at one end and Kendari at the other, the same
+> two places cost one transfer that was already on the itinerary.**
+
+### ⭐ The reworked option
+
+| | |
+|---|---|
+| **1** | Fly into **Makassar** |
+| **2** | ✈ **Makassar → Kolaka**, 40 min *(Mon / Wed / Fri / Sun, 13:45)* |
+| **3** | **`Pulau Bintang Tolala` 16** · **`Danau Biru Kolaka` 15.5** |
+| **4** | Road **Kolaka → Kendari**, ~4.5 h — **the transfer, not a return** |
+| **5** | **Kendari base — 17 places** |
+| **6** | ✈ Kendari → Makassar → **Luwuk** |
+| **7** | Fly out **Luwuk → Jakarta** direct |
+
+**That is 26 places, still one-way, still two real bases, and it restores the
+south-to-north shape he wanted in pass 187 without the Toraja drive that killed
+it.**
+
+### ⚠️ Three things to confirm before it is booked
+
+1. 🔴 **The 13:45 departure costs half a day**, and the flight runs **only Mon /
+   Wed / Fri / Sun.** Landing in Makassar from the UK and connecting the same day
+   is unlikely — **budget an overnight in Makassar**, or time the long-haul
+   arrival onto one of those four days.
+2. ⚠️ **His "3 hours" is the figure to use until checked.** Kolaka town to
+   Lasusua is ~3–3.5 h and Danau Biru sits ~52 km short of Lasusua, which would
+   put it nearer **2 h** from the airport — **but he may be quoting the real road
+   and this file has been wrong about that road twice already.** Confirm.
+3. ⚠️ **`Pulau Bintang Tolala` is unpinned within Kolaka Utara.** *"A cluster of
+   small islands, white sand"* — **no landing point, no boat, no port named.**
+   **Rule 69: routing a region audits it in a way scoring never did.** Pin it
+   before the two places are planned as one stop.
+
+### ⭐ And the correction chain here is worth recording
+
+**Three passes, three different errors, all on the same lake:**
+
+| | |
+|---|---|
+| **198** | Priced it with Toraja because they shared a road |
+| **200** | *His* correction — it is Sulawesi Tenggara, and `SULAWESI-FOLDER.md` said so |
+| **201** | *His* correction — there is an airport, so the drive from Kendari was never the only way in |
+
+**Danau Biru has been costed at a 12–14 h round trip, then 2–3 days, then a
+40-minute flight and a transfer — without the lake changing at all.** Rule 112
+said the route decides the price. **Three routes, three prices.**
+
+**177 at 15+ · Sulawesi 52. No score changed.**
