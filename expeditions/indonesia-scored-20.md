@@ -15066,3 +15066,70 @@ Laid out together for the first time:
 > minutes.** ⭐ **Score the places, then let the shape of the trip decide which
 > marginal ones become free** — and say which it was, because *"it is in"* and
 > *"it is in because of where we are sleeping"* are different claims.
+
+---
+
+## PASS 177 — THE ORGANISATION BEGINS. 🔴 THE 28 DO NOT FIT ONE TRIP
+
+Zac: ***"ready to start the organisation process."***
+
+**Step one is not a day plan. It is the arithmetic of whether the list is a
+trip at all** — and worked honestly, **it is not one trip. It is about three
+weeks and two internal flights.** `expeditions/SULAWESI-BLOCKS.md`.
+
+### The seven blocks, by what they return
+
+| Block | Places | Days | Per day |
+|---|---:|---:|---:|
+| ⭐ **Labengki + Sombori** | **13** | **5** | **2.6** |
+| Luwuk + Banggai ✈️ | 6 | 4–5 | 1.3 |
+| Muna + Buton | 3 | 3–4 | 0.9 |
+| Enrekang + Toraja ✈️ | 2 | 2–3 | 0.8 |
+| Moramo | 1 | ½ | 2.0 |
+| Wawonii | 1 | 2–3 | **0.4** |
+| Kolaka Utara | 1 | 2 | **0.5** |
+| **Total** | **27** | **19–23** | |
+
+*(Laumarang is the 28th and cannot be placed in a block at all.)*
+
+### ⭐ The finding: one block is half the trip
+
+**Labengki + Sombori holds 13 of the 28 — including the 18, both 17.5s and two
+of the five 17s — off one 40-minute road transfer and one speedboat.** At
+**2.6 places a day it is five times the return of Wawonii or Kolaka Utara.**
+
+> **It is not a block to decide about. It is the trip, and everything else is
+> an addition to it.**
+
+🔴 **And it is the only block with a forced internal order**, which pass 174
+found: **Tobelo wants low water, Pasir Merah wants high.** *Tobelo on the low
+or falling tide → Mahumalalang 10:00–13:00 → Pasir Panjang afternoon and camp →
+Pasir Merah on the returning tide for sunset.*
+
+### 🔴 Three blocks cost 6–8 days for four places
+
+- **Wawonii** — 2–3 days for **one waterfall**. It is `Tumburano 17` and he has
+  already said *"we will climb it"*, so this is a stated preference, not an
+  oversight. **Recorded, not argued.**
+- **Kolaka Utara** — **two days for one 15.5.** The weakest return on the list,
+  and nothing else is near it.
+- **Enrekang + Toraja** — **a Makassar trip bolted onto a Kendari one**, for a
+  15 and a 13.5. ⚠️ **And its season fights the rest: Lagandang loses much of
+  its water in the dry, which is exactly when Tumburano is at its clearest.**
+
+### What is blocked until he answers
+
+| | |
+|---|---|
+| **Days on the ground** | Everything needs ~20. **A fortnight takes Blocks 1, 2 and 7, plus one of Wawonii or Luwuk** |
+| **The dates** | 🌊 the **tide table**, without which the Labengki day cannot be written · ☀️ the **Tumburano/Lagandang** season conflict · 👥 **Crowd is scored on the actual dates**, and no place on this list has been |
+| **Laumarang** | Where it is |
+
+### Rule
+
+> **101. Before sequencing a list, price it.** The instinct at *"start
+> organising"* is to write Day 1. **The useful first move is places-per-day by
+> block**, because it shows in one table that **one block returns five times
+> what two others do**, and that **the list is three weeks, not two.** ⭐ **A
+> day plan written before that arithmetic would have spent four of fourteen days
+> on two places and called it an itinerary.**
