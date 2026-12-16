@@ -15133,3 +15133,33 @@ Pasir Merah on the returning tide for sunset.*
 > what two others do**, and that **the list is three weeks, not two.** ⭐ **A
 > day plan written before that arithmetic would have spent four of fourteen days
 > on two places and called it an itinerary.**
+
+---
+
+## PASS 178 — ❌ AIR TERJUN SALODIK 13 — NOT ADDED
+
+Zac: ***"rate air terjun salodik quickly pls."*** **Not in the index; rule 71
+run first and it came back clean.** *(Luwuk, Banggai — Block 4 country.)*
+
+**Discovery 5.5 · Colour 7.5 = 13.**
+
+| | |
+|---|---|
+| **Discovery 5.5** | **~20 km from central Luwuk**, *"roughly one hour's drive"* *(another source says 30 min)*, **reachable by car or motorbike** — **no walk is described by any source.** **Gazebos** at the falls. **Ticket Rp 2,000–5,000.** Carried on the provincial *Dinas Pariwisata* page |
+| **Colour 7.5** | *"Clear and **greenish-blue**"*, cold, stepped, in asoka, teak and pine. **No turquoise word, no visibility figure, no pale bottom.** ⭐ **It is Piala's description almost verbatim** — *biru kehijauan jernih* — and Piala's Colour is 7.5 |
+| **The gate** | ✅ Passes — *"the stepped structure has a safe depth, so swimming or jumping in is fine"* |
+
+> **It is the Piala shape, 16 km further out.** `Air Terjun Piala` is **12.5** at
+> **Discovery 5**, 4 km from the town centre; Salodik earns **half a point more**
+> for the distance and loses nothing else — **ticket, gazebos, drive-up access,
+> no walk.** Set against `Air Terjun Ogomojolo`, **removed at 14.5** for sitting
+> 350 m off the trunk road, **13 is the consistent place for it.**
+
+⭐ **One fact worth keeping even though the place is out:** ***the water keeps
+flowing even in the dry season.*** ⚠️ **That is the opposite of `Air Terjun
+Lagandang 15`**, which loses much of its water then — **and Salodik is 20 km
+from Luwuk, which Block 4 already visits for six places.** *If the dry season
+wins the season argument, Salodik is the fallback that does not dry up.*
+
+**Not added. 179 at 15+ unchanged.** *(Sources are 234–1,563 days old; the fee
+and facilities need confirming.)*
