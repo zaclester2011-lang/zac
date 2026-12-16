@@ -74,7 +74,7 @@ Paisu Pok is at Luk Panenteng on Peling; Tanjung Gundul is a further ferry south
 
 | Place | Score | Where |
 |---|---:|---|
-| **Kolam Alam Tilanga** | 13.5 † | Sarira, Makale Utara, Tana Toraja |
+| **Kolam Alam Tilanga** | 13 † ⬇ | Sarira, Makale Utara, Tana Toraja |
 | ~~Air Terjun Lagandang~~ | ~~15~~ | ❌ removed from the catalogue, pass 193 |
 
 ⭐ **Tilanga is back on Zac's *"tilanga looks sooo good"*; Lagandang is gone on
@@ -86,11 +86,17 @@ foot, a steep descent, and **three independent outlets leading with the colour**
 *("hijau ke biru-biruan dan sangat jernih")*. Tilanga is **D6 · C7.5** —
 ticketed, changing rooms, on every Toraja listicle.
 
-⚠️ **But Tilanga's 7.5 rests on an absence, not an observation** — *"mata air
-jernih"* repeatedly and **nothing calling it turquoise.** That is the weakest
-kind of Colour evidence this file has, and the Crete record says the pre-trip
-style was **wrong in one direction six times out of six, always too harsh.**
-**His look is legitimate evidence against a score built on a missing word.**
+🔬 **Colour researched in pass 194 at his request, and it moved DOWN to 7.**
+The sources do name a colour — ***kehijauan***, greenish, never *toska*. The
+bottom is ***bongkahan batu berlumut***, moss-covered boulders. The pool is
+**shaded by bamboo and big trees**, *"sinar matahari hanya bisa menerobos sela
+sela dedaunan"*, and runs **3–5 m deep across ~15 × 25 m**. Clear water, dark
+bottom, no direct sun — **the Santa Cruz Island rung, 7. Total 13.**
+
+⭐ **What the research found FOR it:** a genuine swim at 15 × 25 m and 3–5 m
+deep, ***"air sebening kaca"***, **it never dries**, and soap is banned.
+**Colour scores how turquoise water is, not how good a place is** — a clear
+emerald pool under bamboo can be stunning and still score 7.
 
 ⭐ **The routing consequence is the good news: Toraja is back, so the Makassar
 overland leg is back, so `Danau Biru Kolaka` is cheap again** — 1 h 20 off

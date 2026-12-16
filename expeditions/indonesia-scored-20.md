@@ -7380,14 +7380,17 @@ scores corrected by hand — all six stated below the table.
 
 ### Below the bar, carried on Zac's instruction — 5
 
-**Kolam Alam Tilanga** *(Sarira, Makale Utara, Tana Toraja)* — **13.5**
+**Kolam Alam Tilanga** *(Sarira, Makale Utara, Tana Toraja)* — **13** ⬇
 
-> Scored **Discovery 6 + Colour 7.5 = 13.5** in pass 151 and carried below the
-> bar on Zac's *"keep them both"*. **Removed in pass 191** when he cut Group 3,
-> **and restored in pass 193 on *"tilanga looks sooo good"*** — a planning
-> decision reversing, with the number unchanged. ⚠️ **Its Colour 7.5 rests on an
-> absence** — *"mata air jernih"* repeatedly and **nothing calling it
-> turquoise** — which is the weakest kind of Colour evidence in the file.
+> **Discovery 6 + Colour 7 = 13.** Carried below the bar on Zac's instruction.
+> **Colour researched in pass 194 at his request and moved 7.5 → 7** — the
+> sources do name a colour and it is ***kehijauan***, greenish, never *toska*;
+> the bottom is ***bongkahan batu berlumut***, moss-covered boulders; the pool is
+> **shaded by bamboo and big trees** with *"sinar matahari hanya bisa menerobos
+> sela sela dedaunan"*; and it runs **3–5 m deep across about 15 × 25 m**. Clear
+> rock bottom, dark, in shade — **the Santa Cruz Island rung.** ⭐ Clarity is
+> genuinely strong *(**"air sebening kaca"**, bottom visible very clearly)* and
+> it **never dries**, being spring-fed.
 
 
 **Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
@@ -16188,3 +16191,77 @@ a thinner case than it was this morning — **worth putting in front of him with
 the day count, not deciding for him.**
 
 **177 at 15+ · Sulawesi 52. One row removed, one carry restored.**
+
+---
+
+## PASS 194 — 🔬 TILANGA'S COLOUR, RESEARCHED. 🔴 IT GOES DOWN, NOT UP: 7.5 → 7
+
+Zac asked for the research. **It came back against the hope, and it is the
+clearest Colour reading in the Sulawesi set because the sources answer all three
+questions for once.**
+
+### The three Colour questions, answered
+
+| | |
+|---|---|
+| **1. Bottom and depth** | 🔴 ***"bongkahan batu berlumut"*** — **moss-covered boulders**, with parts of the basin *"didominasi oleh batu alam yang langsung menyambung dengan dinding batu di sekelilingnya."* **About 15 × 25 m, and 3–5 m deep in places.** |
+| **2. Clarity** | ⭐ **Strong.** *"Terkenal dengan kejernihan airnya, sehingga kita bisa melihat dasar kolam dengan sangat jelas"* — bottom visible very clearly. One 2026 headline: ***"air sebening kaca"***, clear as glass. Spring-fed, so it **never dries, even in the dry season.** |
+| **3. What they call it** | 🔴 ***"Tilanga memiliki warna air yang kehijauan namun jernih"*** — **greenish but clear.** **No source says *toska* or *kebiruan*.** |
+
+### 🔴 And there is a fourth fact that explains all of it: the pool is in permanent shade
+
+***"Di sekelilingnya, ada banyak pohon besar serta pohon pohon bambu yang
+menaungi air di pemandian. Sinar matahari hanya bisa menerobos sela sela
+dedaunan."*** — big trees and bamboo shade the water; **sunlight only gets
+through gaps in the leaves.**
+
+**Turquoise is sunlight returning off a pale bottom through a shallow clear
+column.** Tilanga has a **dark mossy-rock bottom**, **3–5 m of depth**, and
+**almost no direct sun**. It is physically incapable of reading turquoise, and
+the sources' *kehijauan* is the predictable result.
+
+### Where that lands on the ladder
+
+| | |
+|---|---|
+| **8 — Preveli** | *"river mouth over sand, clear but not turquoise"* — **pale bottom, open sky** |
+| 🔴 **7 — Santa Cruz Island** | ***"clear blue-green over kelp and dark rock; nobody calls it turquoise"*** |
+
+**Tilanga is the Santa Cruz sentence almost word for word.** Preveli's 8 is
+earned by a **sand** bottom; Tilanga's bottom is mossy rock. **Colour 7.
+Discovery 6 unchanged. 13.**
+
+> **120. Researching an absence usually confirms it, and sometimes explains it.**
+> Pass 151 scored Colour 7.5 on *"nothing calls it turquoise"* — rule 119 called
+> that the weakest kind of evidence in the file and it was right to. **But the
+> research did not overturn it; it found the mechanism and moved the score
+> further down.** A weak reason for a number is not the same as a wrong number,
+> and the fix for a soft score is better evidence, **whichever way it points.**
+
+### ⭐ What the research found FOR the place, which the number cannot hold
+
+- **It is a real swim**: about **15 × 25 m and 3–5 m deep** — not a paddling pool.
+- **It never dries**, so there is no season question at all. *(Compare Lagandang,
+  removed yesterday, whose dry-season water loss was flagged and never resolved.)*
+- **Soap and chemicals are banned**, which is why it is still clear.
+- **Rp 10,000**, about 15–30 minutes from Rantepao, 8 km north of Makale.
+
+🔴 **And the honest caveat about what Colour measures.** The column scores **how
+turquoise the water is**, not how beautiful the place is. **A clear emerald pool
+under bamboo can be stunning and still score 7** — and this file already half
+admits that gap: *Elafonissi's 6 stays unexplained… something in his judgement
+is carrying that place which no input in this file asks about.*
+
+**So the number went down and the case for going did not.** Zac looked at
+photographs and liked it; the research says the water is green, clear, cold,
+deep enough to swim and permanently shaded. **Those are not in conflict.**
+
+### ⚠️ The routing question this leaves
+
+Tilanga is now **13** — the second-lowest thing on the trip list, above only
+`Air Terjun Piala 12.5` — and it is **the sole reason for the Makassar → Toraja
+leg**, which in turn is the sole reason `Danau Biru Kolaka 15.5` is cheap.
+**Two or three days and an overland link now hang on a 13.** That is the trade,
+stated; the decision is his.
+
+**177 at 15+ · Sulawesi 52. One below-bar carry re-scored 13.5 → 13 on evidence.**
