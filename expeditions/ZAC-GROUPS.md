@@ -70,37 +70,17 @@ Paisu Pok is at Luk Panenteng on Peling; Tanjung Gundul is a further ferry south
 
 ---
 
-## Group 3 — South Sulawesi · 1
+## Group 3 — South Sulawesi · ~~2~~ 0 — ❌ REMOVED
 
-| Place | Score | Where |
+| Place | Score | |
 |---|---:|---|
-| **Kolam Alam Tilanga** | 13 † ⬇ | Sarira, Makale Utara, Tana Toraja |
 | ~~Air Terjun Lagandang~~ | ~~15~~ | ❌ removed from the catalogue, pass 193 |
+| ~~Kolam Alam Tilanga~~ | ~~13~~ | ❌ removed from the catalogue, pass 199 |
 
-⭐ **Tilanga is back on Zac's *"tilanga looks sooo good"*; Lagandang is gone on
-the same message.** The group survives as one place.
-
-🔴 **He kept the lower-scoring of the two, and the gap is real on both columns:**
-Lagandang was **D7 · C8** — a farm track impassable in the rains, half a km on
-foot, a steep descent, and **three independent outlets leading with the colour**
-*("hijau ke biru-biruan dan sangat jernih")*. Tilanga is **D6 · C7.5** —
-ticketed, changing rooms, on every Toraja listicle.
-
-🔬 **Colour researched in pass 194 at his request, and it moved DOWN to 7.**
-The sources do name a colour — ***kehijauan***, greenish, never *toska*. The
-bottom is ***bongkahan batu berlumut***, moss-covered boulders. The pool is
-**shaded by bamboo and big trees**, *"sinar matahari hanya bisa menerobos sela
-sela dedaunan"*, and runs **3–5 m deep across ~15 × 25 m**. Clear water, dark
-bottom, no direct sun — **the Santa Cruz Island rung, 7. Total 13.**
-
-⭐ **What the research found FOR it:** a genuine swim at 15 × 25 m and 3–5 m
-deep, ***"air sebening kaca"***, **it never dries**, and soap is banned.
-**Colour scores how turquoise water is, not how good a place is** — a clear
-emerald pool under bamboo can be stunning and still score 7.
-
-⭐ **The routing consequence is the good news: Toraja is back, so the Makassar
-overland leg is back, so `Danau Biru Kolaka` is cheap again** — 1 h 20 off
-Lasusua instead of a 12–14 hour round trip from Kendari. See Group 6.
+❌ **The whole Makassar → Toraja leg is gone**, on *"remove it"* after the
+arithmetic in pass 198: the leg bought 2 places with 1 above the bar
+*(mean 14.25)*; the same days buy 3–4 at 15.5–17 *(mean 16.25)* on boats already
+booked.
 
 ---
 
@@ -169,27 +149,19 @@ beside it.
 
 ---
 
-## Group 6 — Kolaka · 1
+## Group 6 — Kolaka · ~~1~~ 0 — ❌ OFF THE TRIP
 
 | Place | Score | Where |
 |---|---:|---|
-| Danau Biru Kolaka | 15.5 | Walasiho, Kolaka Utara |
+| ~~Danau Biru Kolaka~~ *(= Danau Matandahi)* | 15.5 | Desa Walasiho, Kecamatan Wawo, Kolaka Utara |
 
-🔴 **Re-pinned, and now the open question.** `Danau Biru Kolaka` is also
-**`Danau Matandahi`**, at **Desa Walasiho, Kecamatan Wawo — southern Kolaka
-Utara**, on the Kolaka border. Car park 200 m out, then hundreds of steps down.
+❌ **Off the trip with the leg that reached it.** It was never chosen — it fell
+out of the road *(rule 116)*. **1 h 20 off Lasusua on the drive; 249 km and
+6–7 h each way from Kendari without it.**
 
-| from | |
-|---|---|
-| **Lasusua** *(on the Toraja → Kendari drive)* | **51.8 km, ~1 h 20** |
-| **Kendari** *(if you fly straight in)* | **249 km, 6–7 h — a 12–14 h round trip** |
-
-⭐ **RESTORED pass 193.** Tilanga is back, so Toraja is back, so **the Lasusua leg is back and Danau Biru is a 1 h 20 detour again.** The paragraph below applied only while Group 3 was empty:
-80-minute detour becomes a two-day round trip from Kendari for one lake at 15.5.
-**Rule 116: a place rescued by a route dies with that route.**
-
-⚠️ **Not removed — Zac took out two named places, not a region (rule 80).** The
-decision is his and the cost has simply changed.
+⭐ **It keeps its 15.5 in the catalogue** — it earned that on its own evidence,
+and *not routed is not the same as not scored* *(rule 117)*. Say if you want the
+row gone as well, as with Lagandang.
 
 ---
 

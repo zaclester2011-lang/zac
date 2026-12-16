@@ -7378,19 +7378,7 @@ scores corrected by hand — all six stated below the table.
 
 ### **TOTAL: 177**
 
-### Below the bar, carried on Zac's instruction — 5
-
-**Kolam Alam Tilanga** *(Sarira, Makale Utara, Tana Toraja)* — **13** ⬇
-
-> **Discovery 6 + Colour 7 = 13.** Carried below the bar on Zac's instruction.
-> **Colour researched in pass 194 at his request and moved 7.5 → 7** — the
-> sources do name a colour and it is ***kehijauan***, greenish, never *toska*;
-> the bottom is ***bongkahan batu berlumut***, moss-covered boulders; the pool is
-> **shaded by bamboo and big trees** with *"sinar matahari hanya bisa menerobos
-> sela sela dedaunan"*; and it runs **3–5 m deep across about 15 × 25 m**. Clear
-> rock bottom, dark, in shade — **the Santa Cruz Island rung.** ⭐ Clarity is
-> genuinely strong *(**"air sebening kaca"**, bottom visible very clearly)* and
-> it **never dries**, being spring-fed.
+### Below the bar, carried on Zac's instruction — 4
 
 
 **Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
@@ -16534,3 +16522,58 @@ trips and only one of them is in this file.
 is already sailing past.
 
 **177 at 15+ · Sulawesi 52. No score changed; nothing removed.**
+
+---
+
+## PASS 199 — ❌ THE TORAJA LEG IS GONE. TWO BASES, 24 PLACES, 17–21 DAYS
+
+Zac: *"remove it."* **The whole Makassar → Toraja → Lasusua → Kendari overland
+leg, and both places it existed to reach.**
+
+### What came out, and they are two different operations again
+
+| | | |
+|---|---|---|
+| ❌ **`Kolam Alam Tilanga` 13** | **removed from the catalogue** | A below-bar carry dies with its reason — **rule 117**, applied for the second time to this same row. **Below-bar block 5 → 4** |
+| ⚪ **`Danau Biru Kolaka` 15.5** | **off the trip, kept in the catalogue** | It cleared the bar on its own evidence. **Not routed is not not scored** |
+
+⭐ **`Danau Biru` was never chosen** — rule 116, it fell out of the road. **1 h 20
+off Lasusua with the drive; 249 km and 6–7 h each way without it.** It leaves the
+way it arrived.
+
+**177 at 15+ · Sulawesi 52**, plus **4 carried below the bar.**
+
+### The trip now
+
+| | |
+|---|---|
+| **Places** | **24** — 20 above the bar |
+| **Groups** | **4** *(Groups 3 and 6 dissolved)* |
+| **Bases** | 🔴 **Two: Kendari and Luwuk** |
+| **Kendari** | **17 places** — Labengki + Sombori 12, the Buton run 4, Wawonii 1 |
+| **Luwuk** | **7 places** — the road places 5, Peleng 1, Banggai Laut 1 |
+| **Days** | ⭐ **17–21**, down from 21–27 |
+| **Flights** | in to **Makassar → Kendari** *(AirAsia, 2× daily)* · **Kendari → Makassar → Luwuk** mid-trip · out **Luwuk → Jakarta** direct |
+
+**Four to six days freed, and they land on the places already sitting on ferries
+he has to take anyway** — `Pantai Oyama 17` and `Pulau Bandang Besar 16.5` on the
+Banggai Laut night ferry, `Danau Lemelu 16` on the Peleng ferry.
+
+> **126. A leg removed takes its consequences with it, and a row keeps its
+> score.** Three southern places left over three passes and each needed a
+> different treatment: **Lagandang removed outright on instruction, Tilanga
+> removed as a carry whose reason expired, Danau Biru unrouted but still scored.**
+> **"Remove it" is one instruction and it is not one operation.**
+
+### ⚠️ The shape has changed enough that pass 188's sequencing note needs restating
+
+Pass 188 warned the trip would **end on its weakest group**. That is now more
+true, not less: **with the south gone, Luwuk is the only thing after Labengki**,
+and `Air Terjun Piala 12.5` is the lowest-scoring place left on the list.
+
+⭐ **The fix is unchanged and costs nothing: run the Luwuk arm in reverse** —
+road places, then Peleng, then finish on **Banggai Laut**, which is now
+potentially **three entries at 16–17** rather than one. ⚠️ **Buffer a day before
+the flight home**: the Banggai Laut return runs **Tue and Thu only, 08:00, 8–9 h.**
+
+**177 at 15+ · Sulawesi 52. One carry removed, one place unrouted.**
