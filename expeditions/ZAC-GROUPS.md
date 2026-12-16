@@ -14,7 +14,7 @@ all match his own counts.
 |---|---|---:|---|
 | 1 | Pulau Kayangan *(view and swim)* | 18 | Sombori |
 | 2 | Laguna Tobelo *(lagoon/lake near sea)* | 17.5 | Labengki |
-| 3 | Mauwang | 17.5 | Labengki |
+| 3 | Mauwang 🔴 *(= Kimaboe lagoon)* | ~~17.5~~ | Labengki Besar |
 | 4 | Gua Allo | 17 | Sombori |
 | 5 | Air Kiri | 16.5 | Sombori |
 | 6 | Laguna Mahumalalang *(blue lagoon)* | 17 | Labengki |
@@ -24,9 +24,17 @@ all match his own counts.
 | 10 | Pantai Pasir Merah | 15.5 | Labengki |
 | 11 | Swimming Pool Cave *(Goa Kolam Renang)* | 15 | Labengki Kecil |
 | 12 | Teluk Cinta | 15 | Labengki |
-| ~~—~~ | ~~Laguna Sombori~~ — *"is the whole Sombori region"* | *16.5* | *Sombori* |
+| ~~—~~ | ~~Laguna Sombori~~ — **REMOVED pass 181** | *—* | *Sombori* |
 
-✅ **Every one is correctly placed.** Five Sombori, seven Labengki, one boat week.
+✅ **Placement is correct for all twelve.** Five Sombori, seven Labengki, one boat week.
+
+🔴 **But `Mauwang` fails on his own identification.** *"Mauwang is actually Kimaboe
+lagoon"* — and Kimaboe is a **hill** with two bays under it: Teluk Cinta on the
+right, and on the left **the bay Labengki Nirwana Resort is built over** (3 water
+villas, a treehouse block, a restaurant over the water, opened June 2016; the
+over-water block trades as *"Kimaboe Lagoon Cottage & Villa"*). **Build 3–4,
+Access 1, Discovery ~4 — the total caps near 13.** Kept on the list as his
+decision; the recommendation is that it comes off.
 
 ⚠️ **The strike rests on a wrong premise — but the name is mine and it is bad.**
 `Laguna Sombori` is a specific water: *Jurnal Spasial* 8(3) 2021 puts it
@@ -34,8 +42,8 @@ all match his own counts.
 tosca yang indah"*. It is not the region. **But the name reads like the region
 because I coined it** — pass 157 proposed `Laguna Sombori` for the 18, pass 158
 moved the 18 to `Pulau Kayangan`, and pass 162 reused the discarded name for this
-different lagoon. **Rename to `Laguna Nenek Endong` or `Laguna Mbokita`**, then
-keep or drop on the merits.
+different lagoon. A rename was offered; **he chose removal — *"just remove it for
+sombori"* — and the row came out in pass 181.** Sombori keeps four entries.
 
 ---
 
@@ -101,7 +109,7 @@ row says, but it may be an inference from the province rather than a pin.
 | Pantai Lakadao | 15.5 | Buton Selatan | ✅ |
 | Danau Moko | 15 ⚠️ | Tongkuno, Muna | ✅ |
 | Lohia jellyfish lake | 15 | Lohia, Muna | ✅ |
-| **Air Terjun Moramo** | 13.5 † | **Konawe Selatan — mainland** | 🔴 not an island |
+| Air Terjun Moramo | 13.5 † | Konawe Selatan — mainland | ✅ **on the ferry road** |
 
 🔴 **Tumburano is on Wawonii, a different island on a different ferry.** Wawonii
 is north-east of Kendari — **KMP Bahteramas to Langara, about 4 h.** Buton and
@@ -109,9 +117,17 @@ Muna are south — **Dharma Indah to Raha or Baubau.** They do not chain: you co
 back to Kendari in between. Tumburano is a 17 and the highest thing in this group,
 so it is worth its own leg — but it is **not** five places on one archipelago.
 
-🔴 **Moramo is on the mainland**, Desa Sumber Sari, Konawe Selatan — about an hour
-by road from Kendari city. It belongs with the Kendari arrival or departure day,
-not with the islands.
+**With Moramo confirmed as a stop on the Buton crossing, the group splits two ways,
+not three:** Moramo → Amolengo → Buton/Muna is one continuous run of four, and
+Wawonii is the one that stands apart.
+
+✅ **Moramo stays — and pass 180 was wrong to call it a detour.** Zac: *"when we
+land at kendari will drive past moramo to get to the buton boat."* **Pelabuhan
+Amolengo**, the ASDP ferry to **Labuan, Buton Utara** *(30–35 min, 5 sailings a
+day from 08:00)*, is at Kolono Timur — **92 km from Kendari down the same Staring
+Bay coast road that passes Moramo at 60–70 km.** The waterfall is a stop on the
+crossing, not a detour from it. ⚠️ Amolengo lands at the **north** end of Buton;
+Lakadao is Buton Selatan and the two Muna lakes are a further hop.
 
 ⭐ **His naming note is right.** *Ubur-ubur* is simply the Indonesian for
 jellyfish, so "Danau Ubur-Ubur" is a description, not a name. The index row
@@ -135,10 +151,12 @@ road, not a boat.
 
 | | |
 |---|---|
-| ✅ | Arithmetic, group sizes and 24 of 27 placements |
-| 🔴 | Group 5 is three places, not one: **Buton/Muna · Wawonii · mainland** |
-| 🔴 | Group 2 is two islands and two ferries |
-| ⚠️ | `Laguna Sombori` needs renaming, then a keep/drop decision |
+| ✅ | Arithmetic, group sizes and 25 of 27 placements |
+| 🔴 | **`Mauwang` is the bay Labengki Nirwana Resort is built over** — Discovery ~4 |
+| 🔴 | Group 5 splits two ways: **Buton/Muna + mainland** · **Wawonii** |
+| 🔴 | Group 2 is two regencies, two islands, two ferries |
+| ❌ | `Laguna Sombori` removed on his instruction — Sombori keeps four |
+| ⭐ | **Moramo is on the Amolengo ferry road — his correction, and pass 180 was wrong** |
 | ⭐ | Laumarang placed in Luwuk — the last unplaced row, pending one confirmation |
 | ⭐ | The Lohia naming correction is his and it is correct |
 
