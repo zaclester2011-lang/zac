@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**174 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
+**175 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -15,13 +15,13 @@ not wanted: the score stands, the trip does not. Pass 97.
 | Score | Count |
 |---|---|
 | **18** | 5 |
-| **17.5** | 7 |
+| **17.5** | 8 |
 | **17** | 21 |
 | **16.5** | 39 |
 | **16** | 33 |
 | **15.5** | 37 |
 | **15** | 32 |
-| **TOTAL** | **174** |
+| **TOTAL** | **175** |
 
 ---
 
@@ -33,11 +33,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Wayag  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 - Widi  —  *Gane Timur Selatan, Halmahera Selatan*  ⚠️ **flagged — see the pass that scored it**
 
-## 17.5 — 7
+## 17.5 — 8
 
 - Balbulol  —  *Misool, Raja Ampat*
 - Karawapop  —  *Misool, Raja Ampat*
 - Laguna Tobelo  —  *Labengki, SE Sulawesi*
+- Mauwang  —  *Sulawesi — location not yet established*  ⚠️ **flagged — see the pass that scored it**
 - Misool  —  *Raja Ampat*
 - Pulau Anano  —  *Wakatobi, SE Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Salando  —  *Tolitoli*

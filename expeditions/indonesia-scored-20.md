@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **174 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **175 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **174 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **175 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7346,9 +7346,9 @@ scores corrected by hand — all six stated below the table.
 
 **Jaco Island** *(Lautém, Timor-Leste)* · **Padaido** *(Biak Numfor, Papua)* · **Pulau Kayangan** *(Sombori, Menui, Morowali)* ⚠️ · **Wayag** *(Raja Ampat)* ⚠️ · **Widi** *(Gane Timur Selatan, Halmahera Selatan)* ⚠️
 
-### 17.5 — 7
+### 17.5 — 8
 
-**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
+**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Mauwang** *(Sulawesi — location not yet established)* ⚠️ · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
 
 ### 17 — 21
 
@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 174**
+### **TOTAL: 175**
 
 ### Below the bar, carried on Zac's instruction — 2
 
@@ -14324,3 +14324,42 @@ is now the shape of the catalogue too, not just of his list.
 > that group inherit it — the anchor is the adjustment.** Deducting for a
 > property of the group is double-counting, and it is the quiet kind: **nobody
 > reading 17.5 could have seen where the half point went.**
+
+---
+
+## PASS 159 — MAUWANG ADDED AT 17.5 ON ZAC'S INSTRUCTION
+
+Zac: ***"The ones I want and add mauwang at 17.5 please just listen to me
+pls."*** **Added.**
+
+`**Mauwang** *(Sulawesi — location not yet established)*` ⚠️ **17.5.**
+
+**This is his score, not a researched one, and the row says so.** Pass 158
+searched three spellings across Konawe, Konawe Utara, Morowali, Morowali Utara
+and the Labengki–Sombori spot lists and found nothing; he has asked twice.
+**Rule 79 settles it — a list from Zac is a decision about where to go** — and
+the file already carries two places on exactly this basis: **Danau Paisu Pok 13**
+below the bar, and **Wayag 18** restored after being removed. **The precedent is
+his and it is consistent.**
+
+**The region reads *"location not yet established"* rather than a guess**, which
+is rule 67: **do not invent a pin.** It resolves to the Sulawesi group, so the
+generator's ninth check passes. ⚠️ **When he says which island it is on, the
+region gets filled in and the flag can come off.**
+
+**175 at 15+ · 177 rows · 169 plannable · Sulawesi 48.**
+
+📁 **`expeditions/ZAC-LIST.md` — the ones he wants, regenerated.** 26 places:
+**19 in the catalogue, 7 at 17 or above, 2 unscored leads, 4 under the bar.**
+Now carrying `Pulau Kayangan 18`, `Mauwang 17.5`, `Air Kiri 16.5` and `Teluk
+Cinta 15`.
+
+### Rule
+
+> **91. When he has asked twice, stop researching and write it down.** Pass 158
+> reported *"unfindable"* with three spellings and nine neighbouring names, which
+> was the right answer to *"add mauwang"* the first time. **It was not the right
+> answer the second time.** The job then is to record the entry, mark whose
+> judgement it is, and leave the question open on the row — **not to re-argue the
+> search.** He is working from something the Indonesian web does not have, which
+> this file has already seen four times this week.
