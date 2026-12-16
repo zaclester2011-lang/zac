@@ -15000,3 +15000,69 @@ boat can come in to the shore.***
 > turquoise needs a pale bottom, and a source was sitting there saying the sea
 > is *biru toska*.** **When a prior and a direct observation disagree about the
 > same water, the observation is about that water and the prior is not.**
+
+---
+
+## PASS 174 — ✅ PASIR MERAH IS IN. 🔴 AND LABENGKI HAS TWO OPPOSING TIDES IN ONE DAY
+
+Zac: ***"we are using pasir panjang as a camping spot and afternoon. does pasir
+merah get in."***
+
+### ✅ Yes, and the camp is the reason it costs almost nothing
+
+**`Pantai Pasir Merah 15.5` is over the bar and it earns its slot** — but not on
+its score, which is the second-lowest of Labengki's eight. **It earns it because
+of what he just decided.**
+
+| | |
+|---|---|
+| **What Pasir Merah is for** | ***The best sunset spot in Labengki.*** That is its whole case |
+| **What the camp does to that** | ⭐ **Camping at Pasir Panjang puts them on the island at exactly that hour.** A sunset stop is a detour from a day boat and **a ten-minute hop from a camp** |
+| **Cost** | Rp 50,000, and a short leg along the same coast |
+
+> **So the answer is yes — on the plan, not on the number.** *Cost never enters a
+> score, but it decides what goes in a day*, and this one went from a separate
+> afternoon to a stop on the way to bed.
+
+### ⭐ Pasir Panjang is the right camp, and the file says why
+
+***"Pantai ini tidak memiliki fasilitas apa pun dan masih sangat alami"*** —
+**no facilities at all. Build 0, 700 m of fine clean sand, coral visible at
+5–10 m from the shore.** That is the DNA's own description of what they are
+after, and **a night on it is the strongest version of it.**
+
+⚠️ **The practical consequence of Build 0 is that there is nothing there** — **no
+fresh water, no toilet, no shelter.** Labengki's village and its six homestays
+are on **Labengki Kecil**; Pasir Panjang is on **Labengki Besar**, near the
+Dolipo spot. **Everything comes in on the boat.**
+📌 **Season: *best August–April*, when the sea is calm and out of the wind** —
+and that is the window a camp on an open beach actually needs.
+
+### 🔴 The finding: the Labengki day has three clocks and two opposing tides
+
+Laid out together for the first time:
+
+| | What it demands |
+|---|---|
+| ⏰ **Laguna Mahumalalang 17** | **10:00–13:00** for the colour, **and it is tidal** |
+| 🌊 **Laguna Tobelo 17.5** | 🔴 ***LOW tide only*** — you wade in through a cave, *"and the timing may be optimal one week each month"* |
+| 🌅 **Pantai Pasir Merah 15.5** | 🔴 ***HIGH tide***, so the boat can come in to the shore |
+| 🏕 **Pantai Pasir Panjang 16.5** | Afternoon and the night. **Needs a calm sea** |
+
+> ⭐ **Tobelo wants low water and Pasir Merah wants high water on the same day.**
+> **That is not a conflict — it is a sequence**, and it only works one way round:
+> **Tobelo on the falling or low tide, Mahumalalang in its late-morning window,
+> Pasir Panjang through the afternoon, Pasir Merah as the water comes back up for
+> sunset.** Run it the other way and the cave is shut when you reach it.
+> 🔴 **The whole Labengki block therefore hangs on one thing nobody has yet
+> looked up: the tide table for the dates.**
+
+### Rule
+
+> **100. A decision about the trip can admit a place its score could not.**
+> Pasir Merah's 15.5 would not have won a day of its own against Labengki's 18,
+> 17.5s and 17s. **Choosing to camp at Pasir Panjang put them on that coast at
+> dusk, and the sunset beach stopped costing a day and started costing ten
+> minutes.** ⭐ **Score the places, then let the shape of the trip decide which
+> marginal ones become free** — and say which it was, because *"it is in"* and
+> *"it is in because of where we are sleeping"* are different claims.
