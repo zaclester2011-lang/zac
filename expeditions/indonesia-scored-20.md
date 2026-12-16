@@ -16409,3 +16409,70 @@ the blue is the shallow end and that is where you swim; the green is the deep
 middle.**
 
 **177 at 15+ · Sulawesi 52. No score changed.**
+
+---
+
+## PASS 197 — ✅ TILANGA'S COLOUR IS SETTLED AT 7, AND ZAC SETTLED IT
+
+*"it looks good but nowhere near biru."*
+
+### Three independent readings, all agreeing
+
+| | |
+|---|---|
+| **Indonesian sources** *(pass 194)* | ***"kehijauan namun jernih"*** — greenish but clear. **No source says *toska* or *kebiruan*** |
+| **His photograph spread** *(pass 196)* | *"some looks green some blue"* → **blue-green**, the rung-7 phrase |
+| **His judgement** *(this pass)* | ***"nowhere near biru"*** |
+
+⭐ **Colour 7 is now the best-evidenced below-bar number in the file.** Pass 151
+set it on an absence; three days later it rests on a named colour word, a
+reported spread and the scale author's own verdict. **13 stands, and nothing
+further needs researching here.**
+
+### ⭐ And he applied the DNA to it himself, which is the interesting part
+
+> *"**Turquoise or emerald water** … not blue, **not green**, not
+> clear-but-grey"*
+
+**"It looks good but nowhere near biru" is that sentence being used.** He
+separated **does it appeal** from **does it pass the colour test**, got different
+answers, and said both. **That is precisely rule 122's gap** — the DNA names
+emerald, the ladder has no emerald rung, so a pool he likes files at 7 next to
+kelp and dark rock.
+
+🔴 **Tilanga may be a second Elafonissi**, and the file already describes the
+shape: *"Elafonissi's 6 stays unexplained… something in his judgement is carrying
+that place which no input in this file asks about, and the best candidate is the
+one he named himself — how big and how beautiful the world around the water is.
+It is not scored. It is real."* **Tilanga sits in a bamboo grove over moss-covered
+limestone with eels in it. None of that is scored either.**
+
+**Not re-scored. Recorded.**
+
+### ⭐ His photograph judgement has now tracked the evidence three times running
+
+| | he said | the evidence said |
+|---|---|---|
+| `Pulau Harapan` | *"doesnt look good"* | seaweed boats · *Desa Wisata* register · Colour 8.5 on a marketing phrase |
+| `Kolam Alam Tilanga` | *"some green some blue"* | *kehijauan*, and a pool with shallow pale rock and a deep mossy middle |
+| `Kolam Alam Tilanga` | *"nowhere near biru"* | no Indonesian source uses a blue word at all |
+
+> **124. The file has no data on judging a place from photographs, and it has
+> just acquired three points of it.** Three is not validation — the Crete test
+> was three places and the file calls that *"honest about how thin this is."*
+> **But it is the first evidence that his eye and the research agree before he
+> is standing in the water**, and it is worth logging rather than assuming.
+
+### 🔴 Which leaves one decision, and it is unchanged by any of this
+
+**`Kolam Alam Tilanga` is a confirmed 13** — second-lowest on the trip list,
+above only `Air Terjun Piala 12.5`.
+
+**It is the sole reason for the Makassar → Toraja leg**, and that leg is the sole
+reason **`Danau Biru Kolaka 15.5`** is a 1 h 20 detour instead of a 12–14 hour
+round trip from Kendari.
+
+**Two to three days and an overland link rest on a 13 he likes.** That is the
+whole trade, stated once and not raised again. **His call.**
+
+**177 at 15+ · Sulawesi 52. No score changed.**
