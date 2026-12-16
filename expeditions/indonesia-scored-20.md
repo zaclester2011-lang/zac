@@ -17098,3 +17098,81 @@ terraces — with the arrival removed.** 100 m from parking is **Discovery 6**, 
 > **Between them they would be a 17, and neither is one.**
 
 **178 at 15+ · Sulawesi 53. One added, one unscorable.**
+
+---
+
+## PASS 208 — ❌ BOTH FAIL THE WATER GATE. `LAGAWUNA` ON SILENCE, `LAPANGAN` ON DESCRIPTION
+
+Zac: *"Find and score lagawuna and lapangan."* **Both found. Neither can be
+scored, and in both cases the reason is the gate rather than the columns.**
+
+### ❌ `Air Terjun Lapangan` — the name is the answer
+
+*(Desa Kaweli, Kecamatan Kapontori, Buton)*
+
+| | |
+|---|---|
+| **Access** | **~1 h by vehicle from Baubau** to Desa Kaweli, then **~6 km** on foot or by motorbike |
+| 🔴 **What it is** | ***"Kontur batuannya terhampar datar dan luas sehingga disebut sebagai 'lapangan'"*** — the rock is **flat and wide**, which is **why it is called a field** |
+| 🔴 **The water** | ***"Ketika debit airnya cukup besar, maka terlihat airnya seperti 'selimut air' yang membungkus batuan besar"*** — at high flow it is a **blanket of water over big rocks.** Visitors **walk across the wet limestone**, which is rough with lime crust |
+| 🔴 **No pool in any source** | And the area's swimming spot is named, and it is somewhere else: **`Mataompana`**, Kelurahan Watumotobe, spring-fed, **Rp 5,000, public bathroom and equipment hire** |
+
+**A sheet of water over flat rock is not enough water to swim in. It fails the
+gate** — and this is a positive finding, not an absence: **the sources describe
+the surface, and they name a different place for swimming.** ⚠️ The location
+also conflicts — Tarsius Celebes puts "Air Terjun Kaweli" in **Kelurahan
+Wakangka**, not Desa Kaweli.
+
+### ❌ `Air Terjun Lagawuna` — four searches, five sources, no water
+
+*(Karya Baru, Kecamatan Sorawolio, Baubau)*
+
+**Everything that exists after four searches:** road then **~4 km on foot**,
+**10 km or 24 km** from the centre *(sources disagree)*, **Rp 5,000 or
+Rp 10,000** *(sources disagree)*, green and quiet, birdsong. 🔴 **No height, no
+pool, no depth, no swimming, in any source.**
+
+🔴 **And the silence is now informative, which is the part that settles it.**
+**The same corpus — Celebes ID, Kelaswisata, AlongWalker, IDN Times, the Baubau
+listicles — reports pools in detail at four other falls it covers:**
+
+| | |
+|---|---|
+| `Kogawuna` | *"setiap tingkat memiliki kolam… kedalaman lebih dari 2 meter"* |
+| `Tirta Rimba` | *"kolam… 10 × 7 meter"* |
+| `Samparona` | *"kolam alami… cocok untuk berenang"* |
+| `Kabura-Burana` | *"kolam dengan kedalaman beragam… bisa berendam dan berenang"* |
+
+**These writers report pools when pools exist. On Lagawuna they report
+birdsong.**
+
+> **133. An absence stops being absence of evidence when the same sources report
+> the thing everywhere else.** Rule 61 says a search returning nothing has not
+> proved nothing exists — **and it is right until you can show the sources would
+> have said so.** Four of five Baubau falls in the same articles get their pool
+> depths quoted. **Lagawuna's silence is a finding.**
+
+⚠️ **Also corrected from pass 206:** the *"hutan lindung"* in those results
+belongs to **Cagar Alam Wakonti nearby, not to Lagawuna.** And the
+Lagawuna/Kogawuna name collision stands unresolved.
+
+**Discovery 8 — the best arrival found on Buton — and nothing to get into. Not
+scored, not added.**
+
+### Where the Buton set finally lands
+
+| | | |
+|---|---|---|
+| ✅ | **`Air Terjun Kalata`** | **15 — added pass 207** |
+| ❌ | `Air Terjun Samparona` | ~14 |
+| ❌ | `Air Terjun Kogawuna` | ~13.5 — best water, 100 m from a car park |
+| ❌ | `Air Terjun Kabura-Burana` | ~13 — dammed pools |
+| ❌ | `Air Terjun Mumbula` | ~13 |
+| ❌ | `Air Terjun Tirta Rimba` · `Tiga Menara` · `Kampurui` | ~11.5–12.5 — **one park, three names** |
+| ⛔ | 🔴 **`Air Terjun Lagawuna`** | **fails the gate** |
+| ⛔ | 🔴 **`Air Terjun Lapangan`** | **fails the gate** |
+| ⚪ | `Mataompana` *(Watumotobe, Kapontori)* | **new lead** — spring-fed and swimmable, but **Rp 5,000, public bathroom, equipment hire.** Built. Not chased |
+
+**Eleven waterfalls examined on Buton. One cleared the bar.**
+
+**178 at 15+ · Sulawesi 53. Nothing added this pass.**
