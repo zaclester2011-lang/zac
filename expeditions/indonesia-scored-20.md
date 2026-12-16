@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **175 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **176 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **175 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **176 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7354,15 +7354,15 @@ scores corrected by hand — all six stated below the table.
 
 ### 17.5 — 8
 
-**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Mauwang** *(Labengki, Lasolo, Konawe Utara)* · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
+**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* ⚠️ · **Mauwang** *(Labengki, Lasolo, Konawe Utara)* · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
 
 ### 17 — 21
 
 **Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben Kecil** *(Yeben, Raja Ampat)*
 
-### 16.5 — 39
+### 16.5 — 40
 
-**Air Kiri** *(Sombori, Menui, Morowali)* ⚠️ · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Air Kiri** *(Sombori, Menui, Morowali)* ⚠️ · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Laguna Sombori** *(Rumah Nenek Endong, Desa Mbokita, Menui, Morowali)* ⚠️ · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
 ### 16 — 33
 
@@ -7376,7 +7376,7 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 175**
+### **TOTAL: 176**
 
 ### Below the bar, carried on Zac's instruction — 2
 
@@ -7413,6 +7413,7 @@ mistake pass 120 made with Mokokawa.
 | Laguna Mahumalalang | 8 | 9 | 17 | 36 |
 | Pulau Kayangan | 9 | 9 | 18 | 157, 158 |
 | Air Kiri | 8.5 | 8 | 16.5 | 156 |
+| Laguna Sombori | 7.5 | 9 | 16.5 | 162 |
 | Teluk Cinta | 7.5 | 7.5 | 15 | 155 |
 | Batu Dinding | 9 | 7.5 | 16.5 | 117 |
 | Riam Bedawan | 9 | 7.5 | 16.5 | 116 |
@@ -14463,3 +14464,99 @@ no score of its own.**
 > ⭐ **And the real damage was downstream: it was used to dismiss a real place.**
 > **When a place is removed, grep its name and fix every sentence that still
 > leans on it** — especially any sentence that used it to rule something else out.
+
+---
+
+## PASS 162 — THE SIX SCORED. ⭐ ONE ADDED, ONE IS A DUPLICATE, AND LAGUNA TOBELO HAS A TIDE WINDOW NOBODY RECORDED
+
+Zac: ***"Score what needs to be scored."*** The six names pass 161 left
+uncovered, worked one at a time.
+
+### ✅ `Laguna Sombori` 16.5 — ADDED *(Discovery 7.5 · Colour 9)*
+
+**And the evidence is the best class in the file: an academic journal.**
+**Jurnal Spasial Vol. 8 No. 3 (2021)**, Universitas Sam Ratulangi, places the
+lagoon ***"di sebelah kanan rumah Nenek Endong"***, Desa Mbokita, Menui,
+Morowali, and says:
+
+| | |
+|---|---|
+| **Colour 9** | ⭐ ***"air jernih berwarna biru tosca yang indah"*** — **an explicit *biru tosca* from a peer-reviewed source, not an operator.** Corroborated first-hand: *"airnya biru kehijauan dan cocok untuk berenang lama"* |
+| **The gate** | ***"karena air laguna yang jernih, maka area ini berpotensi menjadi spot snorkeling ataupun hanya sekedar untuk berenang"*** |
+| **The bottom** | ***"karang dan ikan kecil di laguna"*** — coral and small fish, visible |
+
+🔴 **Discovery 7.5, and the village is why.** *"Pemukiman warga didominasi oleh
+rumah panggung yang dibangun di atas air dan tepian laut"* — **Desa Mbokita is a
+stilt village on the water**, so this is not the *"nothing built in view"* band
+that Kayangan's 9 sits in. Crowd band 1, Build 1 *(a village, nothing sold)*,
+boat-only. **That is the 7–7.5 rung and it is the honest reading.**
+
+⚠️ **Flagged for two things, both dated.** **Nenek Indong died in January 2020**,
+and one article says the house ***"kini sudah roboh"*** — collapsed. **The score
+is for the water, not the house**, but the signature of the place may be gone.
+And the sources are 2017–2021.
+
+### 🔴 `Goa Tobelo` is `Laguna Tobelo` — and it carries a TIDE WINDOW
+
+***"Tobelo Lake is a secluded body of water accessible by wading through a small
+cave that connects it to the sea."*** **The cave is the way in.** Not a new
+entry — but ⭐ **this is the best arrival description in the Labengki set and the
+catalogue never had it**, and it comes with a constraint:
+
+> 🔴 ***"Access is only possible at low tide, and even then, the timing may only
+> be optimal one week each month."***
+
+**`Laguna Tobelo 17.5` is now ⚠️ flagged.** This is **the Lemelu failure shape** —
+a season rule discovered in prose and nearly left off the row — and it is on
+**Labengki's joint-highest entry.** ⭐ **Settle the tide tables before the route
+is built: a trip that arrives in the wrong week does not get in at all.**
+*(It may also argue the score upward — "wading through a cave at low tide" is
+the Access band's top rung — but no number moves on one English page.)*
+
+### ❌ `Pulau Dua Laut` ~5 — NOT ADDED. It is a Desa Wisata
+
+**The Morowali regency tourism site's own listing**: a *desa wisata* with white
+sand and a long wooden jetty, and the facilities are the whole argument —
+**gazebos, warungs, parking, a mushola, toilets, opening hours 08:00–16:00**,
+plus **accommodation operators renting snorkel gear and kayaks.**
+
+> **That is `Pantai Meleura` and `Air Terjun Piala` in one place.** *A place with
+> a closing time has a gate, a keeper and a fee* — the fee here is Rp 0, which
+> changes nothing. **Discovery ~5, so by rule 72 Colour was not researched:**
+> even a perfect 9 gives 14. **Reef and turtles noted; it is a good snorkel and
+> it is not a hidden one.**
+
+### ⚠️ `Pasir Timbul` *(Labengki)* — Discovery 8, **Colour UNPROVEN.** Not added
+
+A low-tide sandbar, walkable, *"popular for photos."* Boat-only, nothing built,
+Crowd band 1 — **Discovery 8**, the same rung as Mahumalalang for the same
+reason. 🔴 **But there is no colour word, no clarity figure and no bottom
+description for this specific water, from one English page.** The file's rule is
+explicit: ***say the score is unproven rather than inventing one.*** **With a
+dated Indonesian source it would likely land 16–16.5. Until then it is a lead.**
+
+### ⚪ `Pulau Kucing` · `Pulau Koko` — unscorable
+
+**Nothing at all for Pulau Kucing.** **Pulau Koko** returned one line — *"dua
+pantai yang bersebelahan dan hanya dipisahkan oleh pasir putih yang cantik"*,
+two beaches back to back across a sand spit — **and the source does not confirm
+it is the "Pulau Kokoh" pass 157 recorded.** Kabalutan treatment: **unscorable,
+not cut.**
+
+### Where the region stands now
+
+**176 at 15+ · 178 rows · 170 plannable · Sulawesi 49.** The Labengki–Sombori
+block is **eleven entries**: Kayangan 18 · Tobelo 17.5 ⚠️ · Mauwang 17.5 · Gua
+Allo 17 · Mahumalalang 17 · Air Kiri 16.5 · **Laguna Sombori 16.5** · Twin Lagoon
+16 · Goa Berlian 15.5 · Teluk Cinta 15 · Gua Kolam Renang 15.
+
+### Rule
+
+> **93. The arrival is often written down somewhere the score never looked.**
+> Laguna Tobelo has been a 17.5 for a hundred passes and **nobody knew you got
+> into it by wading through a cave at low tide, one week a month.** The fact was
+> sitting in a guide the whole time. ⭐ **Discovery is the column most likely to
+> be under-evidenced, because Colour forces a search for adjectives and Discovery
+> accepts "boat-only" and stops.** **For every entry the route lands on, search
+> the arrival itself** — the cave, the tide, the climb, the rope — **not just the
+> place.**

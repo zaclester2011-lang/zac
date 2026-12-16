@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**175 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
+**176 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -17,11 +17,11 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 8 |
 | **17** | 21 |
-| **16.5** | 39 |
+| **16.5** | 40 |
 | **16** | 33 |
 | **15.5** | 37 |
 | **15** | 32 |
-| **TOTAL** | **175** |
+| **TOTAL** | **176** |
 
 ---
 
@@ -37,7 +37,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 - Balbulol  —  *Misool, Raja Ampat*
 - Karawapop  —  *Misool, Raja Ampat*
-- Laguna Tobelo  —  *Labengki, SE Sulawesi*
+- Laguna Tobelo  —  *Labengki, SE Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Mauwang  —  *Labengki, Lasolo, Konawe Utara*
 - Misool  —  *Raja Ampat*
 - Pulau Anano  —  *Wakatobi, SE Sulawesi*  ⚠️ **flagged — see the pass that scored it**
@@ -68,7 +68,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben Kecil  —  *Yeben, Raja Ampat*
 
-## 16.5 — 39
+## 16.5 — 40
 
 - Air Kiri  —  *Sombori, Menui, Morowali*  ⚠️ **flagged — see the pass that scored it**
 - Atauro  —  *Atauro, Timor-Leste*
@@ -79,6 +79,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Guraici  —  *Halmahera Selatan, N Maluku*
 - Hatta  —  *Banda*
 - Kepulauan Karimata  —  *Kayong Utara, W Kalimantan*
+- Laguna Sombori  —  *Rumah Nenek Endong, Desa Mbokita, Menui, Morowali*  ⚠️ **flagged — see the pass that scored it**
 - Lubuk Kula  —  *Kuantan Singingi, Riau*
 - Palambak  —  *Pulau Banyak*
 - Pantai Ena Bhala  —  *Keo Tengah, Nagekeo*
