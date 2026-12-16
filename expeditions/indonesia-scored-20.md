@@ -7362,7 +7362,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 16.5 — 40
 
-**Air Kiri** *(Sombori, Menui, Morowali)* ⚠️ · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Pasir Panjang** *(Labengki Besar, Konawe Utara)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Air Kiri** *(Sombori, Menui, Morowali)* ⚠️ · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Pasir Panjang** *(Labengki Besar, Konawe Utara)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* ⚠️ · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
 ### 16 — 33
 
@@ -16063,3 +16063,44 @@ pass 190: a registered *Desa Wisata*, and the boats across carry seaweed.
 **Unresearched, and not proposed again unless he asks.**
 
 **178 at 15+ · Sulawesi 53. One row removed, one kept and unrouted.**
+
+---
+
+## PASS 192 — ❌ PULAU HARAPAN: NO. ⚠️ AND HIS LOOK AGREES WITH THE EVIDENCE
+
+Zac: *"no it doesnt look good."* **Not proposed again.**
+
+### ⚠️ But the row is now flagged, because his look is evidence
+
+`Pulau Harapan 16.5` is **South Sulawesi's highest entry** and its **Colour 8.5
+rests on one phrase: *"pulau perawan"* — virgin island — plus "still rarely
+visited."** That is **promotional language**, and the Colour chapter says
+exactly what to do with it: *discount operators and affiliates; two unconnected
+first-hand accounts are worth more than ten listings.* **There are no first-hand
+accounts in the file at all.**
+
+Three independent things now point the same way:
+
+| | |
+|---|---|
+| **Zac, looking at it** | *"it doesnt look good"* |
+| **The access detail** *(pass 190)* | the boats across are **villagers' seaweed-carrying boats** — and the Colour ladder puts `Uzi` at **5** for *"mangrove and seaweed farming"* |
+| **The register** | a **Desa Wisata** on `jadesta.kemenpar.go.id` — the register that cost `Pantai Meleura` its score at Discovery 4.5 |
+
+> **118. When the author of the scale looks at a place and says no, that is data
+> about the place, not only about the trip.** Zac's judgement standing in the
+> water is the only validation this file has — **his judgement looking at a
+> photograph is weaker than that but it is not nothing**, and here it agrees with
+> two pieces of evidence already on the record. **Flag the row. Do not re-score
+> it from a glance.**
+
+**Flagged ⚠️, not re-scored and not removed.** Re-scoring on a look would be the
+Elafonissi error — a place cut on one undated impression — and that error is why
+half the rules in this file exist. **What it needs is the research nobody has
+done: a first-hand account, a clarity figure, and whether the seaweed is at the
+island or only on the boats.**
+
+⭐ **The practical consequence is nil.** The south is already out. This changes
+only what the catalogue claims about a place nobody is now visiting.
+
+**178 at 15+ · Sulawesi 53. No score changed; one row flagged.**

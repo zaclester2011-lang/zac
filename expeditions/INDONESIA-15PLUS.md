@@ -94,7 +94,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Dolangan / Panjang  —  *Tolitoli Utara*
 - Pulau Durai  —  *Tolitoli Utara*
 - Pulau Gala Kecil  —  *Maginti, Muna Barat*
-- Pulau Harapan  —  *Jeneponto, S Sulawesi*
+- Pulau Harapan  —  *Jeneponto, S Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Kinde  —  *Tendakinde, Wolowae, Nagekeo*
 - Pulau Kokoya  —  *Morotai*
 - Pulau Laga  —  *Boltim, N Sulawesi*

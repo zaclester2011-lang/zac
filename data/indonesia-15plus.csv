@@ -57,7 +57,7 @@ score,place,region,group,discovery,colour,flagged,blocked
 16.5,Pulau Dolangan / Panjang,Tolitoli Utara,Sulawesi,,,,
 16.5,Pulau Durai,Tolitoli Utara,Sulawesi,,,,
 16.5,Pulau Gala Kecil,"Maginti, Muna Barat",Sulawesi,,,,
-16.5,Pulau Harapan,"Jeneponto, S Sulawesi",Sulawesi,,,,
+16.5,Pulau Harapan,"Jeneponto, S Sulawesi",Sulawesi,,,FLAG,
 16.5,Pulau Kinde,"Tendakinde, Wolowae, Nagekeo",Nusa Tenggara,,,,
 16.5,Pulau Kokoya,Morotai,Maluku,,,,
 16.5,Pulau Laga,"Boltim, N Sulawesi",Sulawesi,,,,
