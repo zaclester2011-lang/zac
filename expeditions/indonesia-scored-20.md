@@ -15163,3 +15163,35 @@ wins the season argument, Salodik is the fallback that does not dry up.*
 
 **Not added. 179 at 15+ unchanged.** *(Sources are 234–1,563 days old; the fee
 and facilities need confirming.)*
+
+---
+
+## PASS 179 — ❌ PANTAI BONTOLAN 13 — NOT ADDED
+
+Zac: ***"rate pantai bontolan qickly pls."*** **Not in the index; rule 71 run
+first, clean.** ⚠️ **And it needed rule 59 too** — the searches return **Pantai
+Bantol, Malang, East Java** alongside it. *(Different place, different island.)*
+
+**Desa Bone Baru, Kecamatan Banggai Utara, Kabupaten Banggai Laut.**
+**Discovery 5 · Colour 8 = 13.**
+
+| | |
+|---|---|
+| **Discovery 5** | **8 km from the centre of Banggai town**, *"aksesnya cukup mudah dengan kondisi jalan yang baik"* — easy, good road. **Gazebo, toilets, musala, warung makan, a dermaga and a car park.** Ticket **Rp 3,000 adult / Rp 2,000 child**, parking Rp 2,000–5,000 |
+| **Colour 8** | ⭐ ***"Air laut yang jernih dengan gradasi biru kehijauan dan pasir putih lembut"*** — clear, blue-green gradation, **soft white sand.** Better physics than Piala or Salodik, which have the same colour word without the white sand. **But no *toska*, no visibility figure** |
+| **The gate** | ✅ Passes — snorkelling, with gear available |
+
+> **Rule 72 caps it before Colour matters: at Discovery 5 even a perfect 9 gives
+> 14.** It is the **Pulau Dua Laut shape** — a town beach with a jetty, a warung
+> and a ticket. **13.**
+
+🔴 **And the trajectory is explicit, which is rare.** There is a polytechnic
+research paper titled ***"Pengembangan Pantai Bontolan sebagai Wisata
+Underwater"*** — *developing Bontolan as underwater tourism.* **The file's rule
+is to discount a place being marketed now, not when the marketing lands.**
+
+⭐ **Planning note: it is in Banggai Laut — the same regency as `Pantai Tanjung
+Gundul 17`, which is on his list**, and Block 4 already goes there. **Like Piala
+and Salodik it would cost almost nothing to see. It is still a 13.**
+
+**Not added. 179 at 15+ unchanged.** *(Fee data ~18 months old.)*
