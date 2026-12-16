@@ -1,6 +1,6 @@
 # Zac's must-do list — Sulawesi
 
-**27 places.** Pass 171, 2026-12-16.
+**26 places.** Pass 172, 2026-12-16.
 
 1. **18 — Pulau Kayangan** *(you wrote it as Sombori)* · Sombori, Menui, Morowali
 2. **17.5 — Laguna Tobelo** · Labengki, SE Sulawesi
@@ -17,15 +17,19 @@
 13. **15.5 — Goa Berlian** · Sombori, Central Sulawesi
 14. **15.5 — Pantai Lakadao** · Buton Selatan
 15. **15.5 — Pulo Dua** · Banggai
-16. **15 — Air Terjun Biara** · Central Sulawesi
-17. **15 — Air Terjun Lagandang** · Bambapuang, Anggeraja, Enrekang
-18. **15 — Air Terjun Laumarang** · Central Sulawesi
-19. **15 — Danau Moko** · Tongkuno, Muna
-20. **15 — Danau Ubur-Ubur Lohia** · Muna
-21. **15 — Swimming Pool Cave** *(you wrote it as Gua Kolam Renang)* · Labengki Kecil
-22. **15 — Teluk Cinta** · Labengki, Konawe Utara
-23. **13.5 — Air Terjun Kamumu** · Luwuk Utara, Banggai — **below the bar**
-24. **13.5 — Air Terjun Moramo** · Desa Sumber Sari, Moramo, Konawe Selatan — **below the bar**
-25. **13.5 — Kolam Alam Tilanga** · Sarira, Makale Utara, Tana Toraja — **below the bar**
-26. **13 — Danau Paisu Pok** · Luk Panenteng, Banggai Kepulauan — **below the bar**
-27. **12.5 — Air Terjun Piala** · Luwuk, Banggai — **below the bar**
+16. **15 — Air Terjun Lagandang** · Bambapuang, Anggeraja, Enrekang
+17. **15 — Air Terjun Laumarang** · Central Sulawesi
+18. **15 — Danau Moko** · Tongkuno, Muna
+19. **15 — Danau Ubur-Ubur Lohia** · Muna
+20. **15 — Swimming Pool Cave** *(you wrote it as Gua Kolam Renang)* · Labengki Kecil
+21. **15 — Teluk Cinta** · Labengki, Konawe Utara
+22. **13.5 — Air Terjun Kamumu** · Luwuk Utara, Banggai — **below the bar**
+23. **13.5 — Air Terjun Moramo** · Desa Sumber Sari, Moramo, Konawe Selatan — **below the bar**
+24. **13.5 — Kolam Alam Tilanga** · Sarira, Makale Utara, Tana Toraja — **below the bar**
+25. **13 — Danau Paisu Pok** · Luk Panenteng, Banggai Kepulauan — **below the bar**
+26. **12.5 — Air Terjun Piala** · Luwuk, Banggai — **below the bar**
+
+**Air Terjun Biara removed, pass 172, on his instruction.**
+
+**Labengki and Sombori are complete** — all eleven catalogue entries across the two groups are on this list, and nothing in either group is missing from it.
+

@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7372,11 +7372,11 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
-### 15 — 34
+### 15 — 33
 
-**Air Terjun Biara** *(Central Sulawesi)* ⚠️ · **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 178**
+### **TOTAL: 177**
 
 ### Below the bar, carried on Zac's instruction — 5
 
@@ -14867,3 +14867,62 @@ there without re-reading six days of narrative.
 > and pass 168 to swell it back. ⭐ **Every row now says whether it came off his
 > sheets, out of an audit, or from a separate instruction.** **A list that
 > records where each entry came from cannot be silently widened.**
+
+---
+
+## PASS 172 — BIARA REMOVED. LABENGKI & SOMBORI AUDITED AGAINST THE LIST
+
+Zac: ***"biara remove pls everything else good if you have done lambengki and
+sombori corrctly."***
+
+**`Air Terjun Biara 15` is removed.** It was added in pass 169 on his say-so and
+never had a source — **the only name on the four sheets that no search in any
+language ever found.** **177 at 15+. His list is 26.**
+
+⚠️ **`Air Terjun Laumarang 15` is the same shape and he did not name it**, so it
+stays: his find, his score, no sources, *"Central Sulawesi"* and nothing more.
+**It is now the only unlocated place on the list.**
+
+### ✅ The audit he asked for — Labengki and Sombori are complete
+
+**Every one of the eleven catalogue entries across the two groups is on the
+list, and the list contains nothing from either group that the catalogue does
+not hold.** Checked row by row against the live CSV:
+
+| Sombori — 5 | | Labengki — 6 | |
+|---|---:|---|---:|
+| Pulau Kayangan | **18** | Laguna Tobelo | **17.5** |
+| Gua Allo | **17** | Mauwang | **17.5** |
+| Air Kiri | **16.5** | Laguna Mahumalalang | **17** |
+| Laguna Sombori | **16.5** | Twin Lagoon | **16** |
+| Goa Berlian | **15.5** | Teluk Cinta | **15** |
+| | | Gua Kolam Renang | **15** |
+
+⭐ **And the coverage was worked properly, not assumed.** Pass 161 went to the
+ministry's own Desa Wisata register rather than travel blogs, pass 162 scored the
+six names it turned up, and pass 163 found three more. **What that produced:**
+
+- **Added:** `Laguna Sombori 16.5` — ⭐ *and it had been written off in pass 36
+  as a duplicate of the Five Lagoons, which is in Raja Ampat and was removed.*
+- **Resolved:** `Goa Tobelo` **is** `Laguna Tobelo` — the cave is the way in.
+- **Rejected on evidence:** Labengki Blue Hole 14.5 · Pasir Merah ~14 · Pulau
+  Dua Laut ~5 · Desa Labengki ~4 · Pasir Panjang *(Colour unproven)*.
+- **Left as leads:** `Laguna (toroh sikampali)` on **Pulau Burung** — **a fourth
+  Labengki lagoon** · Pasir Timbul · Pulau Koko · Pulau Kucing.
+
+### 🔴 One thing in the region is still not closed, and it is not Labengki
+
+**Sombori's only authoritative inventory has never been read** — *Jurnal
+Spasial* 8(3) 2021 and its **eight *potensi wisata***, **three URLs, all HTTP
+403, site-wide.** Labengki is closed against the ministry's register of ten.
+**Sombori is closed against travel sources and an academic abstract, not
+against its own inventory.** ⚠️ **That is the honest limit of "done correctly."**
+
+### Rule
+
+> **98. Answer "did you do it correctly" with the check, not with the
+> assurance.** The question was worth a row-by-row diff of eleven entries
+> against the live CSV, which took one command and **proved** the coverage
+> instead of asserting it. ⭐ **And it was worth naming the one thing still
+> missing** — an unread journal — **because a completeness claim is only as good
+> as the sources it was checked against.**

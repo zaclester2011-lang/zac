@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**178 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
+**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -20,8 +20,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **16.5** | 40 |
 | **16** | 33 |
 | **15.5** | 37 |
-| **15** | 34 |
-| **TOTAL** | **178** |
+| **15** | 33 |
+| **TOTAL** | **177** |
 
 ---
 
@@ -187,9 +187,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 34
+## 15 — 33
 
-- Air Terjun Biara  —  *Central Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
 - Air Terjun Hoko  —  *Kei Besar, Maluku Tenggara*
