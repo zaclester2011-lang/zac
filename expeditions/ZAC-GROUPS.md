@@ -18,9 +18,9 @@ all match his own counts.
 | 4 | Gua Allo | 17 | Sombori |
 | 5 | Air Kiri | 16.5 | Sombori |
 | 6 | Laguna Mahumalalang *(blue lagoon)* | 17 | Labengki |
-| 7 | Pantai Pasir Panjang | 15.5 | Labengki Besar |
+| 7 | Pantai Pasir Panjang | 16.5 | Labengki Besar |
 | 8 | Twin Lagoon | 16 | Labengki |
-| 9 | Goa Berlian | 16 | Sombori |
+| 9 | Goa Berlian | 15.5 | Sombori |
 | 10 | Pantai Pasir Merah | 15.5 | Labengki |
 | 11 | Swimming Pool Cave *(Goa Kolam Renang)* | 15 | Labengki Kecil |
 | 12 | Teluk Cinta | 15 | Labengki |
@@ -93,10 +93,16 @@ still unknown.
 | Air Terjun Kamumu | 13.5 † | Luwuk Utara, Banggai |
 | Air Terjun Piala | 12.5 † | Luwuk, Banggai |
 
-**Only two of the five clear the bar** — Mokokawa 16 and Pulo Dua 15.5. Kamumu,
-Piala and Laumarang are the group's other three, and **Piala at 12.5 is the
-lowest-scoring place on the whole must-do list.** All three are on it by his
-decision, not by score (rule 100).
+**Only two of the five clear the bar** — Mokokawa 16 and Pulo Dua 15.5. Kamumu
+13.5, Laumarang 15 and Piala 12.5 are the other three, and **Piala is the
+lowest-scoring place on the whole must-do list.** They are on it by his decision,
+not by score (rule 100).
+
+🔴 **Four scores in this file were typed by hand and three of them were wrong**
+— Pasir Panjang 15.5→16.5, Goa Berlian 16→15.5, Kolaka 16→15.5, on top of Piala
+16→12.5 caught in pass 180. **Corrected against the CSV in pass 183.** Every
+score here is now read from `data/indonesia-15plus.csv`, which is the point of
+having it.
 
 ⭐ **This resolves the only unplaced row in the file.** `Air Terjun Laumarang` has
 read *"Central Sulawesi"* and nothing else for every pass since it was added; Zac
@@ -146,7 +152,7 @@ beside it.
 
 | Place | Score | Where |
 |---|---:|---|
-| Danau Biru Kolaka | 16 | Walasiho, Kolaka Utara |
+| Danau Biru Kolaka | 15.5 | Walasiho, Kolaka Utara |
 
 ✅ Correct. **Kolaka Utara is 200 km north of Kolaka town** — the Trans-Sulawesi
 road, not a boat.

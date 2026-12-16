@@ -15475,3 +15475,58 @@ needs before the route is fixed is **one independent colour or clarity source**,
 and failing that an honest move to ~16.
 
 **178 at 15+ · Sulawesi 54. No score changed this pass.**
+
+---
+
+## PASS 183 — THE GROUPED PDF. 🔴 AND THREE MORE HAND-TYPED SCORES WERE WRONG
+
+`expeditions/zac-sulawesi-grouped.pdf` — **27 places in his six groups**, three A4
+pages, ranked by score inside each group, every number read from
+`data/indonesia-15plus.csv` at build time. Each group carries its own routing
+note; the back page carries the Labengki tide order, what each group costs to
+reach, and what is still open.
+
+### 🔴 Rule 103 was written one pass ago and the file it was written about still had three errors
+
+Pass 180 caught `Air Terjun Piala` typed as 16 when it is 12.5, and added rule
+103: *read a score off the generated CSV, never off memory.* **This pass audited
+every hand-typed score in `ZAC-GROUPS.md` against the CSV and found three more:**
+
+| | file said | CSV says |
+|---|---:|---:|
+| `Pantai Pasir Panjang` | 15.5 | **16.5** |
+| `Goa Berlian` | 16 | **15.5** |
+| `Danau Biru Kolaka` | 16 | **15.5** |
+
+**Four errors in 27 hand-typed numbers — a 15% error rate on transcription alone.**
+All four are corrected. **The PDF never had them**, because it reads the CSV
+directly; only the prose copy was wrong.
+
+> **108. State a rule and then run it.** Rule 103 was correct and was not applied
+> — pass 180 fixed the one error it had tripped over and did not check the other
+> twenty-six numbers in the same table. **A rule written about a file is a reason
+> to audit that file, not a note for next time.**
+
+### 🔴 And the PDF's own header was wrong on first build
+
+It read *"23 clear the bar and 4 are carried below it."* **It is 22 and 5** —
+the 28-item list was 23 above and 5 below, and removing `Laguna Sombori 16.5`
+took one off the **upper** count, not the lower. Caught by counting both sides
+from the CSV rather than subtracting from memory. Corrected before delivery.
+
+### What the grouping shows that the flat list did not
+
+⭐ **Three arrivals, not six.** The six groups collapse onto three ways in:
+
+| | |
+|---|---:|
+| **Kendari** — Labengki 7, Sombori 5, Muna 2, Buton 1, Wawonii 1, Moramo, Kolaka | **18** |
+| **One flight to Luwuk** — Group 4's five plus both Banggai islands | **7** |
+| **The Makassar–Toraja road** | **2** |
+
+⭐ **Group 4 is the weakest block in the file** and the grouping makes it visible:
+**only two of five clear the bar**, and Piala at 12.5 is the lowest-scoring place
+on the whole list. It is on there by his decision, which rule 100 allows — but
+seven places hang off one flight and five of them are 15.5 or less.
+
+**178 at 15+ · Sulawesi 54. No score changed; three transcription errors fixed.**
