@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **176 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **176 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7372,13 +7372,13 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
-### 15 — 32
+### 15 — 34
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Biara** *(Central Sulawesi)* ⚠️ · **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 176**
+### **TOTAL: 178**
 
-### Below the bar, carried on Zac's instruction — 2
+### Below the bar, carried on Zac's instruction — 5
 
 **Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
 
@@ -7397,6 +7397,39 @@ scores corrected by hand — all six stated below the table.
 > on every *wisata di Tana Toraja* listicle. Colour 7.5 is *mata air jernih*,
 > clear spring water that **nobody calls turquoise**; the draw in every source is
 > the myth of the *belut masapi*, the eared eels, not the pool.
+
+**Air Terjun Kamumu** *(Luwuk Utara, Banggai)* — **13.5**
+
+> Cut in pass ~40. Zac: ***"add those 5."*** **Carried on his instruction, with
+> its number unchanged.** The file's note on it was *"and it may fail the gate"*,
+> which was never resolved either way.
+
+**Air Terjun Moramo** *(Desa Sumber Sari, Moramo, Konawe Selatan)* — **13.5** ⚠️
+
+> 🔴 **Scored for the first time in pass 169, and the old exclusion was WRONG.**
+> It was kept out on ***"tidak semua kolam di Moramo aman untuk berenang"*** —
+> read as a gate failure. **It is not one.** *"Salah satu kolam pada tingkat
+> kedua yang dapat digunakan untuk berenang"* — **a pool on the second tier you
+> can swim in.** *Not all the pools are safe* means **some are**, and the gate
+> asks only whether you can get in. **Third gate over-application in a week**,
+> after Teluk Cinta and Pulau Kayangan.
+>
+> **It is below the bar on Discovery, not on the gate.** **Discovery ~6**:
+> **parking, toilets, changing rooms, mushola, gazebo, warungs and evacuation
+> routes**, a **Rp 10–15,000 ticket plus Rp 15–25,000 parking** — *visitors
+> complain about the tariff* — **07:00–18:00 opening hours**, and the walk in is
+> **1.2 km on a relatively flat, shaded path** from the car park. **Colour ~7.5,
+> unproven — no source gives the water a colour word.** 100 m high, **seven main
+> tiers and ~60 small ones, about 67 in all**, inside **Hutan Suaka Alam Tanjung
+> Peropa.** ⚠️ Slippery rock when the flow is high; watch the youngest.
+
+**Air Terjun Piala** *(Luwuk, Banggai)* — **12.5**
+
+> Cut in pass 61 on **Discovery 5, the worst in Banggai** — 4 km from central
+> Luwuk, *"wisata favorit di Luwuk Banggai"*, Rp 5,000, 07:30–17:00, *"kian
+> diminati wisatawan."* **Colour 7.5 is genuinely good:** *"kolam alami berwarna
+> biru kehijauan jernih"*, spring-fed, stepped like a staircase. **Carried on his
+> instruction** — and it costs an afternoon of a Luwuk flight he is taking anyway.
 
 ### 🔢 Columns — verified Discovery and Colour
 
@@ -14707,3 +14740,68 @@ are off the sheet stay in the index. **They are not the plan.**
 > instruction is ambiguous, the disambiguator is the user's recent behaviour, not
 > the sentence.** Flagging the ambiguity in the narrative is not a substitute for
 > picking the right reading.
+
+---
+
+## PASS 169 — ALL FIVE ADDED. 🔴 AND MORAMO'S EXCLUSION WAS WRONG
+
+Zac: ***"add those 5."*** Done — and scoring Moramo to do it turned up an error.
+
+### 🔴 Air Terjun Moramo passes the water gate. It always did
+
+**It was kept out of the catalogue on *"tidak semua kolam di Moramo aman untuk
+berenang"***, read as a gate failure. ⭐ **Read it again: *not all* the pools are
+safe means SOME ARE.** And a source says which:
+
+> ***"Salah satu kolam pada tingkat kedua yang dapat digunakan untuk
+> berenang"*** — a pool on the second tier that can be used for swimming.
+
+**The gate asks whether you can get in. You can.** 🔴 **Third gate
+over-application in a week** — Teluk Cinta *(155)*, Pulau Kayangan *(157)*, and
+now Moramo, **and all three were refused for something other than being unable
+to reach the water.**
+
+**It is below the bar on Discovery, not on the gate. 13.5 — Discovery ~6 ·
+Colour ~7.5.**
+
+| | |
+|---|---|
+| **Build 3** | **Parking, toilets, changing rooms, mushola, gazebo, warungs — and evacuation routes** |
+| **The gate and the keeper** | **Rp 10–15,000 entry plus Rp 15–25,000 parking** *(Rp 25,000 for a car)*, and **visitors complain about the tariff.** Open **07:00–18:00** |
+| **The arrival** | **1.2 km on a relatively flat, shaded path** from the car park *(one source says 2 km)*. Local guides available |
+| **The place itself** | ⭐ **100 m high, seven main tiers and about sixty small ones — roughly 67 in all**, inside **Hutan Suaka Alam Tanjung Peropa** |
+| **Colour ~7.5, unproven** | **No source gives the water a colour word.** Clarity implied, nothing more |
+
+⚠️ *Slippery rock when the flow is high, and the sources say to watch children.*
+
+> **So the best-known waterfall in Southeast Sulawesi is a 13.5, and the reason
+> is a car park with changing rooms and a ticket booth — the Piala shape
+> exactly.** It is on the list because Zac wants it, and that is a good enough
+> reason; **it is not on it because the scale was wrong about the swimming.**
+
+### ✅ The five, as added
+
+| | Place | Where | |
+|---:|---|---|---|
+| **15** | **Air Terjun Biara** ⚠️ | Central Sulawesi | **His score, his find.** No sources exist — the Mauwang treatment |
+| **15** | **Air Terjun Laumarang** ⚠️ | Central Sulawesi | **His score, his find.** Same |
+| **13.5** | **Air Terjun Kamumu** | Luwuk Utara, Banggai | Below the bar, carried |
+| **13.5** | **Air Terjun Moramo** ⚠️ | Moramo, Konawe Selatan | Below the bar, carried — **newly scored** |
+| **12.5** | **Air Terjun Piala** | Luwuk, Banggai | Below the bar, carried |
+
+**178 at 15+ · 183 rows · 175 plannable · Sulawesi 54.** The below-bar carry
+block is now **five**, all of them his: Tilanga 13.5 · Kamumu 13.5 · Moramo 13.5
+· Paisu Pok 13 · Piala 12.5.
+
+⭐ **And his must-do list is 27** — twenty-two over the bar, five under it,
+every one of them there because he put it there.
+
+### Rule
+
+> **96. "Not all of it is safe" is not "none of it is swimmable."** Moramo sat
+> out of a swimming catalogue for a hundred passes because a sentence saying
+> *some pools are unsafe* was read as saying *the place fails the gate.* ⭐ **A
+> qualifier is evidence about part of a place, and the gate is satisfied by any
+> part of it.** Three gate over-applications in one week — Teluk Cinta's shape,
+> Kayangan's summit, Moramo's pools — **and in all three the water was there the
+> whole time.** **Read the quantifier before applying the gate.**
