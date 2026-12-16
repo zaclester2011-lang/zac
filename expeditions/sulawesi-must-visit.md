@@ -4,7 +4,7 @@ Written out from the handwritten sheet of December 2026, as amended: **Kadadima
 and Patokan removed on his instruction, Air Terjun Piala added on his
 instruction.** Scores are the catalogue's, not the sheet's.
 
-**24 named places + 8 further Togean route lines.** Pusentasi removed in pass 150. The map that goes with this
+**23 named places.** Pusentasi removed in pass 150, the whole Togean block in pass 153. The map that goes with this
 is `site/sulawesi-map.html`.
 
 ---
@@ -16,7 +16,7 @@ is `site/sulawesi-map.html`.
 | **South East** *(Sulawesi Tenggara)* | **10** |
 | **Central** *(Sulawesi Tengah)* | **11** |
 | **South** *(Sulawesi Selatan)* | **2** — one in, one out |
-| **Togean** *(Tojo Una-Una — administratively Central)* | **9 lines** |
+| ~~Togean~~ *(Tojo Una-Una)* | **removed, pass 153** |
 | **North** *(Sulawesi Utara)* | **0** |
 | **Gorontalo** | **0** |
 | **West** *(Sulawesi Barat)* | **0** |
@@ -94,42 +94,26 @@ with Tanjung Gundul 17 and Paisu Pok 13 out in the Banggai islands beyond it.
 Jeneponto** — on the coast, not eight hours inland. **If the south is an
 excursion, that is the place to ask about.**
 
-## Togean — Tojo Una-Una
+## Togean — removed, 16 December 2026
 
-Administratively Central Sulawesi; kept separate because **he wrote it as a boat
-route with no scores**, not as a list of entries. In the order he wrote it.
+🔴 **Zac: *"remove all togean if u agree."* Agreed, and `Pantai Karina 15.5` is
+out of the index — the Togeans now hold nothing.** The reasoning is in pass 152:
 
-| | Line | Note |
-|---:|---|---|
-| **14.5** | Talatako & Malenge island maze | ❌ **Malenge cut** — cottages and village homestays; the 1,800 m walkway is a village causeway to Papan |
-| **—** | Pulau Papan | ⚪ Unscored — the causeway village |
-| **—** | Katupat & Bolilanga karst islets | ⚪ Unscored — Katupat is a departure village for the lake boats |
-| **14** | Mariona jellyfish lake | ❌ **Cut** — *"ditumbuhi pepohonan mangrove, membuat warna hijau menjadi sangat dominan"* |
-| **15.5** | **Karina beach** | ⚠️ **The only catalogue entry in the block.** Six-year-old sources · Mariona's own island · **no pin** |
-| **—** | Pasir Timbul | ⚪ Unscored — **a fourth one.** The catalogue's three are Raja Ampat 16, Minahasa Utara 15.5, Labuan Bajo 15 |
-| **—** | Turquoise cliff & cave spots | ⚪ Unscored — between Katupat and Bolilanga |
-| **—** | *(California reef)* | 🔴 **Removed, pass 141** — it held a 15 on a guess that it is *"a reef, probably not a shore"*. **His word for it agrees** |
-| **—** | *(Wakai rainforest waterfall hike)* | ⚪ Unscored — the arrival port |
-
-### ⚠️ And the Togeans carry a crocodile population
-
-**29 June 2023, Desa Tobil, Kecamatan Togean** — a man killed at the shore
-beside the village dock; the police's own outlet reported it, the animal was
-caught at 3–4 m, the body came off the seabed 40 m out. A **second** Togean
-fatality and a reference to a **third**. Calls for BKSDA and the national park
-to act on human–crocodile conflict. Two tourists at **different resorts**
-reporting villagers feeding wild crocodiles — denied by operators who **did not
-dispute that the crocodiles are there.**
-
-**That is a population, not a sighting — the Danau Fotu standard met**, and the
-first case in the file on open coast rather than in a lake. **The precedent is
-Kepulauan Sula, a region not to add from.** Karina is flagged, not removed:
-*that call is Zac's.*
-
-**Smaller problems:** Ampana → Wakai **1.5 h by speedboat, 4 h by public ferry, not daily** — and **Ampana is 5 h by road from Luwuk**; Gorontalo → Wakai
-**~12 h overnight, Tuesdays and Fridays.** Resort power is diesel, roughly
-**18:00 to midnight.** ~20 resorts across the group. **Crowds are not a
-problem** — 5,000 foreign visitors January–July 2023, about 24 a day.
+- **The scale had one place there**, and it was the second-thinnest entry in the
+  catalogue — six-year-old sources, Mariona's own island, **and the only
+  published coordinate for it falls on the mainland.**
+- **Of his nine lines: two cut, one removed, and two now scored out** —
+  `Pulau Bolilanga` has **Bolilanga Island Resort** on it *($46–133 a night,
+  restaurant and café, sea-view rooms)*, Discovery ~4, and `Katupat` is a
+  village with hotels from $56.
+- **A crocodile population** — two or three fatalities, the police's own report
+  on the 29 June 2023 death at **Desa Tobil, Kecamatan Togean**, calls for BKSDA
+  and the national park to act, and operators who deny the feeding but not the
+  animals.
+- ⭐ **And the karst was the whole reason to go.** *"Mini Raja Ampat"* is the
+  stock phrase for **Sombori** *("Raja Ampat dari Sulawesi")* and **Labengki**
+  *("Mini Raja Ampat")* — **18 and 17.5, from Kendari, nothing built, no
+  crocodiles.** The thing worth wanting was already on the list.
 
 ---
 
@@ -137,8 +121,8 @@ problem** — 5,000 foreign visitors January–July 2023, about 24 a day.
 
 | | |
 |---|---|
-| **One hub does most of it** | **Kendari** reaches 10 South East places *and* the 3 at Sombori — **13 of 25** |
+| **One hub does most of it** | **Kendari** reaches 10 South East places *and* the 3 at Sombori — **13 of 23** |
 | **One flight adds six** | **Luwuk** for Mokokawa, Pulo Dua, Kamumu, Piala, and the boats to Tanjung Gundul and Paisu Pok |
-| **Two places are orphans** | **Lagandang** needs Makassar and Enrekang · **Karina** needs Ampana and the Togeans. *Pusentasi needed Palu and is gone* |
+| **One place is an orphan** | **Lagandang** needs Makassar and Enrekang. *Pusentasi needed Palu and Karina needed Ampana; both are gone* |
 | **Three regions are empty** | North, Gorontalo and West. Not an oversight — he deleted their only two entries |
 | **And now a fourth direction** | **Palu, Donggala, Tolitoli and Buol are unrouted** — six places there including **Salando 17.5**, the second-highest in Sulawesi, none of them on the sheet |

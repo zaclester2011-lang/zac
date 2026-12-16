@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**173 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-15.
+**172 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -19,9 +19,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **17** | 21 |
 | **16.5** | 38 |
 | **16** | 33 |
-| **15.5** | 38 |
+| **15.5** | 37 |
 | **15** | 31 |
-| **TOTAL** | **173** |
+| **TOTAL** | **172** |
 
 ---
 
@@ -144,7 +144,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Tanjung Kunyit  —  *Kotabaru*
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 38
+## 15.5 — 37
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
@@ -163,7 +163,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Laguna Gayau  —  *Teluk Kiluan, Tanggamus, Lampung*
 - Mursala  —  *Tapanuli Tengah, N Sumatra*
 - Pantai Abadi  —  *Boltim, N Sulawesi*
-- Pantai Karina  —  *Pulau Carina, Togean*  ⚠️ **flagged — see the pass that scored it**
 - Pantai Labobo  —  *Buton Tengah*
 - Pantai Lakadao  —  *Buton Selatan*
 - Pantai Lambu / Pink Lambu  —  *Bima*

@@ -762,9 +762,9 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies nine things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, the columns table agrees with the band, every name in that table exists in the index, no flagged row hides in a dropped group, every row’s group matches its province, and **every row has a group at all**. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 150
+### The Indonesia list, as of pass 153
 
-⭐ **174 rows, 166 of them plannable.** 173 at 15+, plus **Danau Paisu Pok 13**,
+⭐ **174 rows, 166 of them plannable.** 172 at 15+, plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else, **and
 `Kolam Alam Tilanga` 13.5 beside it since pass 151.**
 
@@ -807,7 +807,8 @@ nine asserts that every row has a group.** Tested: it fires and names the row.
 distance.** Pass 148 said *"Ampana → Wakai 3–4 h"*; it is **1.5 h by speedboat,
 4 h by public ferry**, and **Ampana is 5 h by road from Luwuk**, already on the
 route. So the Togeans are an overnight from a town he is flying to anyway. **The
-case against is what the scale knows:** one entry, `Pantai Karina 15.5`, the
+case against is what the scale knows:** one entry, `Pantai Karina 15.5` *(removed
+at pass 153 — see below)*, the
 second-thinnest in the file, unpinned, joint-bottom of his own sheet · two of his
 nine lines cut and one removed · **five never scored** · ~20 resorts and 19
 islands designated *destinasi andalan* · **and a crocodile population.** ⭐ **If
@@ -845,8 +846,8 @@ Paisu Pok stays counted.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 18 places** carrying a crocodile, water-gate or evidence
-  warning *(17 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
+- **⚠️ `flagged` — 16 places** carrying a crocodile, water-gate or evidence
+  warning *(15 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
   researched all seven evidence flags and **the direction was not predictable** —
   three resolved, two got materially worse.
 
@@ -859,24 +860,29 @@ Paisu Pok stays counted.
   in `save_15plus.py` asks whether a scored row has any evidence at all. **When a
   pass lists a place as unscored, grep the index for it.**
 
-  🔴 **The Togeans carry a crocodile population — pass 148.** Two or three
-  fatalities, the police's own report on the 29 June 2023 death at **Desa Tobil,
-  Kecamatan Togean**, calls for BKSDA and the national park to act, and operators
-  who deny the feeding but not the animals. **That is the Danau Fotu standard
-  met.** The precedent is **Kepulauan Sula — a region not to add from.** `Pantai
-  Karina 15.5` is already in and **is flagged, not removed; whether it stays is
-  Zac's call.** ⚠️ Its pin is also unsatisfied: the only published coordinate for
-  it, ≈ −1.137 / 121.323, **falls on the mainland, not in the islands.**
+  🔴 **THE TOGEANS ARE OUT — pass 153, on Zac's *"remove all togean if u
+  agree."*** `Pantai Karina 15.5` was the only entry and it is removed; the
+  island group now holds **nothing**. Five passes got there: **141** cut Mariona
+  14 and Malenge 14.5 and removed Pulau California; **148** found a **crocodile
+  population** *(two or three fatalities, the police's own report on the 29 June
+  2023 death at Desa Tobil, calls for BKSDA and the national park to act,
+  operators denying the feeding but not the animals — the Danau Fotu standard
+  met, and the first case in the file on open coast)*; **151** corrected the
+  travel times **against its own argument** and the answer stayed no; **152**
+  found **a resort on `Pulau Bolilanga`** *($46–133 a night, restaurant and café,
+  Discovery ~4 — the Bawe shape)* and **hotels at `Katupat`**. ⭐ **The decisive
+  fact was not about the Togeans at all:** the reason Zac gave for keeping them —
+  *"one bit of it looks like Raja Ampat and Sombori"* — **is literally Sombori.**
+  *"Mini Raja Ampat"* is the stock phrase for `Sombori 18` and `Labengki 17.5`,
+  from Kendari, nothing built, no crocodiles, **seven of his places between
+  them.** Nothing was given up. Remaining Togean lead, now academic: `Pulau
+  Una-Una`.
 
-  ⭐ **The Togeans are sorted (pass 141) and they are not a hole — they were
-  worked.** `Pantai Karina 15.5` is the only entry, now ⚠️-flagged and pinned to
-  **Pulau Carina**: its sources are **~2,200 days old** and it **shares its island
-  with Danau Mariona**, which boats visit for the jellyfish lake. `Danau Mariona
-  14` was cut on **mangrove-green water** and `Pulau Malenge 14.5` on cottages and
-  homestays. ⭐ **The structural reason: ~20 resorts across the group as of early
-  2023, Kadidiri as the entry point, and 19 islands designated *destinasi
-  andalan*.** Remaining lead: **Pulau Una-Una** — Gunung Colo and a barracuda
-  parade, but *"a dive site is not yet a swimmable shore."*
+  > **85. A removal is cheapest when the thing being removed has a duplicate
+  > already on the list.** Before arguing a marginal place in or out, **check the
+  > list for something that already does its job.** Had that been asked at pass
+  > 141, Karina would have come out then — it was always a 15.5 standing next to
+  > an 18 of the same kind.
 
   ⭐ **`Air Terjun Waeremat 15` is now the least certain entry in the file**:
   everything known about it comes from a single aggregator page with no height,
@@ -1018,14 +1024,14 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13)* | **45** | 10 | 7 |
+| **Sulawesi** *(incl. Paisu Pok 13, Tilanga 13.5)* | **45** | 10 | 5 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
 | **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 1 |
-| **PLANNABLE** | ⭐ **166** | **33** | **17** |
+| **PLANNABLE** | ⭐ **166** | **33** | **15** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *174* | *33* | *18* |
+| *all rows* | *174* | *33* | *16* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own

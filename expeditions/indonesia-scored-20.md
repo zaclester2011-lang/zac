@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **173 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **172 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **173 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **172 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7362,15 +7362,15 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Mungka, Lima Puluh Kota, W Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Desa Lemelu, Bulagi Selatan, Banggai Kepulauan)* ⚠️ · **Danau Lenkafal** *(Misool)* · **Danau Maobu / Goa Maobu** *(Desa Lalibo, Mawasangka Tengah, Buton Tengah)* ⚠️ · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Boki** *(Lunguto, Paleleh Barat, Buol)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
-### 15.5 — 38
+### 15.5 — 37
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Karina** *(Pulau Carina, Togean)* ⚠️ · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
 ### 15 — 31
 
 **Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 173**
+### **TOTAL: 172**
 
 ### Below the bar, carried on Zac's instruction — 2
 
@@ -13797,3 +13797,52 @@ that landscape with none of the things the Togean version comes with.**
 > ***"mini Raja Ampat" is the stock phrase for Sombori and Labengki too.***
 > **The question was never "is Togean good enough" — it was "is Togean giving
 > him anything he has not already got."**
+
+---
+
+## PASS 153 — 🔴 THE TOGEANS ARE OUT. PANTAI KARINA 15.5 REMOVED
+
+Zac: ***"remove all togean if u agree."*** **Agreed, and it is done.**
+`Pantai Karina 15.5` is gone from the master index. **172 at 15+.** The Togean
+Islands now hold **nothing** in this catalogue.
+
+### Why the agreement, in the order the evidence arrived
+
+| Pass | |
+|---|---|
+| **141** | The group was worked properly: `Danau Mariona` cut at **14** on mangrove-green water, `Pulau Malenge` cut at **14.5** on cottages and homestays, **`Pulau California` removed** for carrying a score the file says it never earned. **Karina was the only survivor** |
+| **144** | His fourth sheet turned out to be **a boat route, not a score list** — nine lines, one of them a catalogue entry |
+| **148** | 🔴 **A crocodile population.** Two or three fatalities, **the police's own outlet** on the 29 June 2023 death at **Desa Tobil, Kecamatan Togean**, calls for BKSDA and the national park to act, two tourists at different resorts reporting villagers feeding wild crocodiles, and operators who **denied the feeding but not the animals.** The Danau Fotu standard met — and **the first case in the file on open coast** |
+| **151** | The travel-time argument **corrected against itself**: 1.5 h by speedboat, not 3–4 h, and Ampana is 5 h from a town already on the route. **The distance case collapsed and the answer stayed no** |
+| **152** | 🔴 **`Pulau Bolilanga` has a resort on it** — restaurant, café, sea-view rooms, **$46–133 a night**, Discovery ~4, the **Bawe** shape. `Katupat` is a village with hotels from $56. And ⭐ ***"mini Raja Ampat" is the stock phrase for Sombori and Labengki*** |
+
+> ⭐ **The decisive fact is the last one, and it is not about the Togeans at
+> all.** The reason he gave for keeping them — *"one bit of it looks like Raja
+> Ampat and Sombori"* — **is literally Sombori.** `Sombori 18` and
+> `Labengki 17.5` are that landscape, from Kendari, with nothing built on them,
+> no fee and no crocodile population, and they carry **seven of his places
+> between them.** Nothing was given up.
+
+### ⭐ Rule 74 check — what the removal empties
+
+**The Togeans entirely**, and that is the whole of it. **Sulawesi stays at 45
+rows** *(Tilanga's carry in pass 151 offsets Karina)* — **43 at 15+ plus the two
+below-bar carries.** Tojo Una-Una regency now contributes **nothing**, and the
+nearest entries in that direction are **`Pulau Busak 15.5` and `Pulau Boki 16`
+in Buol**, which belong to the already-unrouted north-west.
+
+**Flags drop 17 → 16 plannable** — Karina was one of them, and it was carrying
+three separate reasons by the end: six-year-old sources, the shared island with
+a cut lake, and the crocodile population. ⚠️ **Three-flag rows are not supposed
+to survive this long, and this one did because every pass asked whether the
+score was right and none asked whether the place was wanted.**
+
+### Rule
+
+> **85. A removal is cheapest when the thing being removed has a duplicate
+> already on the list.** The Togean question took five passes and resolved in
+> two searches, because the searches finally asked **what the place was for**
+> rather than what it scored. **Before arguing a marginal place in or out, check
+> the list for something that already does its job.** Had that been asked at
+> pass 141, Karina would have come out then — it was always a 15.5 standing next
+> to an 18 of the same kind.

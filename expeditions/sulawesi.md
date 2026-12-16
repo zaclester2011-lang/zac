@@ -24,7 +24,11 @@ chains.
 | Bolaang Mongondow (Boltim/Bolsel) | 4 | 0 | Manado |
 | Gorontalo | 3 | 0 | Gorontalo |
 | South & West | 3 | 0 | Makassar |
-| Togean | 2 | 0 | Ampana |
+| ~~Togean~~ | **0** | 0 | *removed, pass 153* |
+
+⚠️ **This table was built at pass 134 and the counts have moved since** —
+Biluhu, Patokan, Kadadima, Pusentasi and Karina have all come out, and Lagandang
+has gone in. **Regenerate it before the route is booked.**
 
 **Nineteen of the fifty places and five of the ten at 17+ sit behind one
 airport.** Banggai's 17s are good and they are an east-arm flight away; Salando
