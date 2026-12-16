@@ -16722,3 +16722,68 @@ it.**
 said the route decides the price. **Three routes, three prices.**
 
 **177 at 15+ · Sulawesi 52. No score changed.**
+
+---
+
+## PASS 202 — ✅ KXB → DANAU BIRU IS ~3 HOURS. HIS FIGURE, AND MINE WAS WRONG
+
+Pass 201 said *"his 3 hours… would put it nearer 2 h from the airport"* and
+flagged that he might be quoting the real road. **He was. The error was mine and
+it has a specific cause.**
+
+### The chain
+
+| | |
+|---|---|
+| **KXB → Kolaka city** | **~39 km, ~50 min** *(Trip.com)*. ⚠️ **Sources disagree badly** — 25–30 km *(Kupi, partly AI-generated)*, 39 km, and **70 km** *(Antara, 2013)* |
+| **Kolaka city → Danau Biru** | **~2 h** — derived: Kolaka → Lasusua is **3–3.5 h**, and Danau Biru sits **51.8 km / 1 h 20 short of Lasusua** |
+| **Total** | ⭐ **≈ 2 h 50 – 3 h** |
+
+🔴 **The cause of my error: `Sangia Nibandera` is at Tanggetada, SOUTH of Kolaka
+city** — toward Pomalaa. Danau Biru is **north**, in Kolaka Utara. **So the first
+50 minutes out of the airport are spent going the wrong way.** I measured from
+the town and never added the leg that gets you to the town.
+
+> **129. An airport is not the city it is named after.** Pass 201 computed a
+> journey from `Kolaka` when the flight lands at `Tanggetada`, 39 km the wrong
+> side of it. **Measure from the runway, not from the name on the ticket** — the
+> same error as reading a regency for a province in pass 198, one scale down.
+
+### 🔴 The planning consequence, which is bigger than the 3 hours
+
+**The flight lands at 14:25. Three hours of road puts you at Danau Biru around
+17:30–18:00** — and the lake is reached by **hundreds of steps down from a car
+park 200 m away.** **That is arriving in fading light at the bottom of a
+staircase.**
+
+⭐ **So the flight day is a transfer day, and Danau Biru is the next morning.**
+Not a problem, but it must be in the day count:
+
+| | |
+|---|---|
+| **Day 1** | ✈ Makassar 13:45 → Kolaka 14:25, drive ~3 h, overnight near Danau Biru or in Kolaka Utara |
+| **Day 2** | **`Danau Biru Kolaka` 15.5** |
+| **Day 3** | **`Pulau Bintang Tolala` 16**, then the road to Kendari |
+
+### ⚠️ And that third day has an unresolved fork in it
+
+**`Pulau Bintang Tolala` is still unpinned inside Kolaka Utara** *(flagged pass
+201)*, and **where it sits changes the exit drive by four hours:**
+
+| if it is… | then Kolaka Utara → Kendari is… |
+|---|---|
+| **near Kolaka / southern Kolaka Utara** | **~4.5 h** |
+| **near Lasusua / the north** | 🔴 **298 km, 7–8 h** |
+
+**Pin it before this block is costed.** It is the difference between a 3-day leg
+and a 4-day one.
+
+### Where the Kolaka block now stands
+
+**3 days, 2 places — `Pulau Bintang Tolala` 16 and `Danau Biru Kolaka` 15.5 —
+entered by a 40-minute flight and exited by a transfer that was needed anyway.**
+Still the most expensive of the five Kendari-side extras per place, and still
+far cheaper than the 2–3 days of round-trip driving it was priced at two passes
+ago.
+
+**177 at 15+ · Sulawesi 52. No score changed.**
