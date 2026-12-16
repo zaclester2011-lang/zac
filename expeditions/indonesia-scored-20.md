@@ -15621,3 +15621,76 @@ eight substantive corrections**, and they ran in both directions:
    carrying scores that assume the peak.**
 
 **Nothing is scored, added or removed in this pass. 178 at 15+ · Sulawesi 54.**
+
+---
+
+## PASS 186 — THE TRANSPORT SKELETON. 🔴 THE LUWUK ARM COSTS AN OVERNIGHT FERRY EACH WAY
+
+`expeditions/SULAWESI-TRANSPORT.md`. Built **before dates**, so it is structure
+only — nothing in it depends on the month.
+
+### ⭐ Makassar is the hub, and that is good news
+
+AirAsia's March 2026 expansion routes **both** eastern airports through
+**Makassar (UPG)**: Makassar–Kendari **2× daily**, Makassar–Luwuk **1× daily**,
+and **Kendari↔Luwuk goes via Makassar — there is no direct hop.**
+
+**Group 3 starts in Makassar anyway**, so the hub is not a cost: the
+Makassar–Toraja road picks up Lagandang at Enrekang and Tilanga at Tana Toraja
+on the way through. **But moving between Kendari and Luwuk burns most of a day.**
+
+### 🔴 Twelve places do not fit the packaged Labengki trip
+
+Every operator sells **3 days / 2 nights** — meeting at **Bandara Haluoleo at
+07:00 WITA**, Rp 1.2–1.4 m pp on an open trip of ~16. **That is two full days
+afloat for Group 1's twelve water bodies**, four of which have fixed windows and
+**two of which want opposite tides on the same day.**
+
+⭐ **So the first real routing decision is whether Group 1 gets three days or
+four** — the packaged shape is built for six or seven spots, not twelve.
+
+⚠️ **And every price found is an open trip.** For three people a private charter
+costs more per head and buys the tide order. **The DNA says *a boat you run
+yourself* is part of what earns a place** — so this is a scoring input, not only
+a budget one.
+
+### 🔴 The Luwuk arm, costed
+
+| | | |
+|---|---|---|
+| `Danau Paisu Pok` **13** | Luwuk → Peleng | 2–4 h, departs ~14:00–16:00 |
+| `Pantai Tanjung Gundul` **17** | Luwuk → Banggai Laut | 🔴 **8–9 h overnight, Mon/Wed/Fri**; return Tue/Thu 08:00 |
+
+**Group 2 is not a day trip. It is two separate overnight ferries to two
+different islands from two possibly different ports in Luwuk.**
+
+Put together with Group 4 — **only Mokokawa 16 and Pulo Dua 15.5 clear the bar
+out of five** — the whole arm is **7 places, 4 above the bar**, reached by **two
+flights via Makassar**, with its best place behind **an 8–9 hour overnight ferry
+each way on a three-day-a-week schedule.**
+
+> **111. Price a region by what its best place costs to reach, not by how many
+> places it holds.** The Luwuk arm looked like the second-biggest block on the
+> list — seven of twenty-seven. **Its 17 is 8–9 hours by night ferry from the
+> airport its other six use.** CLAUDE.md already has the precedent: *the four
+> Mafia water bodies scored 24–28 and came off the Zanzibar itinerary for
+> £1,500–2,000 and two extra flights.* **Cost never enters a score; it removes
+> regions.**
+
+**This is not a proposal to cut it.** It is the arithmetic Zac needs in front of
+him, and the decision is his — rule 79.
+
+### Group 5 confirmed as four-plus-one
+
+**Kendari → Moramo *(60–70 km)* → Amolengo *(92 km, same coast road)* → Labuan,
+Buton** is one continuous run. **Wawonii is its own out-and-back** from Kendari
+on the KMP Bahteramas, ~4 h. ⚠️ Amolengo lands at **Buton Utara** and Lakadao is
+**Buton Selatan**, past Baubau.
+
+### Still unanswerable without dates
+
+The tide table · Lagandang's water months against Tumburano's dry preference ·
+real ASDP timetables *(everything above is from guides and news reports)* ·
+**Crowd, never scored on real dates for any of the 27.**
+
+**178 at 15+ · Sulawesi 54. No score changed.**
