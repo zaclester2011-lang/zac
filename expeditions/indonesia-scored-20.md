@@ -16265,3 +16265,81 @@ leg**, which in turn is the sole reason `Danau Biru Kolaka 15.5` is cheap.
 stated; the decision is his.
 
 **177 at 15+ · Sulawesi 52. One below-bar carry re-scored 13.5 → 13 on evidence.**
+
+---
+
+## PASS 195 — 🔴 HE IS RIGHT THAT THE SHADE ARGUMENT WAS INVALID. THE 7 HOLDS ANYWAY, ON THE BOTTOM
+
+Zac: *"so its turquoise when sun."*
+
+### ✅ The catch is correct, and it is this file's own rule
+
+**CLAUDE.md:** *"Colour is scored as **the place in good light**, not as the hour
+you happened to be there — because the hour is a planning variable and the month
+is not."* **Pass 194 used shade as one of its reasons. That was wrong**, and
+`Seitan Limania` is the precedent: its 8.5 was *observed under cloud* and the
+file explicitly says *"its true good-light value is higher."*
+
+> **121. Do not dock a place for the light it was photographed in.** Pass 194
+> listed *"almost no direct sun"* beside the bottom and the depth as if the three
+> were equal evidence. **Two of them are properties of the water; the third is a
+> property of the hour.** Score the place in good light and let the hour go in
+> the itinerary.
+
+### 🔴 But sun does not fix what is actually wrong, and the Colour chapter says so outright
+
+> *"**What is the bottom, and how deep?** White sand or pale limestone in the
+> shallows is what makes turquoise. **Dark rock, mud, weed**, kelp or seaweed
+> farming **kills it**, and deep water goes navy whatever the bottom."*
+
+**Tilanga's bottom is *bongkahan batu berlumut* — moss-covered boulders. Moss is
+weed, and it is named in that sentence.** Three factors were cited in pass 194
+and only one of them was a light problem:
+
+| | fixed by sun? | |
+|---|---|---|
+| **Moss-covered rock bottom** | 🔴 **No** | More light on a dark bottom returns a **brighter dark bottom**. Turquoise needs light coming *back* off something pale |
+| **3–5 m depth** | 🔴 **No** | Depth pushes colour toward blue-green regardless |
+| ~~Permanent shade~~ | ✅ yes | **Withdrawn — rule 121** |
+
+### ⭐ And the decisive point: *kehijauan* already IS the good-light reading
+
+**The sources are travel writers and tourism outlets.** The Colour chapter's own
+warning is that **Commons and tourism photography samples *best* light** —
+*"midday, clear sky, often HDR. A median of them is a ceiling, not a reading."*
+
+**So when those sources, shooting the place at its best, call the water
+*kehijauan namun jernih* — greenish but clear — that is already Tilanga with the
+sun on it.** Nobody is describing a shaded afternoon. **Colour 7 stands. Total
+13, unchanged.**
+
+### ⭐ What he is right about, and it is bigger than Tilanga
+
+🔴 **The DNA admits emerald. The Colour ladder has no emerald rung.**
+
+> *"**Turquoise or emerald water**, deep enough to swim in and reachable enough
+> to get into"*
+
+Every anchor from 8.5 upward is turquoise: Misali *30 m over white sand*, Kuza
+Cave *spring-fed **turquoise***, Balos *pink shell sand*, Wayag/Sombori/Vumawimbi
+*"several independent sources say **turquoise**"*, Seitan *deep clear limestone*.
+**The first rung that admits green is 7, and it is phrased as a failure** —
+*"clear blue-green over kelp and dark rock; **nobody calls it turquoise**."*
+
+⭐ **The cleanest comparison in the whole ladder is `Kuza Cave` at 10**:
+*"spring-fed turquoise under an **open roof**."* **Tilanga is spring-fed, in a
+rock basin, under a closed canopy.** The ladder's own 10 proves what it rewards.
+
+> **122. A brilliant emerald pool is structurally under-scored by this scale, and
+> that is a gap in the scale rather than a fact about the pool.** The DNA names
+> emerald and the ladder never built a rung for it, so **green goes in at 7 next
+> to kelp and dark rock whatever its quality.** This is not proposed as a fix —
+> re-cutting the ladder would break every anchor — but **it should be stated
+> whenever a green place is scored**, because the number is doing something the
+> DNA did not ask for.
+
+**So: the number is 13 and it is honest within the scale. Whether the scale is
+right about green water is a separate question, and Zac is the one entitled to
+answer it.**
+
+**177 at 15+ · Sulawesi 52. No score changed in this pass.**
