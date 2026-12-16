@@ -31,7 +31,7 @@
 | | Region | Note |
 |---|---|---|
 | **Sombori** | C Sulawesi | No accommodation, shop or fee. ~20 visitors a day |
-| **The Five Lagoons** | Sombori | |
+| ~~**The Five Lagoons**~~ | **Raja Ampat, NOT Sombori** | 🔴 **REMOVED — a viewpoint, the Kelimutu failure. And the region label was wrong for the whole of its life: it overlooks Balbulol and Karawapop, both in Raja Ampat.** *Corrected pass 161* |
 | **Gua Allo** | Sombori | A **brackish** lake 30 m across inside a cave with a large, high mouth. ⚠️ **Revised 18 → 17 in pass 53: the sources say *payau*, not turquoise** |
 | **Padaido** | Biak, Papua | 54 islets, no hotels |
 | **Telo (Batu) Islands** | Sumatra | No rivers, no towns — clearer than anywhere on Nias |
@@ -372,7 +372,7 @@ because that file only ever admitted places in season in August.
 
 | Region | Why August works |
 |---|---|
-| **Sulawesi** — Sombori · Five Lagoons · Gua Allo · Labengki · **Laguna Tobelo** · Togean · Hoga · Paisu Pok · Bunaken side | **Tomini Bay is enclosed — July–August is the Togeans' peak**, 25–30 m visibility. Labengki and Sombori sit in sheltered bays |
+| **Sulawesi** — Pulau Kayangan · Gua Allo · Labengki · **Laguna Tobelo** · Hoga · Paisu Pok · Bunaken side *(Five Lagoons struck — Raja Ampat, removed; Togean out, pass 153)* | **Tomini Bay is enclosed — July–August is the Togeans' peak**, 25–30 m visibility. Labengki and Sombori sit in sheltered bays |
 | **Nusa Tenggara** — Waimarang · Matayangu · Lapopu · Weekuri · Telaga Nirwana · Rote · Ndana · Alor · Selat Pantar | Dry season April–November |
 | **Kei** — Ngurtafur · Bair · Ngur Mun Vatwahan · Daftel · Wahan | Ngur Mun Vatwahan is recorded as **"calm in August"** |
 | **Timor-Leste** — Jaco · Atauro · Atecru | **Dry season May–November. August is peak** |
@@ -450,9 +450,11 @@ reachable then.
 ## WHAT THIS MEANS FOR PLANNING
 
 **August 2027 is the Sulawesi–Nusa Tenggara trip**, and that is not a
-compromise: it holds Sombori, the Five Lagoons, Gua Allo and Laguna Tobelo,
-four of the best entries in the whole catalogue, plus the Togeans at their
-annual peak.
+compromise: it holds Pulau Kayangan, Gua Allo and Laguna Tobelo, three of the
+best entries in the whole catalogue. *(Corrected pass 161: this said "Sombori,
+the Five Lagoons, Gua Allo and Laguna Tobelo, four of the best entries" — the
+Five Lagoons is in Raja Ampat and was removed as a viewpoint, and "Sombori" is
+now named `Pulau Kayangan`. The Togeans came out in pass 153.)*
 
 **Raja Ampat, Banda and the Papuan south are a different holiday**, in the
 northern winter, and it is arguably the stronger one — three 18s and eight
@@ -643,7 +645,7 @@ The mechanism, applied consistently to all 192:
 | Region | Window | August? | Why |
 |---|---|---|---|
 | **Togean & Tomini Bay** | **Jul–Aug peak** | ✅ | Tomini Bay is enclosed. 25–30 m visibility at the peak |
-| **SE Sulawesi** — Labengki, Sombori, Laguna Tobelo, Five Lagoons, Gua Allo | **May–Oct** | ✅ | Sheltered bays behind the mainland |
+| **SE Sulawesi** — Labengki, Pulau Kayangan, Laguna Tobelo, Gua Allo *(Five Lagoons struck, pass 161)* | **May–Oct** | ✅ | Sheltered bays behind the mainland |
 | **Buton & Muna** — Maobu, Napabale, Lohia, Lakadao, Labobo | **Apr–Nov** | ✅ | Sheltered western sides |
 | **Banggai** — Paisu Pok, Pulo Dua, Bokan, Labobo & Bangkurung | **Apr–Oct** | ✅ | |
 | **N Sulawesi** — Bunaken, Siladen, Pulau Bangka, Lihaga | **Mar–Oct** | ✅ | |
@@ -3592,9 +3594,13 @@ inter-island boat, or from **Kendari** to **Molore/Molawe** pier then about
 **3 hours** by chartered boat. **Season April–October**, calmer and clearer —
 **so August works**, which route ① needs.
 
-*(The turquoise lagoon described *"beside the house of Nenek Endong"* in
-Mbokita is almost certainly one of the **Five Lagoons** already scored 18 —
-not a separate entry.)*
+🔴 *(This pass wrote: "the turquoise lagoon described **'beside the house of
+Nenek Endong'** in Mbokita is almost certainly one of the **Five Lagoons**
+already scored 18 — not a separate entry." **Both halves are wrong, found in
+pass 161.** The Five Lagoons is **in Raja Ampat**, 2,000 km away, and it was
+**removed as a viewpoint**. So a turquoise lagoon at Sombori was written off as
+a duplicate of something that is neither nearby nor an entry. **It has never
+been scored.**)*
 
 ### Pulau Lintea — unproven, with a season note worth keeping
 
@@ -14385,3 +14391,75 @@ asserted, not assumed — recorded, because six entries on one small island is
 where the file has been caught before.*
 
 **175 at 15+ · 177 rows · Sulawesi 48 · 18 flagged.**
+
+---
+
+## PASS 161 — 🔴 NO. AND THE GAP IS A TURQUOISE LAGOON WRITTEN OFF AS A DUPLICATE OF SOMEWHERE 2,000 KM AWAY
+
+Zac: ***"Is that everything covered in the Sombori/lambengki region."***
+**No — and the audit found a bad one.**
+
+### ✅ What IS in: ten entries across the two islands
+
+| | Labengki — 6 | | Sombori — 4 |
+|---:|---|---:|---|
+| **17.5** | Laguna Tobelo · **Mauwang** | **18** | **Pulau Kayangan** |
+| **17** | Laguna Mahumalalang *(Blue Lagoon)* | **17** | Gua Allo |
+| **16** | Twin Lagoon | **16.5** | Air Kiri |
+| **15** | Teluk Cinta · Gua Kolam Renang | **15.5** | Goa Berlian |
+
+**Ten of Sulawesi's 48, and four of its ten at 17+**, from one hub.
+
+### 🔴 The find: "The Five Lagoons" was never a Sombori place
+
+The file's **`## THE NINE AT 18`** table has carried a row reading
+***"The Five Lagoons | Sombori"*** since the early passes. **It is wrong twice
+over:**
+
+1. **It was REMOVED** — pass ~127's *"four entries that should never have been in
+   a swimming catalogue."* Lonely Planet: ***"some 250 wooden steps lead through
+   the dense vegetation up to a platform at the top, where the five points of a
+   star-shaped lagoon come into view."*** The Kelimutu failure verbatim.
+2. 🔴 **It is in RAJA AMPAT, not Sombori.** The same entry says *"the lagoons it
+   overlooks are **Balbulol and Karawapop**"* — both Raja Ampat rows. **The region
+   label was wrong for the whole of its life, and nobody checked because the row
+   was deleted from the index while the prose kept it.**
+
+**Four places in this file still planned around it.** The August 2027 paragraph
+said the trip *"holds Sombori, the Five Lagoons, Gua Allo and Laguna Tobelo,
+**four of the best entries in the whole catalogue**"* — one of those four is a
+Raja Ampat staircase. **All four references corrected this pass.**
+
+### 🔴 And the cost: Rumah Nenek Endong has never been scored
+
+Pass 36 wrote: ***"the turquoise lagoon described 'beside the house of Nenek
+Endong' in Mbokita is almost certainly one of the Five Lagoons already scored
+18 — not a separate entry."***
+
+⭐ **Both halves are false.** The Five Lagoons is 2,000 km away in Raja Ampat and
+it is not an entry. **So a turquoise lagoon at Sombori was dismissed as a
+duplicate of something that is neither nearby nor scored — and 125 passes went
+by.** It is the signature image of the region: a lone stilt house under a karst
+wall above clear water. ⚠️ **It is the single biggest unscored thing in the
+area, and pass 157 briefly made it the name of the 18 without noticing it had
+no score of its own.**
+
+### What else is uncovered
+
+| Status | |
+|---|---|
+| 🔴 **Named, never scored** | **Laguna Sombori / Rumah Nenek Endong** · **Pulau Dua Laut** *(white sand, a long wooden jetty, shallow-beach snorkelling with harder spots further out)* · **Pulau Kucing** · **Pulau Kokoh/Koko** · **Pasir Timbul (Labengki)** — the fifth of that name · **Goa Tobelo** ⚠️ *possibly distinct from Laguna Tobelo, possibly the same water* |
+| ❌ **Judged, under the bar** | Pantai Pasir Panjang ~15 *(Colour unproven)* · Pantai Pasir Merah ~14 · Desa Labengki ~4 |
+| **Not water — itinerary facts** | Puncak Kimaboe · Puncak Narinta · Menara Mercusuar · **Desa Mbokita** *(pass 36: "not a water body")* |
+| ⚠️ **Unconfirmed names** | *Marege Beach* *(nothing in Indonesian)* · *Tokobao* · *Kampenaune* *(pass 36: "no results at all")* · *Tukoh Kuley* *(may be Pasir Panjang)* |
+
+### Rule
+
+> **92. A row deleted from the index does not delete itself from the prose.**
+> The Five Lagoons was struck from the catalogue as a viewpoint and **stayed in
+> the NINE AT 18 table, in two season tables and in the paragraph that chooses
+> August 2027** — mislabelled *Sombori* throughout, which is how a Raja Ampat
+> staircase came to be one of *"four of the best entries"* in a Sulawesi trip.
+> ⭐ **And the real damage was downstream: it was used to dismiss a real place.**
+> **When a place is removed, grep its name and fix every sentence that still
+> leans on it** — especially any sentence that used it to rule something else out.
