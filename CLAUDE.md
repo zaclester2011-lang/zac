@@ -890,10 +890,30 @@ Paisu Pok stays counted.
   second time in four days.** Its columns are now stored — **D8 · C9**, set in
   pass 36. 🔴 **And the "Raja Ampat" part of Labengki is a VIEWPOINT** — *Puncak
   Kimaboe* *(sources disagree: five minutes on stone steps, or sharp karst with
-  fixed ropes)*, *Puncak Kayangan*, and *Teluk Cinta*, a bay that reads as a
-  heart **only from height**. **None is scorable — that is the Kelimutu clause.**
-  They go in the itinerary as facts, never as entries, and **no Adventure column
-  is added to catch them.** ⚠️ **There is a Nirwana Resort on Labengki**: pass
+  fixed ropes)*, *Puncak Kayangan*, and *Teluk Cinta*. **The two summits are land
+  and are not scorable** — they go in the itinerary as facts, never as entries,
+  and **no Adventure column is added to catch them.** ⭐ **The water those summits
+  look down on is `Laguna Tobelo 17.5`, `Laguna Mahumalalang 17` and `Twin Lagoon
+  16` — the Raja Ampat view is a view OF three places already in the index.**
+
+  🔴 **Pass 154 ALSO ruled Teluk Cinta unscorable and pass 155 reversed it —
+  Zac caught it with *"can u swim in the raja ampat."*** **You can:** *"air di
+  teluk lebih tenang karena terlindungi, jadi enak buat berenang santai"*,
+  *"snorkeling disekitaran teluk Cinta"*, and a first-hand *"begitu masuk air,
+  yang paling cepat terasa itu kejernihan."* **It passes the gate.** Provisional
+  **Discovery 7.5 · Colour 7.5 = 15**, ⚠️ **not added yet** — Colour rests on one
+  clarity remark with no colour word, no depth and no bottom, and ⭐ **the
+  duplicate risk is unresolved: Labengki already holds four entries and the boat
+  times overlap** *(Mahumalalang "13 minutes", Teluk Cinta's spots "15–20
+  minutes")*. **Settle whether it is a different water from the three lagoons
+  before adding a fifth Labengki row.**
+
+  > **87. The gate asks whether you can get in, not whether the best view is from
+  > above.** **The Kelimutu clause is about reaching the water** — Kelimutu went
+  > because there is no way down into it, not because it photographs well from
+  > the rim. A place whose shape, colour or scale is best seen from height but
+  > whose water you can swim in **passes the gate.** Ask *"can we get in"* and
+  > stop there. ⚠️ **There is a Nirwana Resort on Labengki**: pass
   36's Build 0 for Mahumalalang holds *(the lagoon is 13 min by boat away)*, but
   it is a trajectory risk on **all four Labengki entries.**
 

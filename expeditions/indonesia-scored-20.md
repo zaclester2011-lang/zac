@@ -13950,3 +13950,74 @@ resolution in any mapping app.
 > Before reporting that something does not exist, check that the search was
 > pointed at the right place. Rule 67 said *pin the location before trusting the
 > score*; this adds: **and before trusting the absence.**
+
+---
+
+## PASS 155 — 🔴 I OVER-APPLIED THE GATE. TELUK CINTA IS SWIMMABLE
+
+Zac: ***"can u swim in the raja ampat."*** **Yes. Pass 154 was wrong on one of
+the three, and he caught it in six words.**
+
+### What pass 154 got right and what it got wrong
+
+**Right: Puncak Kimaboe and Puncak Kayangan are hills.** You cannot swim on a
+summit, and nothing about that changes. But ⭐ **the water those summits look
+down on is `Laguna Tobelo 17.5`, `Laguna Mahumalalang 17` and `Twin Lagoon 16`.**
+**The Raja Ampat view is a view of three places already in the index.** You do
+not swim in the view; you swim in what the view is of. That is the answer to his
+question and it needed no research.
+
+🔴 **Wrong: Teluk Cinta.** Pass 154 put it with the summits on *"only visible
+from above"* and called it unscorable. **That misreads the DNA clause.**
+*"Never something you can only look at from above"* is about **whether you can
+get into the water** — it is why Kelimutu went at Water 1, a crater lake with no
+way down. **Teluk Cinta is a bay, and the heart is its shape, not its
+accessibility.** A shape you can only see from a hill is not the same as water
+you can only see from a hill.
+
+**And the sources say plainly that you swim in it:**
+
+| | |
+|---|---|
+| **Swimming** | ***"air di teluk lebih tenang karena terlindungi, jadi enak buat berenang santai"*** — sheltered, so calmer, and good for an easy swim |
+| **Snorkelling** | ***"traveler bisa menyewa perahu atau sekedar snorkeling disekitaran teluk Cinta"*** |
+| **Clarity, first-hand** | ***"begitu masuk air, yang paling cepat terasa itu kejernihan"*** — *once you are in the water, the first thing you notice is the clarity.* **A phrase only someone who got in writes** |
+| **Access** | **15–20 minutes by boat**, hired locally; boat hire is a separate cost |
+
+**It passes the water gate.** The gate question is *enough water to swim in*,
+and three sources say there is.
+
+### ⚖️ Provisional score — Discovery 7.5 · Colour 7.5 = 15. NOT added yet
+
+**Discovery 7.5.** Access is band 4–5 — **boat required, karst on both sides,
+nothing built in the bay** — but two things hold it below Mahumalalang's 8:
+**Labengki is sold as a packaged open trip and Teluk Cinta is a named stop on
+it** *(the same discount pass 36 applied)*, and **you snorkel off the boat**,
+where Mahumalalang makes you climb sharp coral to get in. *Less committing is
+the 7.5–8 band.* Build 0 in the bay. Crowd band 1, unproven.
+
+**Colour 7.5, and this is the weak half.** There is **one** clarity remark,
+**no colour word for this specific water** — no *hijau toska*, no turquoise —
+**no depth figure and no bottom description.** Compare Mahumalalang, which has
+four independent kinds of colour evidence. By the tiebreaker rule, *"where two
+places sit level, the one with a hard figure from the place itself beats the one
+scored off an adjective"* — **Teluk Cinta is the adjective one.**
+
+🔴 **Why it is not in the index tonight: the duplicate risk.** Rule 71 has caught
+two name collisions in four days — *Goa Maobu = Danau Maobu*, and *Blue Lagoon =
+Laguna Mahumalalang, five names for one lagoon.* **Labengki already holds four
+entries and the boat times overlap**: Mahumalalang is *"13 minutes by boat from
+Labengki Kecil"* and Teluk Cinta's snorkel spots are *"15–20 minutes by boat."*
+**Nothing found yet proves Teluk Cinta is a different water from the three
+lagoons rather than the bay one of them sits in.** ⭐ **Settle that before adding
+a fifth Labengki row** — the file has been burned twice this week by not asking.
+
+### Rule
+
+> **87. The gate asks whether you can get in, not whether the best view is from
+> above.** Pass 154 refused a bay because its *shape* reads from a hilltop. **The
+> Kelimutu clause is about reaching the water** — Kelimutu went because there is
+> no way down into it, not because it photographs well from the rim. **A place
+> whose shape, colour or scale is best seen from height but whose water you can
+> swim in passes the gate**, and Teluk Cinta, Lake Matano's blue and Balos's
+> lagoon are all in that class. **Ask "can we get in" and stop there.**
