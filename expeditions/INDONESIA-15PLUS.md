@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**172 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
+**174 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -17,19 +17,19 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 7 |
 | **17** | 21 |
-| **16.5** | 38 |
+| **16.5** | 39 |
 | **16** | 33 |
 | **15.5** | 37 |
-| **15** | 31 |
-| **TOTAL** | **172** |
+| **15** | 32 |
+| **TOTAL** | **174** |
 
 ---
 
 ## 18 — 5
 
 - Jaco Island  —  *Lautém, Timor-Leste*
+- Laguna Sombori  —  *Rumah Nenek Endong, Menui, Morowali*  ⚠️ **flagged — see the pass that scored it**
 - Padaido  —  *Biak Numfor, Papua*
-- Sombori  —  *Morowali*
 - Wayag  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 - Widi  —  *Gane Timur Selatan, Halmahera Selatan*  ⚠️ **flagged — see the pass that scored it**
 
@@ -67,8 +67,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben Kecil  —  *Yeben, Raja Ampat*
 
-## 16.5 — 38
+## 16.5 — 39
 
+- Air Kiri  —  *Sombori, Menui, Morowali*  ⚠️ **flagged — see the pass that scored it**
 - Atauro  —  *Atauro, Timor-Leste*
 - Batu Dinding  —  *Kampar, Riau*
 - Danau Balbullol  —  *Misool, Raja Ampat*
@@ -184,7 +185,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 31
+## 15 — 32
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
@@ -216,6 +217,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Indo  —  *Tiworo, Muna Barat*
 - Pulau Temawan  —  *Anambas, Kep. Riau*
 - Swimming Pool Cave  —  *Labengki Kecil*
+- Teluk Cinta  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Valu Beach  —  *Lautém, Timor-Leste*
 
 ## Below the bar, carried on Zac's instruction — 2

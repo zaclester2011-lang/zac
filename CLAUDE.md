@@ -762,9 +762,9 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies nine things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, the columns table agrees with the band, every name in that table exists in the index, no flagged row hides in a dropped group, every row’s group matches its province, and **every row has a group at all**. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 153
+### The Indonesia list, as of pass 157
 
-⭐ **174 rows, 166 of them plannable.** 172 at 15+, plus **Danau Paisu Pok 13**,
+⭐ **176 rows, 168 of them plannable.** 174 at 15+, plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else, **and
 `Kolam Alam Tilanga` 13.5 beside it since pass 151.**
 
@@ -846,8 +846,8 @@ Paisu Pok stays counted.
 
 **One mark on the rows now:**
 
-- **⚠️ `flagged` — 16 places** carrying a crocodile, water-gate or evidence
-  warning *(15 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
+- **⚠️ `flagged` — 19 places** carrying a crocodile, water-gate or evidence
+  warning *(18 plannable, plus Danau Haji Buang in dropped Kalimantan)*. Pass 128
   researched all seven evidence flags and **the direction was not predictable** —
   three resolved, two got materially worse.
 
@@ -966,6 +966,39 @@ Paisu Pok stays counted.
   > and **a third, Puncak Kayangan, is claimed by both.** **Pin each spot to its
   > island before scoring it** — Sombori's Discovery 9 and Labengki's
   > award-winning village are five points apart.
+
+  🔴 **`Sombori 18` IS NOW `Laguna Sombori` ⚠️ — pass 157, and the rename is
+  Zac's point, not mine.** *"Instead of straight up Sombori we need its name."*
+  **The 18 never named a water body.** Its evidence — *7,234 visitors in 2021,
+  30 m visibility, no accommodation, shop or fee on the islands* — is **entirely
+  archipelago-level**, which is the **Vundwe** shape: *inferred from the island
+  group's reputation.* Renamed to **`Laguna Sombori` *(Rumah Nenek Endong, Menui,
+  Morowali)*** for the lagoon with the lone stilt house under the karst. ⚠️ **The
+  flag is because the rename is a judgement, not a finding** — `Pulau Kayangan`
+  is the rival candidate and has **better swim evidence.** **Re-read the 18
+  against one named water before the route is built.**
+
+  🔴 **And `Pulau Kayangan` IS swimmable — pass 156 was wrong, the second gate
+  over-application in four days.** ***"Perairan dangkal yang aman untuk berenang,
+  bermain air, dan snorkeling bagi pemula"***, with the summit **5–10 minutes'
+  walk** above it. **The hill and the water are the same place**; the summit is
+  the arrival, not the attraction. **It would score ~17.5** *(D8.5 · C9)* and is
+  **not added — Zac said "nothing else."**
+
+  ⭐ **Added on his instruction, pass 157:** **`Air Kiri 16.5`** ⚠️ *(Sombori;
+  D8.5 · C8 stored)* and **`Teluk Cinta 15`** ⚠️ *(Labengki; D7.5 · C7.5
+  stored)*. **Teluk Cinta goes in with its duplicate risk still on the row** —
+  Labengki now holds **five** entries and nothing proves Teluk Cinta is a
+  different water from Tobelo, Mahumalalang or Twin Lagoon. *His instruction is
+  where to go; the duplicate is a data question and stays flagged.*
+
+  > **89. A score needs a named water, not a named region.** Sombori held the
+  > joint-highest score for ninety passes on a visitor count, a visibility figure
+  > and an absence of buildings — **all archipelago-level** — and no pass asked
+  > which lagoon the 18 was for. **A score whose evidence never descends to one
+  > body of water has not passed its own gate.** ⭐ **Check every entry named
+  > after an island, a group or a regency** — `Wayag`, `Widi`, `Jaco`, `Misali`,
+  > `Tumbatu`, `Atauro` — **and ask which water each one means.**
 
   ⭐ **`Air Terjun Waeremat 15` is now the least certain entry in the file**:
   everything known about it comes from a single aggregator page with no height,
@@ -1107,14 +1140,14 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13, Tilanga 13.5)* | **45** | 10 | 5 |
+| **Sulawesi** *(incl. Paisu Pok 13, Tilanga 13.5)* | **47** | 10 | 8 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
 | **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 1 |
-| **PLANNABLE** | ⭐ **166** | **33** | **15** |
+| **PLANNABLE** | ⭐ **168** | **33** | **18** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *174* | *33* | *16* |
+| *all rows* | *176* | *33* | *19* |
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own
