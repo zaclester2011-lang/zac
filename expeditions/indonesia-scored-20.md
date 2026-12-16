@@ -15195,3 +15195,97 @@ Gundul 17`, which is on his list**, and Block 4 already goes there. **Like Piala
 and Salodik it would cost almost nothing to see. It is still a 13.**
 
 **Not added. 179 at 15+ unchanged.** *(Fee data ~18 months old.)*
+
+---
+
+## PASS 180 — ✅ ZAC'S OWN GROUPS, CHECKED. 🔴 GROUP 5 IS THREE PLACES, NOT ONE
+
+He did the organisation by hand and sent three photographs of it. **Six groups,
+27 placed names and one struck through.** The check runs on geography and boats,
+not on his choices — rule 79.
+
+**`expeditions/ZAC-GROUPS.md` holds the transcription and the full check.**
+
+### ✅ What is right
+
+**The arithmetic.** 27 placed + `Laguna Sombori` struck = 28, and every group
+count he wrote — 12 / 2 / 2 / 5 / 5 / 1 — matches the names under it. **24 of 27
+placements are geographically correct**, including all twelve in Group 1, which
+was the group most likely to go wrong: Labengki and Sombori are sold as one
+package and their spot lists do not say which island anything is on (rule 88).
+He split five Sombori from seven Labengki without an error.
+
+### 🔴 Group 5 is three journeys wearing one heading
+
+`Air Terjun Tumburano 17` is on **Wawonii (Konawe Kepulauan)** — north-east of
+Kendari, **KMP Bahteramas to Langara, ~4 h.** Buton and Muna are south, on the
+**Dharma Indah to Raha or Baubau.** They do not chain; Kendari sits between them.
+
+`Air Terjun Moramo 13.5` is **Desa Sumber Sari, Konawe Selatan — the mainland**,
+about an hour by road from Kendari city. It is not in the archipelago at all and
+belongs to an arrival or departure day.
+
+So the group splits: **Buton/Muna (3) · Wawonii (1) · mainland (1).** Tumburano is
+the highest score in the group and still deserves its leg — the finding is about
+the sequencing, not the place.
+
+### 🔴 Group 2 is two regencies and two islands
+
+`Pantai Tanjung Gundul 17` is **Banggai Laut**, on Pulau Banggai.
+`Danau Paisu Pok 13` is **Banggai Kepulauan**, at Luk Panenteng on Pulau Peling.
+The two regencies split in **2012** and "Banggai Islands Regency" names only the
+second. Two ferry legs, not one stop.
+
+### ⚠️ `Laguna Sombori` — his premise is wrong, and the name is my fault
+
+He struck it with *"is the whole Sombori region."* **It is not** — *Jurnal
+Spasial* 8(3) 2021 puts it *"di sebelah kanan rumah Nenek Endong"*, Desa Mbokita,
+*"air jernih berwarna biru tosca yang indah."* That is one named water with a
+first-hand colour reading.
+
+**But the misreading was manufactured here.** Pass 157 proposed `Laguna Sombori`
+as the name for the 18; pass 158 moved the 18 to `Pulau Kayangan` on his
+instruction; **pass 162 then reused the discarded name for a different lagoon.**
+A reader meeting the row cold has every reason to read it as the region.
+
+> **102. A name you coined is evidence about you, not about the place.** When the
+> user rejects an entry *on its name*, check who wrote the name before defending
+> the entry. Here the place is sound, the name is not, and **only one of those is
+> his mistake.** Rename to `Laguna Nenek Endong` or `Laguna Mbokita` and put the
+> keep-or-drop decision back to him on the merits.
+
+### ⭐ Two things he fixed
+
+**`Air Terjun Laumarang` is placed.** The row has read *"Central Sulawesi"* and
+nothing else since it was added; he has put it in the Luwuk group. Banggai regency
+is Central Sulawesi, so the placement is consistent with the row — **recorded as
+his, flag retained**, because it may be an inference from the province rather than
+a pin. One confirmation settles it.
+
+**The Lohia naming point is correct.** *Ubur-ubur* is the Indonesian word for
+jellyfish, so `Danau Ubur-Ubur Lohia` is a description, not a name — exactly the
+*goa / gua / danau / telaga* interchangeability that rule 71 was written for. The
+row keeps the familiar label for searchability with his correction beside it.
+
+### Still blocked on dates
+
+The Goa Tobelo tide window *(wading in through a cave at low tide, perhaps one
+good week a month)*, Lagandang's dry season, and **Crowd — never scored on real
+dates for a single place on this list.**
+
+**Nothing scored, nothing added, nothing removed. The catalogue is unchanged at
+179 at 15+ · Sulawesi 55.**
+
+### 🔴 And the check itself got a score wrong
+
+`Air Terjun Piala` was written into the Luwuk table at **16**. It is **12.5**,
+carried below the bar on his instruction — **the lowest-scoring place on the
+entire must-do list.** Caught by reading the generator's own below-bar line
+against the table one line after writing it. **Only two of Group 4's five clear
+the bar** (Mokokawa 16, Pulo Dua 15.5); Kamumu, Piala and Laumarang are on the
+list by his decision, not by score.
+
+> **103. Read a score off the generated CSV, never off memory of the pass that
+> set it.** The whole point of `data/indonesia-15plus.csv` is that it is the one
+> place a score cannot drift, and a hand-typed table beside it is a second copy
+> that can.
