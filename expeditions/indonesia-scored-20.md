@@ -15760,3 +15760,84 @@ Luwuk. **The part that is right is one-way with no backtracking**, and that is
 the part that saves the day the Makassar hub would otherwise cost.
 
 **178 at 15+ · Sulawesi 54. No score changed.**
+
+---
+
+## PASS 188 — ✈ THE SHAPE IS LOCKED: MAKASSAR IN, LUWUK OUT. 🔴 AND IT IS 21–27 DAYS
+
+Zac: *"we gon go from makkasar and then go home from luwuk which makes sense."*
+**It does, and the concern raised in pass 187 was answered by him choosing
+anyway — rule 79. The shape is settled.**
+
+### Why it is a good choice, stated properly
+
+- **Luwuk is a real exit.** Batik Air has flown Luwuk–Jakarta direct since 2019
+  and **Citilink starts 6 June 2026**; Wings Air does Luwuk–Manado. It is not
+  Makassar-gated for getting home, which pass 187 nearly assumed.
+- **No internal flight on day one.** You land at Makassar and start driving.
+- **The easy places come first.** Group 3 is a road trip out of the arrival
+  airport; the boat week comes once you are acclimatised.
+- **It is a true open-jaw** — Makassar touched on arrival and once as a
+  connection, never as a backtrack.
+
+### 🔴 The day arithmetic, which is the number he now needs
+
+Built from the travel times in `SULAWESI-TRANSPORT.md`. **Estimates, labelled as
+such** — the ferry schedules are from guides and news reports, not from ASDP.
+
+| | block | covers | min | realistic |
+|---|---|---|---:|---:|
+| 1 | Makassar → Enrekang → Tana Toraja | Group 3 | 2 | 3 |
+| 2 | Toraja → Palopo → Lasusua → Kolaka → Kendari | Group 6 | 2 | 3 |
+| 3 | **Kendari: the Labengki + Sombori boat** | **Group 1 (12)** | 3 | **4** |
+| 4 | Kendari: Moramo → Amolengo → Buton → Muna | Group 5 (4) | 4 | 5 |
+| 5 | Kendari: Wawonii out-and-back | Group 5 (1) | 2 | 2 |
+| 6 | ✈ Kendari → Makassar → Luwuk | transit | 1 | 1 |
+| 7 | Luwuk road places | Group 4 (5) | 2 | 3 |
+| 8 | Luwuk → Peleng → Paisu Pok | Group 2 (1) | 2 | 2 |
+| 9 | **Luwuk → Banggai Laut → Tanjung Gundul** | Group 2 (1) | 3 | **4** |
+| | | **27 places** | **21** | **27** |
+
+⭐ **Split at the one decision that is still open:**
+
+| | days | places | above the bar |
+|---|---:|---:|---:|
+| **Blocks 1–5** *(Makassar overland + Kendari)* | **13–17** | **20** | 19 |
+| **Blocks 6–9** *(the Luwuk arm)* | **8–10** | 7 | **4** |
+
+🔴 **The Luwuk arm is a third of the trip for a quarter of the places and four
+above the bar.** That is not an argument to cut it — Tanjung Gundul is a 17 —
+but it is the trade stated in days rather than in adjectives, which is what
+rule 111 asked for.
+
+### ⚠️ The sequencing flaw inside his own choice, and the fix
+
+Ending at Luwuk means **the trip finishes on its weakest group**. As the blocks
+fall above, the last water on the itinerary would be around Luwuk — and
+`Air Terjun Piala` is a **ticketed 12.5 that closes at 17:00, four km from a
+town centre**, arriving the week after Labengki.
+
+⭐ **The fix needs no change to the route: run the Luwuk arm in reverse.**
+Road places first, then Peleng, then **finish on `Pantai Tanjung Gundul 17`** —
+the arm's best place and the only thing in it that can follow Labengki. The
+overnight ferry becomes the penultimate leg instead of a mid-block detour.
+
+⚠️ **The risk that creates, and it must be planned around:** the return from
+Banggai Laut is **Tue / Thu at 08:00, 8–9 h**, and the Luwuk–Jakarta flight has
+to be caught after it. **One missed sailing is three days, not one.** Build a
+buffer day in Luwuk before the flight home, or take Tanjung Gundul earlier and
+accept the anticlimax.
+
+> **113. A trip that ends on its weakest place has a sequencing problem, not a
+> routing problem.** The instinct is to re-draw the map. **Re-order the last
+> block instead** — the same places, the same flights, in an order that finishes
+> on something worth finishing on.
+
+### What is still outstanding
+
+**Dates.** The day arithmetic says the trip is **21–27 days** before any rest
+day, which is itself a planning fact he did not have. Everything else — the
+Tobelo tide week, Lagandang's season against Tumburano's, and **Crowd for all
+27** — still waits on a month.
+
+**178 at 15+ · Sulawesi 54. No score changed.**
