@@ -149,19 +149,26 @@ beside it.
 
 ---
 
-## Group 6 — Kolaka · ~~1~~ 0 — ❌ OFF THE TRIP
+## Group 6 — Kolaka · 1 — ⭐ REOPENED, and it is NOT the south
 
 | Place | Score | Where |
 |---|---:|---|
-| ~~Danau Biru Kolaka~~ *(= Danau Matandahi)* | 15.5 | Desa Walasiho, Kecamatan Wawo, Kolaka Utara |
+| **Danau Biru Kolaka** *(= Danau Matandahi)* | 15.5 | Desa Walasiho, Kecamatan Wawo, **Kolaka Utara** |
+| *also in the same regency, not on the list* | *16* | *`Pulau Bintang Tolala` — white sand, a cluster of small islands* |
 
-❌ **Off the trip with the leg that reached it.** It was never chosen — it fell
-out of the road *(rule 116)*. **1 h 20 off Lasusua on the drive; 249 km and
-6–7 h each way from Kendari without it.**
+🔴 **Zac's correction, pass 200: Kolaka Utara is SULAWESI TENGGARA — Kendari's
+own province.** It was struck in pass 199 as part of "the south"; it never was.
+**`SULAWESI-FOLDER.md` has had it under *South East* the whole time**, with
+Bintang Tolala two rows above it.
 
-⭐ **It keeps its 15.5 in the catalogue** — it earned that on its own evidence,
-and *not routed is not the same as not scored* *(rule 117)*. Say if you want the
-row gone as well, as with Lagandang.
+⭐ **So it does not die with the Toraja leg. It is a Kendari-side excursion**, and
+it pairs: **249 km / 6–7 h from Kendari gets two places, 16 and 15.5**, not one.
+
+⚠️ **Where it ranks among the Kendari extras — last of five, but on the list:**
+Banggai Laut *(Oyama 17 + Bandang Besar 16.5, ferry already taken)* · Peleng
+*(Lemelu 16, ferry already taken)* · Buton Tengah *(Maobu 16 + Labobo 15.5)* ·
+Muna Barat *(Gala Kecil 16.5 + Indo 15)* · **Kolaka Utara** *(Bintang Tolala 16
++ Danau Biru 15.5, **2–3 dedicated days with nothing else on the road**)*.
 
 ---
 

@@ -16577,3 +16577,66 @@ potentially **three entries at 16–17** rather than one. ⚠️ **Buffer a day 
 the flight home**: the Banggai Laut return runs **Tue and Thu only, 08:00, 8–9 h.**
 
 **177 at 15+ · Sulawesi 52. One carry removed, one place unrouted.**
+
+---
+
+## PASS 200 — 🔴 HIS CORRECTION: KOLAKA IS SOUTH EAST, NOT SOUTH. DANAU BIRU DOES NOT DIE WITH TORAJA
+
+Zac: *"biru is in south east."* **He is right, and the file already said so.**
+
+### The error
+
+**`Kolaka Utara` is in `Sulawesi Tenggara` — the same province as Kendari**, like
+Konawe, Muna, Buton and Wakatobi. **Tana Toraja and Enrekang are `Sulawesi
+Selatan`.** Two different provinces, and pass 198 costed them as one block
+because they shared a road.
+
+🔴 **`SULAWESI-FOLDER.md` has had `Danau Biru Kolaka` under its `## South East`
+heading since pass 158**, with **`Pulau Bintang Tolala 16` two rows above it in
+the same table.** **The answer was in a file this session generated and never
+read back.**
+
+> **127. Reasoning from the route overrides what the data already says, and that
+> is the wrong way round.** Pass 198 filed Danau Biru as southern **because the
+> drive to it started in Makassar.** A road is not a province. **Rule 88 said pin
+> each place to its island before scoring it; this adds: check the pin you
+> already have before arguing from a map in your head.**
+
+### ⭐ What the correction actually changes
+
+**Danau Biru was struck in pass 199 as collateral of the Toraja leg. It should
+not have been.** The verdict on Toraja stands untouched — **2–3 days for
+`Kolam Alam Tilanga 13` was never worth it** — but **Danau Biru is reachable from
+the Kendari base and always was.**
+
+**And it does not travel alone.** `Pulau Bintang Tolala 16` — *"a cluster of
+small islands, white sand"*, D8 · C8 — **is in the same regency.**
+
+| | |
+|---|---|
+| **Kendari → Kolaka Utara** | **249 km, 6–7 h** |
+| **What is there** | **`Pulau Bintang Tolala` 16** · **`Danau Biru Kolaka` 15.5** |
+| **Cost** | **2–3 days**, nothing else on the road |
+
+🔴 **Pass 198 priced this as "2 days from Kendari for one 15.5." It is 2–3 days
+for a 16 and a 15.5.** That is a materially different offer and the verdict
+should be re-taken on it, not inherited.
+
+### Where it ranks among the Kendari-side extras — last of five, but on the list
+
+| | | cost |
+|---|---|---|
+| **Banggai Laut** | `Pantai Oyama` **17** · `Pulau Bandang Besar` **16.5** | ⭐ **~1 day** — the night ferry is already being taken |
+| **Peleng** | `Danau Lemelu` **16** ⚠️ | ⭐ **~0–1 day** — the ferry is already being taken |
+| **Buton Tengah** | `Danau Maobu` **16** ⚠️ · `Pantai Labobo` **15.5** | already going to Buton |
+| **Muna Barat** | `Pulau Gala Kecil` **16.5** · `Pulau Indo` **15** | already going to Muna |
+| 🔴 **Kolaka Utara** | `Pulau Bintang Tolala` **16** · `Danau Biru` **15.5** | **2–3 dedicated days, nothing on the road** |
+
+**It is the most expensive of the five and the only one needing travel bought
+specifically for it. It is also no longer dead.**
+
+⚠️ **`Kolam Alam Tilanga` stays removed and the Toraja leg stays removed** —
+nothing in this correction touches either.
+
+**177 at 15+ · Sulawesi 52. No score changed; one place un-struck from the trip
+and returned to open.**
