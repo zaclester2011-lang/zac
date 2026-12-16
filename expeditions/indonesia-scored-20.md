@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **178 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7372,13 +7372,23 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Pasir Merah** *(Labengki, Konawe Utara)* ⚠️ · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
-### 15 — 33
+### 15 — 32
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 178**
+### **TOTAL: 177**
 
-### Below the bar, carried on Zac's instruction — 4
+### Below the bar, carried on Zac's instruction — 5
+
+**Kolam Alam Tilanga** *(Sarira, Makale Utara, Tana Toraja)* — **13.5**
+
+> Scored **Discovery 6 + Colour 7.5 = 13.5** in pass 151 and carried below the
+> bar on Zac's *"keep them both"*. **Removed in pass 191** when he cut Group 3,
+> **and restored in pass 193 on *"tilanga looks sooo good"*** — a planning
+> decision reversing, with the number unchanged. ⚠️ **Its Colour 7.5 rests on an
+> absence** — *"mata air jernih"* repeatedly and **nothing calling it
+> turquoise** — which is the weakest kind of Colour evidence in the file.
+
 
 **Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
 
@@ -7433,7 +7443,6 @@ mistake pass 120 made with Mokokawa.
 | Place | D | C | /20 | Set in |
 |---|---:|---:|---:|---|
 | Pulau Salando | 8.5 | 9 | 17.5 | 99, 119 |
-| Air Terjun Lagandang | 7 | 8 | 15 | 150 |
 | Laguna Mahumalalang | 8 | 9 | 17 | 36 |
 | Pulau Kayangan | 9 | 9 | 18 | 157, 158 |
 | Air Kiri | 8.5 | 8 | 16.5 | 156 |
@@ -16104,3 +16113,78 @@ island or only on the boats.**
 only what the catalogue claims about a place nobody is now visiting.
 
 **178 at 15+ · Sulawesi 53. No score changed; one row flagged.**
+
+---
+
+## PASS 193 — 🔄 THE SWAP: LAGANDANG OUT, TILANGA BACK. 🔴 HE KEPT THE LOWER SCORE, AND HE MAY BE RIGHT
+
+Zac: *"remove lagandang but tilanga looks sooo good."* **Both done, and the
+routing consequence is good news.**
+
+| | | |
+|---|---|---|
+| ❌ **`Air Terjun Lagandang` 15** | **removed from the catalogue** | band row and columns row both out |
+| ⭐ **`Kolam Alam Tilanga` 13.5** | **restored as a below-bar carry** | number unchanged — a planning decision reversing, not a re-score |
+
+**177 at 15+ · Sulawesi 52**, plus **5 carried below the bar.**
+
+### 🔴 He kept the weaker-evidenced of the two. Said plainly, because he asked for that.
+
+| | Discovery | Colour | |
+|---|---:|---:|---|
+| **Lagandang** *(removed)* | **7** | **8** | farm track impassable in the rains · half a km on foot · ***cukup curam*** descent · a 3–4 m pool · **three independent outlets leading with the colour**, one quoting a named visitor: *"airnya berwarna hijau ke biru-biruan dan sangat jernih"* |
+| **Tilanga** *(kept)* | **6** | **7.5** | ticketed · changing rooms · **on every Toraja listicle** · the draw in every source is the *belut masapi*, the eared eels |
+
+**Lagandang is higher on both columns and its colour evidence is among the
+better-sourced in the Sulawesi set.** By the scale, this swap is backwards.
+
+### ⚠️ And yet — his look is the right kind of evidence against this particular score
+
+**Tilanga's Colour 7.5 rests on an absence.** Pass 151's own words: *"mata air
+jernih", repeatedly — clear spring water, and **nothing calls it turquoise**.*
+**That is not an observation of the water. It is the observation that no Indonesian
+source used one word.**
+
+The file's own record on exactly this failure mode:
+
+> *Every pre-trip error was the same error, and they all ran the same way: **too
+> harsh, on one undated sentence.** Crowds at Preveli, one depth claim at
+> Elafonissi, three adjectives at Kourtaliotiko.*
+>
+> *The pre-Crete style is now **0 for 6 and wrong in one direction every time.***
+
+⭐ **`Kourtaliotiko` was cut pre-trip on *"spring-fed, dark, cold"*. Zac went and
+rated it Discovery 8.** Tilanga is spring-fed and its colour was dismissed by a
+missing adjective. **That is the same shape.**
+
+> **119. A score built on the absence of a word is the weakest score in the file,
+> and a photograph beats it.** An observation can be wrong; an absence is not
+> even an observation. **When Zac looks at a place whose Colour rests on
+> "nothing calls it turquoise", his look is the stronger evidence** — not because
+> he outranks the method, but because *nothing was measured in the first place.*
+
+**The 13.5 is NOT changed on a glance** — that would be the Elafonissi error
+running the other way. **What it needs is twenty minutes of actual research into
+Tilanga's water**, which no pass has done, because rule 72 stopped at Discovery 6
+and never came back. ⭐ **Offer that before the route is fixed.**
+
+### ⭐ The routing consequence, and it is the best thing in this pass
+
+**Tilanga is in Tana Toraja. Toraja back means the Makassar overland leg is back,
+and that means Lasusua is back.**
+
+| `Danau Biru Kolaka` **15.5** | |
+|---|---|
+| pass 191, with Group 3 empty | 249 km from Kendari — **a 12–14 h round trip** |
+| **pass 193, with Toraja restored** | ⭐ **51.8 km off Lasusua — 1 h 20** |
+
+**Rule 116 ran forwards in pass 191 and backwards here in one day.** The lake
+did not change twice; the route did.
+
+⚠️ **One thing the swap does cost: Enrekang is now a drive-through.** Lagandang
+was the stop that justified the Makassar → Enrekang → Toraja leg's first half.
+**The drive is now Makassar straight to Toraja for a single 13.5**, and that is
+a thinner case than it was this morning — **worth putting in front of him with
+the day count, not deciding for him.**
+
+**177 at 15+ · Sulawesi 52. One row removed, one carry restored.**

@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**178 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
+**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -20,8 +20,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **16.5** | 40 |
 | **16** | 33 |
 | **15.5** | 38 |
-| **15** | 33 |
-| **TOTAL** | **178** |
+| **15** | 32 |
+| **TOTAL** | **177** |
 
 ---
 
@@ -188,13 +188,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 33
+## 15 — 32
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
 - Air Terjun Hoko  —  *Kei Besar, Maluku Tenggara*
 - Air Terjun Kedebodu  —  *Ende*
-- Air Terjun Lagandang  —  *Bambapuang, Anggeraja, Enrekang*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Laumarang  —  *Central Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Limbong  —  *Samosir, N Sumatra*
 - Air Terjun Lodovavo  —  *Lembata*
@@ -224,8 +223,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Cinta  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Valu Beach  —  *Lautém, Timor-Leste*
 
-## Below the bar, carried on Zac's instruction — 4
+## Below the bar, carried on Zac's instruction — 5
 
+- **13.5** — Kolam Alam Tilanga  —  *Sarira, Makale Utara, Tana Toraja*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Kamumu  —  *Luwuk Utara, Banggai*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Moramo  —  *Desa Sumber Sari, Moramo, Konawe Selatan*  *(below 15; a planning decision, not a re-score)*
 - **13** — Danau Paisu Pok  —  *Luk Panenteng, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*

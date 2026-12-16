@@ -70,24 +70,31 @@ Paisu Pok is at Luk Panenteng on Peling; Tanjung Gundul is a further ferry south
 
 ---
 
-## Group 3 — South Sulawesi · ~~2~~ 0 — REMOVED
+## Group 3 — South Sulawesi · 1
 
-| Place | Score | Where | |
-|---|---:|---|---|
-| ~~Air Terjun Lagandang~~ | 15 | Bambapuang, Anggeraja, Enrekang | ❌ pass 191 |
-| ~~Kolam Alam Tilanga~~ | 13.5 | Sarira, Makale Utara, Tana Toraja | ❌ pass 191 |
+| Place | Score | Where |
+|---|---:|---|
+| **Kolam Alam Tilanga** | 13.5 † | Sarira, Makale Utara, Tana Toraja |
+| ~~Air Terjun Lagandang~~ | ~~15~~ | ❌ removed from the catalogue, pass 193 |
 
-❌ **Both removed on Zac's instruction — *"theres 2 kolam alang and air terjun
-lagandang which we dont need."*** The Makassar–Toraja overland leg goes with
-them.
+⭐ **Tilanga is back on Zac's *"tilanga looks sooo good"*; Lagandang is gone on
+the same message.** The group survives as one place.
 
-**`Kolam Alam Tilanga` is out of the catalogue too.** It sat below the bar at
-13.5 purely because he wanted to go; with the trip reason gone there is no
-reason to carry it. **`Air Terjun Lagandang` keeps its 15 in the catalogue** —
-it earned that on its own evidence — but it is not routed.
+🔴 **He kept the lower-scoring of the two, and the gap is real on both columns:**
+Lagandang was **D7 · C8** — a farm track impassable in the rains, half a km on
+foot, a steep descent, and **three independent outlets leading with the colour**
+*("hijau ke biru-biruan dan sangat jernih")*. Tilanga is **D6 · C7.5** —
+ticketed, changing rooms, on every Toraja listicle.
 
-🔴 **This decides `Danau Biru Kolaka` as well, and that is the open question.**
-See Group 6.
+⚠️ **But Tilanga's 7.5 rests on an absence, not an observation** — *"mata air
+jernih"* repeatedly and **nothing calling it turquoise.** That is the weakest
+kind of Colour evidence this file has, and the Crete record says the pre-trip
+style was **wrong in one direction six times out of six, always too harsh.**
+**His look is legitimate evidence against a score built on a missing word.**
+
+⭐ **The routing consequence is the good news: Toraja is back, so the Makassar
+overland leg is back, so `Danau Biru Kolaka` is cheap again** — 1 h 20 off
+Lasusua instead of a 12–14 hour round trip from Kendari. See Group 6.
 
 ---
 
@@ -171,7 +178,7 @@ Utara**, on the Kolaka border. Car park 200 m out, then hundreds of steps down.
 | **Lasusua** *(on the Toraja → Kendari drive)* | **51.8 km, ~1 h 20** |
 | **Kendari** *(if you fly straight in)* | **249 km, 6–7 h — a 12–14 h round trip** |
 
-**With Group 3 removed there is no Toraja drive, so there is no Lasusua.** The
+⭐ **RESTORED pass 193.** Tilanga is back, so Toraja is back, so **the Lasusua leg is back and Danau Biru is a 1 h 20 detour again.** The paragraph below applied only while Group 3 was empty:
 80-minute detour becomes a two-day round trip from Kendari for one lake at 15.5.
 **Rule 116: a place rescued by a route dies with that route.**
 
