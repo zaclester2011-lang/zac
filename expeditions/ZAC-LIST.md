@@ -1,12 +1,12 @@
 # Zac's Sulawesi list — the ones he wants
 
-**26 places.** Current as of pass 159, 2026-12-16. Scores are the catalogue's.
+**26 places.** Current as of pass 160, 2026-12-16. Scores are the catalogue's.
 
 | | Place | Where | |
 |---:|---|---|---|
 | **18** | **Pulau Kayangan** | *Sombori, Menui, Morowali* | |
 | **17.5** | **Laguna Tobelo** | *Labengki, Konawe Utara* | |
-| **17.5** | **Mauwang** | *location not yet established* | |
+| **17.5** | **Mauwang** | *Labengki, Lasolo, Konawe Utara* | |
 | **17** | **Air Terjun Tumburano** | *Wawonii, Konawe Kepulauan* | |
 | **17** | **Laguna Mahumalalang** | *Labengki — the Blue Lagoon* | |
 | **17** | **Gua Allo** | *Sombori, Morowali* | |

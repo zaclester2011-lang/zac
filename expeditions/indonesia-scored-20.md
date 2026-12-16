@@ -7348,7 +7348,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 17.5 — 8
 
-**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Mauwang** *(Sulawesi — location not yet established)* ⚠️ · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
+**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* · **Mauwang** *(Labengki, Lasolo, Konawe Utara)* · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
 
 ### 17 — 21
 
@@ -14363,3 +14363,25 @@ Cinta 15`.
 > judgement it is, and leave the question open on the row — **not to re-argue the
 > search.** He is working from something the Indonesian web does not have, which
 > this file has already seen four times this week.
+
+---
+
+## PASS 160 — MAUWANG PINNED TO LABENGKI, FLAG OFF
+
+Zac: ***"mauwang is in labengki."***
+
+`**Mauwang** *(Labengki, Lasolo, Konawe Utara)*` **17.5** — **region filled in,
+⚠️ removed**, exactly as pass 159 said would happen once he named the island.
+**Labengki's own administrative pin is now recorded too: *Kecamatan Lasolo*,
+Konawe Utara**, which no earlier pass had.
+
+**It is Labengki's sixth entry** — Laguna Tobelo 17.5, Laguna Mahumalalang 17,
+Twin Lagoon 16, Teluk Cinta 15, Gua Kolam Renang 15, and now Mauwang 17.5 —
+**and the joint-highest of them.**
+
+⚠️ **The one thing still open, and it is the same one Teluk Cinta carries:**
+nothing yet distinguishes Mauwang from the lagoons already listed. *Not
+asserted, not assumed — recorded, because six entries on one small island is
+where the file has been caught before.*
+
+**175 at 15+ · 177 rows · Sulawesi 48 · 18 flagged.**
