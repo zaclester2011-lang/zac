@@ -14661,3 +14661,49 @@ the group.** Three URLs tried — the PDF and two article pages —
 > Wisata*, `jadesta.kemenpar.go.id` is the primary source and it should be the
 > FIRST search, not the twelfth.** The same applies to a regency *Dinas
 > Pariwisata* inventory, which is what is still missing for Sombori.
+
+---
+
+## PASS 168 — 🔴 PASS 165 MISREAD HIM. THE LIST IS THE PLAN, NOT THE CATALOGUE
+
+Zac: ***"no i removed loads yesterday."*** **He is right and pass 165 is
+reverted.**
+
+**What he said in pass 165:** *"everything on my must do list is now the entire
+thing."* **Two readings, and pass 165 took the wrong one.**
+
+| | |
+|---|---|
+| ❌ **What pass 165 did** | Read it as *"my list should now contain everything that passed"* and **swelled the sheet from 26 names to 47** |
+| ✅ **What he meant** | *"My must-do list **is** the entire plan"* — nothing more to add. **The sheet is the trip** |
+
+🔴 **And the tell was already in the file.** He spent five days *removing* —
+**Kadadima 15.5, Patokan 16.5, Biluhu 16, Pusentasi 15, and the whole Togean
+block including Karina 15.5.** Pass 149 recorded that **the north arm, Gorontalo
+and West Sulawesi were empty on his sheet**, and pass 144 that **four places at
+17+ were absent from it.** **Pass 165 reversed five days of his decisions in one
+misread sentence**, and pass 165's own narrative even flagged the ambiguity and
+then picked the reading that contradicted everything he had done.
+
+**The list is back to his selection: 22 places on the sheet** — including the two
+he asked to be carried below the bar — **plus five of his own picks the scale
+does not carry** *(Biara, Laumarang, Kamumu, Piala, Moramo)*.
+
+⚠️ **One addition is marked rather than assumed:** `Laguna Sombori 16.5` came out
+of the pass-162 audit, **after his sheet was written.** It sits in the Sombori
+block he is certainly visiting, so it is on the list **with a note saying to
+strike it if he does not want it** — his call, not an inference.
+
+**Nothing was removed from the catalogue.** The twenty-one places at 15+ that
+are off the sheet stay in the index. **They are not the plan.**
+
+### Rule
+
+> **95. A sentence that could mean "add everything" or "this is everything" means
+> whichever one matches what he has been doing.** Pass 165 had **five days of
+> removals** sitting in the same file and still read an ambiguous line as an
+> instruction to adopt 21 places he had never listed — four of which earlier
+> passes had explicitly recorded as *absent from his sheet.* ⭐ **When an
+> instruction is ambiguous, the disambiguator is the user's recent behaviour, not
+> the sentence.** Flagging the ambiguity in the narrative is not a substitute for
+> picking the right reading.
