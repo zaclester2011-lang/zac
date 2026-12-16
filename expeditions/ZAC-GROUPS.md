@@ -149,26 +149,25 @@ beside it.
 
 ---
 
-## Group 6 — Kolaka · 1 — ⭐ REOPENED, and it is NOT the south
+## Group 6 — Kolaka · 1
 
 | Place | Score | Where |
 |---|---:|---|
 | **Danau Biru Kolaka** *(= Danau Matandahi)* | 15.5 | Desa Walasiho, Kecamatan Wawo, **Kolaka Utara** |
-| *also in the same regency, not on the list* | *16* | *`Pulau Bintang Tolala` — white sand, a cluster of small islands* |
 
-🔴 **Zac's correction, pass 200: Kolaka Utara is SULAWESI TENGGARA — Kendari's
-own province.** It was struck in pass 199 as part of "the south"; it never was.
-**`SULAWESI-FOLDER.md` has had it under *South East* the whole time**, with
-Bintang Tolala two rows above it.
+⭐ **Danau Biru only** — `Pulau Bintang Tolala 16` was raised as a pairing and
+Zac declined it, pass 203. **That removes the unpinned island and the four-hour
+fork in the exit drive with it.**
 
-⭐ **So it does not die with the Toraja leg. It is a Kendari-side excursion**, and
-it pairs: **249 km / 6–7 h from Kendari gets two places, 16 and 15.5**, not one.
+**Entered by air, exited toward Kendari — not a round trip:**
 
-⚠️ **Where it ranks among the Kendari extras — last of five, but on the list:**
-Banggai Laut *(Oyama 17 + Bandang Besar 16.5, ferry already taken)* · Peleng
-*(Lemelu 16, ferry already taken)* · Buton Tengah *(Maobu 16 + Labobo 15.5)* ·
-Muna Barat *(Gala Kecil 16.5 + Indo 15)* · **Kolaka Utara** *(Bintang Tolala 16
-+ Danau Biru 15.5, **2–3 dedicated days with nothing else on the road**)*.
+| | |
+|---|---|
+| **Day 1** | ✈ **Makassar 13:45 → Kolaka (KXB) 14:25**, Sriwijaya Air, Mon/Wed/Fri/Sun · then **~3 h** by road · overnight |
+| **Day 2** | **Danau Biru** in the morning — car park 200 m out, **hundreds of steps down** · then **6–7 h to Kendari** |
+
+**Two days, one place.** The drive out is the transfer to the Kendari base, not a
+return leg.
 
 ---
 

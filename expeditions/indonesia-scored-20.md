@@ -16787,3 +16787,42 @@ far cheaper than the 2–3 days of round-trip driving it was priced at two passe
 ago.
 
 **177 at 15+ · Sulawesi 52. No score changed.**
+
+---
+
+## PASS 203 — `Danau Biru` ALONE. BINTANG TOLALA DECLINED
+
+Zac: *"no just biru pls."* **`Pulau Bintang Tolala 16` was offered as a pairing
+in pass 200 and is not taken.** It stays in the catalogue at 16, unrouted.
+
+⭐ **This removes the two loose ends pass 202 raised**, both of which belonged to
+Bintang Tolala and not to the lake:
+
+| | |
+|---|---|
+| ⚪ **The unpinned island** | *"A cluster of small islands, white sand"* with no landing point, boat or port named — **no longer blocking anything** |
+| ⚪ **The four-hour fork in the exit drive** | **Gone.** The exit is now simply Danau Biru → Kendari, **6–7 h** |
+
+### The block, final
+
+| | |
+|---|---|
+| **Day 1** | ✈ **UPG 13:45 → KXB 14:25** *(Sriwijaya, Mon/Wed/Fri/Sun)* · **~3 h** by road · overnight in Kolaka Utara |
+| **Day 2** | **`Danau Biru Kolaka` 15.5** — car park 200 m out, **hundreds of steps down** · then **6–7 h to Kendari** |
+
+**Two days, one place at 15.5**, entered by a 40-minute flight and exited by the
+transfer to the Kendari base. ⭐ **Down from the 2–3 dedicated days of round-trip
+driving it was priced at three passes ago**, and the arithmetic has been in front
+of him at every step — **the decision is his and it is taken.**
+
+### Where the trip stands
+
+| | |
+|---|---|
+| **Places** | **25** — 21 above the bar |
+| **Entry** | Makassar → **Kolaka (KXB)** |
+| **Bases** | **Kolaka Utara 1 · Kendari 17 · Luwuk 7** |
+| **Exit** | **Luwuk → Jakarta** direct |
+| **Days** | **19–23** |
+
+**177 at 15+ · Sulawesi 52. No score changed; nothing added or removed.**
