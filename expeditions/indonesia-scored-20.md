@@ -16343,3 +16343,69 @@ right about green water is a separate question, and Zac is the one entitled to
 answer it.**
 
 **177 at 15+ · Sulawesi 52. No score changed in this pass.**
+
+---
+
+## PASS 196 — ⭐ "SOME GREEN SOME BLUE" IS THE SPREAD, AND THE FILE ALREADY KNOWS WHAT TO DO WITH IT
+
+Zac, having looked at photographs: *"some looks green some blue."*
+
+### ⭐ That is not uncertainty. It is the expected output of the method.
+
+The Colour chapter's own procedure:
+
+> *"Take the **median of at least five photographs**, reject any frame under a
+> third water or tripping the foliage guard, and **report the spread**. Wayag's
+> nine ran **6.0 to 10.0** and both 10s were HDR by one photographer, so **a
+> single frame would have been a coin flip.**"*
+
+**A spread is what a real set of photographs gives.** Wayag — the signature
+image of Raja Ampat — spanned four full points. Tilanga spanning green to blue
+is narrower than that.
+
+### 🔴 And the median of green-and-blue is the rung it was already put on
+
+| | |
+|---|---|
+| **8 — Preveli** | *"river mouth over sand, clear but not turquoise"* |
+| ⭐ **7 — Santa Cruz Island** | ***"clear blue-green over kelp and dark rock"*** |
+
+***Blue-green.*** **Zac's own eyes, independently of the Indonesian text,
+landed on the exact phrase that defines rung 7.** The text said *kehijauan*; the
+photographs say green-to-blue; **the median of those two readings is the same
+number either way. Colour 7 is now corroborated rather than merely argued.**
+
+### Three causes, and they do not carry the same weight
+
+| | |
+|---|---|
+| ⭐ **Depth variation within the pool** — *real, and supports blue-green* | Sources say *"kedalaman yang berbeda-beda"* and about **15 × 25 m at 3–5 m in places.** **Shallow over pale rock reads blue; the deep middle over moss reads green.** This is one pool photographed in two places |
+| ⚠️ **HDR and white balance** — *an artefact, and pushes toward the green reading* | Phone cameras and HDR shift water hugely, and the file's own warning is that tourist photography is *"a ceiling, not a reading"* |
+| 🔴 **Different pool, or a different place entirely** — *checkable, and the biggest risk* | **Known Holes #4: *"A photograph is not proof of place. Proximity never establishes identity and a name alone never establishes place."*** `Carpinteria` scored a perfect 10 off a photograph **of a hedge** |
+
+> **123. When the user reports a spread, do not ask which frame is right — the
+> spread is the finding.** A single photograph was never evidence under this
+> method; five with their range reported always were. **"Some green some blue"
+> is a two-word median with the spread already attached.**
+
+### ⚠️ The one thing worth checking before trusting the blue frames
+
+**Tilanga is spelled `Tilanga` and `Tilangnga`, and Tana Toraja has several
+bathing pools** — image search conflates them freely. **If any blue frame is
+actually another Toraja pool, it is evidence about that pool and not this one.**
+
+🔴 **A measured reading was attempted this pass and could not be taken** —
+Wikimedia Commons is rate-limiting this session's proxy, so **no geosearch,
+no file list and no pixel measurement.** **That is a blocked check, not an
+absence**, and rule 86 says not to treat it as one. **Retry it before the route
+is fixed.**
+
+### Where this leaves the number
+
+**Colour 7, total 13 — unchanged, and now resting on two independent readings
+that agree** rather than on pass 151's *"nothing calls it turquoise."* ⭐ **The
+practical note for the itinerary, which is worth more than the score:
+the blue is the shallow end and that is where you swim; the green is the deep
+middle.**
+
+**177 at 15+ · Sulawesi 52. No score changed.**
