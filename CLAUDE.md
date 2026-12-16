@@ -933,6 +933,40 @@ Paisu Pok stays counted.
   > pin the location before trusting the score; this adds: **and before trusting
   > the absence.**
 
+  🔴 **DESA LABENGKI WON A NATIONAL AWARD — pass 156, and it is a trajectory
+  finding on all four Labengki entries.** **ADWI 2024 top 50 of 6,016 tourism
+  villages**; the closing visitation on **10–11 October 2024 was closed by the
+  Menparekraf in person** *("destinasi yang luar biasa")*; one outlet reports
+  **Juara 1 in the *Desa Wisata Berkembang* category**, ⚠️ unverified and in
+  conflict with the top-50 reports; **visitor numbers rose sharply after the
+  17 November 2024 announcement**, no figures published; and **homestays and a
+  pier** were built for it. 523 residents (2021). ⭐ **That is the Piala
+  reasoning: a national award is a crowd signal, not an endorsement** — and with
+  the **Nirwana Resort** found in pass 154, **Labengki is a place with a
+  direction.** Tobelo 17.5, Mahumalalang 17, Twin Lagoon 16 and Swimming Pool
+  Cave 15 all sit under it. **No score moved; recorded so the next pass cannot
+  miss it.**
+
+  ⭐ **Pass 156 judged six Labengki-area spots and ADDED NONE** — every colour
+  reading rests on a single English operator page. **`Air Kiri` 16.5**
+  *(D8.5 · C8, and it is in **Sombori**, not Labengki — *air kiri* = the
+  freshwater spring on the **left** of the beach)* and **`Pantai Pasir Panjang`
+  ~15** *(D7, Colour unproven)* **are the two worth chasing.** **`Desa Labengki`
+  ~4** *(homestays, pier, award — rule 72, capped and stopped)*, **`Pantai Pasir
+  Merah` ~14** — 🔴 *one operator calling it "crystal-clear turquoise" against the
+  file's own Bone Kadea finding that **"pasir merah is iron-rich and dark"***
+  — and **`Puncak Kayangan 1 & 2` fails the gate: a summit, no water.** ⭐ **The
+  one Zac called "the best" is the one the scale cannot rank** — what you see from
+  it is **Sombori, the 18**, and a source calls the view *"very similar to Wayag
+  in Raja Ampat."* It goes in the itinerary as a fact, like the cave walk at
+  Niamembe.
+
+  > **88. When a region is sold as one package, its spot lists stop telling you
+  > which island anything is on.** Two of six names given as Labengki are Sombori
+  > and **a third, Puncak Kayangan, is claimed by both.** **Pin each spot to its
+  > island before scoring it** — Sombori's Discovery 9 and Labengki's
+  > award-winning village are five points apart.
+
   ⭐ **`Air Terjun Waeremat 15` is now the least certain entry in the file**:
   everything known about it comes from a single aggregator page with no height,
   trail or facilities, and every other search result returns a *different*

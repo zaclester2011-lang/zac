@@ -14021,3 +14021,129 @@ a fifth Labengki row** — the file has been burned twice this week by not askin
 > whose shape, colour or scale is best seen from height but whose water you can
 > swim in passes the gate**, and Teluk Cinta, Lake Matano's blue and Balos's
 > lagoon are all in that class. **Ask "can we get in" and stop there.**
+
+---
+
+## PASS 156 — SIX LABENGKI SPOTS SCORED. 🔴 TWO OF THEM ARE IN SOMBORI
+
+Zac: ***"score teluk cinta hearth lagoon, desa lambengki pantai pasir panjang
+air kri pantai pasir merah and the best one puncak kayangan 1 and 2 and all
+that area."*** **None of the six was in the index.** Rule 71 was run first and
+came back clean.
+
+### 🔴 Two corrections before any number
+
+1. ⭐ **"Air Kri" is `Air Kiri`, and it is in SOMBORI, not Labengki.** The name
+   comes from ***"mata air tawar yang muncul dari celah batu di sisi kiri
+   pantai"*** — a freshwater spring from a rock crevice on the **left** side of
+   the beach. *Kiri* means left. **Rule 78: read the name.**
+2. 🔴 **`Puncak Kayangan` is also given as Sombori** — *"one of the favorite
+   spots among hikers in Sombori"* — while an Indonesian page lists it among
+   **Labengki's** spots. ⚠️ **Sources conflict and it is not pinned.** Labengki
+   and Sombori sit an hour or two apart across the provincial boundary and
+   **the open trips sell them as one package, so the spot lists mix them.**
+   That is rule 67 waiting to happen again.
+
+### 🔴 The finding that matters most: Desa Labengki won a national award
+
+| | |
+|---|---|
+| **ADWI 2024** | **Top 50 of 6,016 tourism villages** nationally, announced May 2024 |
+| **The closing visitation** | **10–11 October 2024, closed by the Menparekraf in person**, who called it *"destinasi yang luar biasa"* |
+| ⚠️ **Possibly more** | One outlet reports **Juara 1 in the *Desa Wisata Berkembang* category.** **This conflicts with the top-50 reports and is unverified** |
+| 🔴 **The consequence** | After the 17 November 2024 announcement, **visitor numbers rose sharply**, domestic and foreign. **No figures published** |
+| **What was built for it** | ***Homestays, a pier***, and other supporting facilities |
+| **The village** | **523 residents (2021)**, mostly fishermen, on Labengki Kecil |
+
+> ⭐ **This is the Piala reasoning at full strength: *a national award is a crowd
+> signal, not an endorsement.*** And it is **a trajectory finding on all four
+> existing Labengki entries** — Tobelo 17.5, Mahumalalang 17, Twin Lagoon 16,
+> Swimming Pool Cave 15 — because the file's own rule says *a place being
+> marketed is about to get busier, so discount it now.* **Combined with the
+> Nirwana Resort found in pass 154, Labengki is a place with a direction.**
+> **No score moved tonight. It is recorded so the next pass cannot miss it.**
+
+### The six, judged
+
+| | Place | Where | D | C | /20 | |
+|---|---|---|---:|---:|---:|---|
+| 1 | **Teluk Cinta / Heart Lagoon** | Labengki | 7.5 | 7.5 | **15** | ⚠️ unchanged from pass 155; duplicate question still open |
+| 2 | **Desa Labengki** | Labengki Kecil | **~4** | — | **≤13** | ❌ **Rule 72: capped, stopped** |
+| 3 | **Pantai Pasir Panjang** | Labengki | 7 | 8? | **~15** | ⚠️ **Colour unproven** |
+| 4 | **Pantai Pasir Merah** | Labengki | 7 | **7** | **~14** | ❌ **Colour contested — see below** |
+| 5 | ⭐ **Air Kiri** | **Sombori** | **8.5** | 8 | ⭐ **16.5** | ⚠️ single-source colour |
+| 6 | **Puncak Kayangan 1 & 2** | **Sombori**? | — | — | **—** | 🔴 **Not water. Fails the gate** |
+
+**2 — Desa Labengki ~4.** A village of 523 with **homestays and a pier**, a
+national-award *Desa Wisata*, and visitors rising sharply. Access band 1,
+*somebody sells this place.* Build 3. **At Discovery 4 even a perfect 9 gives
+13**, so Colour was not researched. **Not added.**
+
+**3 — Pantai Pasir Panjang, Discovery 7.** **500–700 m of white sand** *(sources
+disagree on the length)*, *"crystal-clear and safe for swimming"*, snorkelling
+*"in several spots to see small fish and coral reefs."* Nothing built reported.
+🔴 **Colour is one adjective from one English operator page** — and the file says
+*discount operators, all of them say turquoise.* White sand plus clear water is
+the right physics, so **8 is the likely value and it is not evidenced.** ⚠️ **And
+a duplicate risk: the same site carries "Tukoh Kuley, the Long White-Sand Beach
+in Labengki"** — which may be this beach under another name.
+
+**4 — Pantai Pasir Merah, and the catalogue already has a prior.** The page says
+*"the reddish sand blends beautifully with the crystal-clear turquoise sea."*
+**The catalogue's own finding, from the Bone Kadea entry, says the opposite:
+*"pasir merah is iron-rich and dark"*, and *"the Colour physics needs sunlight
+returning off pale sand"* — Balos's 9.5 is pale **shell** carbonate, not iron.**
+🔴 **One operator adjective against the file's own physics. Colour 7 pending a
+dated Indonesian source calling this specific water *hijau toska*.** Its icon is
+two bent coconut palms and it is *"one of the best sunset spots in Labengki"* —
+which is also a gathering signal. **~14. Not added.**
+
+**5 — Air Kiri 16.5 and it is the best of the six.** *"The water is clear, the
+sand is soft"*, **white sand**, snorkelling *"rich and full of colorful fish and
+coral reefs"*, and Indonesian sources say ***"pantainya masih sangat alami."***
+**Discovery 8.5** rests on Sombori's own well-evidenced profile — *no
+accommodation, shop or fee on the islands, two boat legs from a regional
+airport, 7,234 visitors in 2021* — minus the half point for being a named stop on
+the packaged trip, the same discount pass 36 gave Mahumalalang. ⭐ **The
+freshwater spring is the adventure fact, not a number** — the Niamembe treatment:
+*"you can wash your face or bathe in fresh water"* at a sea beach.
+
+**6 — Puncak Kayangan: the one he called the best is the one the scale cannot
+rank.** *"Puncak Kayangan 2 is slightly higher and offers a different
+perspective."* *"From the top, you can see a panorama of coral islets and vast
+blue seas. **The view is very similar to Wayag in Raja Ampat.**"* *"It takes a
+bit of effort to hike to the top, but it's all worth it."*
+
+> **It is a summit. There is no water on it, so it fails the gate and gets no
+> number** — and that is **not** a judgement about whether to go. ⭐ **What you see
+> from it is Sombori, the 18**, exactly as Kimaboe is the view of the three
+> lagoons. **It goes in the itinerary as a fact about the day, in the same place
+> the file keeps the cave walk at Niamembe and the jumping rock at Seitan.**
+> *Wayag is the other 18 in this catalogue, and a source comparing the view to
+> it is the strongest thing said about any Labengki–Sombori viewpoint.*
+
+### ⚠️ Nothing is added to the index tonight
+
+**Every colour reading above rests on a single English-language operator page**,
+and the one Indonesian source family behind it may be the same text. The file has
+paid for this three times — **Bawe**, **Vundwe**, and **Pulau California**, which
+carried a 15 the file says it never earned. ⭐ **Air Kiri 16.5 and Pasir Panjang
+~15 are the two worth chasing**; both need a dated Indonesian source on the water
+before they become rows.
+
+⭐ **And a fifth Pasir Timbul.** This page names one at Labengki. The index holds
+**Pasir Timbul 16** *(Mansuar)*, **Pasir Timbul Nain 15.5** *(Minahasa Utara)* and
+**Pasir Timbul Rangko 15** *(Labuan Bajo)*, and pass 149 found a **fourth** in the
+Togeans. **The phrase is a common noun — *a sandbar that surfaces at low tide* —
+and it will keep arriving.**
+
+### Rule
+
+> **88. When a region is sold as one package, its spot lists stop telling you
+> which island anything is on.** Two of the six names Zac gave as Labengki are
+> Sombori, and **a third, Puncak Kayangan, is claimed by both.** The open trip
+> markets Labengki–Sombori as a single four-day product, so every listicle mixes
+> them — and the catalogue already keeps them **in different provinces.** **Pin
+> each spot to its island before scoring it**, because Sombori's Discovery 9 and
+> Labengki's award-winning village are five points apart and a mixed list hides
+> which one a place inherits.
