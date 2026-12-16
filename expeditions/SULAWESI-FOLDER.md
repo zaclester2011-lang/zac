@@ -39,7 +39,7 @@
 | **15** | **Danau Moko** | *Tongkuno, Muna* | — | — | ⚠️ |
 | **15** | **Danau Ubur-Ubur Lohia** | *Muna* | — | — |  |
 | **15** | **Pulau Indo** | *Tiworo, Muna Barat* | — | — |  |
-| **15** | **Swimming Pool Cave** | *Labengki Kecil* | — | — |  |
+| **15** | **Goa Kolam Renang** *(Swimming Pool Cave)* | *Labengki Kecil* | — | — |  |
 | **15** | **Teluk Cinta** | *Labengki, Konawe Utara* | 7.5 | 7.5 | ⚠️ |
 
 

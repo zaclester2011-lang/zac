@@ -30,7 +30,7 @@ joint-highest score.
 | **17** | **Laguna Mahumalalang** | **8** | **9** | ⭐ **The best-evidenced Colour in the whole catalogue** — *"hijau toska"*, fish visible from the surface, sand bottom at the shallow edges, **6–8 m deep across 150 m**. Also **Blue Lagoon · Green Lagoon · Danau Mahumalalang · Danau Biru Wolo** — five names, one lagoon. ⏰ **Best 10:00–13:00.** 🌊 Tidal. **13 min by boat from Labengki Kecil, then a climb over sharp coral — strong footwear** |
 | **16** | **Twin Lagoon** | — | — | Two karst basins of *"clear, bluish-green water"* split by a rock ridge, boat-only, 15 min from the Blue Lagoon |
 | **15** | **Teluk Cinta** | **7.5** | **7.5** | ⚠️ The heart-shaped bay. **Sheltered, calmer, *"enak buat berenang santai"***; a first-hand *"begitu masuk air, yang paling cepat terasa itu kejernihan"*. **The heart only reads from the hill or a drone.** ⚠️ Nothing yet proves it is a different water from the three lagoons |
-| **15** | **Gua Kolam Renang** | — | — | *Swimming Pool Cave*, Labengki Kecil. Snorkelling Rp 20k |
+| **15** | **Goa Kolam Renang** | — | — | *Swimming Pool Cave*, Labengki Kecil. Snorkelling Rp 20k |
 
 ---
 

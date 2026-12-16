@@ -109,7 +109,7 @@ places it passes.
 | ⭐ **Laguna Mahumalalang** *(Labengki)* | **17** | |
 | **Twin Lagoon** *(Labengki)* | 16 | |
 | **Goa Berlian** *(Sombori)* | 15.5 | Carried as conditional in pass 99 — check on the ground |
-| **Swimming Pool Cave** *(Labengki Kecil)* | 15 | |
+| **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* | 15 | |
 
 **Sleep on Labengki** in the beach huts, or aboard. **Four of Sulawesi's ten 17+
 places in one boat trip** is the reason this leg is five days and not three.

@@ -22,7 +22,7 @@ all match his own counts.
 | 8 | Twin Lagoon | 16 | Labengki |
 | 9 | Goa Berlian | 15.5 | Sombori |
 | 10 | Pantai Pasir Merah | 15.5 | Labengki |
-| 11 | Swimming Pool Cave *(Goa Kolam Renang)* | 15 | Labengki Kecil |
+| 11 | Goa Kolam Renang *(Swimming Pool Cave)* | 15 | Labengki Kecil |
 | 12 | Teluk Cinta | 15 | Labengki |
 | ~~—~~ | ~~Laguna Sombori~~ — **REMOVED pass 181** | *—* | *Sombori* |
 

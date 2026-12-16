@@ -39,7 +39,7 @@
    · ⚠️ crocodile flag · the resident turtle
 21. **15 — Danau Ubur-Ubur Lohia** · Muna
    · **2 km through dense forest and an extreme climb** · stingless jellyfish
-22. **15 — Swimming Pool Cave** *(you wrote it as Gua Kolam Renang)* · Labengki Kecil
+22. **15 — Goa Kolam Renang** *(Swimming Pool Cave)* · Labengki Kecil
    · Labengki Kecil
 23. **15 — Teluk Cinta** · Labengki, Konawe Utara
    · the heart-shaped bay — **the shape only reads from the hill or a drone**

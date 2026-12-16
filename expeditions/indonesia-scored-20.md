@@ -7374,7 +7374,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 15 — 33
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Swimming Pool Cave** *(Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Lagandang** *(Bambapuang, Anggeraja, Enrekang)* ⚠️ · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
 ### **TOTAL: 178**
 
@@ -15530,3 +15530,37 @@ on the whole list. It is on there by his decision, which rule 100 allows — but
 seven places hang off one flight and five of them are 15.5 or less.
 
 **178 at 15+ · Sulawesi 54. No score changed; three transcription errors fixed.**
+
+---
+
+## PASS 184 — `Swimming Pool Cave` → `Goa Kolam Renang` *(Swimming Pool Cave)*
+
+On his instruction. **The Indonesian name leads, the English sits in brackets.**
+That is the right way round: it is the name the boatmen use, and the English was
+only ever a translation the catalogue adopted.
+
+**Renamed in seven places:** the master index row, `ZAC-GROUPS.md`,
+`SULAWESI-FOLDER.md`, `sulawesi.md`, `ZAC-LIST.md`, `LABENGKI-SOMBORI.md` *(which
+also had it as `Gua` — standardised to his spelling, `Goa`)*, and the grouped PDF.
+`INDONESIA-15PLUS.md` and the CSV regenerate from the index.
+
+⭐ **The pass narratives were left exactly as written.** A pass is a record of
+what was found and when; renaming a place inside one rewrites the evidence. **The
+index is what gets renamed — the history is not.**
+
+> **109. Rename the authority, not the archive.** When a place changes name,
+> change the master index and every live document that plans from it. **Leave the
+> dated pass narratives alone**, and leave superseded itineraries alone, so the
+> trail from old evidence to current name stays readable.
+
+⚠️ Two superseded documents still carry the old name and are **deliberately not
+touched**: `indonesia-2027.md` *(old /30 scores)* and
+`wild-frontiers-indonesia.md`.
+
+⭐ **Rule 71 again, from the other end.** *Goa / gua / danau / telaga* are used
+interchangeably in Indonesian sources, which is why `Danau Maobu` and `Goa Maobu`
+turned out to be one water. Here the same looseness meant **the catalogue held
+`Swimming Pool Cave`, `Gua Kolam Renang` and `Goa Kolam Renang` across three live
+files for the same cave.** One spelling now, his.
+
+**178 at 15+ · Sulawesi 54. No score changed.**

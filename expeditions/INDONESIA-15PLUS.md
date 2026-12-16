@@ -206,6 +206,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Weekacura  —  *Wewewa Timur, Sumba Barat Daya*
 - Danau Moko  —  *Tongkuno, Muna*  ⚠️ **flagged — see the pass that scored it**
 - Danau Ubur-Ubur Lohia  —  *Muna*
+- Goa Kolam Renang  —  *Swimming Pool Cave, Labengki Kecil*
 - Jikumerasa tidal lake  —  *Buru, Maluku*
 - Leuwi Tonjong  —  *Tasikmalaya, West Java*
 - Mulut Seribu  —  *Rote Ndao*
@@ -220,7 +221,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Bitila  —  *Boalemo, Gorontalo*
 - Pulau Indo  —  *Tiworo, Muna Barat*
 - Pulau Temawan  —  *Anambas, Kep. Riau*
-- Swimming Pool Cave  —  *Labengki Kecil*
 - Teluk Cinta  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Valu Beach  —  *Lautém, Timor-Leste*
 
