@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
+**179 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -17,11 +17,11 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 8 |
 | **17** | 21 |
-| **16.5** | 40 |
+| **16.5** | 41 |
 | **16** | 33 |
-| **15.5** | 37 |
+| **15.5** | 38 |
 | **15** | 33 |
-| **TOTAL** | **177** |
+| **TOTAL** | **179** |
 
 ---
 
@@ -68,7 +68,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben Kecil  —  *Yeben, Raja Ampat*
 
-## 16.5 — 40
+## 16.5 — 41
 
 - Air Kiri  —  *Sombori, Menui, Morowali*  ⚠️ **flagged — see the pass that scored it**
 - Atauro  —  *Atauro, Timor-Leste*
@@ -87,6 +87,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Komang  —  *Enggano, Bengkulu*
 - Pantai Metro / Madwaer  —  *Pulau Kisar*
 - Pantai Oirata  —  *Pulau Kisar*
+- Pantai Pasir Panjang  —  *Labengki Besar, Konawe Utara*
 - Pantai Sembunyi  —  *Tanjung Boina, Saumlaki, Tanimbar*
 - Pantai Tutu  —  *Babar, by Pantai Nama*
 - Pulau Aiwai  —  *Poom, Kepulauan Yapen*
@@ -147,7 +148,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Tanjung Kunyit  —  *Kotabaru*
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 37
+## 15.5 — 38
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
@@ -169,6 +170,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pantai Labobo  —  *Buton Tengah*
 - Pantai Lakadao  —  *Buton Selatan*
 - Pantai Lambu / Pink Lambu  —  *Bima*
+- Pantai Pasir Merah  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Pantai Tolanamon  —  *Inaoe, Rote Ndao*
 - Pantai Tolundadu  —  *Bolsel, N Sulawesi*
 - Pantai Tonweru  —  *Pulau Moa*
