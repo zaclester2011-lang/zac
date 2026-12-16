@@ -16946,3 +16946,76 @@ real *(Paila→Piala, Air Kri→Air Kiri, Samporano→Samparona, Tirta Rumba→T
 Rimba)*. **It needs the island or the regency, or it stays unfindable.**
 
 **177 at 15+ · Sulawesi 52. Nothing added.**
+
+---
+
+## PASS 206 — 🔬 ALL NINE BUTON / BAUBAU WATERFALLS SCORED. ⚠️ ONE REACHES 15 AND IT IS UNPROVEN
+
+Zac: *"Score all 9."* **Done. None is added. A tenth turned up during the
+research and is the better find.**
+
+### The ranking
+
+| | | | D | C | | |
+|---|---|---|---:|---:|---:|---|
+| **1** | ⚠️ **`Air Terjun Kalata`** | Suka Maju, **Wolowa, Buton** | **7.5** | *7.5* | **~15** | the only one that reaches the bar, **and its Colour is unproven** |
+| **2** | 🔴 **`Air Terjun Lagawuna`** | Karya Baru, Sorawolio, Baubau | **8** | *?* | **gate unproven** | **the best arrival on the list and no source mentions a pool** |
+| **3** | **`Air Terjun Samparona`** | Kaisabu Baru, Sorawolio, Baubau | 7 | *7* | ~14 | scored pass 204 |
+| **4** | ⭐ **`Air Terjun Kogawuna`** | Limbo Bungi, Kokalukuna, Baubau | 6 | *7.5* | ~13.5 | **not on the original nine — found this pass** |
+| **5** | **`Air Terjun Kabura-Burana`** | Lawela Selatan, Batauga, **Buton Selatan** | 5 | **8** | ~13 | the only **colour word** in the set |
+| **6** | **`Air Terjun Mumbula`** | Waoleona, Lasalimu, Buton | 6 | *7* | ~13 | |
+| **7** | **`Air Terjun Tirta Rimba`** | Kokalukuna, Baubau | 4.5 | — | ~12.5 | scored pass 204 |
+| **8** | **`Air Terjun Tiga Menara`** | **inside the Tirta Rimba park** | 4.5 | — | ~12 | |
+| **9** | **`Air Terjun Kampurui`** | **under the Tirta Rimba bridge** | 4 | — | ~11.5 | |
+| **—** | ⚫ **`Air Terjun Lapangan`** | Kaweli, Kapontori, Buton | — | — | **unscorable** | **nothing found at all** |
+
+*Italic Colour figures are estimates with no colour word behind them.*
+
+### The three that matter
+
+🔴 **`Kalata` ~15 — and it is exactly the Elafonissi risk.** Two tiers, and the
+pool under the first is ***deep, ringed by steep limestone walls*** — physically
+the `Seitan Limania` shape. Access is real: *"jalan belum memadai"*, **~1 km by
+motorbike**, cars park far back in a teak wood, then a **narrow slippery path**.
+**Discovery 7.5.** ⚠️ **But no source names a colour**, so the 7.5 is a guess
+placed by physics, and **it is a Desa Wisata on jadesta *(Suka Maju)* with Trans
+TV and Kompas coverage** — the register that has cost two places their scores in
+this file. **~15 is the ceiling, not a finding.**
+
+🔴 **`Lagawuna` has the best arrival in the entire set and may fail the water
+gate.** **20–24 km from Baubau, then ~4 km on foot**, *"medan yang dilalui
+tidaklah mudah"*, Rp 10,000. **That is eight times Lagandang's walk** and
+**Discovery 8** — higher than anything else here. **But: *"Hasil pencarian tidak
+menyebut adanya kolam berenang di Air Terjun Lagawuna."*** No pool in any
+source. **No pool, no entry — the Kelimutu clause.** ⚠️ **Absence of evidence,
+not evidence of absence (rule 61). If it has a pool it is ~15–16. Unresolved.**
+
+⭐ **`Air Terjun Kogawuna` was not on the list and is the better prospect than
+most of it.** Limbo Bungi, Kokalukuna, Baubau — **every tier has its own natural
+pool, formed by limestone deposits**, 100 m from the car park. **That is the
+`Air Terjun Mokokawa` shape** *(turquoise pool over limestone terraces, 16)*.
+**Discovery 6 kills it** — 100 m from parking — but the water is the most
+promising described anywhere in this set.
+
+### What the set shows
+
+- 🔴 **Three of the nine are the same place.** `Tirta Rimba`, `Tiga Menara`
+  *(metres behind it)* and `Kampurui` *(under its bridge)* are **all inside the
+  Taman Wisata Tirta Rimba** — one managed park scored three times. **Rule 71
+  again: check on the water, not the name.**
+- ⚠️ **`Kabura-Burana` has the only colour word — *"jernih berwarna hijau
+  tosca"*** — but it is **one 2018 blog**, and the pools are ***dibendung
+  pengelola***, **dammed by the managers.** A built pool is Build 2+ whatever
+  colour it is. Being promoted hard by **Dispar Buton Selatan**.
+- ⚫ **Only one of the nine, `Kabura-Burana`, has any colour evidence at all.**
+
+> **131. Scoring a region's whole list prices its best place honestly.** Nine
+> waterfalls, and the two worth anything are the one nobody writes about
+> *(Lagawuna)* and the one whose pool might not exist *(the same place)*. **The
+> three that dominate the listicles are one park.**
+
+🔴 **Nothing added. Nothing reaches 15 on evidence.** ⭐ **Buton is already on
+the route for `Pantai Lakadao 15.5`** — so if Kalata or Lagawuna is wanted it is
+a trip decision under rule 100, and **Lagawuna needs its pool confirmed first.**
+
+**177 at 15+ · Sulawesi 52. Nothing added.**
