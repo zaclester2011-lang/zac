@@ -16894,3 +16894,55 @@ already on the route for `Pantai Lakadao 15.5` — so if either is wanted it is 
 trip decision, not a score one, and rule 100 allows that.
 
 **177 at 15+ · Sulawesi 52. Nothing added.**
+
+---
+
+## PASS 205 — ⚠️ "PELANGA" IS NOT A PELANGI. ⭐ AND THE BAUBAU LIST HOLDS A BETTER PROSPECT THAN EITHER SCORE
+
+Zac: *"None of them."* **All four `Pelangi` candidates rejected, so the name is
+something else.** Pass 204's guess was wrong and the right move was to stop
+guessing spellings and **read the region's own waterfall list instead.**
+
+### Every waterfall found on Buton and at Baubau
+
+| | | |
+|---|---|---|
+| ⭐ **`Air Terjun Lagawuna`** | Karya Baru, **Sorawolio, Baubau** | 🔴 **24 km from the centre, then ~4 km ON FOOT** |
+| `Air Terjun Samparona` | Kaisabu, Sorawolio, Baubau | **~14** — scored pass 204. 13 km out, ~30 m |
+| `Air Terjun Tirta Rimba` | Kokalukuna, Baubau | **~12.5** — scored pass 204. Next to *Pemandian Bungi* |
+| `Air Terjun Tiga Menara` | **directly behind Tirta Rimba** | ~25 m, three separate spots |
+| `Air Terjun Kampurui` | Kokalukuna, Baubau | ~10 m above the riverbed |
+| `Air Terjun Kabura-Burana` | Batauga, **Buton Selatan** | |
+| `Air Terjun Kalata` | Suka Maju, Wolowa, Buton | |
+| `Air Terjun Mumbula` | Waoleona, Lasalimu, Buton | |
+| `Air Terjun Lapangan` | Kaweli, Kapontori, Buton | ⚠️ **the nearest thing to "Pelanga" by letters, and it is not close** |
+
+*A 2016 Jelajah Sultra list adds unverified names: Winning Kabungka,
+Kandawudawuna, Wakapasi, Wondowolio (Buton); Cumburambalo, Wawoncuna, Wakawea
+(Buton Utara).*
+
+### ⭐ `Air Terjun Lagawuna` is the one to look at
+
+**24 km from Baubau and then about four kilometres on foot.** That is **four
+times Lagandang's half-kilometre walk** and it is **the only entry on this list
+whose arrival costs anything.** Samparona's rattan ropes are good; **4 km in is
+a different order of thing.**
+
+🔴 **Not scored** — no colour, no pool, no depth found, and this pass did not
+research it. **It is the strongest unexamined lead on Buton**, which the route
+already visits for `Pantai Lakadao 15.5`.
+
+> **130. When a name will not resolve, stop guessing it and enumerate the
+> region.** Pass 204 tried `Pelanga`, `Pelangga` and four `Pelangi` falls across
+> two provinces and got nowhere. **One search for "waterfalls in Baubau and
+> Buton" produced nine names and a better prospect than either place that had
+> been scored.** Ask what is *there*, not what the word might be.
+
+### Still unresolved
+
+**No waterfall on Buton or at Baubau is called anything like `Pelanga`.** ⭐
+**Rule 61 still applies** — four names this session looked like typos and were
+real *(Paila→Piala, Air Kri→Air Kiri, Samporano→Samparona, Tirta Rumba→Tirta
+Rimba)*. **It needs the island or the regency, or it stays unfindable.**
+
+**177 at 15+ · Sulawesi 52. Nothing added.**
