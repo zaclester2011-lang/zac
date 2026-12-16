@@ -15925,3 +15925,92 @@ route to it found in any source.**
 front of him with what each one costs from a stop he is already making.
 
 **178 at 15+ · Sulawesi 54. No score changed, no row added or removed.**
+
+---
+
+## PASS 190 — ❓ "DO WE NEED THE SOUTH" — NO, AND IT IS THE WEAKEST BLOCK BY FOUR TIMES
+
+**The south is Groups 3 and 6**, which is blocks 1–2 of the day plan: the
+Makassar → Enrekang → Toraja → Palopo → Lasusua → Kolaka → Kendari drive.
+
+### The arithmetic
+
+| block | days | places | **above the bar** | best | **above-bar per day** |
+|---|---:|---:|---:|---:|---:|
+| **The south** | **5–6** | 3 | **2** | **15.5** | 🔴 **0.33** |
+| Kendari | 9–11 | 17 | 16 | **18** | **1.45** |
+| Luwuk arm *(as costed p188)* | 8–10 | 7 | 4 | 17 | 0.40 |
+| Luwuk arm *(with p189's three)* | 8–10 | **10** | **7** | 17 | **0.70** |
+
+🔴 **Five to six days for three places, two above the bar, best of them 15.5.**
+Kendari returns **more than four times** as much per day. **Pass 188 pointed at
+the Luwuk arm as the expensive one and that was wrong** — the south is half the
+value of Luwuk even before pass 189's three places are counted.
+
+### ⭐ The three stand or fall together, and that is the whole decision
+
+`Danau Biru Kolaka 15.5` is only cheap **because of the drive** — **1 h 20 off
+Lasusua** against **6–7 h each way from Kendari**. Cut the drive and it reverts to
+a 12–14 hour round trip for one lake, which ends it. **So this is one decision
+about a 5–6 day block, not three decisions about three places.**
+
+> **116. A place rescued by a route dies with that route.** Rule 112 said the
+> same place costs differently depending on how you arrive. **The corollary is
+> that it cannot be re-decided separately** — Danau Biru is not a place on the
+> list, it is a feature of the drive.
+
+### If it goes
+
+**Fly Makassar → Kendari** *(AirAsia, 2× daily)*. **Two bases instead of three,
+5–6 days freed, and no overland leg at all.** What those days buy, every one of
+it on a ferry or road already in the plan:
+
+| | |
+|---|---|
+| **Banggai Laut** — already on the night ferry | `Pantai Oyama` **17** · `Pulau Bandang Besar` **16.5** |
+| **Peleng** — already on the Paisu Pok ferry | `Danau Lemelu` **16** ⚠️ |
+| **Muna Barat** | `Pulau Gala Kecil` **16.5** |
+| **Buton Tengah** | `Danau Maobu` **16** ⚠️ · `Pantai Labobo` **15.5** |
+
+**Three at 16.5–17 for roughly the days the south was eating.**
+
+### ⚠️ But the south's best place is not in the south block at all
+
+**`Pulau Harapan 16.5` = `Pulau Libukang`**, Jeneponto — **South Sulawesi's
+highest entry, and it is not on his 27.**
+
+| | |
+|---|---|
+| Makassar → Jeneponto | **90–95 km, 1 h 5 – 2 h** by road via Gowa and Takalar |
+| Mallasoro → the island | **15–20 minutes** by boat |
+| Season | ⚠️ the crossing's constraint is ***musim barat***, the west monsoon |
+
+**One day out of the arrival airport, and it outscores all three current southern
+places.** So the honest version of the answer is **not "cut the south" but "the
+south is one day, not six."**
+
+🔴 **Two things to check before it is added, and they point opposite ways to the
+16.5:**
+
+1. **It is a registered *Desa Wisata*** — `jadesta.kemenpar.go.id/desa/pulau_libukang_pulau_harapan`.
+   **That is the register that cost `Pantai Meleura` its score** *(Discovery 4.5,
+   pass 138)*.
+2. 🔴 **The boats across are villagers' seaweed boats** — *"perahu milik warga
+   yang juga dipakai untuk mengangkut rumput laut."* Good for Discovery, **bad
+   for Colour**: the Colour ladder puts `Uzi` at **5** for *"mangrove and seaweed
+   farming."*
+
+**Researched properly, 16.5 may not hold.** Flagged, not scored.
+
+### ⚠️ And the argument the scale cannot make
+
+**Toraja is a major cultural destination** — tongkonan, the funeral rites, the
+cliff graves. **None of that is water and none of it is scored here.**
+`Kolam Alam Tilanga` is already recorded as *ticketed, changing rooms, on every
+Toraja listicle, and the draw is the eared eels, not the water* — carried below
+the bar at 13.5 on his instruction.
+
+**If the south stays for Toraja itself, that is a real reason and the file
+cannot see it.** It is just not a reason the water gives.
+
+**178 at 15+ · Sulawesi 54. No score changed, nothing added or removed.**
