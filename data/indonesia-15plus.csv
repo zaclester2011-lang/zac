@@ -1,7 +1,7 @@
 score,place,region,group,discovery,colour,flagged,blocked
 18,Jaco Island,"Lautém, Timor-Leste",Nusa Tenggara,,,,
-18,Laguna Sombori,"Rumah Nenek Endong, Menui, Morowali",Sulawesi,,,FLAG,
 18,Padaido,"Biak Numfor, Papua",Papua,,,,
+18,Pulau Kayangan,"Sombori, Menui, Morowali",Sulawesi,9,9,FLAG,
 18,Wayag,Raja Ampat,Papua,,,FLAG,
 18,Widi,"Gane Timur Selatan, Halmahera Selatan",Maluku,,,FLAG,
 17.5,Balbulol,"Misool, Raja Ampat",Papua,,,,

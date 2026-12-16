@@ -7344,7 +7344,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 18 — 5
 
-**Jaco Island** *(Lautém, Timor-Leste)* · **Laguna Sombori** *(Rumah Nenek Endong, Menui, Morowali)* ⚠️ · **Padaido** *(Biak Numfor, Papua)* · **Wayag** *(Raja Ampat)* ⚠️ · **Widi** *(Gane Timur Selatan, Halmahera Selatan)* ⚠️
+**Jaco Island** *(Lautém, Timor-Leste)* · **Padaido** *(Biak Numfor, Papua)* · **Pulau Kayangan** *(Sombori, Menui, Morowali)* ⚠️ · **Wayag** *(Raja Ampat)* ⚠️ · **Widi** *(Gane Timur Selatan, Halmahera Selatan)* ⚠️
 
 ### 17.5 — 7
 
@@ -7405,6 +7405,7 @@ mistake pass 120 made with Mokokawa.
 | Pulau Salando | 8.5 | 9 | 17.5 | 99, 119 |
 | Air Terjun Lagandang | 7 | 8 | 15 | 150 |
 | Laguna Mahumalalang | 8 | 9 | 17 | 36 |
+| Pulau Kayangan | 9 | 9 | 18 | 157, 158 |
 | Air Kiri | 8.5 | 8 | 16.5 | 156 |
 | Teluk Cinta | 7.5 | 7.5 | 15 | 155 |
 | Batu Dinding | 9 | 7.5 | 16.5 | 117 |
@@ -14239,3 +14240,87 @@ and it stays flagged until it is answered.*
 > of water has not actually passed its own gate.** ⭐ **Check every entry named
 > after an island, a group or a regency** — `Sombori`, `Wayag`, `Widi`, `Jaco`,
 > `Misali`, `Tumbatu`, `Atauro` — **and ask which water each one means.**
+
+---
+
+## PASS 158 — THE 18 IS `PULAU KAYANGAN`. ⚠️ "MAUWANG" IS UNFINDABLE
+
+Zac: ***"Katangan is the 18 and add aswell mauwang then show the whole Sulawesi
+folder with the current showings."***
+
+### ✅ The 18 is renamed — and he picked the one the evidence favoured
+
+⚠️ **Read as "Kayangan".** *"Katangan"* returns **nothing** — not in the
+catalogue, not in two Indonesian searches. **Pulau Kayangan is the candidate
+pass 157 raised one message earlier as the rival to Laguna Sombori**, so the
+letters and the context both point the same way. **If this is wrong, say so and
+it reverts in one edit.**
+
+⭐ **He chose the better-evidenced of the two, and that is worth saying.** Pass
+157 flagged the rename to *Laguna Sombori* precisely because **Kayangan has
+water-level swim evidence and the lagoon has none**: ***"perairan dangkal yang
+aman untuk berenang, bermain air, dan snorkeling bagi pemula."***
+
+**`Sombori 18` → `Laguna Sombori` (157) → `Pulau Kayangan 18` ⚠️**
+*(Sombori, Menui, Morowali.)* **Columns now stored: Discovery 9 · Colour 9.**
+
+🔴 **A judgement moved and it must be stated.** Pass 156 estimated Pulau Kayangan
+at **17.5**, docking half a point from Sombori's Discovery 9 for *"a named stop
+on the packaged trip."* **That docking is withdrawn.** Sombori's own 9 already
+rests on *no accommodation, shop or fee on the islands, two boat legs from a
+regional airport* — facts which apply to Kayangan as much as to any islet in the
+group, and the packaged-trip discount was **already priced into the 9**. Taking
+it twice was double-counting. **Discovery 9. The 18 stands.**
+
+⚠️ **The flag is narrower now, not gone.** Discovery 9 is water-level —
+nothing is built on Kayangan and you reach it by boat. **Colour 9 is still
+inherited from the group**, read off *"karst toska"* and Tomini-side visibility
+rather than off this island's own water. **One dated Indonesian source on
+Kayangan's own colour would close the last of it.**
+
+### ⚠️ "Mauwang" — not added, and not dismissed
+
+**Three spellings searched** *(Mauwang · Mawang · Maowang)*, against Konawe,
+Konawe Utara, Morowali, Morowali Utara and the Labengki–Sombori spot lists.
+**Nothing.** The catalogue has no such name either.
+
+**Rule 61 governs: a search that returns nothing has not proved nothing
+exists.** Four names this session looked like typos and were real places —
+*Paila → Piala*, *Kabalutan → Pantai Karina*, *Air Kri → Air Kiri*, *goa → danau
+Maobu*. **So this is recorded as an open lead, not a rejection.** ⭐ **What
+would settle it: which island or regency it is on, or what kind of water it
+is** — a beach, a lagoon, a waterfall, a cave.
+
+*(Nearby names the searches did surface, none of them a match: Danau Lowo, Air
+Terjun Wosu, Pantai Siliti, Pantai Tanjung Pati, Air Terjun Bente, Air Terjun
+Veranomata, Air Terjun Komapodahu, Pantai Toronipa, Pantai Taipa.)*
+
+### 📁 `expeditions/SULAWESI-FOLDER.md` — generated, not hand-written
+
+**47 rows · 45 at 15+ · 10 at 17+ · 8 flagged · 2 carried below the bar.**
+Built from the live CSV so it cannot drift from the index, split into the six
+parts Zac named and ranked inside each.
+
+| Part | Rows | At 17+ | ⚠️ |
+|---|---:|---:|---:|
+| **South East** | **17** | 4 | 4 |
+| **Central** | **17** | **5** | 3 |
+| North | 6 | 1 | 0 |
+| South | 3 | 0 | 1 |
+| Gorontalo | 2 | 0 | 0 |
+| West | 2 | 0 | 0 |
+
+⭐ **Thirty-four of the forty-seven sit in two parts**, and nine of the ten at
+17+. **The north arm, Gorontalo and the west hold ten rows between them with one
+place above 16.5.** That is the shape the must-visit sheet already had — and it
+is now the shape of the catalogue too, not just of his list.
+
+### Rule
+
+> **90. A discount priced into an anchor must not be charged again to the places
+> under it.** Sombori's Discovery 9 *already* accounts for the packaged open
+> trip; pass 156 docked Kayangan half a point for the same fact and produced
+> 17.5. **When a group-level score sits on the Discovery ladder, places inside
+> that group inherit it — the anchor is the adjustment.** Deducting for a
+> property of the group is double-counting, and it is the quiet kind: **nobody
+> reading 17.5 could have seen where the half point went.**

@@ -762,7 +762,7 @@ measured since.
 | `tools/save_15plus.py` | Regenerates both from the master index and **verifies nine things**: the count matches the TOTAL line, no place sits in two bands, every band heading matches its names, **Discovery + Colour equals the band** for every row whose columns are stored, the columns table agrees with the band, every name in that table exists in the index, no flagged row hides in a dropped group, every row’s group matches its province, and **every row has a group at all**. Run it after any index edit |
 | `tools/count_catalogue.py` | Extracts scored places from the pass narratives. **Do not tune it toward a target number** — that instruction is in the file and it is there for a reason |
 
-### The Indonesia list, as of pass 157
+### The Indonesia list, as of pass 158
 
 ⭐ **176 rows, 168 of them plannable.** 174 at 15+, plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else, **and
@@ -967,8 +967,36 @@ Paisu Pok stays counted.
   > island before scoring it** — Sombori's Discovery 9 and Labengki's
   > award-winning village are five points apart.
 
-  🔴 **`Sombori 18` IS NOW `Laguna Sombori` ⚠️ — pass 157, and the rename is
-  Zac's point, not mine.** *"Instead of straight up Sombori we need its name."*
+  🔴 **`Sombori 18` IS NOW `Pulau Kayangan` ⚠️** *(Sombori, Menui, Morowali;
+  **D9 · C9 stored**)* — renamed in pass 157 to `Laguna Sombori`, then to
+  Kayangan in **pass 158** on Zac's *"Katangan is the 18"*, read as Kayangan
+  since *Katangan* returns nothing anywhere. ⭐ **He picked the better-evidenced
+  of the two candidates** — Kayangan has *"perairan dangkal yang aman untuk
+  berenang"*, the lagoon has no swim evidence at all. ⚠️ **The flag is now
+  narrow: Discovery 9 is water-level, Colour 9 is still inherited from the
+  group's "karst toska" reading.** 🔴 **And a judgement was withdrawn:** pass 156
+  put Kayangan at 17.5 by docking half a point for *"a named stop on the packaged
+  trip"* — **Sombori's 9 already prices that in, so it was double-counted.**
+
+  > **90. A discount priced into an anchor must not be charged again to the
+  > places under it.** When a group-level score sits on the Discovery ladder,
+  > places inside that group **inherit it — the anchor is the adjustment.**
+
+  ⚠️ **"Mauwang" is unfindable — pass 158, recorded as an open lead, not
+  rejected.** Three spellings searched against Konawe, Morowali and the
+  Labengki–Sombori spot lists; nothing, and no such row in the catalogue. **Rule
+  61: a search that returns nothing has not proved nothing exists** — and four
+  names this session looked like typos and were real *(Paila→Piala,
+  Kabalutan→Karina, Air Kri→Air Kiri, goa→danau Maobu)*. **Needs the island or
+  the kind of water.**
+
+  📁 **`expeditions/SULAWESI-FOLDER.md` — generated from the live CSV, pass
+  158.** 47 rows split into Zac's six parts and ranked inside each. ⭐ **South
+  East 17 and Central 17 hold 34 of the 47 and nine of the ten at 17+; the north
+  arm, Gorontalo and the west hold ten rows with one place above 16.5.**
+
+  *(Superseded: the pass-157 note that the 18 was renamed to Laguna Sombori.)*
+  🔴 **The original finding stands and is the important part:** *"Instead of straight up Sombori we need its name."*
   **The 18 never named a water body.** Its evidence — *7,234 visitors in 2021,
   30 m visibility, no accommodation, shop or fee on the islands* — is **entirely
   archipelago-level**, which is the **Vundwe** shape: *inferred from the island

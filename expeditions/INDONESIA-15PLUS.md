@@ -28,8 +28,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 ## 18 — 5
 
 - Jaco Island  —  *Lautém, Timor-Leste*
-- Laguna Sombori  —  *Rumah Nenek Endong, Menui, Morowali*  ⚠️ **flagged — see the pass that scored it**
 - Padaido  —  *Biak Numfor, Papua*
+- Pulau Kayangan  —  *Sombori, Menui, Morowali*  ⚠️ **flagged — see the pass that scored it**
 - Wayag  —  *Raja Ampat*  ⚠️ **flagged — see the pass that scored it**
 - Widi  —  *Gane Timur Selatan, Halmahera Selatan*  ⚠️ **flagged — see the pass that scored it**
 
