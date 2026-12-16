@@ -13383,8 +13383,9 @@ the right instinct — they are candidates, not entries.
 | **Pulau Mahoro** | **17** | Sitaro |
 
 ⭐ **Oyama is the one worth querying.** It is a 17 in **Banggai Laut — the same
-place as Pantai Tanjung Gundul 17, which is on his list.** He would be going past
-it. Salando and Mahoro are genuinely out of the way *(Tolitoli and Sitaro)*, so
+REGENCY as Pantai Tanjung Gundul 17, which is on his list.** He would be going
+past it. 🔴 **"The same place" was the original wording here and it was wrong** —
+they are two different beaches. See pass 189. Salando and Mahoro are genuinely out of the way *(Tolitoli and Sitaro)*, so
 leaving those off is consistent with the Kadadima reasoning.
 
 ### ⭐ And his Togean block is a route, not a score list
@@ -15841,3 +15842,86 @@ Tobelo tide week, Lagandang's season against Tumburano's, and **Crowd for all
 27** — still waits on a month.
 
 **178 at 15+ · Sulawesi 54. No score changed.**
+
+---
+
+## PASS 189 — ⭐ "ONCE IN A LIFETIME" FLIPS THE QUESTION. 🔴 AND OYAMA IS NOT TANJUNG GUNDUL
+
+Zac: *"its a once in a lifetime trip."* **That settles the Luwuk arm — it stays,
+and no future pass proposes cutting it on day count.** It also changes what the
+next question is: not *what comes out*, but **what are we driving past that is
+not on the list.** He is taking **27 of Sulawesi's 54.**
+
+### 🔴 The error that question immediately exposed
+
+`SULAWESI-TRANSPORT.md` and the grouped PDF both said: *"Pantai Oyama 17 is the
+same place as Pantai Tanjung Gundul and is not separately listed."* **False.**
+
+**Pass 144 wrote *"the same place as Pantai Tanjung Gundul 17"* when it meant the
+same REGENCY**, and two later passes copied the sentence without checking the
+row. The catalogue has carried both as separate entries the whole time:
+
+| | | |
+|---|---:|---|
+| `Pantai Tanjung Gundul` | **17** | Banggai Laut — on his list |
+| `Pantai Oyama` | **17** | **Lokotoy, Banggai Laut** — D8.5 · C8.5, *"hanya bisa dicapai dengan perahu"*, 1½ h by boat from Banggai port, toska and *"clear as glass"* ⚠️ *"viral di Instagram"* |
+
+> **114. An ambiguous sentence propagates as the wrong reading.** *"The same
+> place as X"* meant *"the same regency as X"* and was never going to survive
+> being copied. **When a pass makes a claim that would merge two index rows,
+> check whether the index actually has one row or two** — it had two, in plain
+> sight, for 45 passes.
+
+### 🔴 What that does to the Luwuk arm, which he has just committed to
+
+Pass 188 costed it as **8–10 days for 7 places, 4 above the bar** and called that
+*"a third of the trip for a quarter of the places."* **With the places that sit
+on the same ferries, it is not that at all.**
+
+| ferry he is already taking | on his list | also there, not on his list |
+|---|---|---|
+| **Luwuk → Banggai Laut** *(8–9 h overnight, Mon/Wed/Fri)* | Tanjung Gundul **17** | **Pantai Oyama 17** · **Pulau Bandang Besar 16.5** |
+| **Luwuk → Peleng** *(2–4 h)* | Paisu Pok **13** † | **Danau Lemelu 16** ⚠️ |
+
+⭐ **The arm becomes 10 places with 7 above the bar, including three at 16.5–17
+on Banggai Laut alone.** The overnight ferry was priced as the cost of reaching
+one 17. **It reaches three entries at 16.5+.**
+
+⚠️ `Danau Lemelu` is on **Peleng, the same island as Paisu Pok** — and it is the
+polje that holds water six months a year and is dry grassland the other six.
+**Which six is still unknown and is now a trip-blocking question, not a footnote.**
+
+### ⭐ Ten places sit on the line he is already travelling
+
+None of them is on his 27, and every one is reached by a boat, ferry or road
+already in the itinerary:
+
+| where | | |
+|---|---|---|
+| **Banggai Laut** — the night ferry | `Pantai Oyama` **17** · `Pulau Bandang Besar` **16.5** | |
+| **Peleng** — the Paisu Pok ferry | `Danau Lemelu` **16** ⚠️ | |
+| **Muna / Muna Barat** | `Pulau Gala Kecil` **16.5** · `Pulau Indo` **15** | |
+| **Buton Tengah** | `Danau Maobu` **16** ⚠️ · `Pantai Labobo` **15.5** | |
+| **Kolaka Utara** — the overland link | `Pulau Bintang Tolala` **16** | |
+| **Konawe Selatan** — the Moramo road | `Air Terjun Namu` **15** | |
+| **Jeneponto** — a day out of Makassar | `Pulau Harapan` **16.5** | **South Sulawesi's best entry** |
+
+**That is ten places at 15–17, seven of them 16 or better.**
+
+🔴 **The seventeen genuinely off-route stay off**, and the reasoning holds:
+Tolitoli and Buol's six *(Salando 17.5, Durai, Dolangan, Diule, Boki, Busak)*,
+the north arm's six *(Mahoro 17, Laga, Abadi, Tolundadu, Pasir Timbul Nain,
+Lihaga)*, Gorontalo's two, Mamuju's two, and `Pulau Anano 17.5` ⚠️ — **still no
+route to it found in any source.**
+
+> **115. "Once in a lifetime" is a planning input, not a sentiment.** It settles
+> the cut questions, and it makes the opposite question worth asking for the
+> first time: **what is within reach of the route that nobody put on the list.**
+> **Ten places, and the finding that produced them also caught a 45-pass error.**
+
+### ⚠️ What this does NOT change
+
+**These are not added.** Rule 79 — the list is his decision. They are put in
+front of him with what each one costs from a stop he is already making.
+
+**178 at 15+ · Sulawesi 54. No score changed, no row added or removed.**

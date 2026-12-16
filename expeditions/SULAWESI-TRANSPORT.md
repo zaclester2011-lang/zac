@@ -164,6 +164,12 @@ Balantak, east along the coast. `Air Terjun Mokokawa` is a **30–45 minute trek
 | `Danau Paisu Pok` **13** | Luwuk → **Salakan / Leme-Leme, Pulau Peleng** | **2–4 h**, departs ~14:00–16:00, Rp 50–75k |
 | `Pantai Tanjung Gundul` **17** | Luwuk → **Banggai town, Banggai Laut** | 🔴 **8–9 h, usually overnight — Mon / Wed / Fri, ~16:00 or 21:00, from Rp 130k** |
 
+🔴 **And Banggai Laut is not one place — it is three.** `Pantai Tanjung Gundul`
+**17**, `Pantai Oyama` **17** *(Lokotoy — "hanya bisa dicapai dengan perahu",
+1½ h by boat from Banggai port, toska and "clear as glass")* and `Pulau Bandang
+Besar` **16.5**. Only the first is on Zac's 27. **The night ferry buys three
+entries at 16.5–17, not one.**
+
 **Return from Banggai Laut is reportedly Tue and Thu, 08:00, another 8–9 h.**
 ⚠️ Sources disagree on frequency — one says four sailings a week. **Different
 destinations also leave from different ports in Luwuk**, which several guides
