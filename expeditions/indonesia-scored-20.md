@@ -14560,3 +14560,104 @@ Allo 17 · Mahumalalang 17 · Air Kiri 16.5 · **Laguna Sombori 16.5** · Twin L
 > accepts "boat-only" and stops.** **For every entry the route lands on, search
 > the arrival itself** — the cave, the tide, the climb, the rope — **not just the
 > place.**
+
+---
+
+## PASS 163 — 🔴 NO. THE MINISTRY'S OWN REGISTER HAS THREE NAMES THE FILE NEVER HAD
+
+Zac: ***"is that all for l&s"*** — asked for the second time, and the second
+time the answer is no. This pass stopped guessing at spot lists and went to
+**the two authoritative sources.**
+
+### 📋 Labengki — Kemenparekraf's own Desa Wisata register lists TEN spots
+
+`jadesta.kemenpar.go.id/desa/labengki_1`, the ministry's own page:
+
+> ***goa tobelo · laguna · blue lagoon · view raja ampat · teluk cinta · pantai
+> pasir panjang · pantai pasir merah · kampung bajo · menara mercusuar · goa
+> kolam renang***
+
+**Plus two more in its *Paket Wisata*: `Pulau Burung` and `Labengki Blue Hole`.**
+
+🔴 **Three names the catalogue had never seen** — **Labengki Blue Hole**,
+**Pulau Burung**, and **"Laguna (toroh sikampali)"**, the local name the register
+gives the lagoon on Pulau Burung.
+
+### 🔴 `Labengki Blue Hole` — 14.5 *(Discovery 8 · Colour 6.5)*. NOT ADDED
+
+**Rp 300,000 — six times any other item on the register**, and the reason is
+depth. Local reporting puts it at ***230 m***, matched to **Indonesian Navy
+sea-depth mapping**, and calls it ***"digadang-gadang terdalam kedua di
+dunia"*** — touted as the world's second-deepest blue hole after China's Dragon
+Hole. A French diver reached about **170 m.** Diameter reported as 50 m or 90 m.
+
+> 🔴 **The DNA disqualifies it on the clearest ground in the file.** *"Deep water
+> goes navy whatever the bottom"*, and **Lake Matano has a measured 23 m Secchi
+> depth and still scores Colour 7.5 because it is 590 m deep.** A 230 m shaft is
+> **darker than Matano** — a near-black circle in pale reef water. **Colour 6.5.**
+> And *"a dive site is not yet a swimmable shore"* — the Una-Una ruling. **It is
+> a technical dive, not a swim, and the youngest of the three is twelve.**
+> **14.5. Not added.** ⚠️ *The world-second-deepest claim is also a crowd signal
+> in waiting.*
+
+### ⚪ `Pulau Burung` + `Laguna (toroh sikampali)` — unscorable, not cut
+
+The register places the lagoon **on Pulau Burung** and describes the island as a
+**bird-migration site** *"useful for education and research."* **No depth, no
+clarity, no colour word, no snorkelling note.** Kabalutan treatment.
+
+⭐ **But it settles something real: *Laguna (toroh sikampali)* is a FOURTH
+Labengki lagoon**, on its own island — **not** Tobelo, Mahumalalang or Twin
+Lagoon. *(It is not Teluk Cinta's duplicate candidate either.)* **Logged as the
+best remaining lead in the group.**
+
+### 🔴 What the register also says about build — and it is more than pass 156 knew
+
+| | |
+|---|---|
+| **Homestays** | **SIX, with nightly rates** — Fauzan, Labengki, **Lagoon Lovers**, Manditu, Hidayat, Arhy, Rp 200,000–250,000 |
+| **Per-spot fees** | **Teluk Cinta Rp 20k · Pasir Panjang Rp 20k · Pasir Merah Rp 50k · View Raja Ampat Rp 50k · Perkampungan Bajo Rp 20k · Laguna Rp 50k · Pulau Burung Rp 50k · Blue Hole Rp 300k.** Snorkelling: **swimming pool cave Rp 20k · Blue Lagoon Rp 50k · jellyfish Rp 250k · diving Rp 750k** |
+| **Facilities** | ATMs · kuliner · musholla · **selfie area · spot foto** · balai serbaguna · **pos keamanan wisatawan** · gazebo · masjid · **dermaga** |
+| **ADWI** | ⭐ **300 Besar 2022 → 500 Besar 2023 → 50 Besar 2024**, category *Berkembang*. **Three consecutive years** |
+| **Opened** | **To visitors in 2016.** Population 523 (2021) |
+
+⭐ **The pin is confirmed:** the register's map gives **−3.482082 / 122.483513**,
+within 200 m of the OSM node pass 154 found. **Two independent sources agree.**
+
+🔴 **The fee structure is the trajectory finding made concrete.** Every spot on
+Labengki now has a price. **No score is moved for it** — rule 90, Mahumalalang's
+8 already prices in *"sold as a packaged open trip"*, and this is the same fact
+stated more precisely, not a second one. **But it is on the record now**, and the
+⚠️ on the Labengki entries covers it.
+
+### ⚠️ And one plain fact, stated once
+
+**Mauwang is not among the ministry's ten spots, nor in its eight packages.**
+It is in the index at 17.5 on Zac's instruction, pinned to Labengki on his word,
+and **that is where it stays** — rule 79, rule 91. **Recorded because he asked
+whether the coverage was complete, and completeness means saying what the
+official register does and does not contain.**
+
+### 🔴 Sombori is still NOT closed — the journal is unreachable
+
+`Jurnal Spasial` Vol. 8 No. 3 (2021) reportedly records **eight *potensi
+wisata*** in the Sombori islands, and **it is the only authoritative inventory of
+the group.** Three URLs tried — the PDF and two article pages —
+**all HTTP 403; the block covers the whole site, not just the file.**
+
+> ⚠️ **So the honest state of the answer is: Labengki is now closed against the
+> ministry's own register, and Sombori is not.** Ten entries are in, the eight
+> potentials are unread, and **the gap is the one place in this region where an
+> authoritative list is known to exist and has not been seen.** **Next route:
+> Google Scholar, a mirror, or the regency's own *Dinas Pariwisata* inventory.**
+
+### Rule
+
+> **94. Ask the register before listing the places.** Six passes built
+> Labengki's spot list out of travel blogs and an English operator page, and
+> **the ministry's own Desa Wisata register — which carries the official ten,
+> the package list, six homestays with prices and a per-spot fee table — was
+> fetched for the first time in pass 163.** ⭐ **For anywhere designated a *Desa
+> Wisata*, `jadesta.kemenpar.go.id` is the primary source and it should be the
+> FIRST search, not the twelfth.** The same applies to a regency *Dinas
+> Pariwisata* inventory, which is what is still missing for Sombori.
