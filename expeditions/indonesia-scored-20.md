@@ -15564,3 +15564,60 @@ turned out to be one water. Here the same looseness meant **the catalogue held
 files for the same cave.** One spelling now, his.
 
 **178 at 15+ · Sulawesi 54. No score changed.**
+
+---
+
+## PASS 185 — ⭐ ORGANISATION PHASE CLOSED
+
+Zac: *"organisation faze complete."* **It is.** The list stopped moving at 27 and
+the groups stopped moving at six.
+
+### Where it ended
+
+| | | |
+|---|---:|---|
+| **Group 1** · Labengki and Sombori | 12 | boat week from Kendari |
+| **Group 2** · Banggai Islands | 2 | two regencies, off the Luwuk flight |
+| **Group 3** · South Sulawesi | 2 | the Makassar–Toraja road |
+| **Group 4** · Luwuk | 5 | one flight; only two clear the bar |
+| **Group 5** · Buton archipelago | 5 | splits: four in a run, Wawonii apart |
+| **Group 6** · Kolaka | 1 | Trans-Sulawesi road |
+| | **27** | **22 above the bar · 5 carried below** |
+
+⭐ **Three arrivals, not six** — Kendari 18, Luwuk 7, the Toraja road 2.
+
+### What the phase actually produced
+
+It was not a sorting exercise. **Six passes of checking his grouping turned up
+eight substantive corrections**, and they ran in both directions:
+
+| | |
+|---|---|
+| **His, against mine** | Moramo *is* on the Buton ferry road — I checked the regency and never the road · Mauwang is **Mauwang 7 Wonders**, not the resort bay · *ubur-ubur* is a description, not a name |
+| **Mine, against his** | Tumburano is Wawonii, not Buton · Group 2 is two regencies on two islands · `Laguna Sombori` was a real water under a name I had coined — removed on his call |
+| **Mine, against myself** | **Four of 27 hand-typed scores were wrong**, found by auditing against the CSV *(Piala, Pasir Panjang, Goa Berlian, Kolaka)* · pass 154's claim about what the summits overlook |
+
+> **110. The phase that checks a plan is where the plan's facts get fixed.**
+> Scoring asked *how good is this place* for 150 passes. **Grouping asked how you
+> get from one to the next, and that question found errors scoring never could** —
+> a waterfall on the wrong island, two regencies read as one, and a 17.5 attached
+> to a name nobody had resolved. Rule 69 said routing audits a region; **this is
+> the stronger version — routing audits the catalogue.**
+
+### 🔴 The one thing blocking everything after this
+
+**Dates.** Five open questions all need them, and so does an entire column:
+
+1. **The Goa Tobelo tide window** — you wade in through a cave at low water, and
+   the good week may come once a month. **This sets the shape of the Labengki day
+   and therefore of Group 1.**
+2. **Lagandang's dry season** — which months take the water is still unknown.
+3. **Tumburano's season** — dry is clearer, and that fights Lagandang if they
+   pull opposite ways.
+4. **Mauwang's colour evidence** — not a date question, but unresolved.
+5. ⭐ **Crowd has never been scored on real dates for a single place on this
+   list.** It is the one genuinely countable column in the whole scale, it is
+   defined as *people per day on the dates being planned*, and **27 places are
+   carrying scores that assume the peak.**
+
+**Nothing is scored, added or removed in this pass. 178 at 15+ · Sulawesi 54.**
