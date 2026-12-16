@@ -14,7 +14,7 @@ all match his own counts.
 |---|---|---:|---|
 | 1 | Pulau Kayangan *(view and swim)* | 18 | Sombori |
 | 2 | Laguna Tobelo *(lagoon/lake near sea)* | 17.5 | Labengki |
-| 3 | Mauwang 🔴 *(= Kimaboe lagoon)* | ~~17.5~~ | Labengki Besar |
+| 3 | Mauwang 7 Wonders ⚠️ | 17.5 | karst islets off Labengki |
 | 4 | Gua Allo | 17 | Sombori |
 | 5 | Air Kiri | 16.5 | Sombori |
 | 6 | Laguna Mahumalalang *(blue lagoon)* | 17 | Labengki |
@@ -28,13 +28,19 @@ all match his own counts.
 
 ✅ **Placement is correct for all twelve.** Five Sombori, seven Labengki, one boat week.
 
-🔴 **But `Mauwang` fails on his own identification.** *"Mauwang is actually Kimaboe
-lagoon"* — and Kimaboe is a **hill** with two bays under it: Teluk Cinta on the
-right, and on the left **the bay Labengki Nirwana Resort is built over** (3 water
-villas, a treehouse block, a restaurant over the water, opened June 2016; the
-over-water block trades as *"Kimaboe Lagoon Cottage & Villa"*). **Build 3–4,
-Access 1, Discovery ~4 — the total caps near 13.** Kept on the list as his
-decision; the recommendation is that it comes off.
+⭐ **`Mauwang` is solved — it is `Mauwang 7 Wonders`**, a cluster of karst islets
+off Labengki *(also spelled Mauang, Mawang)*, visited **by raft**, and **Kimaboe
+is the hill that looks out at it.** This is the karst Zac came for, and it is a
+distinct water from the three lagoons.
+
+*(Pass 181 briefly read it as the bay Labengki Nirwana Resort is built over,
+from the resort's trade name "Kimaboe Lagoon Cottage & Villa". Withdrawn —
+Kimaboe is the viewpoint, not the bay.)*
+
+⚠️ **Its 17.5 is still operator-sourced only.** Kompas, Tribunnews, JNews and
+Navaswara all cover Labengki's named spots and none carries the name. Discovery
+8–8.5 is defensible; **Colour has no independent reading at all.** Needs one
+source or an honest move to ~16.
 
 ⚠️ **The strike rests on a wrong premise — but the name is mine and it is bad.**
 `Laguna Sombori` is a specific water: *Jurnal Spasial* 8(3) 2021 puts it
@@ -151,8 +157,8 @@ road, not a boat.
 
 | | |
 |---|---|
-| ✅ | Arithmetic, group sizes and 25 of 27 placements |
-| 🔴 | **`Mauwang` is the bay Labengki Nirwana Resort is built over** — Discovery ~4 |
+| ✅ | Arithmetic, group sizes and all 27 placements |
+| ⭐ | **`Mauwang` solved: Mauwang 7 Wonders, the karst islets Kimaboe overlooks** — his find |
 | 🔴 | Group 5 splits two ways: **Buton/Muna + mainland** · **Wawonii** |
 | 🔴 | Group 2 is two regencies, two islands, two ferries |
 | ❌ | `Laguna Sombori` removed on his instruction — Sombori keeps four |

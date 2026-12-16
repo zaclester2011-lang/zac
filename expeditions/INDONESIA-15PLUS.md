@@ -38,7 +38,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Balbulol  —  *Misool, Raja Ampat*
 - Karawapop  —  *Misool, Raja Ampat*
 - Laguna Tobelo  —  *Labengki, SE Sulawesi*  ⚠️ **flagged — see the pass that scored it**
-- Mauwang  —  *= Kimaboe lagoon, Labengki Besar, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
+- Mauwang 7 Wonders  —  *karst islets off Labengki, Lasolo, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Misool  —  *Raja Ampat*
 - Pulau Anano  —  *Wakatobi, SE Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Salando  —  *Tolitoli*

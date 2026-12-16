@@ -7354,7 +7354,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 17.5 — 8
 
-**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* ⚠️ · **Mauwang** *(= Kimaboe lagoon, Labengki Besar, Konawe Utara)* ⚠️ · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
+**Balbulol** *(Misool, Raja Ampat)* · **Karawapop** *(Misool, Raja Ampat)* · **Laguna Tobelo** *(Labengki, SE Sulawesi)* ⚠️ · **Mauwang 7 Wonders** *(karst islets off Labengki, Lasolo, Konawe Utara)* ⚠️ · **Misool** *(Raja Ampat)* · **Pulau Anano** *(Wakatobi, SE Sulawesi)* ⚠️ · **Pulau Salando** *(Tolitoli)* · **Telaga Nirwana** *(Rote Ndao, NTT)* ⚠️
 
 ### 17 — 21
 
@@ -15389,3 +15389,89 @@ rule 79 says that is his to make. **The recommendation is unambiguous: it fails.
 Cinta 15`, already an entry, then the two names he gave are the two sides of one
 hill — which is the duplicate risk that has sat on Teluk Cinta's row since
 pass 157, now half-confirmed.
+
+---
+
+## PASS 182 — ⭐ MAUWANG IS SOLVED, BY HIM. 🔴 PASS 181 WAS WRONG, AND SO WAS PASS 154
+
+*"kimaboe loooks over the mauwang 7 wonders which i had as mauwang and is the raja
+ampat of labengki all along. mystery solved."*
+
+**It is solved, and he solved it.** The search term was never `Mauwang` on its own
+— it was **`Mauwang 7 Wonders`**, and that returns results immediately.
+
+### ⭐ What Mauwang is
+
+A **cluster of karst islets off Labengki**, under three spellings — **Mauwang ·
+Mauang · Mawang** — appearing in resort and tour itineraries as a destination
+visited **by raft**, with its viewpoint reached from the Kimaboe area. One
+itinerary runs a sunrise walk via Kimaboe for *"a panorama view of Mauang Island
+and other small rocky islands around it."* Raja-Wisata calls Labengki *"the Raja
+Ampat of Sulawesi"* for exactly this: large karst formations rising from the sea.
+
+**That is the thing Zac has said twice he came for, and it has a name.**
+
+### 🔴 Pass 181 got it backwards
+
+Pass 181 read *"Kimaboe lagoon"* off the resort's trade name — **Kimaboe Lagoon
+Cottage & Villa** — plus a blog's line about two photo spots at the summit, and
+concluded Mauwang **was** the bay the resort is built over. **It is not.** Kimaboe
+is the hill; the resort is in one bay beneath it; **Mauwang is the karst seascape
+the hill looks out at.** The Build 3–4 / Access 1 / Discovery ~4 reading is
+withdrawn in full.
+
+> **106. A trade name is a claim about a business, not a gazetteer entry.**
+> "Kimaboe Lagoon Cottage & Villa" proves a resort chose the word Kimaboe. It
+> proves nothing about which water the word belongs to. **Pass 181 let a booking
+> listing define a place name**, which is the operator-source error the Colour
+> chapter warns about, applied to geography instead of to water.
+
+### 🔴 And pass 154 was wrong too — but this correction HELPS
+
+Pass 154 stated: *"the water those summits look down on is `Laguna Tobelo 17.5`,
+`Laguna Mahumalalang 17` and `Twin Lagoon 16` — the Raja Ampat view is a view OF
+three places already in the index."* **It is a view of Mauwang.**
+
+⭐ **That removes a duplicate risk rather than creating one.** Mauwang is a distinct
+water from the three lagoons, so Labengki's seven entries are seven places. The
+unresolved duplicate is still **Teluk Cinta**, which the same hill overlooks from
+its other side.
+
+### ⚠️ The 17.5 is still not evidenced, and that is now the only open question
+
+**Every source naming Mauwang is a tour operator or a resort selling the trip.**
+Six searches across three passes. Against that:
+
+| | |
+|---|---|
+| **Kompas** *(2013 feature on Labengki)* | names Danau Tobelo, Twin Lagoon, Blue Lagoon — **not Mauwang** |
+| **Tribunnews** *(June 2023)* | *"Raja Ampat Mini"*, the karst cluster — **not Mauwang** |
+| **JNews, Navaswara** *(2026)*, Bobobox, SultraTop | Labengki's named spots — **not Mauwang** |
+
+**That is rule 70 in its normal direction** — the sources that should have known
+do not carry the name. It does not mean Mauwang is not there; the operators are
+consistent about it and consistent across spellings. **It means the name is trade
+usage for a feature the press describes without naming.**
+
+**Where that leaves the columns**, stated plainly rather than quietly:
+
+- **Discovery is probably strong** — uninhabited karst islets, reached by raft
+  from a boat trip, nothing built on them. **8–8.5 is defensible.**
+- **Colour rests entirely on operator copy**, which this file discounts by rule.
+  There is no visibility figure, no independent colour word, no bottom or depth.
+- **The gate is probably passed but is not documented** — rafting among islets in
+  reef water implies you get in; no source says anyone swims there. The nearest
+  thing is *"coral reef around the cottage"*, which is the **resort's** reef.
+
+> **107. Solving a name does not evidence a score.** Mauwang's 17.5 was set in
+> pass 157 before anyone knew what the word meant. Knowing now makes the entry
+> *real*; it does not make the number *researched*. **The flag stays, and it is
+> now a Colour flag, not a Build flag.**
+
+**The row is renamed `Mauwang 7 Wonders` *(karst islets off Labengki, Lasolo,
+Konawe Utara)* and keeps its ⚠️.** It stays at 17.5 and stays on the must-do
+list — **it is the karst he came for and it is reached the right way.** What it
+needs before the route is fixed is **one independent colour or clarity source**,
+and failing that an honest move to ~16.
+
+**178 at 15+ · Sulawesi 54. No score changed this pass.**
