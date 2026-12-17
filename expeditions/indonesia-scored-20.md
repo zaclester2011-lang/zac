@@ -17298,3 +17298,60 @@ places, with a 16 in the next subdistrict.**
 > shares a village with something already on the list.**
 
 **177 at 15+ · Sulawesi 52, plus 5 carried below the bar.**
+
+---
+
+## PASS 211 — ✅ HIS FIVE MINUTES CONFIRMED. 🔴 AND PELENG HAS BEEN COSTED BY ITS WORST ROUTE ALL ALONG
+
+Zac: *"It's 5 mins from Paisu pok."* **Confirmed, and chasing it found a much
+bigger error than the one it fixed.**
+
+### ✅ The five minutes
+
+Both are in **Desa Luk Panenteng**, which **Tribun Palu calls *"Surga Tiga
+Destinasi"*** — the village of three destinations. The catalogue already had
+**four** scored waters there *(Paisu Pok 13, Poganda 14.5, Kawalu 14, Paisu
+Batango 14)*. **Five minutes between two of them is exactly right.**
+
+⭐ **The pass-210 distance flag is cleared — but by transfer, not by answer.**
+The *"3.5 km or 3.5 hours from Salakan"* conflict was never about Paisu Batango's
+marginal cost. **You are going to Luk Panenteng for Paisu Pok regardless;
+Batango costs five minutes on top.** The Salakan figure is a Paisu Pok question.
+
+### 🔴 And the Paisu Pok question had the wrong answer
+
+**Luk Panenteng is at the FAR WEST END of Peling. Salakan is the wrong port for
+it.**
+
+| route from Luwuk to Luk Panenteng | | |
+|---|---|---|
+| ⭐ **Speedboat direct** | **1–1.5 h**, then a short walk | **the fastest by far** |
+| ⭐ **Ferry → Leme-Leme** *(~2 h, ~14:00, Rp 50k)* **+ 23 km road** *(~1 h)* | **~3 h** | |
+| 🔴 **Ferry → Salakan** *(3.5–4 h)* **+ 80–89 km road** *(2–3 h)* | **6–7 h** | ⚠️ one English source claims **6 h for the road alone** |
+
+**`SULAWESI-TRANSPORT.md` listed "Salakan / Leme-Leme, 2–4 h" and never connected
+Leme-Leme to Luk Panenteng**, so every day count built on it silently assumed the
+Salakan road. **The block is roughly half what it was priced at.**
+
+> **136. A region's cost is the cost of its best route, and the file will quietly
+> store its worst.** Peleng was written down once as *"Salakan / Leme-Leme"* and
+> the cheaper half of that phrase was never followed up. **When two ports are
+> listed for one island, work out which one the destination is actually near.**
+
+### ⭐ What this does to the Peleng block
+
+| | | |
+|---|---|---|
+| `Danau Lemelu` | **16** ⚠️ | **Bulagi Selatan — adjacent to Bulagi Utara, the same west end** |
+| `Mata Air Paisu Batango` | **14** | Luk Panenteng |
+| `Danau Paisu Pok` | **13** | Luk Panenteng, **5 min from Batango** |
+
+🔴 **Three waters, all at the west end of Peling, reachable in 1–1.5 hours by
+speedboat from Luwuk.** Pass 188 costed this block at **2 days for one 13.**
+**It is closer to 1–2 days for three waters including a 16.**
+
+⚠️ **`Danau Lemelu` is still not on his list**, and it is **the highest-scoring
+thing on Peling by two points** — with its own unresolved flag: the polje holds
+water six months a year and **which six is unknown.**
+
+**177 at 15+ · Sulawesi 52, plus 5 carried below the bar. No score changed.**
