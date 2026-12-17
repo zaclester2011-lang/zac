@@ -161,7 +161,21 @@ Balantak, east along the coast. `Air Terjun Mokokawa` is a **30–45 minute trek
 
 | | | |
 |---|---|---|
-| `Danau Paisu Pok` **13** | Luwuk → **Salakan / Leme-Leme, Pulau Peleng** | **2–4 h**, departs ~14:00–16:00, Rp 50–75k |
+| `Danau Paisu Pok` **13** · `Mata Air Paisu Batango` **14** | Luwuk → **Pulau Peleng** | 🔴 **three routes, and they are not equal — see below** |
+
+🔴 **Peleng was being costed by its WORST route.** `Luk Panenteng`, which holds
+**Paisu Pok and Paisu Batango five minutes apart**, is at the **far west end of
+Peleng — and Salakan is the wrong port for it:**
+
+| route from Luwuk to Luk Panenteng | |
+|---|---|
+| ⭐ **Speedboat, direct** | **1–1.5 h**, then a short walk |
+| ⭐ **Ferry → Leme-Leme** *(~2 h, ~14:00, Rp 50k)* **+ 23 km road** *(~1 h)* | **~3 h** |
+| 🔴 **Ferry → Salakan** *(3.5–4 h)* **+ 80–89 km road** *(2–3 h)* | **6–7 h** ⚠️ one source claims 6 h for the road alone |
+
+⭐ **`Danau Lemelu 16` is in Bulagi Selatan, adjacent to Bulagi Utara — the same
+west end.** Three waters, one journey. ⚠️ Lemelu is **not on Zac's list** and
+carries the six-months-dry flag.
 | `Pantai Tanjung Gundul` **17** | Luwuk → **Banggai town, Banggai Laut** | 🔴 **8–9 h, usually overnight — Mon / Wed / Fri, ~16:00 or 21:00, from Rp 130k** |
 
 🔴 **And Banggai Laut is not one place — it is three.** `Pantai Tanjung Gundul`
