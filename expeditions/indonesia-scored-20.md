@@ -7378,7 +7378,20 @@ scores corrected by hand — all six stated below the table.
 
 ### **TOTAL: 177**
 
-### Below the bar, carried on Zac's instruction — 4
+### Below the bar, carried on Zac's instruction — 5
+
+**Mata Air Paisu Batango** *(Desa Lukpanenteng, Bulagi Utara, **Banggai Kepulauan**)* — **14** ⚠️
+
+> Scored **Discovery 6.5 + Colour 7.5 = 14** and **cut**; **carried from pass 210
+> on Zac's instruction**, number unchanged. ⭐ **Same village as `Danau Paisu Pok`**,
+> so the Peleng ferry reaches both. **Spring water rising from crevices in giant
+> rocks, 2–5 m deep**, and ***"kejernihan air Paisu Batango membuat warnanya tampak
+> biru dari permukaan"*** — blue, shifting with light, **never *toska***. ⭐ **No
+> entry fee at all.** ⚠️ Jetty, footpath, huts and bathrooms; marketed as a
+> *wisata pemandian*. 🔴 **Distance unresolved: one source says 3.5 km from
+> Salakan, another 3.5 HOURS.** 🔴 **Name collision: `Paisu Batongan`, one letter
+> different, is a JELLYFISH LAKE on Mbuang-Mbuang in Banggai *Laut*.**
+
 
 
 **Danau Paisu Pok** *(Luk Panenteng, Banggai Kepulauan)* — **13** ⚠️
@@ -17224,3 +17237,64 @@ asked a sixth time.
 thread changes that.
 
 **177 at 15+ · Sulawesi 52.**
+
+---
+
+## PASS 210 — ⭐ `MATA AIR PAISU BATANGO 14` CARRIED. IT WAS ALREADY IN THE FILE, SCORED AND CUT
+
+Zac: *"Add Paisu Batango to must do group Banggai."* **Rule 71 caught it — the
+name was already in the catalogue ten times.** It was **scored 14 and cut**, so
+this is a carry, not a new entry: **Discovery 6.5 · Colour 7.5, number
+unchanged.** Rule 100 — a decision about the trip can admit a place its score
+could not.
+
+**Trip list 25 → 26. Below-bar block 4 → 5. 177 at 15+ · Sulawesi 52.**
+
+### ⭐ Why it costs nothing: it is in Paisu Pok's own village
+
+**`Desa Lukpanenteng, Kecamatan Bulagi Utara, Banggai Kepulauan`** — the same
+village as `Danau Paisu Pok`, already in Group 2. **The Peleng ferry reaches
+both.**
+
+### What is good about it, and it is more than its number suggests
+
+| | |
+|---|---|
+| **The water** | **Spring water rising from crevices in giant rocks**, out of dense forest, **2–5 m deep** — it clears the swim gate comfortably |
+| **Colour** | ***"Kejernihan air Paisu Batango membuat warnanya tampak biru dari permukaan"*** — the clarity makes it read **blue**, and the blue shifts with light and weather. ⚠️ **Blue, not turquoise — nobody uses *toska* or *pirus*** |
+| ⭐ **Cost** | ***"Tidak dikenakan biaya apapun"*** — **no entry fee at all**, which in this village is the exception |
+| ⚠️ **Build** | **Jetty, footpath, huts, bathrooms**, and it is marketed as a ***wisata pemandian*** — a bathing place. That is what holds Discovery to 6.5 |
+
+### 🔴 Two warnings that stay on the row
+
+1. **The distance is unresolved and the two readings are not close.** One source
+   says **3.5 km from Salakan**; another says **3.5 HOURS**. **That is the
+   difference between a morning and a day**, and it must be settled before the
+   Peleng block is costed.
+2. 🔴 **The worst name collision in the file.** **`Paisu Batongan`** — *one
+   letter different* — is a **jellyfish lake on Mbuang-Mbuang, Banggai LAUT**, a
+   different island in a different regency. **`Paisu Batango` is a freshwater
+   spring pool on Peling, Banggai Kepulauan.** Anyone searching either name is
+   served results for both. ⚠️ **Confirmed as the Luk Panenteng one here**
+   because he put it in the same group as Paisu Pok and used that spelling —
+   **but if he meant the jellyfish lake, it is a different place on a different
+   ferry.**
+
+### ⭐ And Peleng is now carrying three waters on one ferry
+
+| | | |
+|---|---|---|
+| `Danau Lemelu` | **16** ⚠️ | Bulagi Selatan — **the highest of the three and still not on the list** |
+| `Mata Air Paisu Batango` | **14** | Luk Panenteng |
+| `Danau Paisu Pok` | **13** | Luk Panenteng |
+
+**The 2–4 h Peleng ferry was being taken for a 13. It is now being taken for two
+places, with a 16 in the next subdistrict.**
+
+> **135. A village that has already produced one carry is where the next one is
+> cheapest.** Luk Panenteng holds **four scored waters and not one clears 15** —
+> Paisu Pok 13, Poganda 14.5, Kawalu 14, Paisu Batango 14 — **but the second one
+> costs no travel at all.** When a sub-bar place is wanted, **take the one that
+> shares a village with something already on the list.**
+
+**177 at 15+ · Sulawesi 52, plus 5 carried below the bar.**

@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-16.
+**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-17.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -223,8 +223,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Cinta  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Valu Beach  —  *Lautém, Timor-Leste*
 
-## Below the bar, carried on Zac's instruction — 4
+## Below the bar, carried on Zac's instruction — 5
 
+- **14** — Mata Air Paisu Batango  —  *Desa Lukpanenteng, Bulagi Utara, **Banggai Kepulauan***  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Kamumu  —  *Luwuk Utara, Banggai*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Moramo  —  *Desa Sumber Sari, Moramo, Konawe Selatan*  *(below 15; a planning decision, not a re-score)*
 - **13** — Danau Paisu Pok  —  *Luk Panenteng, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*

@@ -53,20 +53,36 @@ sombori"* — and the row came out in pass 181.** Sombori keeps four entries.
 
 ---
 
-## Group 2 — Banggai Islands Regency · 2
+## Group 2 — Banggai Islands · 3
 
 | Place | Score | Regency | Island |
 |---|---:|---|---|
-| Pantai Tanjung Gundul | 17 | **Banggai Laut** | Pulau Banggai |
-| Danau Paisu Pok | 13 † | **Banggai Kepulauan** | Pulau Peling |
+| **Pantai Tanjung Gundul** | 17 | **Banggai Laut** | Pulau Banggai |
+| **Mata Air Paisu Batango** | 14 † ⚠️ | **Banggai Kepulauan** | Pulau Peling |
+| **Danau Paisu Pok** | 13 † | **Banggai Kepulauan** | Pulau Peling |
 
-🔴 **Two different regencies and two different islands.** They split in 2012:
-Banggai Kepulauan is Pulau Peling *(capital Salakan)*, Banggai Laut is Pulau
-Banggai *(capital Banggai)*. "Banggai Islands Regency" names only the first.
-Paisu Pok is at Luk Panenteng on Peling; Tanjung Gundul is a further ferry south.
-**This is two stops, not one.**
+⭐ **`Mata Air Paisu Batango` added pass 210 on Zac's instruction.** It was
+scored **14** *(D6.5 · C7.5)* and cut; carried below the bar with its number
+unchanged.
 
-† carried below the bar on his instruction.
+⭐ **It costs nothing extra: it is in `Desa Lukpanenteng` — the same village as
+Paisu Pok.** Spring water out of crevices in giant rocks, **2–5 m deep**,
+*"kejernihan air… membuat warnanya tampak biru dari permukaan"* — blue, shifting
+with the light, never *toska*. **No entry fee at all.** ⚠️ Jetty, footpath, huts
+and bathrooms; sold as a *wisata pemandian*.
+
+🔴 **Two warnings on the row.** The distance is **unresolved** — one source says
+**3.5 km** from Salakan, another **3.5 HOURS**. And there is a **name collision**:
+**`Paisu Batongan`**, one letter different, is a **jellyfish lake on
+Mbuang-Mbuang in Banggai *Laut*** — a different island in a different regency.
+
+🔴 **Still two regencies, two islands, two ferries.** Tanjung Gundul is Banggai
+Laut *(the 8–9 h overnight, Mon/Wed/Fri)*; the two Paisu are Banggai Kepulauan
+*(the 2–4 h Peleng ferry)*. They split in 2012.
+
+⭐ **And Peleng is now carrying three waters on one ferry** — Paisu Batango 14,
+Paisu Pok 13, and **`Danau Lemelu 16` in the next subdistrict**, which is still
+not on the list.
 
 ---
 
