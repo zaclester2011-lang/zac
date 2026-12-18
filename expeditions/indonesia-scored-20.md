@@ -17879,3 +17879,55 @@ route that touches a place actually on the list.
 
 **177 at 15+ · Sulawesi 52. No score changed; one row double-flagged, one rule
 corrected, one place refused on the gate.**
+
+---
+
+## PASS 221 — 📷 THE REEL FRAME: GENUINELY TURQUOISE, AND IT PROVES NOTHING ABOUT WHERE
+
+Instagram served a login wall, so Zac sent a frame. **Read as evidence, carefully.**
+
+### What is actually in the frame
+
+| | |
+|---|---|
+| ⭐ **Colour** | **Vivid turquoise at the shallow margins, deepening to navy in the channel centre** — a real *gradasi toska* to blue, not a single flat tone. **This is 8.5–9 water** |
+| ⭐ **Access** | **Nothing built anywhere in the frame.** Steep forested karst on both sides — **fully enclosed, no open horizon.** A single small white boat on the water |
+| **The shot** | Taken **from height**, looking down through coconut palms |
+| **Watermark** | ***"A-Landtrip"*** with the caption *"A Piece of Paradise"* — **an operator or aggregator repost.** No location stated in the frame |
+
+### 🔴 What it does NOT establish
+
+**Known Holes #4: *"A photograph is not proof of place. Proximity never
+establishes identity and a name alone never establishes place."*** `Carpinteria`
+scored a perfect 10 off a photograph **of a hedge**.
+
+🔴 **Worse here: this landscape is the generic one.** Turquoise channels between
+forested karst with coconut palms is **exactly** what `Sombori`, `Labengki`,
+`Banggai Laut`, `Togean` and `Raja Ampat` all look like — **which is why "mini
+Raja Ampat" is the stock phrase for three of them.** ⭐ **The frame cannot
+distinguish between places already on the list and places that are not.**
+
+### ⚠️ And if it IS `Teluk Lalong` lagoon, the frame supports the warning rather than answering it
+
+Pass 220 found the advisory: ***"photograph it from the rocks and swim
+elsewhere."***
+
+🔴 **This is a photograph from above, and there is nobody in the water.** A boat,
+yes. **No swimmers.** **The image is consistent with the instruction, not
+against it** — it is literally the behaviour the guide prescribes.
+
+> **145. A beautiful frame answers Colour and says nothing about the gate.** The
+> water here is plainly 8.5–9 and the surroundings are plainly unbuilt. **Neither
+> fact tells you whether you can get into it**, and in this case the only written
+> source about the likeliest candidate says you should not. ⭐ **Score Colour from
+> a photograph; never score the gate from one.**
+
+### ⭐ The question worth putting back to him
+
+**If this is Teluk Lalong, it changes nothing** — the gate still fails on the
+advisory, and the frame shows a view, not a swim.
+
+**If it is somewhere else, the name is the whole value of the image**, because
+the water in it is as good as anything on the list.
+
+**177 at 15+ · Sulawesi 52. Nothing scored; one image read.**
