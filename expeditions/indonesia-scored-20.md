@@ -18166,3 +18166,60 @@ lunar arithmetic)* · Sriwijaya's 2027 schedule · Susi Air seats · and the
 **drought alert**, which threatens every waterfall on the list.
 
 **177 at 15+ · Sulawesi 52. The trip has dates.**
+
+---
+
+## PASS 227 — 📋 THE DAY-BY-DAY IS WRITTEN. `expeditions/SULAWESI-DAY-BY-DAY.md`
+
+**23 days, 19 Sep – 11 Oct 2027, all 29 places placed on a named date.**
+
+**Verified:** every one of the 29 appears · **no score differs from the live
+CSV** · 23 dated days accounted for.
+
+### The eight blocks
+
+| | | days | places |
+|---|---|---:|---:|
+| **1** | Kolaka — arrival and `Danau Biru` | 2 | 1 |
+| **2** | The Buton run — Moramo, Amolengo, Buton, Muna | 5 | 4 |
+| **3** | Wawonii — `Tumburano` | 2 | 1 |
+| ⭐ **4** | **Labengki + Sombori, on the 30 Sep spring tide** | 4 | **12** |
+| **5** | Transit — Kendari → Makassar → Luwuk | 1 | — |
+| **6** | Luwuk roads | 3 | 5 |
+| **7** | Peleng — Luk Panenteng, then across to Tobing | 2 | 3 |
+| **8** | Banggai Laut — **the finish**, plus a buffer day | 3 | 3 |
+
+### What the document carries that a list cannot
+
+- 🔴 **The forced order on 30 September**, written as five numbered steps —
+  **Tobelo on the low water → Mahumalalang 10:00–13:00 → Twin Lagoon →
+  Pasir Panjang for the afternoon and night → Pasir Merah as the water returns
+  for sunset.** Run it backwards and the cave is shut.
+- ⚠️ **Day 1 explicitly forbids attempting Danau Biru** — you would reach the
+  top of hundreds of steps at dusk.
+- 🔴 **The crocodile question is written into the two days it applies to**:
+  `Danau Moko` on 24 Sep, and `Tanjung Gundul` on 9 Oct, where the advisory is
+  **15 minutes away at Teluk Lalong**.
+- ⭐ **Sun 10 Oct is a deliberate buffer day.** Weather or a missed boat
+  anywhere in Block 8 lands here instead of costing a 17.
+- ⚠️ **The private-charter question is raised where it bites** — the tide order
+  is not optional, and **on a shared boat you take somebody else's sequence.**
+
+### 🔴 The six things to confirm, in the document and repeated here
+
+1. **Real BMKG tide predictions for Labengki.** The whole trip is dated around a
+   **lunar calculation**, not a tide table.
+2. **Sriwijaya's 2027 Makassar–Kolaka schedule.** **If the Sunday goes, the plan
+   shifts.**
+3. **Susi Air seats out of Banggai Laut** — twelve of them.
+4. **The Luk Panenteng → Tobing road time** — 3–4 h is an estimate, unsourced.
+5. **`Air Terjun Laumarang`'s location** — it still has none.
+6. **The drought alert** — *awas kekeringan* threatens **every waterfall on the
+   list.**
+
+> **149. An itinerary is the first artefact that can be wrong in a way a
+> catalogue cannot.** A score can sit unverified for 200 passes and cost
+> nothing. **A date puts someone at a cave mouth on the wrong tide.** ⭐ Every
+> soft figure in this document is marked as soft, because now it matters.
+
+**177 at 15+ · Sulawesi 52. 29 places, 23 days, one document.**
