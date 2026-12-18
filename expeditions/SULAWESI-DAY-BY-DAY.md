@@ -1,0 +1,372 @@
+# Sulawesi — day by day
+
+**Depart London ~17 Sep · in Indonesia 19 Sep – 12 Oct 2027 · 29 water bodies**
+
+Makassar in · **Kolaka (KXB)** → **Kendari** → **Luwuk** → Banggai Laut ·
+**Luwuk → Jakarta** out.
+
+⚠️ flagged · † carried below the bar on Zac's instruction · **bold times are
+constraints, not suggestions**
+
+---
+
+## Block 0 — getting there · the real flights
+
+### **Thu 16 Sep** — depart London
+
+| | |
+|---|---|
+| **EK30** | **LHR 16:50 → Dubai 02:45** *(+1)* · 6 h 55 |
+| *connect* | **1 h 20** at DXB — tight, but Emirates-to-Emirates at their own hub |
+| **EK356** | **Dubai 04:05 → Jakarta (CGK) 15:40** · 8 h 35 |
+
+### **Fri 17 Sep** — land Jakarta 15:40 · ⭐ **the recovery night, built in**
+
+**13 h 50 on the ground at CGK.** ⚠️ **It is not a full night** — a 05:30
+departure means being at the airport around **03:30**. **Take an airport hotel
+and sleep from 18:00.**
+
+### **Sat 18 Sep** — Jakarta → Makassar → Kolaka
+
+| | |
+|---|---|
+| **ID6236** Batik Air | **CGK 05:30 → Makassar 08:55** · 2 h 25 |
+| 🔴 *connect* | **50 MINUTES at UPG** — see the warning below |
+| ⭐ **IW1204** Wings Air | **Makassar 09:45 → Kolaka (KXB) 10:45** · 1 h |
+
+### 🔴 Two things these flights change
+
+⭐ **1. Wings Air gets you in at 10:45, not 14:25.** The plan was built on
+**Sriwijaya at 13:45**. **Wings is 3 h 40 earlier**, which turns the three-hour
+drive from a dusk run into an early afternoon one — **Kolaka Utara by about
+14:00, in daylight, with the afternoon intact.** **The Makassar recovery night
+added in pass 228 is no longer needed: Jakarta does that job.**
+
+🔴 **2. The 50-minute Makassar connection is the single biggest risk in the
+whole trip.** Domestic to domestic, with bags, at Indonesia's busiest eastern
+hub. **And if you miss it there may be no second chance that day: 18 September
+2027 is a SATURDAY, and Sriwijaya's Makassar–Kolaka runs Mon / Wed / Fri /
+Sun.** ⚠️ **Check whether Wings Air flies KXB daily, and have a Makassar hotel
+name in your pocket.**
+
+### What it actually costs
+
+| | |
+|---|---|
+| **Flying time** | **21 h 05** *(16 h 50 + 4 h 15)* |
+| **Door to door** | 🔴 **34 h 55** — LHR Thu 16:50 BST to KXB Sat 10:45 WITA |
+| *Zac's estimate* | *~28 h — close to the flying time plus one leg; the 13 h 50 Jakarta layover is the difference* |
+
+
+---
+
+## Block 1 — Kolaka · 2 days · **Zac's plan**
+
+### **Sat 18 Sep** — land, Danau Biru, Kolaka
+
+⭐ **Wings Air `IW1204` lands at Kolaka (KXB) 10:45** *(see Block 0)*.
+
+| | |
+|---|---|
+| **10:45 – 11:15** | land, bags, pick up the car |
+| **11:15 – 14:15** | **drive ~3 h north** into Kolaka Utara |
+| **14:15 – 15:45** | ⭐ **`Danau Biru Kolaka` 15.5** *(= Danau Matandahi, Desa Walasiho, Kec. Wawo)* — car park 200 m out, then **hundreds of steps down.** ⚠️ Visitors have reported **damaged barriers** |
+| **15:45 – 17:45** | **drive ~2 h south to Kolaka town** |
+| **~17:45** | 🏨 **Hotel Sutan Raja, Kolaka** |
+
+⚠️ **Sunset is about 18:05, so the last leg finishes at dusk** — and this is the
+far end of **35 hours door to door.** It works, but it is a long first day.
+
+🔴 **Everything on this day depends on the 50-minute Makassar connection.** Miss
+it and there may be no other flight to Kolaka on a Saturday. **If it goes wrong,
+Danau Biru moves to the 19th and the Kendari drive to the 20th** — the schedule
+has two spare days later and can absorb it.
+
+### ⭐ Why this beats the earlier draft
+
+The previous version had Danau Biru on day 2, then **6–7 h / 249 km from the
+lake to Kendari.** **Doing it on the way in and sleeping at Kolaka turns that
+into ~4.5 h from Kolaka town.** ⭐ **Two hours saved, and the long drive lands
+on a rest day instead of after a swim.**
+
+### **Sun 19 Sep** — Kolaka → Kendari · ⭐ REST DAY
+
+**Drive ~4.5 h Kolaka → Kendari.** 🔴 **No water bodies today.** Behind it: 35
+hours of travel and a long arrival day. Ahead: five days of ferries.
+
+🏨 **Hotel Plaza Inn, Kendari.**
+
+
+---
+
+## Block 2 — the Buton run · 5 days
+
+**No tidal constraint anywhere in this block — which is exactly why it comes
+first.** A late-September arrival puts you on the **22–23 September neap tide**,
+the worst water of the month for Labengki's cave. **This block waits it out.**
+
+### **Mon 20 Sep** — Moramo, then the ferry road
+
+**`Air Terjun Moramo` 13.5 †** — Desa Sumber Sari, **60–70 km / 1.5–2 h** from
+Kendari on the Jalan Poros Kendari–Moramo, inside **Hutan Suaka Alam Tanjung
+Peropa**. Then **1.2–2 km on a flat shaded path.**
+
+**Seven main tiers and about sixty small ones — roughly 67 in all, 100 m high.**
+⭐ **The safe swimming pool is on the second tier.**
+
+Then **on down the same coast road to Pelabuhan Amolengo** *(Kolono Timur,
+92 km / ~2 h from Kendari)*. **Overnight near Amolengo.**
+
+### **Tue 21 Sep** — cross to Buton
+
+**ASDP ferry Amolengo → Labuan, Buton Utara. 30–35 min. Five sailings a day,
+first at 08:00.** KMP Semumu or KMP Rajawali.
+
+⚠️ **Labuan is the NORTH end of Buton and Lakadao is Buton Selatan.** This is a
+long drive south past Baubau. **Overnight Baubau or Buton Selatan.**
+
+### **Wed 22 Sep** — Lakadao
+
+**`Pantai Lakadao` 15.5** — Buton Selatan, the far south of the island.
+
+### **Thu 23 Sep** — cross to Muna · Danau Moko
+
+**`Danau Moko` 15 ⚠️** — Tongkuno, Muna. The resident turtle.
+🔴 **Crocodile flag on this row. Ask locally before anyone gets in.**
+
+### **Fri 24 Sep** — the jellyfish lake, back to Kendari
+
+**`Danau Ubur-Ubur Lohia` 15** — Lohia, Muna. **2 km through dense forest and an
+extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
+
+⭐ *Zac's naming point:* ubur-ubur *is simply the Indonesian for jellyfish, so
+"Danau Ubur-Ubur" is a description, not a name.*
+
+**Then back to Kendari.**
+
+---
+
+## Block 3 — Wawonii · 2 days
+
+### **Sat 25 Sep** — out to Langara
+
+**KMP Bahteramas, Kendari → Langara, ~4 h.** Wawonii is **Konawe Kepulauan** —
+a different island on a different ferry from Buton, which is why it is its own
+out-and-back.
+
+### **Sun 26 Sep** — Tumburano, back to Kendari
+
+**`Air Terjun Tumburano` 17** — ⭐ **you climb to the third tier.** Swimming,
+jumping, canyoning among water-smoothed boulders, ***"hijau toska jernih."***
+
+✅ **Dry season wanted — less flow, much clearer — and late September is peak
+dry.** ⚠️ **But SE Sulawesi reaches drought alert in September.** The risk here
+is not too much water. It is too little.
+
+**Back to Kendari.**
+
+### **Mon 27 – Tue 28 Sep** — ⭐ TWO SPARE DAYS, Kendari · repack
+
+⭐ **Two days of slack before four days on a boat carrying twelve places and
+four fixed windows. This is where the early Wings arrival went.** Laundry, provisions, and **confirm the tide with the skipper.**
+
+⚠️ **This day is also the shock absorber.** If the Wawonii ferry slips, it lands
+here and the Labengki block still opens on time.
+
+---
+
+## Block 4 — ⭐ LABENGKI + SOMBORI · 4 days · 12 places
+
+**Meet at Bandara Haluoleo, Kendari, 07:00 WITA.** Transfer to the harbour,
+then **3–4 h by sea.** Open trips run Rp 1.2–1.4 m pp on a shared boat of ~16.
+
+> ⚠️ **Price a private charter.** For three of you it costs more per head and it
+> buys the tide order — and **the DNA says a boat you run yourself is part of
+> what earns a place.** On a shared boat you take somebody else's sequence, and
+> the sequence below is not optional.
+
+### 🔴 **Thu 30 Sep is a NEW MOON — the spring tide.** The whole block is built on it.
+
+### **Wed 29 Sep** — out, and Sombori
+
+**`Pulau Kayangan` 18 ⚠️** — *"perairan dangkal yang aman untuk berenang"*, and
+a **5–10 minute climb** to **Puncak Kayangan 1 & 2**, which a source calls
+*"very similar to Wayag in Raja Ampat."* **The highest-scoring place on the
+trip.**
+
+**`Gua Allo` 17** — a brackish lake **~30 m across inside a cave** with a large,
+high mouth.
+
+**`Air Kiri` 16.5 ⚠️** — ⭐ **a freshwater spring out of a rock crevice** on the
+**left** of the beach — *air kiri*. White sand, *"masih sangat alami."*
+
+**`Goa Berlian` 15.5** — the "diamond" is calcite catching a torch beam.
+
+### 🔴 **Thu 30 Sep — THE TIDE DAY. This order is forced.**
+
+**Two opposing tides on one island, and you cannot have both at once:**
+
+| | |
+|---|---|
+| **① Low or falling tide** | **`Laguna Tobelo` 17.5 ⚠️** — ⭐ **you wade in through a cave.** Only possible at low water, and the good week may come once a month. **This is why the trip is dated the way it is.** |
+| **② 10:00–13:00** | **`Laguna Mahumalalang` 17** *(the Blue Lagoon)* — the colour window. A forest walk, then **a climb over sharp coral to get in** — strong footwear. **6–8 m deep across 150 m**, fish visible from the surface |
+| **③ 15 min on** | **`Twin Lagoon` 16** — two karst basins split by a rock ridge |
+| **④ Afternoon + night** | **`Pantai Pasir Panjang` 16.5** — ⭐ **THE CAMP.** 700 m of fine sand, *"biru toska"*, **coral visible at 5–10 m.** *"Tidak memiliki fasilitas apa pun"* — **nothing there at all**, so everything comes in on the boat |
+| **⑤ As the water returns, for sunset** | **`Pantai Pasir Merah` 15.5 ⚠️** — ⭐ **the best spot on Labengki.** Reddish sand against *"laut biru toska yang sangat jernih."* **Needs HIGH tide so the boat can reach the shore** |
+
+🔴 **Run it the other way and the cave is shut when you get there.**
+
+### **Fri 1 Oct** — Mauwang and the Labengki crossing
+
+**`Mauwang 7 Wonders` 17.5 ⚠️** — ⭐ **the karst you came for.** A cluster of
+islets reached **by raft**, with **Puncak Kimaboe** — five minutes up stone
+steps — looking out over it. ⚠️ **Every source naming it is a tour operator;
+there is no independent colour reading.**
+
+**`Teluk Cinta` 15 ⚠️** — the heart-shaped bay on the **other side of the same
+Kimaboe hill.** Sheltered and calm, *"enak buat berenang santai."* **The heart
+only reads from the hill or a drone.**
+
+### **Sat 2 Oct** — the cave pool, then home
+
+**`Goa Kolam Renang` 15** *(Swimming Pool Cave)* — Labengki Kecil. A cave pool
+you swim into. Snorkelling Rp 20,000.
+
+**Back to Kendari.**
+
+---
+
+## Block 5 — transit · 1 day
+
+### **Sun 3 Oct** — ✈ Kendari → Makassar → Luwuk
+
+**There is no direct hop.** AirAsia: Makassar–Kendari 2× daily, Makassar–Luwuk
+1× daily. **Most of a day. Overnight Luwuk.**
+
+---
+
+## Block 6 — Luwuk roads · 3 days
+
+### **Mon 4 Oct** — Mokokawa
+
+**`Air Terjun Mokokawa` 16** — ⭐ **a 30–45 minute trek** on a narrow rocky dirt
+road, to a **turquoise pool over limestone terraces.** The best water in this
+block.
+
+### **Tue 5 Oct** — Pulo Dua and Laumarang
+
+**`Pulo Dua` 15.5** — Balantak, east along the coast from Luwuk.
+
+**`Air Terjun Laumarang` 15 ⚠️** — 🔴 **no confirmed location beyond "Central
+Sulawesi."** Placed in this block on Zac's word. **Confirm with a local guide in
+Luwuk before setting out.**
+
+### **Wed 6 Oct** — the two short ones
+
+**`Air Terjun Kamumu` 13.5 †** — Luwuk Utara.
+
+**`Air Terjun Piala` 12.5 †** — **4 km from the centre of Luwuk**, ticketed,
+**closes 17:00.** An afternoon off a flight you are taking anyway.
+
+---
+
+## Block 7 — Peleng · 2 days
+
+### **Thu 7 Oct** — speedboat to Luk Panenteng
+
+⭐ **Speedboat Luwuk → Luk Panenteng, 1–1.5 h.** **Not** the Salakan ferry, which
+is 3.5–4 h plus an 80–89 km road — **6–7 h for the same village.**
+
+**Three waters in one village**, which Tribun Palu calls *"Surga Tiga
+Destinasi"*:
+
+**`Teluk Kawalu` 14 † ⚠️** — ⭐ ***"air berwarna pirus"*** — turquoise, stated
+plainly. ⚠️ SUP hire on the beach is what holds its Discovery to 6.
+
+**`Mata Air Paisu Batango` 14 †** — **spring water rising from crevices in giant
+rocks**, **2–5 m deep**, *"kejernihan air… membuat warnanya tampak biru dari
+permukaan."* ⭐ **No entry fee at all.** **Five minutes from Paisu Pok.**
+
+**`Danau Paisu Pok` 13 †** — the name joins the local words for water and
+**black**.
+
+### **Fri 8 Oct** — across Peleng
+
+⚠️ **Road to Dermaga Tobing, ~3–4 h.** *(Salakan → Tobing is ~1 h; Luk Panenteng
+is 80–89 km further west. **This estimate is not sourced — confirm it.**)*
+
+**Overnight near Tobing, or cross the same evening if the boat runs late.**
+
+---
+
+## Block 8 — Banggai Laut · 3 days · the finish
+
+⭐ **Speedboat Tobing → Banggai town, 30 min, ~Rp 80,000 pp.** Alternative jetty:
+**Kalongan Kalumbatan.** 🔴 **The 8–9 hour overnight ferry is never used.**
+
+### **Sat 9 Oct** — Oyama and Bandang Besar
+
+**`Pantai Oyama` 17** — ⭐ ***"hanya bisa dicapai dengan perahu, sehingga hampir
+selalu sepi"*** — **1½ h by boat from Banggai port** to Desa Lokotoy. **White
+sand**, a ***"gradasi biru-toska"***, ***"air sejernih kaca."*** ⚠️ Flagged
+*"viral di Instagram"* — a trajectory warning, not a present crowd.
+
+**`Pulau Bandang Besar` 16.5** — ⭐ **~20 minutes on from Lokotoy.**
+**Uninhabited**, soft white sand along the whole shoreline, and ***"its shallow
+seabed and clear water make underwater scenery easy to see."***
+
+### **Sun 10 Oct** — Tanjung Gundul
+
+**`Pantai Tanjung Gundul` 17 ⚠️⚠️** *(= Pantai Batu Lobang)* — **15 min by boat
+from Desa Pasir Putih**, Rp 50,000 pp.
+
+⭐ **A limestone rock arch big enough to swim through at the right tide**, plus
+snorkelling over live reef. **White gravel, *"airnya sangat jernih dengan
+gradasi biru dan toska."*** **Go in the morning, at low tide.**
+
+🔴 **Two flags, and both matter here.** A **crocodile advisory 15 minutes away
+at Teluk Lalong** — *"locals report crocodiles, photograph it from the rocks and
+swim elsewhere."* **Ask at Pasir Putih before anyone gets in.** And a source
+lists a **car park, toilets and warung**, against the *"nothing built"* its
+Discovery 8.5 rests on — **check whether those are at the beach or at the
+landing.**
+
+### **Mon 11 Oct** — ⭐ buffer day
+
+**Keep it empty.** If weather or a boat costs you a day anywhere in Block 8,
+this is what absorbs it. If nothing goes wrong, go back to whichever of the
+three you liked best.
+
+---
+
+## **Tue 12 Oct** — out
+
+**✈ Banggai Laut (W92) → Luwuk** — Susi Air *perintis*, running since March
+2025. ⚠️ **12-seat aircraft. Book early.**
+
+**Then Luwuk → Jakarta direct** — Batik Air, or Citilink since 6 June 2026.
+
+---
+
+## The six things to confirm before booking
+
+1. 🔴 **Real BMKG tide predictions for Labengki.** The 30 September spring tide
+   is **lunar arithmetic**, not a tide table — local bathymetry shifts both the
+   timing and the range, and **the whole trip is dated around it.**
+2. 🔴 **Sriwijaya's 2027 Makassar–Kolaka schedule.** Mon/Wed/Fri/Sun is a 2026
+   figure. **If the Sunday goes, the whole plan shifts.**
+3. 🔴 **Susi Air seats out of Banggai Laut.** Twelve of them.
+4. ⚠️ **The Luk Panenteng → Tobing road time.** 3–4 h is my estimate.
+5. ⚠️ **`Air Terjun Laumarang`'s location.** It has none.
+6. 🔴 **The drought alert.** SE Sulawesi hits *awas kekeringan* in September —
+   **it threatens every waterfall on this list**, not only Tumburano.
+
+## What this plan deliberately does
+
+| | |
+|---|---|
+| ⭐ | **Buton and Wawonii first**, because they have no tide and Labengki has four — this is what dodges the 22–23 Sep neap |
+| ⭐ | **Ends on two 17s**, not on a ticketed 12.5 |
+| ⭐ | **Never uses the 8–9 h overnight ferry** |
+| ⭐ | **Crowd band 1 throughout** — outside Indonesian school holidays and Lebaran |
+| ⚠️ | **One accepted compromise:** Tanjung Gundul on 9 Oct, just past its stated May–September window. The rainfall data says October is equally dry |
