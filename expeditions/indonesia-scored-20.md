@@ -17534,3 +17534,53 @@ list** — it is the only `Teluk` row in Sulawesi. **If that was the one meant,
 say so.**
 
 **177 at 15+ · Sulawesi 52. No score changed; one row renamed and flagged.**
+
+---
+
+## PASS 215 — ⭐ `PANTAI OYAMA 17` ADDED TO THE LIST. THE LUWUK ARM NOW HAS TWO 17s ON ONE FERRY
+
+Zac: *"add oyama."* **Added to Group 2.** Already in the catalogue at **17**
+*(Discovery 8.5 · Colour 8.5)* since pass 26, so this is a routing decision, not
+a score.
+
+**Trip list 26 → 27.**
+
+### What it is
+
+| | |
+|---|---|
+| **Where** | **Desa Lokotoy, Kecamatan Banggai Utara, Banggai Laut** — pinned at **−1.4813 / 123.5249** |
+| **Access** | ⭐ ***"Hanya bisa dicapai dengan perahu, sehingga hampir selalu sepi"*** — boat only, and therefore almost always empty. **1½ hours by boat from Banggai Laut port** |
+| **The water** | **White sand**, a ***"gradasi biru-toska"*** reflecting the sunlight, and ***"air sejernih kaca"*** — clear as glass |
+| ⚠️ **Flag** | ***"Viral di Instagram"*** — *"Kepingan Surga Sulawesi Tengah yang Kian Terverifikasi."* **A trajectory warning, not a current crowd:** boat-only access is a hard throttle and **8.5 holds today** |
+| ⚠️ | **Mangroves nearby** — would matter if they were in the swimming water; the direct claims are white sand and toska |
+
+### ⭐ What it does to the Luwuk arm
+
+**The 8–9 hour overnight ferry to Banggai Laut** *(Mon/Wed/Fri out, Tue/Thu
+back)* **was being taken for one place. It is now taken for two at 17.**
+
+| Banggai Laut, one ferry | |
+|---|---|
+| **`Pantai Oyama`** | **17** — boat-only, white sand, toska |
+| **`Pantai Tanjung Gundul`** *(= Batu Lobang)* | **17** — the swimmable rock arch |
+| ⚪ `Pulau Bandang Besar` | **16.5** — **the third on that island group, still not on the list** |
+
+🔴 **That ferry is no longer the weak link in the arm — it is the strongest
+thing in it.** Pass 188 costed the Luwuk arm as *"a third of the trip for a
+quarter of the places"* and pass 190 called it *"8–10 days for 4 above the
+bar."* **With Oyama it carries two 17s, which is more than anything outside the
+Kendari block.**
+
+> **140. A leg's value is set by what the hardest journey in it reaches, and
+> that figure moves as places are added.** The Banggai Laut night ferry has now
+> been priced three times — **one 17, then two 17s and a 16.5 available, then
+> two 17s taken.** Nothing about the ferry changed. **Re-price a leg whenever
+> its destination list does.**
+
+⭐ **And the sequencing fix from pass 188 is now obviously right:** run the Luwuk
+arm in reverse and **finish on Banggai Laut**, which is now **two 17s** rather
+than one. ⚠️ **Still buffer a day before the flight home** — the return sails
+**Tue and Thu only, 08:00.**
+
+**177 at 15+ · Sulawesi 52. No score changed; one place routed.**

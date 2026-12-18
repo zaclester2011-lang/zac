@@ -53,36 +53,36 @@ sombori"* — and the row came out in pass 181.** Sombori keeps four entries.
 
 ---
 
-## Group 2 — Banggai Islands · 3
+## Group 2 — Banggai Islands · 4
 
 | Place | Score | Regency | Island |
 |---|---:|---|---|
-| **Pantai Tanjung Gundul** | 17 | **Banggai Laut** | Pulau Banggai |
-| **Mata Air Paisu Batango** | 14 † ⚠️ | **Banggai Kepulauan** | Pulau Peling |
-| **Danau Paisu Pok** | 13 † | **Banggai Kepulauan** | Pulau Peling |
+| **Pantai Oyama** | **17** ⚠️ | **Banggai Laut** | Lokotoy, Banggai Utara |
+| **Pantai Tanjung Gundul** *(= Pantai Batu Lobang)* | **17** ⚠️ | **Banggai Laut** | Desa Tanjung Gundul |
+| **Mata Air Paisu Batango** | 14 † | **Banggai Kepulauan** | Pulau Peleng |
+| **Danau Paisu Pok** | 13 † | **Banggai Kepulauan** | Pulau Peleng |
 
-⭐ **`Mata Air Paisu Batango` added pass 210 on Zac's instruction.** It was
-scored **14** *(D6.5 · C7.5)* and cut; carried below the bar with its number
-unchanged.
+⭐ **`Pantai Oyama 17` added pass 215 on Zac's instruction** — the row he was
+told about in pass 189, when it turned out *not* to be the same place as Tanjung
+Gundul after a 45-pass error. **D8.5 · C8.5**, pinned at **−1.4813 / 123.5249**,
+Desa Lokotoy, Kecamatan Banggai Utara.
 
-⭐ **It costs nothing extra: it is in `Desa Lukpanenteng` — the same village as
-Paisu Pok.** Spring water out of crevices in giant rocks, **2–5 m deep**,
-*"kejernihan air… membuat warnanya tampak biru dari permukaan"* — blue, shifting
-with the light, never *toska*. **No entry fee at all.** ⚠️ Jetty, footpath, huts
-and bathrooms; sold as a *wisata pemandian*.
+⭐ **It is boat-only:** *"hanya bisa dicapai dengan perahu, sehingga hampir
+selalu sepi"* — **1½ hours by boat from Banggai Laut port.** White sand, a
+***"gradasi biru-toska"***, and ***"air sejernih kaca"*** — clear as glass.
 
-🔴 **Two warnings on the row.** The distance is **unresolved** — one source says
-**3.5 km** from Salakan, another **3.5 HOURS**. And there is a **name collision**:
-**`Paisu Batongan`**, one letter different, is a **jellyfish lake on
-Mbuang-Mbuang in Banggai *Laut*** — a different island in a different regency.
+⚠️ **Flagged: *"viral di Instagram."*** A trajectory warning, not a current
+crowd — boat-only access is still a hard throttle. ⚠️ Mangroves nearby, though
+the direct claims are white sand and toska.
 
-🔴 **Still two regencies, two islands, two ferries.** Tanjung Gundul is Banggai
-Laut *(the 8–9 h overnight, Mon/Wed/Fri)*; the two Paisu are Banggai Kepulauan
-*(the 2–4 h Peleng ferry)*. They split in 2012.
+🔴 **Two 17s now hang on the same 8–9 h overnight ferry** *(Mon/Wed/Fri out,
+Tue/Thu back)*. **That ferry was being taken for one place; it is now taken for
+two at 17.** ⭐ `Pulau Bandang Besar 16.5` is the third on that island group and
+is **not** on the list.
 
-⭐ **And Peleng is now carrying three waters on one ferry** — Paisu Batango 14,
-Paisu Pok 13, and **`Danau Lemelu 16` in the next subdistrict**, which is still
-not on the list.
+🔴 **Still two regencies, two islands, two ferries.** The two 17s are Banggai
+Laut; the two Paisu are Banggai Kepulauan, reached by speedboat from Luwuk in
+**1–1.5 h**. They split in 2012.
 
 ---
 
