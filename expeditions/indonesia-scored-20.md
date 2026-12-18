@@ -18016,3 +18016,76 @@ unask that question.
 
 **177 at 15+ · Sulawesi 52, plus 6 carried below. 29 places on the trip list,
 unchanged.**
+
+---
+
+## PASS 225 — 📅 LATE SEPTEMBER. EVERY BLOCKED QUESTION IS NOW ANSWERABLE, AND THE ANSWER IS GOOD
+
+Zac: *"late september."* **Taken as late September 2027.** This unblocks the
+three things the file has been waiting on since the organisation phase closed.
+
+### ⭐ The season — and it is not trivially good, because the two arms are opposite
+
+| | |
+|---|---|
+| **SE Sulawesi** *(Kendari, Buton, Muna, Wawonii)* | 🔴 **September is the PEAK of the dry season.** BMKG puts the peak at **August–October**; rains do not start in Kendari until **December**. Some districts reach *awas kekeringan* — drought alert |
+| **Luwuk / Banggai** *(the east arm)* | ⭐ ***"The least amount of rainfall occurs in September."*** **~50–57 mm and ~10 rain days — the driest month of the year.** Its wet peak is **April–July** |
+
+🔴 **That matters: Luwuk's wet season is April–July, which is Kendari's dry
+season.** The two arms do not share a calendar. **Late September is the overlap
+where both are dry**, and it is a narrow window — **the only part of the year
+that suits the whole route.**
+
+⚠️ **BMKG's maritime forecast for Perairan Banggai Laut showed 0.7–0.8 m seas in
+early September** — workable for the speedboat legs. *A snapshot, not a seasonal
+pattern.*
+
+### ✅ What the date settles, place by place
+
+| | |
+|---|---|
+| **`Air Terjun Tumburano` 17** | ✅ **Dry season wanted — *"less flow, much clearer."*** Late September is peak dry. ⚠️ **But SE Sulawesi reaches drought alert in September** — the risk flips from too much water to **too little** |
+| **`Pantai Pasir Panjang` 16.5** | ✅ *"Best August–April."* |
+| **`Pantai Tanjung Gundul` 17** | 🔴 ***"Morning, at low tide, in the dry season May–September."*** **Late September is the LAST of its window.** Do not let the Banggai block slip into October |
+| ⭐ **CROWD — all 29** | **Late September is not Indonesian school holidays** *(June–July and December)* and not Lebaran. **Low shoulder season.** **Band 1 across essentially the whole list** — the best value the column can return, and **the first time it has ever been scored on real dates** |
+
+### ⭐ The Goa Tobelo tide week — computable now
+
+`Laguna Tobelo 17.5` is entered by **wading through a cave at low tide**, and the
+good window may come once a month. **The lowest lows fall on spring tides — new
+and full moon:**
+
+| | |
+|---|---|
+| **Wed 15 Sep 2027** | **FULL moon** |
+| ⭐ **Thu 30 Sep 2027** | **NEW moon** |
+
+🔴 **So "late September" lands on the 30 September new moon** — which is the
+spring tide. **Build the Labengki block around 27 Sep – 2 Oct** and Tobelo's
+cave should be at its most enterable.
+
+⚠️ **This is lunar arithmetic, not a tide table.** **Get the real BMKG tide
+predictions for Labengki before fixing the day** — local bathymetry shifts both
+the timing and the range.
+
+### ✈ The arrival days are fixed by the flight
+
+**Sriwijaya Makassar → Kolaka runs Mon / Wed / Fri / Sun, departing 13:45.** In
+late September 2027: **Sun 19 · Mon 20 · Wed 22 · Fri 24 · Sun 26 · Mon 27 ·
+Wed 29.**
+
+⭐ **Working backwards from the 30 September spring tide, a Kolaka arrival on
+Sun 19 or Mon 20 Sep** gives the Kolaka night, the drive to Kendari, and the
+Buton/Wawonii runs before the Labengki boat week opens on the right tide.
+
+> **147. A date is not one answer, it is the key to every question that was
+> waiting on it.** Five things had been parked — two seasons, a tide window, a
+> whole column, and the arrival day. **One line from Zac resolved all five**, and
+> four of the five came back favourable. ⭐ **Ask for the date earlier.**
+
+⚠️ **Two cautions.** The BMKG figures cited are **2026 forecasts** — the
+climatology should hold for 2027 but **El Niño / La Niña can shift it**, so
+re-check nearer the time. And **the drought alert is a real risk for every
+waterfall on the list**, not only Tumburano.
+
+**177 at 15+ · Sulawesi 52. No score changed; the trip has dates.**
