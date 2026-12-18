@@ -17931,3 +17931,67 @@ advisory, and the frame shows a view, not a swim.
 the water in it is as good as anything on the list.
 
 **177 at 15+ · Sulawesi 52. Nothing scored; one image read.**
+
+---
+
+## PASS 222 — ✅ IT IS `TELUK LALONG`. THE COLOUR IS CONFIRMED AND THE GATE STILL FAILS
+
+Zac confirms the reel frame is **Teluk Lalong lagoon, Pasir Putih, Banggai
+Laut.** That closes the loop opened in pass 220.
+
+### ⭐ What is now established beyond doubt
+
+| | |
+|---|---|
+| **Colour** | ⭐ **8.5–9.** The written sources said *"bright blue and green"*; **the frame confirms it** — vivid turquoise at the shallow margins, navy down the channel, a real gradation |
+| **Access** | ⭐ **Band 5.** **Nothing built in the frame**, steep forested karst both sides, **fully enclosed**, and **a boat is required** — 15 min from Desa Pasir Putih |
+| **Crowd** | One small boat. **Band 1** |
+| **What it would score** | 🔴 **Roughly 17–17.5 — top ten in Sulawesi** |
+
+### 🔴 And it does not appear in the catalogue at all
+
+> **`CLAUDE.md`: "Water is the filter, not a column. Is there enough water to
+> swim in? No, and the place does not appear at all — not scored low, not
+> listed."**
+
+***"Don't swim there. Locals report crocodiles, so photograph it from the rocks
+and swim elsewhere."*** **Not entered. Not scored. No row.**
+
+⭐ **This is the `Kelimutu` case with the reason inverted.** Kelimutu went at
+Water 1 because **there is no way down into it**. Teluk Lalong you can reach in
+fifteen minutes — **you simply should not get in.** *Physically yes, safely no*,
+and the gate presumes safety: *"the gate is enough water to swim in, and that
+presumes you can safely get in."*
+
+🔴 **And the frame is evidence FOR the advisory, not against it.** *"Photograph
+it from the rocks"* is precisely what the reel is: **shot from height, one boat,
+nobody in the water.**
+
+> **146. The best place you find may be one that cannot be entered, and the
+> scale's answer is silence, not a low number.** Teluk Lalong would sit in
+> Sulawesi's top ten on Colour and Access alone. **It gets no row, because a
+> gate is not a column** — and a gate that is passed in every respect but safety
+> is still failed.
+
+### ⭐ But it goes in the ITINERARY, and there is precedent
+
+**`Puncak Kayangan` and `Puncak Kimaboe` are both recorded as facts in the
+itinerary and refused as entries** — *"they go in the itinerary as facts, never
+as entries, and no Adventure column is added to catch them."*
+
+⭐ **Teluk Lalong is the same move.** **It is around the corner from
+`Pantai Tanjung Gundul 17`, which is on the list, reached from the same village
+on the same boat.** **You will be fifteen minutes away.**
+
+> **The itinerary line:** *From Pasir Putih, the Tanjung Gundul boat passes
+> Teluk Lalong. **Go round the corner and look at it from the rocks. Do not get
+> in.***
+
+⚠️ **The evidence is two sources and they may share an origin** — the
+luwukbanggai guide and a Wanderlog review that repeats it almost verbatim.
+**That is thinner than Danau Fotu or the Togeans**, and it is the reason
+`Pantai Tanjung Gundul` is flagged rather than removed. **It is not a reason to
+swim in Lalong.**
+
+**177 at 15+ · Sulawesi 52. Nothing added; one place refused on the gate and
+written into the itinerary instead.**
