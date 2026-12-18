@@ -178,6 +178,23 @@ west end.** Three waters, one journey. ⚠️ Lemelu is **not on Zac's list** an
 carries the six-months-dry flag.
 | `Pantai Tanjung Gundul` **17** | Luwuk → **Banggai town, Banggai Laut** | 🔴 **8–9 h, usually overnight — Mon / Wed / Fri, ~16:00 or 21:00, from Rp 130k** |
 
+⭐ **AND YOU DO NOT GO BACK TO LUWUK BETWEEN THE TWO ISLANDS.** There is a direct
+Peleng → Pulau Banggai crossing:
+
+| | |
+|---|---|
+| **Salakan → Dermaga Tobing** *(by road, on Peleng)* | **~1 h** |
+| ⭐ **Tobing → Banggai town** *(shared speedboat)* | **~30 min, ~Rp 80,000 pp** |
+| *alternative jetty* | **Kalongan Kalumbatan** |
+
+⚠️ **Luk Panenteng is at Peleng's far west**, so the road leg is longer than
+Salakan's hour — **Luk Panenteng → Salakan is 80–89 km / 2–3 h**, so budget
+**3–4 h to Tobing.** Still far better than returning to Luwuk for the 8–9 h
+overnight ferry.
+
+⭐ **And `Bandara Maulana Prins Mandapar` (W92) can be the EXIT** — Susi Air
+*perintis*, Banggai Laut → Luwuk, running since March 2025.
+
 🔴 **And Banggai Laut is not one place — it is three.** `Pantai Tanjung Gundul`
 **17**, `Pantai Oyama` **17** *(Lokotoy — "hanya bisa dicapai dengan perahu",
 1½ h by boat from Banggai port, toska and "clear as glass")* and `Pulau Bandang

@@ -17744,3 +17744,64 @@ regency, not to the beaches.**
 
 **177 at 15+ · Sulawesi 52, plus 6 carried below the bar. No score changed; two
 rows flagged and one place carried.**
+
+---
+
+## PASS 218 — ⭐ PELENG → PULAU BANGGAI IS A 30-MINUTE SPEEDBOAT. THE BANGGAI BLOCK BECOMES A LOOP
+
+Zac: *"how do u get from peleng to banggai island, luwuk to peleng is fine."*
+**There is a direct crossing and the file did not have it.**
+
+### The answer
+
+| | |
+|---|---|
+| **Salakan → Dermaga Tobing** *(road, on Peleng)* | **~1 h** |
+| ⭐ **Tobing → Banggai town** *(shared speedboat)* | **~30 min, ~Rp 80,000 per person** |
+| *alternative jetty* | **Kalongan Kalumbatan** |
+
+**No big ferry runs Salakan → Banggai** — the large ASDP boats all radiate from
+Luwuk. **The island-to-island link is a shared speedboat, and it exists.**
+
+### 🔴 What this replaces
+
+**Every day count so far assumed two separate round trips out of Luwuk:**
+
+| the old shape | |
+|---|---|
+| Luwuk → Peleng → **back to Luwuk** | for Kawalu, Paisu Batango, Paisu Pok |
+| Luwuk → Banggai Laut **8–9 h overnight, Mon/Wed/Fri** → back Tue/Thu | for Oyama, Bandang Besar, Tanjung Gundul |
+
+**That is an overnight ferry each way and a returned leg, for six places.**
+
+### ⭐ The shape it becomes — one loop, no backtracking
+
+| | |
+|---|---|
+| **1** | **Luwuk → Luk Panenteng by speedboat, 1–1.5 h** |
+| **2** | **`Teluk Kawalu` 14 · `Mata Air Paisu Batango` 14 · `Danau Paisu Pok` 13** — three waters, **one village** |
+| **3** | Cross Peleng by road to **Dermaga Tobing** ⚠️ **3–4 h** *(Luk Panenteng → Salakan is 80–89 km / 2–3 h, then ~1 h)* |
+| **4** | ⭐ **Speedboat Tobing → Banggai town, 30 min** |
+| **5** | **`Pantai Oyama` 17 · `Pulau Bandang Besar` 16.5** *(both off Lokotoy)* **· `Pantai Tanjung Gundul` 17** |
+| **6** | ⭐ **Fly out — `Bandara Maulana Prins Mandapar` → Luwuk, Susi Air** *(pass 217)* |
+
+🔴 **Six places, two islands, no leg repeated, and the 8–9 hour overnight ferry
+is not used at all.**
+
+> **143. Ask how to get from A to B, not just how to get to A and how to get to
+> B.** Every pass since 188 costed Peleng and Banggai Laut as **two spokes from
+> Luwuk** because that is how the sources describe reaching each one. **Nobody
+> asked whether they connect.** They do, in thirty minutes. ⭐ **Zac asked the
+> question the file never thought to.**
+
+### ⚠️ What still needs confirming
+
+1. **Where `Dermaga Tobing` actually is on Peleng.** The 1-hour figure is *from
+   Salakan*; Luk Panenteng is 80–89 km further west. **The 3–4 h estimate is
+   mine, not a source's.**
+2. **Whether the shared speedboat runs daily**, and at what hours. The sources
+   are travel blogs and a ticket agent, **not ASDP or the harbourmaster.**
+3. **Susi Air's schedule and capacity** — a 12-seat perintis service will not
+   take a family on short notice without booking.
+
+**177 at 15+ · Sulawesi 52, plus 6 carried below the bar. No score changed.**
