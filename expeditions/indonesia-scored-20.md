@@ -7378,7 +7378,20 @@ scores corrected by hand — all six stated below the table.
 
 ### **TOTAL: 177**
 
-### Below the bar, carried on Zac's instruction — 5
+### Below the bar, carried on Zac's instruction — 6
+
+**Teluk Kawalu** *(Luk Panenteng, Bulagi Utara, **Banggai Kepulauan**)* — **14** ⚠️
+
+> Scored **Discovery 6 + Colour 8 = 14** and **cut**; **carried from pass 217 on
+> Zac's instruction**, number unchanged. ⭐ **The third water in Desa Luk
+> Panenteng**, with Paisu Pok and Paisu Batango — one village, one journey.
+> ⭐ ***"Air berwarna pirus"*** — *pirus* is turquoise, **stated plainly**, and a
+> social post independently calls the water clear with attractive reef.
+> ⚠️ **Discovery 6 because of SUP hire directly on the beach** — the Access
+> band 2 definition, *"loungers for hire"*, and the clearest *somebody sells
+> this place* signal in the village. **No official source on fees, management
+> or facilities exists at all.**
+
 
 **Mata Air Paisu Batango** *(Desa Lukpanenteng, Bulagi Utara, **Banggai Kepulauan**)* — **14** ⚠️
 
@@ -17652,3 +17665,82 @@ Banggai Laut, and buffer a day — the return sails Tue and Thu only, 08:00.**
 
 **177 at 15+ · Sulawesi 52. No score changed; one place routed and one travel
 figure corrected.**
+
+---
+
+## PASS 217 — 🔴 BANGGAI LAUT HAS AN AIRPORT. THE RE-CHECK THE FILE ORDERED IS DONE, AND IT CHANGES THINGS
+
+Three instructions and a question, answered in order.
+
+### ⭐ 1. `Teluk Kawalu 14` carried — the third water in one village
+
+*(Luk Panenteng, Bulagi Utara, Banggai Kepulauan)*. Scored **D6 · C8** and cut;
+carried on his instruction, number unchanged. **Trip list 28 → 29.**
+
+⭐ ***"Air berwarna pirus"*** — *pirus* is turquoise, **stated plainly**, with a
+social post independently calling the water clear with attractive reef.
+⚠️ **Discovery 6 is held down by SUP hire directly on the beach** — the Access
+band 2 definition — and **no official source on fees or management exists at
+all.**
+
+🔴 **`Desa Luk Panenteng` now supplies three of the 29** — `Teluk Kawalu` 14,
+`Mata Air Paisu Batango` 14, `Danau Paisu Pok` 13 — **one village, one
+speedboat from Luwuk, three waters.** The catalogue's own note stands: *four
+scored waters in that village and not one clears 15.*
+
+### ✅ 2. `Pulau Bandang Besar` — already added, pass 216
+
+**Not "on the ferry" in the literal sense**, and this matters: it is **~20
+minutes by boat from Desa Lokotoy**, where you are going for `Pantai Oyama 17`.
+**The ferry gets you to the regency; the boat from Lokotoy gets you to both.**
+
+### ✅ 3. `Pantai Pasir Panjang 16.5` — yes, on the list
+
+**Group 1, number 7** *(Labengki Besar, Konawe Utara)*. **THE CAMP and the
+afternoon** — 700 m of fine sand, *"biru toska"*, **coral visible at 5–10 m**,
+and *"tidak memiliki fasilitas apa pun"*, so everything comes in on the boat.
+
+### 🔴 4. "Is there no other way of getting on?" — THERE IS, AND THE FILE PREDICTED IT
+
+**`Bandara Maulana Prins Mandapar` (W92), Banggai Laut.**
+
+| | |
+|---|---|
+| **Inaugurated** | **26 March 2024** |
+| **Regular flights from** | **10 March 2025** |
+| **The route** | ⭐ **Susi Air *perintis*, Luwuk ↔ Banggai Laut** — subsidised pioneer service. The Bupati was on the first flight, **SI 6316 to Luwuk** |
+| **Still running** | **June 2026**, per Polsek Banggai's own reports |
+| ⚠️ **Not** | No direct Jakarta service. **AirAsia serves Luwuk, not Banggai Laut** |
+
+**So the 8–9 hour overnight ferry is not the only way in.** For the trip that is
+straightforwardly good: **it can save two to three days** on the block that now
+holds two 17s and a 16.5.
+
+### 🔴 But the file told itself this would happen, and the warning was about the scores
+
+Pass 61, on `Pantai Tanjung Gundul`:
+
+> ⚠️ *"One standing discount, and it is why this is 8.5 and not 9. **A new
+> airport in Banggai Laut** was reported as due for inauguration. *Where it is
+> heading, not only where it is* — **an 8-hour ferry is most of what protects
+> this place, and an airport removes it. Re-check before building an itinerary
+> around it.**"*
+
+**It opened. The re-check is done. The protection is reduced.**
+
+⚠️ **Both 17s are flagged, neither is docked, and the reason is specific:**
+**Susi Air *perintis* is a 12-seat Caravan on a subsidised route — that is not
+mass tourism**, and **the per-place throttle survives intact**: Oyama is still
+*"hanya bisa dicapai dengan perahu"* at **1½ hours by boat**, and Tanjung Gundul
+still needs a boat from Desa Pasir Putih. **The airport changes access to the
+regency, not to the beaches.**
+
+> **142. When a file writes down a trajectory risk and orders a re-check, the
+> re-check is a debt and this is what paying it looks like.** Pass 61 named the
+> airport, named what it would cost, and said when to look. **Two years later it
+> has opened — and the answer is better for the itinerary and worse for the
+> score, which is exactly the shape the warning predicted.** ⭐ **Flag the rows
+> now, before anyone is standing there.**
+
+**177 at 15+ · Sulawesi 52, plus 6 carried below the bar. No score changed; two
+rows flagged and one place carried.**

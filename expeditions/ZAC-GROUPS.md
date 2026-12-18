@@ -53,13 +53,14 @@ sombori"* — and the row came out in pass 181.** Sombori keeps four entries.
 
 ---
 
-## Group 2 — Banggai Islands · 5
+## Group 2 — Banggai Islands · 6
 
 | Place | Score | Regency | Island |
 |---|---:|---|---|
 | **Pantai Oyama** | **17** ⚠️ | **Banggai Laut** | Lokotoy, Banggai Utara |
 | **Pantai Tanjung Gundul** *(= Pantai Batu Lobang)* | **17** ⚠️ | **Banggai Laut** | Desa Tanjung Gundul |
 | **Pulau Bandang Besar** | **16.5** ⚠️ | **Banggai Laut** | ~20 min on from Lokotoy |
+| **Teluk Kawalu** | 14 † ⚠️ | **Banggai Kepulauan** | Luk Panenteng, Peleng |
 | **Mata Air Paisu Batango** | 14 † | **Banggai Kepulauan** | Pulau Peleng |
 | **Danau Paisu Pok** | 13 † | **Banggai Kepulauan** | Pulau Peleng |
 
