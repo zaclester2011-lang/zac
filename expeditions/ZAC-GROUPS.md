@@ -53,12 +53,13 @@ sombori"* — and the row came out in pass 181.** Sombori keeps four entries.
 
 ---
 
-## Group 2 — Banggai Islands · 4
+## Group 2 — Banggai Islands · 5
 
 | Place | Score | Regency | Island |
 |---|---:|---|---|
 | **Pantai Oyama** | **17** ⚠️ | **Banggai Laut** | Lokotoy, Banggai Utara |
 | **Pantai Tanjung Gundul** *(= Pantai Batu Lobang)* | **17** ⚠️ | **Banggai Laut** | Desa Tanjung Gundul |
+| **Pulau Bandang Besar** | **16.5** ⚠️ | **Banggai Laut** | ~20 min on from Lokotoy |
 | **Mata Air Paisu Batango** | 14 † | **Banggai Kepulauan** | Pulau Peleng |
 | **Danau Paisu Pok** | 13 † | **Banggai Kepulauan** | Pulau Peleng |
 
@@ -77,8 +78,14 @@ the direct claims are white sand and toska.
 
 🔴 **Two 17s now hang on the same 8–9 h overnight ferry** *(Mon/Wed/Fri out,
 Tue/Thu back)*. **That ferry was being taken for one place; it is now taken for
-two at 17.** ⭐ `Pulau Bandang Besar 16.5` is the third on that island group and
-is **not** on the list.
+two at 17.** ⭐ **`Pulau Bandang Besar 16.5` added pass 216** on Zac's *"if we go past it"* —
+**and you do.** Sources link its access to **Desa Lokotoy**, the same village as
+Oyama, and the travel times only reconcile that way: **80–120 min from Banggai
+town, ~20 min from the beach at Lokotoy.** Uninhabited, *"soft white sand
+covering the entire shoreline"*, and ⭐ *"its shallow seabed and clear water make
+underwater scenery easy to see."* ⚠️ The same CNN account that calls it
+uninhabited says it **"already has a few residents"** taking overnight guests,
+and sources disagree on its kecamatan.
 
 🔴 **Still two regencies, two islands, two ferries.** The two 17s are Banggai
 Laut; the two Paisu are Banggai Kepulauan, reached by speedboat from Luwuk in

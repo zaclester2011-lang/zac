@@ -17584,3 +17584,71 @@ than one. ⚠️ **Still buffer a day before the flight home** — the return sa
 **Tue and Thu only, 08:00.**
 
 **177 at 15+ · Sulawesi 52. No score changed; one place routed.**
+
+---
+
+## PASS 216 — ⭐ YES, YOU GO PAST IT. `PULAU BANDANG BESAR 16.5` ADDED — AND IT FIXES A BAD FIGURE
+
+Zac: *"if we go past it."* **A condition, not a preference — so it was researched
+rather than guessed, and the answer is yes.**
+
+**Trip list 27 → 28. Three 16.5+ now on one ferry.**
+
+### 🔴 The catalogue was carrying a wrong travel time, and the new source exposes it
+
+| | |
+|---|---|
+| **The catalogue said** *(pass 99)* | *"**20 minutes** by hired fishing boat from **Pantai Banggai Laut**"* |
+| **This pass found** | *"sekitar **80 menit** dari kota Banggai"*, and elsewhere *"sekitar **120 menit**"* |
+
+**Those cannot both describe a trip from Banggai town.** ⭐ **And the same source
+resolves it: it links the island's access to *Desa Lokotoy*** — *"mengaitkan
+akses dengan desa Lokoty"* — **which is where `Pantai Oyama` is.**
+
+**Everything fits once Lokotoy is the launching point:**
+
+| | |
+|---|---|
+| Banggai town → **Lokotoy** | **~1½ h** by boat *(the figure already on Oyama's row)* |
+| **Lokotoy → Bandang Besar** | **~20 min** |
+| Banggai town → Bandang Besar | **= 80–120 min total** ✅ |
+
+🔴 **"Pantai Banggai Laut" in pass 99 almost certainly meant *the beach at
+Lokotoy, in Banggai Laut* — and it was read as *Banggai Laut town*.** The 20
+minutes was right; the departure point was not.
+
+> **141. A travel time with no stated origin is half a figure.** Pass 99 stored
+> *"20 minutes from Pantai Banggai Laut"* and that number was used for two years
+> as though it meant the regency capital. **It meant a beach 1½ hours away from
+> it.** Record where a journey starts, or the duration means nothing.
+
+### ⭐ So the answer to his condition is yes
+
+**You are going to Lokotoy for `Pantai Oyama 17`. Bandang Besar is ~20 minutes
+further on from there.** It is the cheapest addition available anywhere on the
+route.
+
+| | |
+|---|---|
+| **The island** | **Uninhabited**, *"pasir putih"* — **soft white sand covering the entire shoreline** |
+| ⭐ **The water** | ***"Its shallow seabed and clear water make underwater scenery easy to see"*** — **the turquoise condition stated as physics**, which is the strongest kind of Colour evidence in the file |
+| ⚠️ **Tempered** | The same CNN account that calls it uninhabited says it ***"already has a few residents"*** who take overnight guests |
+| ⚠️ **Unsettled** | Sources disagree on its kecamatan — **Banggai Tengah** *(Desa Monsongan)* or **Kecamatan Banggai** *(Desa Dogung)*. The 80/120-minute figures come from a **2012 blog** |
+
+### ⭐ Banggai Laut is now the strongest block outside Kendari
+
+| one overnight ferry | |
+|---|---|
+| **`Pantai Oyama`** | **17** |
+| **`Pantai Tanjung Gundul`** *(= Batu Lobang)* | **17** ⚠️ |
+| **`Pulau Bandang Besar`** | **16.5** |
+
+**Three places at 16.5+ behind one 8–9 hour crossing.** Pass 190 called the
+Luwuk arm *"8–10 days for 4 above the bar"* and pass 215 already revised that.
+**It is now 10 above the bar on that arm, three of them 16.5 or better.**
+
+⚠️ **The sequencing is unchanged and now matters more: finish the trip on
+Banggai Laut, and buffer a day — the return sails Tue and Thu only, 08:00.**
+
+**177 at 15+ · Sulawesi 52. No score changed; one place routed and one travel
+figure corrected.**
