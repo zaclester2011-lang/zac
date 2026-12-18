@@ -17995,3 +17995,24 @@ swim in Lalong.**
 
 **177 at 15+ · Sulawesi 52. Nothing added; one place refused on the gate and
 written into the itinerary instead.**
+
+---
+
+## PASS 223 — ❌ `TELUK LALONG` SKIPPED ENTIRELY. NOT A STOP, NOT A ROW
+
+Zac: *"Skip it."* **The pass-222 itinerary line is withdrawn.** It was never a
+catalogue row, so there is nothing to remove — **it simply does not appear in
+the trip at all**, as a swim or as a viewpoint.
+
+⭐ **Rule 137 applies: offered once with its cost, declined, not raised again.**
+The Puncak Kayangan precedent allowed it as a fact in the itinerary; **he does
+not want the detour, and a look-don't-swim stop is a detour.**
+
+⚠️ **What stays on the record and still matters:** the crocodile advisory is
+**fifteen minutes by boat from `Desa Pasir Putih`**, the departure village for
+`Pantai Tanjung Gundul 17` — which **remains on the list, double-flagged**.
+**Ask locally at Pasir Putih before anyone swims.** Skipping Lalong does not
+unask that question.
+
+**177 at 15+ · Sulawesi 52, plus 6 carried below. 29 places on the trip list,
+unchanged.**
