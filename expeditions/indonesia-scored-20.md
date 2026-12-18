@@ -18283,3 +18283,69 @@ still lands inside the 28 Sep – 2 Oct spring window.**
 consecutive dated days, 19 Sep – 12 Oct · the tide day on the real new moon.**
 
 **177 at 15+ · Sulawesi 52. 24 days now, not 23.**
+
+---
+
+## PASS 229 — ✈ REAL FLIGHTS. WINGS AIR LANDS 3 h 40 EARLIER, AND THE CONNECTION IS THE RISK
+
+Zac supplied the booking: **Emirates LHR → Dubai → Jakarta, then Batik Air →
+Makassar → Wings Air → Kolaka.**
+
+### ⭐ Finding 1: it is Wings Air, not Sriwijaya — and it lands at 10:45
+
+**Every plan since pass 201 was built on Sriwijaya's 13:45 → 14:25.**
+**`IW1204` is Makassar 09:45 → Kolaka 10:45.**
+
+🔴 **Three hours forty earlier**, which turns the three-hour drive north from a
+**dusk run into an early-afternoon one — Kolaka Utara by about 14:00, in
+daylight.** ⭐ **The Makassar recovery night added in pass 228 is withdrawn: the
+13 h 50 Jakarta layover already does that job.**
+
+### 🔴 Finding 2: the 50-minute Makassar connection is the biggest single risk on the trip
+
+**Batik Air lands UPG 08:55; Wings Air leaves 09:45.** Domestic to domestic,
+with bags, at the busiest hub in eastern Indonesia.
+
+🔴 **And there may be no second chance that day. 18 September 2027 is a
+SATURDAY, and Sriwijaya's Makassar–Kolaka runs Mon / Wed / Fri / Sun.**
+⚠️ **Confirm whether Wings flies KXB daily, and carry a Makassar hotel name.**
+
+### ⚠️ Finding 3: it is 35 hours, not 28
+
+| | |
+|---|---|
+| **Flying time** | **21 h 05** *(16 h 50 + 4 h 15)* |
+| 🔴 **Door to door** | **34 h 55** — LHR Thu 16:50 BST → KXB Sat 10:45 WITA |
+
+**His 28 was close to the flying time plus one leg. The 13 h 50 Jakarta layover
+is the difference** — and that layover is the thing making the trip survivable,
+so it is time well spent rather than time lost.
+
+### ⭐ The two days the early arrival buys, spent as rest
+
+**Arrival moves from Mon 20 Sep to Sat 18 Sep. Rather than start everything two
+days early, the slack goes in as rest** — and the Labengki block stays exactly
+where the tide put it.
+
+| | |
+|---|---|
+| **Sat 18 Sep** | KXB 10:45 · 3 h drive · **Kolaka Utara ~14:00** |
+| **Sun 19 Sep** | `Danau Biru` · 6–7 h to Kendari |
+| ⭐ **Mon 20 Sep** | **REST — Kendari.** Behind: 35 h door to door, then two drive days. Ahead: five days of ferries |
+| **Tue 21 – Sat 25** | The Buton run |
+| **Sun 26 – Mon 27** | Wawonii |
+| ⭐ **Tue 28 Sep** | **REST and repack — and the shock absorber.** If the Wawonii ferry slips it lands here, **and Labengki still opens on time** |
+| 🔴 **Wed 29 Sep – Sat 2 Oct** | **LABENGKI — tide day Thu 30 Sep, unmoved, day 2 of 4** |
+| | *…unchanged through to* **Tue 12 Oct** |
+
+> **151. A real booking beats every estimate in the file, including the ones it
+> confirms.** The flights corrected **the airline, the arrival time by 3 h 40,
+> the door-to-door figure by 7 hours, and whether a recovery night was needed** —
+> and they introduced a 50-minute connection risk **no amount of planning would
+> have found.** ⭐ **Ask for the actual booking before refining a schedule
+> further.**
+
+**Verified: all 29 places present · no score differs from the live CSV · 27
+consecutive days, Thu 16 Sep → Tue 12 Oct · tide day on the real new moon.**
+
+**177 at 15+ · Sulawesi 52.**

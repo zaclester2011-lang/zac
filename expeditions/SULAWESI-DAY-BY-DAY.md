@@ -10,38 +10,62 @@ constraints, not suggestions**
 
 ---
 
-## Block 0 — getting there · 2 days
+## Block 0 — getting there · the real flights
 
-### **~Fri 17 Sep** — depart London
+### **Thu 16 Sep** — depart London
 
-🔴 **There is no direct London–Makassar.** The realistic routings are
-**LHR → Doha / Singapore / Kuala Lumpur → Jakarta or direct → Makassar (UPG)**.
-**Zac's estimate of ~28 hours door to door is fair** — roughly 16–18 h in the
-air plus two connections.
+| | |
+|---|---|
+| **EK30** | **LHR 16:50 → Dubai 02:45** *(+1)* · 6 h 55 |
+| *connect* | **1 h 20** at DXB — tight, but Emirates-to-Emirates at their own hub |
+| **EK356** | **Dubai 04:05 → Jakarta (CGK) 15:40** · 8 h 35 |
 
-### **Sun 19 Sep** — land Makassar · ⭐ **SLEEP HERE**
+### **Fri 17 Sep** — land Jakarta 15:40 · ⭐ **the recovery night, built in**
 
-🔴 **This night is not optional, and it is the one change the London leg
-forces.**
+**13 h 50 on the ground at CGK.** ⚠️ **It is not a full night** — a 05:30
+departure means being at the airport around **03:30**. **Take an airport hotel
+and sleep from 18:00.**
 
-The earlier draft had you landing at Kolaka and driving three hours the same
-day. **With the London leg in front of it that is ~31 hours of travel ending
-with a three-hour drive into Kolaka Utara, arriving at dusk, with a nine- and a
-thirteen-year-old.** ⭐ **The tide window absorbs the extra day — it was checked
-— so there is no reason to do it.**
+### **Sat 18 Sep** — Jakarta → Makassar → Kolaka
 
-⚠️ **The connection also has to work:** Sriwijaya leaves Makassar at **13:45**,
-so the long-haul must be on the ground by about **12:00**. A morning arrival on
-the 19th makes a same-day connection *possible* — **sleep in Makassar anyway.**
+| | |
+|---|---|
+| **ID6236** Batik Air | **CGK 05:30 → Makassar 08:55** · 2 h 25 |
+| 🔴 *connect* | **50 MINUTES at UPG** — see the warning below |
+| ⭐ **IW1204** Wings Air | **Makassar 09:45 → Kolaka (KXB) 10:45** · 1 h |
+
+### 🔴 Two things these flights change
+
+⭐ **1. Wings Air gets you in at 10:45, not 14:25.** The plan was built on
+**Sriwijaya at 13:45**. **Wings is 3 h 40 earlier**, which turns the three-hour
+drive from a dusk run into an early afternoon one — **Kolaka Utara by about
+14:00, in daylight, with the afternoon intact.** **The Makassar recovery night
+added in pass 228 is no longer needed: Jakarta does that job.**
+
+🔴 **2. The 50-minute Makassar connection is the single biggest risk in the
+whole trip.** Domestic to domestic, with bags, at Indonesia's busiest eastern
+hub. **And if you miss it there may be no second chance that day: 18 September
+2027 is a SATURDAY, and Sriwijaya's Makassar–Kolaka runs Mon / Wed / Fri /
+Sun.** ⚠️ **Check whether Wings Air flies KXB daily, and have a Makassar hotel
+name in your pocket.**
+
+### What it actually costs
+
+| | |
+|---|---|
+| **Flying time** | **21 h 05** *(16 h 50 + 4 h 15)* |
+| **Door to door** | 🔴 **34 h 55** — LHR Thu 16:50 BST to KXB Sat 10:45 WITA |
+| *Zac's estimate* | *~28 h — close to the flying time plus one leg; the 13 h 50 Jakarta layover is the difference* |
+
 
 ---
 
 ## Block 1 — Kolaka · 2 days
 
-### **Mon 20 Sep** — in
+### **Sat 18 Sep** — in
 
-**✈ Makassar (UPG) 13:45 → Kolaka (KXB) 14:25.** Sriwijaya, 40 min,
-Rp 700–800k pp. **Runs Mon / Wed / Fri / Sun only — and the 20th is a Monday.**
+⭐ **Wings Air IW1204 lands at Kolaka (KXB) 10:45** *(see Block 0)*. Sriwijaya's
+13:45 service is the fallback — **but it does not run on Saturdays.**
 
 Then **~3 h by road north.** The airport is at **Tanggetada, south of Kolaka
 town**, so the first fifty minutes go the wrong way before you turn north into
@@ -51,13 +75,20 @@ Kolaka Utara. **Arrive around 17:30. Overnight in Kolaka Utara.**
 > **hundreds of steps down** — you would arrive at the top of a staircase in
 > failing light.
 
-### **Tue 21 Sep** — Danau Biru, then the long drive
+### **Sun 19 Sep** — Danau Biru, then the long drive
 
 **`Danau Biru Kolaka` 15.5** *(= Danau Matandahi, Desa Walasiho, Kec. Wawo)* —
 **first thing.** Car park 200 m out, then **hundreds of steps down.** ⚠️ A
 Tribun Sultra report has visitors finding **damaged barriers** at the site.
 
 Then **6–7 h / 249 km to Kendari.** A long afternoon. **Overnight Kendari.**
+
+### **Mon 20 Sep** — ⭐ REST DAY, Kendari
+
+**Earned, not spare.** Behind you: **35 hours door to door**, a 3-hour drive on
+the 18th and **6–7 hours** on the 19th. Ahead: five days of ferries.
+
+⭐ **The early Wings arrival bought this day. Spend it.**
 
 ---
 
@@ -67,7 +98,7 @@ Then **6–7 h / 249 km to Kendari.** A long afternoon. **Overnight Kendari.**
 first.** A late-September arrival puts you on the **22–23 September neap tide**,
 the worst water of the month for Labengki's cave. **This block waits it out.**
 
-### **Wed 22 Sep** — Moramo, then the ferry road
+### **Tue 21 Sep** — Moramo, then the ferry road
 
 **`Air Terjun Moramo` 13.5 †** — Desa Sumber Sari, **60–70 km / 1.5–2 h** from
 Kendari on the Jalan Poros Kendari–Moramo, inside **Hutan Suaka Alam Tanjung
@@ -79,7 +110,7 @@ Peropa**. Then **1.2–2 km on a flat shaded path.**
 Then **on down the same coast road to Pelabuhan Amolengo** *(Kolono Timur,
 92 km / ~2 h from Kendari)*. **Overnight near Amolengo.**
 
-### **Thu 23 Sep** — cross to Buton
+### **Wed 22 Sep** — cross to Buton
 
 **ASDP ferry Amolengo → Labuan, Buton Utara. 30–35 min. Five sailings a day,
 first at 08:00.** KMP Semumu or KMP Rajawali.
@@ -87,16 +118,16 @@ first at 08:00.** KMP Semumu or KMP Rajawali.
 ⚠️ **Labuan is the NORTH end of Buton and Lakadao is Buton Selatan.** This is a
 long drive south past Baubau. **Overnight Baubau or Buton Selatan.**
 
-### **Fri 24 Sep** — Lakadao
+### **Thu 23 Sep** — Lakadao
 
 **`Pantai Lakadao` 15.5** — Buton Selatan, the far south of the island.
 
-### **Sat 25 Sep** — cross to Muna · Danau Moko
+### **Fri 24 Sep** — cross to Muna · Danau Moko
 
 **`Danau Moko` 15 ⚠️** — Tongkuno, Muna. The resident turtle.
 🔴 **Crocodile flag on this row. Ask locally before anyone gets in.**
 
-### **Sun 26 Sep** — the jellyfish lake, back to Kendari
+### **Sat 25 Sep** — the jellyfish lake, back to Kendari
 
 **`Danau Ubur-Ubur Lohia` 15** — Lohia, Muna. **2 km through dense forest and an
 extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
@@ -110,13 +141,13 @@ extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
 
 ## Block 3 — Wawonii · 2 days
 
-### **Mon 27 Sep** — out to Langara
+### **Sun 26 Sep** — out to Langara
 
 **KMP Bahteramas, Kendari → Langara, ~4 h.** Wawonii is **Konawe Kepulauan** —
 a different island on a different ferry from Buton, which is why it is its own
 out-and-back.
 
-### **Tue 28 Sep** — Tumburano, back to Kendari
+### **Mon 27 Sep** — Tumburano, back to Kendari
 
 **`Air Terjun Tumburano` 17** — ⭐ **you climb to the third tier.** Swimming,
 jumping, canyoning among water-smoothed boulders, ***"hijau toska jernih."***
@@ -125,7 +156,15 @@ jumping, canyoning among water-smoothed boulders, ***"hijau toska jernih."***
 dry.** ⚠️ **But SE Sulawesi reaches drought alert in September.** The risk here
 is not too much water. It is too little.
 
-**Back to Kendari. Overnight Kendari — repack for the boat.**
+**Back to Kendari.**
+
+### **Tue 28 Sep** — ⭐ REST DAY, Kendari · repack for the boat
+
+**Four days on a boat with twelve places and four fixed windows starts
+tomorrow.** Laundry, provisions, and **confirm the tide with the skipper.**
+
+⚠️ **This day is also the shock absorber.** If the Wawonii ferry slips, it lands
+here and the Labengki block still opens on time.
 
 ---
 
