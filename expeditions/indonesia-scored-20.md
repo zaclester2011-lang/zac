@@ -17355,3 +17355,39 @@ thing on Peling by two points** — with its own unresolved flag: the polje hold
 water six months a year and **which six is unknown.**
 
 **177 at 15+ · Sulawesi 52, plus 5 carried below the bar. No score changed.**
+
+---
+
+## PASS 212 — ❌ `DANAU LEMELU 16` DECLINED. NOT PROPOSED AGAIN
+
+Zac: *"Leave it."* **Offered in passes 189, 200, 210 and 211 and declined. It
+stays in the catalogue at 16, unrouted, and no future pass raises it.**
+
+⭐ **Three declines now stand on the same footing** — `Pulau Harapan 16.5`,
+`Pulau Bintang Tolala 16` and `Danau Lemelu 16`. **All three were places the
+route passes, all three were put to him once with their cost, all three are his
+call under rule 79.**
+
+> **137. Offer a place once with its cost, then stop.** Lemelu was raised four
+> times across four passes because each new routing finding made it look
+> cheaper. **A falling price is not a new argument — it is the same argument
+> with better numbers**, and the answer had already been given.
+
+**The Peleng block is settled: `Danau Paisu Pok 13` and `Mata Air Paisu Batango
+14`, five minutes apart in Desa Luk Panenteng, reached by speedboat from Luwuk
+in 1–1.5 h.**
+
+### Where the trip stands
+
+| | |
+|---|---|
+| **Places** | **26** — 20 above the bar, 6 carried below |
+| **Groups** | **4** — Kolaka 1 · Kendari 17 · Luwuk arm 8 |
+| **In** | Makassar → **Kolaka (KXB)** |
+| **Out** | **Luwuk → Jakarta** direct |
+| **Days** | **19–23** ⚠️ *(the Peleng correction in pass 211 has not been worked back through this figure)* |
+
+🔴 **Still blocked on the month**, and it is the only thing left: the Goa Tobelo
+tide week, Tumburano's dry season, and **Crowd for all 26.**
+
+**177 at 15+ · Sulawesi 52, plus 5 carried below the bar.**
