@@ -18223,3 +18223,63 @@ CSV** · 23 dated days accounted for.
 > soft figure in this document is marked as soft, because now it matters.
 
 **177 at 15+ · Sulawesi 52. 29 places, 23 days, one document.**
+
+---
+
+## PASS 228 — ✈ THE LONDON LEG FORCES A MAKASSAR NIGHT. EVERY DATE MOVES ONE DAY
+
+Zac: *"fly from london to kolaka est. 28 hours then 3hr drive to danua biru."*
+
+### ✅ His 28 hours is fair
+
+**There is no direct London–Makassar.** Routings run **LHR → Doha / Singapore /
+Kuala Lumpur → Jakarta or direct → Makassar** — roughly **16–18 h in the air
+plus two connections.** ~28 h door to door is right.
+
+### 🔴 But 28 hours plus a 3-hour drive is the problem, and it was mine
+
+**Pass 227 had him landing at Kolaka 14:25 and driving three hours the same
+day.** With the London leg in front of it that is ***~31 hours of travel ending
+with a three-hour drive into Kolaka Utara at dusk*** — **with a nine-year-old
+and a thirteen-year-old.**
+
+⭐ **A Makassar recovery night is added, and the tide window absorbs it.** This
+was checked, not assumed:
+
+| | |
+|---|---|
+| **Old** — Kolaka Sun 19 Sep | Labengki **28 Sep – 1 Oct** · 30 Sep inside ✅ |
+| ⭐ **New** — Makassar night 19th, Kolaka **Mon 20 Sep** | Labengki **29 Sep – 2 Oct** · **30 Sep still inside** ✅ |
+
+**Mon 20 Sep is a Sriwijaya day.** Every date moves one: the trip runs **19 Sep
+– 12 Oct, 24 days.**
+
+### 🔴 And the mechanical shift introduced an error, caught immediately
+
+Shifting all 24 date tokens by `+1 day` also moved **the new moon** — the
+document briefly read *"Fri 1 Oct is a NEW MOON."* **It is not. The new moon is
+Thursday 30 September**, and no itinerary change moves it.
+
+**Fixed by restructuring the Labengki block instead of sliding it:**
+
+| | |
+|---|---|
+| **Wed 29 Sep** | out from Kendari · **Sombori** — Kayangan 18, Gua Allo, Air Kiri, Goa Berlian |
+| 🔴 **Thu 30 Sep** | **THE TIDE DAY** — unmoved, on the real new moon |
+| **Fri 1 Oct** | Mauwang 7 Wonders · Teluk Cinta |
+| **Sat 2 Oct** | Goa Kolam Renang · back to Kendari |
+
+⭐ **A side benefit: the tide day is now day 2 of four, so a one-day boat delay
+still lands inside the 28 Sep – 2 Oct spring window.**
+
+> **150. A global find-and-replace over dates will move the facts that are not
+> schedule.** A new moon, a season boundary and a ferry's operating days are
+> **not** itinerary entries — **they are the fixed points the itinerary is
+> built against.** ⭐ **Shift the plan around them; never shift them with it.**
+
+### Verified after the change
+
+**All 29 places still present · no score differs from the live CSV · 24
+consecutive dated days, 19 Sep – 12 Oct · the tide day on the real new moon.**
+
+**177 at 15+ · Sulawesi 52. 24 days now, not 23.**
