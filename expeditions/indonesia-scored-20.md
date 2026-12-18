@@ -7358,7 +7358,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 17 — 21
 
-**Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(= Pantai Batu Lobang, Desa Tanjung Gundul, Banggai Laut)* ⚠️ · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben Kecil** *(Yeben, Raja Ampat)*
+**Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(= Pantai Batu Lobang, Desa Tanjung Gundul, Banggai Laut)* ⚠️⚠️ · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben Kecil** *(Yeben, Raja Ampat)*
 
 ### 16.5 — 40
 
@@ -17805,3 +17805,77 @@ is not used at all.**
    take a family on short notice without booking.
 
 **177 at 15+ · Sulawesi 52, plus 6 carried below the bar. No score changed.**
+
+---
+
+## PASS 220 — 🔴 I WAS WRONG IN PASS 213. THERE ARE TWO TELUK LALONGS, AND THE CROCODILES ARE AT THE WRONG ONE
+
+Zac: *"teluk lalong lagoon."* **Two words, and they overturn a finding, a rule
+and a regional note.**
+
+### 🔴 The error
+
+| | |
+|---|---|
+| **`Teluk Lalong`, the city bay** | Kota Luwuk's waterfront esplanade. **Discovery ~2.** What the Indonesian tourism sources describe |
+| 🔴 **`Teluk Lalong`, the lagoon** | **Pasir Putih, BANGGAI LAUT.** *"A lagoon protected by rocks with very calm water"*, **bright blue and green**. ***"A 15-minute boat from Pasir Putih village takes you to Tanjung Gundul, and around the corner is Teluk Lalong"*** |
+
+**Pass 213 found the crocodile warning in a *Banggai Laut guide*, noticed nothing
+odd about that, and attached it to Luwuk's city bay 8 hours away.** The warning
+belongs to the **lagoon**, and the lagoon is **around the corner from
+`Pantai Tanjung Gundul 17`, reached from the same village.**
+
+> **144. When a source's subject and its location do not match, that is the
+> finding, not a detail to skip past.** Pass 213 read a crocodile warning about
+> *Teluk Lalong* **in a guide to Banggai Laut** and filed it against **Luwuk**,
+> 8 hours and one regency away. **The mismatch was visible on the page.** ⭐ It
+> is rule 88 at the level of the source rather than the island: **check that the
+> document is about the place you think it is about.**
+
+### 🔴 What this corrects
+
+**Rule 138 — *"a crocodile report in the town you fly into is worth more than one
+at a place you are not visiting"* — was built on a false premise.** The report is
+not in Luwuk. **The rule's reasoning is sound and its subject was wrong.**
+
+**And the finding is worse, not better:** it is not 8 hours from anything on the
+list. ⚠️ **It is fifteen minutes by boat from `Desa Pasir Putih` — the departure
+village for `Pantai Tanjung Gundul 17`, which is on Zac's must-do list — and
+"around the corner" from the beach itself.**
+
+### ⚠️ `Teluk Lalong` (the lagoon) — FAILS THE GATE, and it would otherwise score well
+
+**Bright blue and green water, rock-enclosed, very calm, boat-accessed from Pasir
+Putih.** That is a high-Colour, high-Access description.
+
+🔴 ***"Don't swim there. Locals report crocodiles, so photograph it from the rocks
+and swim elsewhere."*** **Not scored, not added.** Danau Fotu's treatment: a
+place you cannot safely get into fails the gate, and **the Kelimutu clause covers
+"look, do not swim."**
+
+⚠️ **Administrative location unresolved** — sources put *Lalong village* in
+**Labobo** or **Bangkurung** district, and the village may be distinct from the
+lagoon.
+
+### ⚠️ `Pantai Tanjung Gundul 17` — second flag added, NOT docked
+
+**Zac's calibration, applied honestly:** *remove only on a population, never on
+an odd sighting.* What exists is **locals reporting crocodiles and an advisory to
+swim elsewhere**, repeated in two sources. **No attack, no "they appear often",
+no closure.** That is **below the Danau Fotu and Togean standard.**
+
+⭐ **And the strongest argument against over-reacting is in the same source:**
+**the guide that says *swim elsewhere* at Teluk Lalong is the guide that sends
+people to Tanjung Gundul, fifteen minutes away, to swim.** It treats the two
+differently.
+
+⭐ **The mechanism the file already knows fits:** Raja Ampat's tourism department
+— ***the habitat is river mouths.*** **A rock-enclosed lagoon with very calm
+water is that shape; an open beach with a reef arch is not.**
+
+**So: flagged twice, not docked.** 🔴 **Ask locally at Pasir Putih before anyone
+swims at Tanjung Gundul.** It is the first crocodile question on the Sulawesi
+route that touches a place actually on the list.
+
+**177 at 15+ · Sulawesi 52. No score changed; one row double-flagged, one rule
+corrected, one place refused on the gate.**
