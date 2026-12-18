@@ -7380,7 +7380,7 @@ scores corrected by hand — all six stated below the table.
 
 ### Below the bar, carried on Zac's instruction — 6
 
-**Teluk Kawalu** *(Luk Panenteng, Bulagi Utara, **Banggai Kepulauan**)* — **14** ⚠️
+**Teluk Kawalu** *(Luk Panenteng, Bulagi Utara, Banggai Kepulauan)* — **14** ⚠️
 
 > Scored **Discovery 6 + Colour 8 = 14** and **cut**; **carried from pass 217 on
 > Zac's instruction**, number unchanged. ⭐ **The third water in Desa Luk
@@ -7393,7 +7393,7 @@ scores corrected by hand — all six stated below the table.
 > or facilities exists at all.**
 
 
-**Mata Air Paisu Batango** *(Desa Lukpanenteng, Bulagi Utara, **Banggai Kepulauan**)* — **14** ⚠️
+**Mata Air Paisu Batango** *(Desa Lukpanenteng, Bulagi Utara, Banggai Kepulauan)* — **14** ⚠️
 
 > Scored **Discovery 6.5 + Colour 7.5 = 14** and **cut**; **carried from pass 210
 > on Zac's instruction**, number unchanged. ⭐ **Same village as `Danau Paisu Pok`**,

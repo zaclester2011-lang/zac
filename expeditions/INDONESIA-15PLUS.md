@@ -225,8 +225,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 
 ## Below the bar, carried on Zac's instruction — 6
 
-- **14** — Teluk Kawalu  —  *Luk Panenteng, Bulagi Utara, **Banggai Kepulauan***  *(below 15; a planning decision, not a re-score)*
-- **14** — Mata Air Paisu Batango  —  *Desa Lukpanenteng, Bulagi Utara, **Banggai Kepulauan***  *(below 15; a planning decision, not a re-score)*
+- **14** — Teluk Kawalu  —  *Luk Panenteng, Bulagi Utara, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*
+- **14** — Mata Air Paisu Batango  —  *Desa Lukpanenteng, Bulagi Utara, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Kamumu  —  *Luwuk Utara, Banggai*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Moramo  —  *Desa Sumber Sari, Moramo, Konawe Selatan*  *(below 15; a planning decision, not a re-score)*
 - **13** — Danau Paisu Pok  —  *Luk Panenteng, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*
