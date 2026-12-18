@@ -17391,3 +17391,77 @@ in 1–1.5 h.**
 tide week, Tumburano's dry season, and **Crowd for all 26.**
 
 **177 at 15+ · Sulawesi 52, plus 5 carried below the bar.**
+
+---
+
+## PASS 213 — 🔴 `TELUK LALONG` HAS A CROCODILE ADVISORY, IN LUWUK TOWN. `BATU LOBANG` ~13
+
+Two new names, neither in the catalogue.
+
+### 🔴 `Teluk Lalong` — fails twice, and the second reason is the one that matters
+
+**In the heart of Kota Luwuk, Banggai.** It is the city's icon and its
+waterfront.
+
+| | |
+|---|---|
+| **Discovery** | 🔴 **~2.** A town bay — *"di jantung Kota Luwuk."* Band 1 of the Access ladder: *a town, hotels, restaurants in view; somebody sells this place.* Indonesian sources describe the activity as ***"ringan"*** — looking at the sea, spending the afternoon. **None mentions swimming** |
+| 🔴 **The gate** | ***"Local villagers report saltwater crocodiles there, so photograph it from the rocks and swim elsewhere."*** A second, independent review: ***"swimming in the lagoon is not recommended due to the presence of crocodiles as per local advice."*** Also **stinging jellyfish** reported |
+
+**Not scored. Not added.** It would fail on Discovery 2 alone; the gate makes it
+moot.
+
+### 🔴 But the crocodile note is a REGIONAL finding and it goes on the record
+
+**Rule 81: ask the gate question of the island group, not only the water body.**
+This is **Luwuk's own bay** — the town the whole Luwuk arm flies into, and the
+port its ferries leave from.
+
+⚠️ **Applying Zac's calibration honestly: this is NOT a population finding.**
+*"Remove only on a population, never on an odd sighting."* What exists is
+**villagers reporting the animals and two sources advising against swimming** —
+**no attack, no "they appear often", no closure.** That is **weaker than the
+Danau Fotu standard** and weaker than the Togean case.
+
+**So nothing is removed.** What it changes:
+
+| | |
+|---|---|
+| ⚠️ **`Pulo Dua` 15.5** *(Balantak, Banggai)* | **on the Luwuk arm — ask the question locally before swimming** |
+| ⚠️ **`Pantai Tanjung Gundul` 17** · **`Pantai Oyama` 17** | Banggai Laut — **same regency group** |
+| ⭐ **The mechanism the file already knows** | Raja Ampat's tourism department: ***the habitat is river mouths.*** A town bay with river input is exactly that shape |
+
+> **138. A crocodile report in the town you fly into is worth more than one at a
+> place you are not visiting.** Teluk Lalong is not on the list and never will
+> be — **but Luwuk is the base for eight of the 26, and this is the first
+> crocodile evidence anywhere on the Sulawesi route.** Record it against the
+> region, ask locally, and do not inflate it into a removal it does not support.
+
+### ❌ `Pantai Batu Lobang` ~13 — below the bar, but it costs nothing
+
+*(also spelled **Batu Lubang** — **Desa Tanjung Gundul, Kecamatan Banggai,
+Banggai LAUT**, not Luwuk)*
+
+| | |
+|---|---|
+| **What it is** | A **rock beach with a holed sea-rock** in the middle — sources compare it to *Karang Bolong* in Banten. **High cliffs** |
+| **The water** | *"Ombak yang relatif tenang"*, *"air laut yang jernih"* — calm, clear. 🔴 **No colour word. And it is a *pantai berbatu karang* — a rock beach, which is a dark bottom** |
+| **Crowd** | ⭐ *"Masih tergolong sepi"* — still quiet |
+| ⚠️ **Build** | **Car park, toilets, food warung, and some simple lodging nearby.** On **`sisparnas.kemenpar.go.id`** and **`visitsulteng.id`** |
+| **Access** | Usually **by boat from the port**; VisitSulteng gives **3–4 h overland from Luwuk airport**. Listed as an **optional** stop on Luwuk open trips |
+| **Gate** | ⚠️ **No source explicitly says it is safe to swim** — calm and clear, but a rocky beach under cliffs |
+
+**Discovery ~6 · Colour ~7 = ~13.** Not added.
+
+### 🔴 And an unresolved collision that must be settled before anyone plans it
+
+**`Pantai Batu Lobang` is in *Desa Tanjung Gundul*. `Pantai Tanjung Gundul 17`
+is already on Zac's list.** **Are they two beaches in one village, or one beach
+under two names?**
+
+⭐ **This is the `Pantai Oyama` shape exactly** — pass 189, where *"the same
+place as Pantai Tanjung Gundul"* turned out to mean *the same regency* and had
+propagated for 45 passes. **Do not repeat it in the other direction.** Nothing in
+the sources found settles it.
+
+**177 at 15+ · Sulawesi 52. Nothing added.**
