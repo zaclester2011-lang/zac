@@ -18418,3 +18418,76 @@ fixed tidal windows.** 🔴 **Spend them doing nothing.**
 hotels recorded · tide day on the real new moon.**
 
 **177 at 15+ · Sulawesi 52.**
+
+---
+
+## PASS 231 — ❓ IS DANAU BIRU WORTH IT — 🔴 NO, AND I HAD BEEN HIDING HALF ITS COST
+
+*"Is it worth all of that for biru or go straight to kendari or is biru a once
+in a lifetime."* **Three questions. Answered in order.**
+
+### 🔴 First: the cost is bigger than every previous pass said
+
+**Every costing of the Kolaka block — passes 200, 201, 202, 230 — treated the
+drive out as *"a transfer you needed anyway."*** 🔴 **It is not.** **There is a
+direct Makassar → Kendari flight, AirAsia, twice daily.** Fly that and you are
+in Kendari on the 18th with no driving at all.
+
+| | days | flight | places |
+|---|---:|---|---:|
+| **With Danau Biru** | **2** | Makassar → **Kolaka** — a detour routing | **1** at 15.5 |
+| **Straight to Kendari** | **0** | Makassar → **Kendari**, direct, 2× daily | — |
+
+**Two days and a non-obvious flight, for one place.** 🔴 **Rule 128 said a
+round trip and a one-way leg costing the same hours are not the same cost. The
+error here was the opposite: I called a leg a transfer when the real alternative
+was not driving at all.**
+
+### ✅ Second: is it a once-in-a-lifetime? No.
+
+**`Danau Biru Kolaka` is Discovery 7 · Colour 8.5 = 15.5.** Checked honestly:
+
+| | |
+|---|---|
+| ⭐ **Colour 8.5** | **Genuinely high — `Seitan Limania`'s rung.** Cliff-ringed and snorkelled, and the file records it as **the verified exception** to its own pattern that *"in Indonesia a lake called Danau Biru is usually a flooded extraction pit"* |
+| 🔴 **Discovery 7** | **The band is *"a real walk, but you could see where you were going."*** Car park 200 m out, hundreds of steps down. ⚠️ Visitors report **damaged barriers** |
+| 🔴 **Its rank** | **Joint-lowest above-bar place on the trip**, with `Pulo Dua` and `Pantai Lakadao` |
+| ⚠️ **Unverified** | **Its columns are not stored** — one of the ~158 rows holding a total and nothing else |
+
+**A cliff-ringed blue lake reached by a staircase from a car park is a very good
+afternoon. It is not unrepeatable, and nothing in the evidence says otherwise.**
+
+### ⭐ Third, and this is the argument that actually decides it
+
+**Labengki + Sombori is twelve water bodies in four days, with four fixed
+windows** — Tobelo's low tide, Mahumalalang's 10:00–13:00, Pasir Merah's high
+tide, and Pasir Panjang as the overnight camp. **The packaged trip is 3D2N and
+is built for six or seven spots.**
+
+🔴 **The two days are not a choice between Danau Biru and nothing. They are a
+choice between Danau Biru 15.5 and two more days at the best place on the
+trip.**
+
+| those 2 days at Labengki would cover | |
+|---|---|
+| `Pulau Kayangan` | **18** |
+| `Laguna Tobelo` · `Mauwang 7 Wonders` | **17.5** |
+| `Gua Allo` · `Laguna Mahumalalang` | **17** |
+
+> **153. "Is it worth it" has no answer until the alternative is named.** Pass
+> 198 answered this correctly for Toraja because the alternative was concrete.
+> **Here the alternative was never stated, so the question kept getting the
+> answer "it's only two days."** ⭐ **Two days measured against nothing is cheap.
+> Two days measured against twelve places and four tidal windows is not.**
+
+### The recommendation
+
+🔴 **Drop it. Fly Makassar → Kendari direct and give the two days to Labengki.**
+**Twelve places in six days instead of four** is the single biggest improvement
+available to this itinerary.
+
+⚠️ **And if it stays, that is legitimate** — rule 100, and the Colour 8.5 is
+real. **But it should stay knowing it costs two days at Labengki, not knowing it
+costs "a transfer you needed anyway."**
+
+**177 at 15+ · Sulawesi 52. Nothing changed; the arithmetic corrected.**
