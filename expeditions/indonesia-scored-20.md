@@ -18349,3 +18349,72 @@ where the tide put it.
 consecutive days, Thu 16 Sep → Tue 12 Oct · tide day on the real new moon.**
 
 **177 at 15+ · Sulawesi 52.**
+
+---
+
+## PASS 230 — ⭐ HIS DAY 1 IS BETTER THAN MINE, AND IT SAVES TWO HOURS
+
+Zac's plan: *"18: fly soekarno hatta - kxb, drive to danau biru and then go to
+kolaka 2hr to hotel sutan raja. 19: drive to kendari rest day. no water bodies.
+hotel plaza inn."*
+
+### ⭐ Why his version wins
+
+**The earlier draft had `Danau Biru` on day 2, followed by 6–7 h / 249 km from
+the lake to Kendari.** **His takes the lake on the way in and sleeps at Kolaka
+town — making the day-2 drive ~4.5 h from Kolaka instead.**
+
+| | |
+|---|---|
+| **Saved** | ⭐ **~2 hours of driving** |
+| **And better placed** | **The long drive now lands on a rest day instead of after a swim** |
+
+### His day 1, timed
+
+| | |
+|---|---|
+| **10:45 – 11:15** | land KXB, bags, car |
+| **11:15 – 14:15** | ~3 h north into Kolaka Utara |
+| **14:15 – 15:45** | **`Danau Biru Kolaka` 15.5** — 200 m car park, **hundreds of steps down** |
+| **15:45 – 17:45** | ~2 h south to Kolaka town |
+| **~17:45** | 🏨 **Hotel Sutan Raja** |
+
+⚠️ **Sunset is ~18:05, so the last leg finishes at dusk — at the far end of 35
+hours door to door.** It works. It is a long first day.
+
+🔴 **And all of it hangs on the 50-minute Makassar connection.** Miss it and
+there is no other Kolaka flight on a Saturday. ⭐ **Recovery is clean, though:
+Danau Biru slides to the 19th, Kendari to the 20th, and the two spare days
+below absorb it.**
+
+### ⭐ What his compression buys: two spare days before the boat
+
+**Buton and Wawonii each move one day earlier, and the slack pools at Kendari:**
+
+| | |
+|---|---|
+| **Sat 18** | Danau Biru · 🏨 Sutan Raja, Kolaka |
+| **Sun 19** | drive ~4.5 h · **REST, no water** · 🏨 Plaza Inn, Kendari |
+| **Mon 20 – Fri 24** | The Buton run |
+| **Sat 25 – Sun 26** | Wawonii |
+| ⭐ **Mon 27 – Tue 28** | **TWO SPARE DAYS at Kendari** — rest, repack, and the shock absorber |
+| 🔴 **Wed 29 Sep – Sat 2 Oct** | **LABENGKI — tide day Thu 30 Sep, unmoved, day 2 of 4** |
+| | *unchanged to* **Tue 12 Oct** |
+
+> **152. The person going will out-plan the planner on the ground.** The file
+> had the right places, the right tide and the right flights — **and put the
+> lake on the wrong day**, because it was sequencing blocks rather than picturing
+> a car. ⭐ **He saw that the lake is between the airport and the hotel.**
+
+### ⚠️ What those two spare days should NOT become
+
+**They are not for adding places.** `Pulau Gala Kecil 16.5` and `Danau Maobu 16`
+are both reachable from the Buton/Muna block and both were left off deliberately.
+**The two days exist because the trip is 35 hours of travel, eleven driving
+hours in two days, five days of ferries, and then four days on a boat with four
+fixed tidal windows.** 🔴 **Spend them doing nothing.**
+
+**Verified: all 29 places present · no score differs from the live CSV · both
+hotels recorded · tide day on the real new moon.**
+
+**177 at 15+ · Sulawesi 52.**

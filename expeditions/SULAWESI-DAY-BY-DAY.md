@@ -60,35 +60,42 @@ name in your pocket.**
 
 ---
 
-## Block 1 — Kolaka · 2 days
+## Block 1 — Kolaka · 2 days · **Zac's plan**
 
-### **Sat 18 Sep** — in
+### **Sat 18 Sep** — land, Danau Biru, Kolaka
 
-⭐ **Wings Air IW1204 lands at Kolaka (KXB) 10:45** *(see Block 0)*. Sriwijaya's
-13:45 service is the fallback — **but it does not run on Saturdays.**
+⭐ **Wings Air `IW1204` lands at Kolaka (KXB) 10:45** *(see Block 0)*.
 
-Then **~3 h by road north.** The airport is at **Tanggetada, south of Kolaka
-town**, so the first fifty minutes go the wrong way before you turn north into
-Kolaka Utara. **Arrive around 17:30. Overnight in Kolaka Utara.**
+| | |
+|---|---|
+| **10:45 – 11:15** | land, bags, pick up the car |
+| **11:15 – 14:15** | **drive ~3 h north** into Kolaka Utara |
+| **14:15 – 15:45** | ⭐ **`Danau Biru Kolaka` 15.5** *(= Danau Matandahi, Desa Walasiho, Kec. Wawo)* — car park 200 m out, then **hundreds of steps down.** ⚠️ Visitors have reported **damaged barriers** |
+| **15:45 – 17:45** | **drive ~2 h south to Kolaka town** |
+| **~17:45** | 🏨 **Hotel Sutan Raja, Kolaka** |
 
-> ⚠️ **Do not try to reach the lake today.** It is a car park and then
-> **hundreds of steps down** — you would arrive at the top of a staircase in
-> failing light.
+⚠️ **Sunset is about 18:05, so the last leg finishes at dusk** — and this is the
+far end of **35 hours door to door.** It works, but it is a long first day.
 
-### **Sun 19 Sep** — Danau Biru, then the long drive
+🔴 **Everything on this day depends on the 50-minute Makassar connection.** Miss
+it and there may be no other flight to Kolaka on a Saturday. **If it goes wrong,
+Danau Biru moves to the 19th and the Kendari drive to the 20th** — the schedule
+has two spare days later and can absorb it.
 
-**`Danau Biru Kolaka` 15.5** *(= Danau Matandahi, Desa Walasiho, Kec. Wawo)* —
-**first thing.** Car park 200 m out, then **hundreds of steps down.** ⚠️ A
-Tribun Sultra report has visitors finding **damaged barriers** at the site.
+### ⭐ Why this beats the earlier draft
 
-Then **6–7 h / 249 km to Kendari.** A long afternoon. **Overnight Kendari.**
+The previous version had Danau Biru on day 2, then **6–7 h / 249 km from the
+lake to Kendari.** **Doing it on the way in and sleeping at Kolaka turns that
+into ~4.5 h from Kolaka town.** ⭐ **Two hours saved, and the long drive lands
+on a rest day instead of after a swim.**
 
-### **Mon 20 Sep** — ⭐ REST DAY, Kendari
+### **Sun 19 Sep** — Kolaka → Kendari · ⭐ REST DAY
 
-**Earned, not spare.** Behind you: **35 hours door to door**, a 3-hour drive on
-the 18th and **6–7 hours** on the 19th. Ahead: five days of ferries.
+**Drive ~4.5 h Kolaka → Kendari.** 🔴 **No water bodies today.** Behind it: 35
+hours of travel and a long arrival day. Ahead: five days of ferries.
 
-⭐ **The early Wings arrival bought this day. Spend it.**
+🏨 **Hotel Plaza Inn, Kendari.**
+
 
 ---
 
@@ -98,7 +105,7 @@ the 18th and **6–7 hours** on the 19th. Ahead: five days of ferries.
 first.** A late-September arrival puts you on the **22–23 September neap tide**,
 the worst water of the month for Labengki's cave. **This block waits it out.**
 
-### **Tue 21 Sep** — Moramo, then the ferry road
+### **Mon 20 Sep** — Moramo, then the ferry road
 
 **`Air Terjun Moramo` 13.5 †** — Desa Sumber Sari, **60–70 km / 1.5–2 h** from
 Kendari on the Jalan Poros Kendari–Moramo, inside **Hutan Suaka Alam Tanjung
@@ -110,7 +117,7 @@ Peropa**. Then **1.2–2 km on a flat shaded path.**
 Then **on down the same coast road to Pelabuhan Amolengo** *(Kolono Timur,
 92 km / ~2 h from Kendari)*. **Overnight near Amolengo.**
 
-### **Wed 22 Sep** — cross to Buton
+### **Tue 21 Sep** — cross to Buton
 
 **ASDP ferry Amolengo → Labuan, Buton Utara. 30–35 min. Five sailings a day,
 first at 08:00.** KMP Semumu or KMP Rajawali.
@@ -118,16 +125,16 @@ first at 08:00.** KMP Semumu or KMP Rajawali.
 ⚠️ **Labuan is the NORTH end of Buton and Lakadao is Buton Selatan.** This is a
 long drive south past Baubau. **Overnight Baubau or Buton Selatan.**
 
-### **Thu 23 Sep** — Lakadao
+### **Wed 22 Sep** — Lakadao
 
 **`Pantai Lakadao` 15.5** — Buton Selatan, the far south of the island.
 
-### **Fri 24 Sep** — cross to Muna · Danau Moko
+### **Thu 23 Sep** — cross to Muna · Danau Moko
 
 **`Danau Moko` 15 ⚠️** — Tongkuno, Muna. The resident turtle.
 🔴 **Crocodile flag on this row. Ask locally before anyone gets in.**
 
-### **Sat 25 Sep** — the jellyfish lake, back to Kendari
+### **Fri 24 Sep** — the jellyfish lake, back to Kendari
 
 **`Danau Ubur-Ubur Lohia` 15** — Lohia, Muna. **2 km through dense forest and an
 extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
@@ -141,13 +148,13 @@ extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
 
 ## Block 3 — Wawonii · 2 days
 
-### **Sun 26 Sep** — out to Langara
+### **Sat 25 Sep** — out to Langara
 
 **KMP Bahteramas, Kendari → Langara, ~4 h.** Wawonii is **Konawe Kepulauan** —
 a different island on a different ferry from Buton, which is why it is its own
 out-and-back.
 
-### **Mon 27 Sep** — Tumburano, back to Kendari
+### **Sun 26 Sep** — Tumburano, back to Kendari
 
 **`Air Terjun Tumburano` 17** — ⭐ **you climb to the third tier.** Swimming,
 jumping, canyoning among water-smoothed boulders, ***"hijau toska jernih."***
@@ -158,10 +165,10 @@ is not too much water. It is too little.
 
 **Back to Kendari.**
 
-### **Tue 28 Sep** — ⭐ REST DAY, Kendari · repack for the boat
+### **Mon 27 – Tue 28 Sep** — ⭐ TWO SPARE DAYS, Kendari · repack
 
-**Four days on a boat with twelve places and four fixed windows starts
-tomorrow.** Laundry, provisions, and **confirm the tide with the skipper.**
+⭐ **Two days of slack before four days on a boat carrying twelve places and
+four fixed windows. This is where the early Wings arrival went.** Laundry, provisions, and **confirm the tide with the skipper.**
 
 ⚠️ **This day is also the shock absorber.** If the Wawonii ferry slips, it lands
 here and the Labengki block still opens on time.
