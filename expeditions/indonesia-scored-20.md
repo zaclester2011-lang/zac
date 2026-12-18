@@ -18089,3 +18089,80 @@ re-check nearer the time. And **the drought alert is a real risk for every
 waterfall on the list**, not only Tumburano.
 
 **177 at 15+ · Sulawesi 52. No score changed; the trip has dates.**
+
+---
+
+## PASS 226 — ⭐ THE DATES: **19 SEPTEMBER – 11 OCTOBER 2027.** 23 DAYS, ALL 29 PLACES
+
+*"What dates are perfect."* **Treated as a constraint problem, not a preference.**
+
+### The constraints, and the one real conflict
+
+| | |
+|---|---|
+| ⭐ **`Laguna Tobelo`** | Wade in through a cave at **low tide** — wants a **spring tide**. Windows: **13–17 Sep** *(full moon 15th)* and **28 Sep – 2 Oct** *(new moon 30th)*. ⚠️ **Neap tide ~22–23 Sep is the worst time to try** |
+| ✈ **Sriwijaya Makassar→Kolaka** | **Mon / Wed / Fri / Sun only** |
+| 🔴 **`Pantai Tanjung Gundul`** | *"Dry season **May–September**"* — **and it sits at the far END of the route** |
+| **The trip** | **~23 days.** So whichever end is anchored, the other is three weeks away |
+
+🔴 **The conflict:** Labengki wants the **30 September** spring tide and Tanjung
+Gundul wants to happen **by 30 September.** They are at opposite ends of a
+23-day route. **Both cannot be satisfied.**
+
+⭐ **It resolves, and the resolution is a source correction.** `Tanjung Gundul`'s
+*"May–September"* came from one guide. **The rainfall data says otherwise:
+*"September and October are the driest months at Luwuk, about 50 mm a month."***
+**October is equally dry.** The window is the guide's phrasing, not the climate.
+
+### 🔴 And the second resolution is the useful one: reorder within Kendari
+
+**A late-September arrival lands on the ~22–23 September NEAP tide** — the worst
+possible water for Tobelo's cave. **The fix is to put the tide-free places
+first and wait the neap out.**
+
+**Buton, Muna and Wawonii have no tidal constraint. Labengki has four.** So do
+them in that order.
+
+### ⭐ The plan
+
+| dates | | places |
+|---|---|---:|
+| **Sun 19 Sep** | ✈ **Makassar 13:45 → Kolaka 14:25** · ~3 h road · overnight Kolaka Utara | |
+| **Mon 20 Sep** | **`Danau Biru Kolaka` 15.5** · then **6–7 h to Kendari** | 1 |
+| **Tue 21 – Sat 25** | `Moramo` → **Amolengo ferry** → Buton `Lakadao` → Muna `Moko`, `Lohia` | 4 |
+| **Sun 26 – Mon 27** | **Wawonii out-and-back — `Tumburano` 17** | 1 |
+| ⭐ **Tue 28 Sep – Fri 1 Oct** | **LABENGKI + SOMBORI — on the 30 Sep spring tide** | **12** |
+| **Sat 2 Oct** | ✈ Kendari → Makassar → **Luwuk** | |
+| **Sun 3 – Tue 5** | Luwuk roads — `Mokokawa`, `Pulo Dua`, `Laumarang`, `Kamumu`, `Piala` | 5 |
+| **Wed 6 – Thu 7** | ⭐ Speedboat to **Luk Panenteng** — `Kawalu`, `Paisu Batango`, `Paisu Pok` | 3 |
+| **Fri 8 – Sun 10 Oct** | Road to **Tobing** → speedboat → Banggai — `Oyama` 17, `Tanjung Gundul` 17, `Bandang Besar` 16.5 | 3 |
+| **Mon 11 Oct** | ✈ **Banggai Laut → Luwuk → Jakarta** | |
+| | **23 days** | **29** |
+
+### Why these dates and not others
+
+| | |
+|---|---|
+| ✅ **Tobelo** | **30 Sep new moon falls on day 10 of the Labengki block's window.** The cave is at its most enterable |
+| ✅ **Crowd** | **Entirely outside Indonesian school holidays and Lebaran. Band 1 throughout** |
+| ✅ **Both arms dry** | SE Sulawesi at peak dry; Luwuk and Banggai in their two driest months |
+| ✅ **The flight** | **Sun 19 Sep is a Sriwijaya day** |
+| ✅ **Ends on a 17** | **Banggai Laut last** — pass 188's sequencing fix, honoured |
+| ⚠️ **Tanjung Gundul** | **8–10 Oct, just past its stated window.** Rainfall says fine; **the guide says September.** The one accepted compromise |
+
+### ⚠️ What would break it
+
+**Starting a week later.** A 26–27 September arrival pushes Labengki to **5–8
+October — a neap tide — and Tobelo's cave shuts.** 🔴 **The 19–20 September
+arrival is not a preference. It is what puts the cave on the right water.**
+
+> **148. When two fixed windows sit at opposite ends of a long route, reorder
+> the middle before moving the ends.** The answer was not a different month. **It
+> was doing Buton and Wawonii first**, because they have no tide and Labengki has
+> four. ⭐ **Three weeks of constraint resolved by swapping two blocks.**
+
+⚠️ **Still to confirm:** real **BMKG tide predictions** for Labengki *(this is
+lunar arithmetic)* · Sriwijaya's 2027 schedule · Susi Air seats · and the
+**drought alert**, which threatens every waterfall on the list.
+
+**177 at 15+ · Sulawesi 52. The trip has dates.**
