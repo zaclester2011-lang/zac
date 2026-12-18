@@ -57,7 +57,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Lenmakana  —  *Misool, Raja Ampat*
 - Pantai Lingal  —  *Alor*
 - Pantai Oyama  —  *Banggai Laut*
-- Pantai Tanjung Gundul  —  *Banggai Laut*
+- Pantai Tanjung Gundul  —  *= Pantai Batu Lobang, Desa Tanjung Gundul, Banggai Laut*  ⚠️ **flagged — see the pass that scored it**
 - Pulau Ai  —  *Banda, Maluku*
 - Pulau Koon  —  *Seram Bagian Timur, Maluku*
 - Pulau Mahoro  —  *Siau Timur Selatan, Sitaro*

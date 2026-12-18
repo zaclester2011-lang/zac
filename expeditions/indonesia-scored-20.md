@@ -7358,7 +7358,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 17 — 21
 
-**Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(Banggai Laut)* · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben Kecil** *(Yeben, Raja Ampat)*
+**Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(= Pantai Batu Lobang, Desa Tanjung Gundul, Banggai Laut)* ⚠️ · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben Kecil** *(Yeben, Raja Ampat)*
 
 ### 16.5 — 40
 
@@ -17465,3 +17465,72 @@ propagated for 45 passes. **Do not repeat it in the other direction.** Nothing i
 the sources found settles it.
 
 **177 at 15+ · Sulawesi 52. Nothing added.**
+
+---
+
+## PASS 214 — ⭐ `BATU LOBANG` = `PANTAI TANJUNG GUNDUL`. 🔴 AND THAT PUTS THE 8.5 IN DOUBT
+
+Zac: *"they are the same thing and remove teluk."*
+
+### ⭐ The identification is recorded
+
+**`Pantai Batu Lobang` / `Batu Lubang` is `Pantai Tanjung Gundul 17`** — one
+beach, two names, **Desa Tanjung Gundul, Kecamatan Banggai, Banggai Laut.** The
+row is renamed and the pass-213 collision flag is cleared. **Rule 71, and this
+time the answer came from him.**
+
+⭐ **What the Batu Lobang sources add to a place already on the list:** a
+**holed sea-rock** in the middle of the beach, compared to *Karang Bolong*;
+**high cliffs**; ***"masih tergolong sepi"*** — still quiet, which corroborates
+Crowd 1; and *"ombak yang relatif tenang"*.
+
+### 🔴 But the merge also imports evidence that contradicts Discovery 8.5
+
+**Pass 61 set Discovery 8.5 on this sentence:** *"A karst headland, **nothing
+built found in any source**, no fee, pesona sunyi. **A boat is required** — ~15
+minutes from Desa Pasir Putih at Rp 50,000."*
+
+**The Batu Lobang sources say otherwise:**
+
+| | |
+|---|---|
+| **VisitSulteng** | **car park, toilets, food warung, and some simple lodging nearby** |
+| **Registers** | **`sisparnas.kemenpar.go.id`** and **`visitsulteng.id`** |
+| **Access** | **3–4 h overland from Luwuk airport** — *not* "a boat is required" |
+
+🔴 ***"Nothing built found in any source" is no longer true.*** A source has been
+found and it lists four built things.
+
+⚠️ **There is a plausible reconciliation and it must be checked, not assumed:
+the car park, toilets and warung may be at the village or the boat landing,
+with the beach itself 15 minutes away across the water.** That would leave
+Access band 4 intact and the 8.5 standing.
+
+**The score is NOT moved on this.** Docking a 17 on an unreconciled source
+conflict is the Vundwe error — inferring instead of checking. **But the row is
+flagged**, and the question is specific:
+
+> **139. Merging two names merges their evidence, including the parts that
+> disagree.** Zac's identification resolved a collision and **simultaneously
+> produced the first source that says something is built at Tanjung Gundul.**
+> **When two names become one place, re-read the losing name's evidence against
+> the surviving row's columns** — the facts do not merge politely.
+
+🔴 **What to settle before the route is fixed: are the car park, toilets and
+warung AT the beach, or at the landing you boat from?** Band 4 and band 2 are
+**three points of Discovery** apart.
+
+⚠️ **The standing airport discount still applies** — a new Banggai Laut airport
+was reported as due, and *"an 8-hour ferry is most of what protects this place."*
+
+### `Teluk Lalong` — nothing to remove
+
+**It was never added.** Pass 213 scored it at Discovery ~2 with a crocodile
+advisory and did not enter it, so the catalogue has never held it. **Confirmed
+absent from the index and the CSV.**
+
+⚠️ **`Teluk Cinta 15` *(Labengki)* is untouched and remains on the must-do
+list** — it is the only `Teluk` row in Sulawesi. **If that was the one meant,
+say so.**
+
+**177 at 15+ · Sulawesi 52. No score changed; one row renamed and flagged.**

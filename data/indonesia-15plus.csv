@@ -23,7 +23,7 @@ score,place,region,group,discovery,colour,flagged,blocked
 17,Lenmakana,"Misool, Raja Ampat",Papua,,,,
 17,Pantai Lingal,Alor,Nusa Tenggara,,,,
 17,Pantai Oyama,Banggai Laut,Sulawesi,,,,
-17,Pantai Tanjung Gundul,Banggai Laut,Sulawesi,,,,
+17,Pantai Tanjung Gundul,"= Pantai Batu Lobang, Desa Tanjung Gundul, Banggai Laut",Sulawesi,,,FLAG,
 17,Pulau Ai,"Banda, Maluku",Maluku,,,,
 17,Pulau Koon,"Seram Bagian Timur, Maluku",Maluku,,,,
 17,Pulau Mahoro,"Siau Timur Selatan, Sitaro",Sulawesi,,,,
