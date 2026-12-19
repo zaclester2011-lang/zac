@@ -18491,3 +18491,82 @@ real. **But it should stay knowing it costs two days at Labengki, not knowing it
 costs "a transfer you needed anyway."**
 
 **177 at 15+ · Sulawesi 52. Nothing changed; the arithmetic corrected.**
+
+---
+
+## PASS 232 — ✅ HE IS RIGHT, IT IS ONE DAY NOT TWO. AND WHAT BUTON ACTUALLY HOLDS
+
+### 🔴 First, the correction — and it is my second on this lake in two passes
+
+Zac: *"we only waste one day."* **Correct. Pass 231 said two and that was
+wrong.**
+
+| | |
+|---|---|
+| **With Danau Biru** | Sat 18 land KXB → lake → Kolaka · Sun 19 drive 4.5 h → **REST at Kendari** · **Mon 20 Buton starts** |
+| **Straight to Kendari** | Sat 18 land Kendari · Sun 19 **REST — still wanted after 35 h** · **Mon 20 Buton starts** |
+
+⭐ **Buton starts on the same day either way.** **The marginal cost is 0–1
+days**, and the day it uses is **a rest day that is wanted regardless** — it
+swaps *resting in Kendari* for *driving, having swum.*
+
+> **154. Count the days against the schedule, not against the block.** Pass 231
+> counted Danau Biru as "two days" because the Kolaka block is two days long.
+> **But one of those two was already a rest day in both versions**, so it was
+> never a cost. ⭐ **A day only counts as spent if removing the place would
+> free it for something else — and this one would just be spent sitting down.**
+
+**At 0–1 days, `Danau Biru Kolaka 15.5` is cheap and the pass-231
+recommendation is withdrawn.** The Colour 8.5 stands on its own.
+
+### What the catalogue holds for Buton and the SE islands
+
+| | | | on the trip |
+|---|---|---|---|
+| **17.5** ⚠️ | `Pulau Anano` | Wakatobi | — **no route to it found in any source** |
+| **17** | `Air Terjun Tumburano` | **Wawonii** *(Konawe Kepulauan)* | ✅ |
+| **16.5** | `Pulau Gala Kecil` | Maginti, **Muna Barat** | — |
+| **16** ⚠️ | `Danau Maobu / Goa Maobu` | Mawasangka Tengah, **Buton Tengah** | — |
+| **15.5** | `Pantai Labobo` | **Buton Tengah** | — |
+| **15.5** | `Pantai Lakadao` | **Buton Selatan** | ✅ |
+| **15** ⚠️ | `Danau Moko` | Tongkuno, **Muna** | ✅ |
+| **15** | `Danau Ubur-Ubur Lohia` | **Muna** | ✅ |
+| **15** | `Pulau Indo` | Tiworo, **Muna Barat** | — |
+
+**Nine rows across the archipelago. Four are on his trip.**
+
+### 🔴 The thing worth saying: Buton island itself is thin
+
+**Pulau Buton proper holds exactly three rows** — `Danau Maobu` 16, `Pantai
+Labobo` 15.5, `Pantai Lakadao` 15.5. **And only Lakadao is routed.**
+**`Tumburano` is Wawonii, `Moko` and `Lohia` are Muna.**
+
+⭐ **And Buton has been searched hard.** **Eleven waterfalls examined across
+passes 204–209** — Samparona, Lagawuna, Tirta Rimba, Tiga Menara, Kampurui,
+Kabura-Burana, Kalata, Mumbula, Lapangan, Kogawuna — **one reached 15 and Zac
+removed it.** Two failed the water gate outright.
+
+### ⚠️ So the honest position on Buton
+
+**You are crossing to Buton by ASDP ferry for one place: `Pantai Lakadao`
+15.5**, at the far south of the island, with Labuan landing at the north.
+
+| available on the same island, not routed | |
+|---|---|
+| `Danau Maobu / Goa Maobu` | **16** ⚠️ — a karst basin 20–30 m across, **brackish with the Flores Sea** |
+| `Pantai Labobo` | **15.5** |
+
+🔴 **Both are Buton Tengah, which sits between Labuan and Buton Selatan.** **If
+anything justifies the Buton crossing beyond Lakadao, it is those two** — and
+they are on the road you are already driving. **Offered once, per rule 137.**
+
+### Outstanding from his message
+
+- ❌ **`Air Terjun Moramo` removal** — to be actioned.
+- ⏸ **`Batu Belah` · `Tanjung Batu` · `Kali Biru Mosolo`** — ⚠️ **web search hit
+  its weekly limit before these could be researched.** All three are new in
+  their Sulawesi forms: the catalogue's `Batu Belah` is **Anambas**, its
+  `Tanjung Batu` is **Derawan access, Kalimantan**, and its `Kali Biru 16` is
+  **Waigeo, Raja Ampat** — ⭐ **not the Mosolo one, which would be Wawonii.**
+
+**177 at 15+ · Sulawesi 52.**
