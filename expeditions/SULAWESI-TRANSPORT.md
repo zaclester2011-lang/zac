@@ -1,35 +1,33 @@
 # Sulawesi — the transport skeleton
 
-Built 16 December 2026, **before dates were set**, so everything here is structure
-rather than schedule. Nothing in it depends on which month you go; the day counts
-and the tide table do, and they come next.
+Built 16 December 2026 **before dates were set**, and **brought up to date in
+pass 234.** ⚠️ **The dated plan lives in `SULAWESI-DAY-BY-DAY.md`** — this file
+is the transport reference behind it.
 
 **All figures carry their source's date.** Ferry schedules in eastern Sulawesi are
 inconsistent between sources and change — confirm at the port the day before.
 
 ---
 
-## ⭐ THE SHAPE: one way, Makassar in, Luwuk out
+## ⭐ THE SHAPE: one way, Jakarta in, Luwuk out
 
-**Zac's call, and it is right** — *"we can go south to north."* Going one way
-removes the backtrack through Makassar that the hub otherwise forces.
+🔴 **UPDATED pass 234 — THE SOUTH IS GONE.** `Group 3 (South Sulawesi)` was
+removed in passes 191–199 along with the **entire Makassar → Enrekang → Toraja →
+Palopo → Lasusua overland leg.** This file carried it as live for eleven passes.
+**It is not part of the trip.**
 
 | | | |
 |---|---|---|
-| **1** | Fly into **Makassar** | |
-| **2** | Makassar → **Enrekang** → **Tana Toraja** → Palopo | **Group 3** — Lagandang, Tilanga |
-| **3** | Palopo → Lasusua → **Danau Biru** *(1 h 20 off the road)* → Kolaka → **Kendari** | **Group 6** · Lasusua–Kendari **298 km, 7–8 h** |
-| **4** | **Kendari base** | **Groups 1 and 5** — 17 places |
-| **5** | ✈ Kendari → Makassar → **Luwuk** | **Groups 4 and 2** — 7 places |
-| **6** | Fly out of **Luwuk** | |
+| **1** | **Thu 16 Sep** — Emirates LHR → Dubai → **Jakarta (CGK)** | lands Fri 17th, 15:40 |
+| **2** | **Sat 18 Sep** — Batik Air CGK → Makassar, then ⭐ **Wings Air `IW1204` → Kolaka (KXB) 10:45** | 🔴 **50-min connection at UPG — the biggest risk on the trip** |
+| **3** | **~3 h north** to **`Danau Biru Kolaka`**, then **~2 h south** to Kolaka town | **Group 6** — 1 place |
+| **4** | **Sun 19 Sep** — **~4.5 h Kolaka → Kendari**, rest day | |
+| **5** | **Kendari base** | **Groups 1 and 5** — 17 places |
+| **6** | ✈ Kendari → Makassar → **Luwuk** | **Groups 4 and 2** — 11 places |
+| **7** | ⭐ **Fly out — Banggai Laut → Luwuk → Jakarta** | |
 
-🔴 **One correction to the premise, and it does not change the answer.** It is
-not literally south to north — **Sulawesi is a K.** The route runs south-west →
-**north** to Toraja → **south-east** to Kendari → **east** to Luwuk. The part
-that is right is *one-way, no backtracking*, and that is the part that saves a
-day.
-
-🔴 **And one leg must be flown, not driven.** See *Kendari to Luwuk* below.
+⭐ **Still one-way with no backtracking** — which was always the point of *"we
+can go south to north"*, even though the literal south came out.
 
 ---
 
@@ -44,10 +42,10 @@ March 2026 expansion routes both through **Makassar (UPG)**:
 | **Makassar → Luwuk** *(LUW)* | **1× daily**, 7 a week | AirAsia, from 7 Mar 2026 |
 | **Kendari ↔ Luwuk** | **via Makassar** — not a direct hop | same announcement |
 
-⭐ **That is convenient, because Group 3 starts in Makassar anyway.** The
-Makassar–Toraja road picks up `Air Terjun Lagandang` at Enrekang and
-`Kolam Alam Tilanga` at Tana Toraja on the way north. Makassar is not a cost —
-it is a stop.
+🔴 **Makassar is now purely a connection, not a stop.** With Group 3 removed
+there is nothing to do there — **and `AirAsia Makassar → Kendari, 2× daily`
+is the alternative to the whole Kolaka leg** *(see pass 231; at 0–1 days'
+marginal cost the Kolaka leg stays, pass 232)*.
 
 🔴 **But it means moving between Kendari and Luwuk burns most of a day** —
 two flights and a connection, not one hop across the peninsula.
@@ -243,8 +241,9 @@ south from Palopo it is **an 80-minute detour you were driving past anyway.**
 ## What this skeleton still cannot tell you
 
 1. **The tide table** — and it sets the order of the single biggest group.
-2. **Which months Lagandang has water**, and whether that fights Tumburano's
-   dry-season preference.
+2. ~~Which months Lagandang has water~~ — **moot, it was removed in pass 193.**
+   **`Air Terjun Tumburano`'s dry season is settled: late September is peak dry,
+   and the risk is drought, not flow.**
 3. **Real ferry schedules.** Everything above comes from guides and news reports,
    not from ASDP's own timetable. Confirm at the port.
 4. **Crowd** — never scored on real dates for any of the 27.

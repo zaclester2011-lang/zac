@@ -18643,3 +18643,63 @@ and the file's own precedent is the Niamembe cave walk: *the adventure gets
 written down as a fact, not a number.*
 
 **177 at 15+ · Sulawesi 52. Nothing changed.**
+
+---
+
+## PASS 234 — 🔴 YES, AND HE CAUGHT A FILE THAT DID NOT KNOW IT. `SULAWESI-TRANSPORT.md` WAS ELEVEN PASSES STALE
+
+Zac: *"did u know the south got removed."* **Checked rather than answered — and
+he was right to ask.**
+
+| file | |
+|---|---|
+| `ZAC-GROUPS.md` | ✅ records the removal explicitly |
+| `SULAWESI-EVERYTHING.md` | ✅ lists it under *Removed* |
+| `SULAWESI-DAY-BY-DAY.md` | ✅ no southern reference at all |
+| 🔴 **`SULAWESI-TRANSPORT.md`** | 🔴 **carried the Makassar → Enrekang → Toraja → Palopo → Lasusua leg as LIVE** |
+
+**The south came out in passes 191–199.** The transport file was edited twice
+since *(pass 211's Peleng correction, pass 218's Tobing crossing)* — **and both
+edits touched other sections and left the route table alone.**
+
+### What it was still saying
+
+- **Step 2 of the route:** *"Makassar → Enrekang → Tana Toraja → Palopo ·
+  **Group 3 — Lagandang, Tilanga**"*
+- **Step 3:** *"Palopo → Lasusua → Danau Biru … Lasusua–Kendari 298 km, 7–8 h"*
+- *"**Group 3 starts in Makassar anyway.** The Makassar–Toraja road picks up
+  Lagandang at Enrekang and Tilanga at Tana Toraja. **Makassar is not a cost —
+  it is a stop.**"*
+- And an open question: *"**which months Lagandang has water**"* — **a place
+  deleted from the catalogue in pass 193.**
+
+### Fixed
+
+**The route table now carries the real plan** — Emirates to Jakarta, Batik to
+Makassar, **Wings Air to Kolaka with its 50-minute connection**, the lake, the
+4.5 h to Kendari, and out via **Banggai Laut → Luwuk → Jakarta.** **Makassar is
+now recorded as a connection, not a stop.** The Lagandang question is struck and
+replaced with Tumburano's settled dry season.
+
+> **156. A removal propagates to the documents that argue FROM the thing, not
+> just the ones that list it.** Three files recorded the south's removal
+> correctly **because they are lists.** The fourth was **reasoning** — *"Makassar
+> is not a cost, it is a stop"* — and that argument survived the fact it rested
+> on. ⭐ **After removing a place, grep every live document for the REASONING it
+> supported, not only for its name.**
+
+🔴 **And the method failure is specific: `save_15plus.py` verifies nine
+properties of the index and cannot see a prose document.** `ZAC-GROUPS.md`,
+`SULAWESI-EVERYTHING.md` and `SULAWESI-DAY-BY-DAY.md` are regenerated or
+rewritten; **`SULAWESI-TRANSPORT.md` is hand-maintained and nothing checks it.**
+
+### ⚠️ What is still in South Sulawesi, for the record
+
+**Four catalogue rows remain in the south or Gorontalo and none is on the trip:**
+`Pulau Harapan` **16.5** ⚠️ *(Jeneponto — declined pass 192)* and `Taman Laut
+Olele` **15.5** *(Gorontalo)*.
+*(`Air Terjun Kamumu` and `Air Terjun Piala` matched my own region filter on
+"Luwu" inside "Luwuk" — **they are Banggai, not South Sulawesi.** A substring
+bug in the check, not in the data.)*
+
+**177 at 15+ · Sulawesi 52. No score changed; one stale document corrected.**
