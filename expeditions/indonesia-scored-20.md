@@ -18827,3 +18827,61 @@ to eight.** **Nobody has ever checked.** ⚠️ Blocked on search credits
 *(pass 232)*.
 
 **177 at 15+ · Sulawesi 52. Nothing changed.**
+
+---
+
+## PASS 237 — ⭐ NINE, NOT SIX. AND I CALLED IT A BOAT TRIP TWICE ON FIVE ROWS NOBODY HAD CHECKED
+
+Zac: *"pulo dua laumarang and kamumu include hikes."* **Three of the five
+unknowns, answered by the person going.**
+
+| | was | now |
+|---|---:|---:|
+| 🔴 **WALK / CLIMB** | 6 | ⭐ **9** |
+| CAVE | 4 | 4 |
+| BOAT | 10 | 10 |
+| ROADSIDE | 3 | 3 |
+| ⚠️ UNKNOWN | 5 | **2** |
+
+**Nine of 28 — a third of the trip, not a fifth.**
+
+### 🔴 The method failure, and it is mine twice over
+
+**Pass 233 wrote *"only six of the 29 involve a walk — the trip is a boat
+trip."* Pass 236 repeated it.** **Both counts rested on five rows with no access
+detail**, and **I labelled them UNKNOWN and then reasoned as though they were
+zero.**
+
+**The honest statement was always *"six confirmed, five unknown — so between six
+and eleven."*** **It turned out to be nine.**
+
+> **159. An unknown is not a zero, and a headline built on unknowns is a guess
+> wearing a count.** The file's own rule 61 says a search returning nothing has
+> not proved nothing exists — **this is the same error one level up: five
+> unresearched rows became "not a walk" the moment a total was needed.**
+> ⭐ **When a category has an UNKNOWN bucket, quote the range, never the floor.**
+
+### ⭐ And the bigger consequence: Group 3 (Luwuk) is the walking block
+
+**Four of its five places are hikes** — `Air Terjun Mokokawa` **16**, `Pulo Dua`
+**15.5**, `Air Terjun Laumarang` **15**, `Air Terjun Kamumu` **13.5**.
+
+🔴 **That reframes everything this file has said about Luwuk.** Pass 188 called
+the arm *"a third of the trip for a quarter of the places."* Pass 190 called it
+*"8–10 days for 4 above the bar."* The PDF still says *"only two clear the bar…
+the other three are here by your choice, not by score."*
+
+⭐ **By score it is the weakest block. By terrain it is the strongest.** And the
+DNA's own words are *"**How fun it will be for us. Led by the terrain.** A hike
+through the Amazon would be insane; a car park on a beach would be shit."*
+
+**`Air Terjun Kamumu 13.5` is on the list by his instruction, below the bar —
+and it is a hike.** ⚠️ **The scale never asked.**
+
+### ⚠️ Two unknowns left
+
+**`Pantai Lakadao` 15.5** and **`Danau Moko` 15** — both in the Buton/Muna
+block, both with no recorded access. ⚠️ **Still blocked on search credits.**
+
+**177 at 15+ · Sulawesi 52. No score changed; three access facts recorded from
+Zac.**
