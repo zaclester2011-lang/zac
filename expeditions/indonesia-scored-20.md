@@ -7,7 +7,7 @@
 | **Scale** | **Discovery /10 + Colour /10 = 20.** Water is a gate, not a column |
 | **Bar** | **15** |
 | **Sources** | `indonesia-2027.md` (the /30 record) + a six-island sweep, Dec 2026 |
-| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **181 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 
 > **Why this file exists.** `indonesia-2027.md` is in the old /30 currency and
 > records **totals only** — no Discovery · Colour · Water split per place. So
@@ -321,7 +321,7 @@ else)*
 
 | | |
 |---|---|
-| **At 15+** | **177 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
+| **At 15+** | **181 — enumerated in [THE MASTER INDEX](#-the-master-index--every-place-scored-15) at the foot of this file** *(the 291 was never a list; see pass 66–70)* |
 | Found and added | **53** |
 | **Corrected downward — my own scores** | **4** |
 | Cut on evidence | 30+ |
@@ -7360,25 +7360,58 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Tumburano** *(Wawonii, SE Sulawesi)* · **Danau Anggi Gida** *(Pegunungan Arfak, Papua Barat)* · **Danau Framu** *(Teluk Wondama, Papua Barat)* · **Danau Kaco** *(Kerinci Seblat, Jambi)* · **Danau Keramat** *(Misool, Raja Ampat)* · **Gua Allo** *(Sombori, Central Sulawesi)* · **Kiti Kiti** *(Karas, Fakfak)* · **Laguna Mahumalalang** *(Labengki, SE Sulawesi)* · **Lenmakana** *(Misool, Raja Ampat)* · **Pantai Lingal** *(Alor)* · **Pantai Oyama** *(Banggai Laut)* · **Pantai Tanjung Gundul** *(= Pantai Batu Lobang, Desa Tanjung Gundul, Banggai Laut)* ⚠️⚠️ · **Pulau Ai** *(Banda, Maluku)* · **Pulau Koon** *(Seram Bagian Timur, Maluku)* · **Pulau Mahoro** *(Siau Timur Selatan, Sitaro)* · **Pulau Menjangan** *(West Bali NP, Buleleng)* · **Pulau Ri'i Ta'a** *(Nagekeo)* · **Pulau Venu** *(Kaimana)* · **Rondo** *(Sabang, Aceh)* · **Teluk Toran** *(Fakfak)* · **Yeben Kecil** *(Yeben, Raja Ampat)*
 
-### 16.5 — 40
+### 16.5 — 42
 
-**Air Kiri** *(Sombori, Menui, Morowali)* ⚠️ · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Pasir Panjang** *(Labengki Besar, Konawe Utara)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* ⚠️ · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Air Kiri** *(Sombori, Menui, Morowali)* ⚠️ · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Danau Randano Ghaghe** *(Muna)* ⚠️ · **Gua Inoli** *(Desa Lalibo, Mawasangka Tengah, Buton Tengah)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Pasir Panjang** *(Labengki Besar, Konawe Utara)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* ⚠️ · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
-### 16 — 33
+### 16 — 34
 
-**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Mungka, Lima Puluh Kota, W Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Desa Lemelu, Bulagi Selatan, Banggai Kepulauan)* ⚠️ · **Danau Lenkafal** *(Misool)* · **Danau Maobu / Goa Maobu** *(Desa Lalibo, Mawasangka Tengah, Buton Tengah)* ⚠️ · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Boki** *(Lunguto, Paleleh Barat, Buol)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
+**Air Terjun Harangur** *(Desa Harangur, Kei Besar)* · **Air Terjun Karawawi** *(Kaimana)* · **Air Terjun Lubuk Bulan** *(Mungka, Lima Puluh Kota, W Sumatra)* · **Air Terjun Matayangu** *(Sumba Tengah)* · **Air Terjun Mokokawa** *(Banggai)* · **Air Terjun Sarang Walet** *(Lombok Timur)* · **Air Terjun Sianak** *(Sebatik, N Kalimantan)* · **Air Terjun Tanggedu** *(Sumba Timur)* · **Danau Ayamaru** *(Maybrat, Papua Barat)* · **Danau Gunung Tujuh** *(Kerinci Seblat, Jambi)* · **Danau Lemelu** *(Desa Lemelu, Bulagi Selatan, Banggai Kepulauan)* ⚠️ · **Danau Lenkafal** *(Misool)* · **Danau Maobu / Goa Maobu** *(Desa Lalibo, Mawasangka Tengah, Buton Tengah)* ⚠️ · **Danau Moko 3** *(Tongkuno, Muna)* ⚠️ · **Dodola** *(Morotai)* · **Kali Biru** *(Waigeo, Raja Ampat)* · **Kolam Sisir** *(Kampung Masri, Kaimana)* · **Ngurtafur** *(Kei, Maluku Tenggara)* · **Pantai Batu Cincin** *(Ende, Flores)* · **Pantai Diule** *(Tolitoli Utara)* · **Pantai Ilmarang** *(Mdona Hiera, MBD)* · **Pantai Mandorak** *(Kodi Utara, Sumba Barat Daya)* · **Pasir Timbul** *(Mansuar, Raja Ampat)* · **Pulau Bair / Baer** *(Kei Kecil, Maluku Tenggara)* · **Pulau Bintang Tolala** *(Kolaka Utara)* · **Pulau Boki** *(Lunguto, Paleleh Barat, Buol)* · **Pulau Bunta** *(Aceh Besar)* · **Pulau Kelapa** *(near Sape, Bima)* · **Pulau Liwo** *(Halmahera Tengah)* ⚠️ · **Pulau Mincau** *(Simeulue, Aceh)* · **Pulau Rani** *(Supiori, Papua)* · **Pulau Sayafi** *(Patani Utara, Halmahera Tengah)* ⚠️ · **Pulau Tanjung Kunyit** *(Kotabaru)* · **Twin Lagoon** *(Labengki, Konawe Utara)*
 
-### 15.5 — 38
+### 15.5 — 39
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Pasir Merah** *(Labengki, Konawe Utara)* ⚠️ · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Moko 2** *(Tongkuno, Muna)* ⚠️ · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Pasir Merah** *(Labengki, Konawe Utara)* ⚠️ · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
 ### 15 — 32
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Danau Moko** *(Tongkuno, Muna)* ⚠️ · **Danau Ubur-Ubur Lohia** *(Muna)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Gua Bidadari** *(Gu, Buton Tengah)* ⚠️ · **Gua Kotaeono** *(Desa Rahia, Gu, Buton Tengah)* ⚠️ · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 177**
+### **TOTAL: 181**
 
-### Below the bar, carried on Zac's instruction — 6
+### Below the bar, carried on Zac's instruction — 8
+
+**Danau Moko** *(Moko 1, Tongkuno, Muna)* — **13.5** ⚠️ 🔴 *DOWN from 15*
+
+> **Re-scored in pass 249 from a first-hand account.** **Discovery 6** — the band
+> definition is *"car park on a beach"* and the sources say ***"just 5 minutes off
+> the main road, and you can park right by the lake"***, with **ladders in and
+> out**. Indonesian sources: ***"yang biasa dipergunakan sebagai permandian oleh
+> wisatawan dan warga setempat adalah Moko 1"*** — **it is the one everybody
+> uses**, and the first-hand account found *"an annoying amount of bottles,
+> wrappers, and other plastic trash"*, some of it in the water. **Colour 7.5** —
+> *"air payau yang berwarna biru"*, **10–12 m deep**, clear enough to swim
+> without goggles, but **no pale bottom and no independent turquoise reading**.
+> ⚠️ **Brackish and tidal, so the crocodile flag stands.** ⚠️ **And it is
+> *"dikelilingi oleh batu cadas yang tajam dan tidak memiliki area dangkal untuk
+> anak-anak"* — sharp rock all round and NO SHALLOW AREA FOR CHILDREN**, which is
+> a *who is going* fact. ⭐ **Carried because it is on his list and Moko 2 and 3
+> are 300 m and 5 minutes away.**
+
+**Danau Ubur-Ubur Lohia** *(Lohia, Muna)* — **14.5** ⚠️ 🔴 *DOWN from 15*
+
+> **Discovery 8.5** — ⭐ **boat across Napabale, then 2 km through forest and
+> steep slopes**, nothing built at the lake, karst and jungle all round,
+> discovered October 2016. **That is Access band 5**, docked to 8.5 on **the
+> Misali precedent** — *uninhabited and protected, but the standard day trip at
+> a published fee* **(Rp 10,000–35,000)**. 🔴 **Colour 6, UNPROVEN and the
+> weakest reading in the file** — **not one source of the nine gives the water a
+> colour.** ⚠️ **The physics points down: jellyfish lakes are plankton-rich by
+> definition, and CLAUDE.md scores Mafia's plankton water at Colour 4.**
+> ⭐ **Swimming with thousands of stingless jellyfish is emphatically *something
+> to do*, and the scale does not reward that.** **Rules: no jumping in, no
+> touching the jellyfish.** ⭐ **Carried: it is on his list and one photograph
+> settles the Colour.**
+
 
 **Teluk Kawalu** *(Luk Panenteng, Bulagi Utara, Banggai Kepulauan)* — **14** ⚠️
 
@@ -7459,6 +7492,12 @@ mistake pass 120 made with Mokokawa.
 
 | Place | D | C | /20 | Set in |
 |---|---:|---:|---:|---|
+| Gua Inoli | 8.5 | 8 | 16.5 | 249 |
+| Danau Randano Ghaghe | 8.5 | 8 | 16.5 | 249 |
+| Danau Moko 3 | 8 | 8 | 16 | 249 |
+| Danau Moko 2 | 8 | 7.5 | 15.5 | 249 |
+| Gua Kotaeono | 7 | 8 | 15 | 249 |
+| Gua Bidadari | 7 | 8 | 15 | 249 |
 | Pulau Salando | 8.5 | 9 | 17.5 | 99, 119 |
 | Laguna Mahumalalang | 8 | 9 | 17 | 36 |
 | Pulau Kayangan | 9 | 9 | 18 | 157, 158 |
@@ -19617,3 +19656,112 @@ rows.** **One page takes the island to eleven waters plus two serious leads.**
 
 **Nothing scored yet and no row changed — 177 at 15+, Sulawesi 52.** **The
 scoring is the next job, and `Danau Moko` has to be split before anything else.**
+
+---
+
+## PASS 249 — ⭐ ALL SEVENTEEN MUNA PLACES SCORED. SIX IN, TWO DEMOTED, AND THE REGENCY NAME WAS LYING
+
+Zac: *"Score them all."* **Researched in Indonesian against the blog, as
+CLAUDE.md requires — not run through the pipeline.**
+
+### 🔴 FIRST: Buton Tengah is ON MUNA ISLAND. I was about to call him wrong.
+
+**Five of the blog's places came back located in *Buton Tengah*, and my first
+read was that the author had mislocated them.** 🔴 **He had not.** **Kabupaten
+Buton Tengah sits on the SOUTHERN PART OF PULAU MUNA** — split from Buton
+Regency in 2014, and a source says plainly that Buton Tengah *"covers part of
+Muna island."* **Mawasangka, Gu and Lakudo are all on Muna.** ⭐ **He was right
+about the island. The regency name is what misleads.**
+
+> **173. A regency is not the island it is named after.** The sibling of rule
+> 129 *(an airport is not the city it is named after)*. 🔴 **This one has been
+> costing us for a hundred passes**: `Danau Maobu 16` and the forbidden
+> `Danau Fotu` are both filed *"Buton Tengah"* in this file, **and both are on
+> Muna Island.** ⭐ **Check the landmass, not the administrative label.**
+
+🔴 **And the consequence is a gate question, not a convenience.** `Danau Fotu`
+— *filmed sightings, "they appear often", a 16-year-old bitten with 80 stitches
+in 2022, the swimming spot closed with no reopening date* — **is in Mawasangka
+Tengah, which is `Gua Inoli`'s and `Gua Koo`'s own subdistrict and `Danau
+Maobu`'s.** ⭐ **Rule 81 says ask the gate question of the island, not the water
+body.** **Everything scored below is on the same island as a documented
+crocodile population**, and **Napabale, Moko and Randano Ghaghe are all brackish
+and tunnel-connected to the sea** — the exact mechanism the Raja Ampat tourism
+department named. **Ask locally. Every one.**
+
+### ⭐ THE SIX THAT GO IN
+
+| | D | C | /20 | why |
+|---|---:|---:|---:|---|
+| ⭐ **`Gua Inoli`** ⚠️ | **8.5** | **8** | **16.5** | 🔴 **Rule 71 again, and the name held the answer: "Inoli Lalibo" = `Gua Inoli`, Desa LALIBO.** The acting village head lists Lalibo's assets as *"pantai maobu, gua maobu besar, gua maobu kecil, **gua inoli** dan benteng lalibo"* — ⭐ **the same village as `Danau Maobu 16`.** **D8.5**: a steep descent into a cave, *"pristine and mostly untouched"*, nothing built, nothing sold — Access band 4–5, docked off 9 because it is a listed village asset. **C8**: *"an extremely blue pool"*, ⭐ ***"even more blue"* than Koo** — and **Koo is independently *"air sebening kaca"*** — **a comparative reading against an evidenced reference**, which beats a bare adjective. ⚠️ One source for Inoli itself |
+| ⭐ **`Danau Randano Ghaghe`** ⚠️ | **8.5** | **8** | **16.5** | **North Muna. Name means *"sole of the foot"*** — a footprint on Google Maps. **Found by a hiking community in March 2016.** ⭐ ***"Akses menuju danau belum dibuka"* — access has not been opened, and the lake stays natural.** **Motorbike through forest, then on foot, ~2 h from Raha.** **D8.5**: Vumawimbi's shape — a rough way in, **nothing built, nothing sold, nobody there.** **C8**: ***"a crazy color of green and turquoise"***, first-hand. ⚠️ **Salty, with a tunnel to the sea — ASK THE GATE QUESTION** |
+| ⭐ **`Danau Moko 3`** ⚠️ | **8** | **8** | **16** | ⭐ **The best of the Mokos and the one nobody wrote about.** **5 minutes' drive from #1**, bigger than #2, *"surrounded by jungle"*, a rocky path to the water. **C8**: ***"The water is so blue!"*** and *"pristine"* first-hand, over the group's *"air payau yang berwarna biru."* **D8**: road nearly to it but ⭐ ***nothing sold and nobody there*** — **"a road and a car park are not the problem; somebody selling the place is."** Docked off Vumawimbi's 9 because the concealment is a five-minute drive from the island's busiest bathing spot |
+| **`Danau Moko 2`** ⚠️ | **8** | **7.5** | **15.5** | **300 m from #1.** *"A lot more natural"*, no ladders, a rocky path in, ⭐ **nobody there, *"almost no trash"*, *"almost totally undeveloped."*** **Same D reasoning as #3.** ⚠️ **C7.5 inherited from the system — no source gives #2 its own colour word** *(rule 90)* |
+| **`Gua Kotaeono`** ⚠️ | **7** | **8** | **15** | Desa Rahia, Gu. **A narrow passage between cliffs, not a round lagoon.** ***"Air jernih kebiruan"* / clear turquoise** across three 2025 outlets; **the cave mouth is BELOW the waterline** and a passage links it to the sea; **brackish at high water.** **You can swim**, or hire a small boat at **Rp 20,000**. **D7**: a short walk to something enclosed — but **a boat concession is somebody selling it**, which is why it is not Seitan's 8 |
+| **`Gua Bidadari`** ⚠️ | **7** | **8** | **15** | **A dead-end cave with a round pool at the end, ~2 m deep, *"biru jernih"*, and an OPEN CEILING letting sunlight in** — ⭐ **the Kuza Cave shape**, which is the Colour-10 anchor; **8 and not higher because no source says turquoise.** **You can swim.** 🔴 ⚠️ **The village conflicts three ways — Wadiabero, Kolowa, or Lalibo** *(Liputan6)* — **and the blog said "south Buton." Pin it before going** |
+
+### 🔴 THE TWO DEMOTIONS — both his own, both researched down
+
+| | was | now | why |
+|---|---:|---:|---|
+| 🔴 **`Danau Moko`** *(= Moko 1)* | **15** | **13.5** | **D6 is the band definition read back at us:** *"just 5 minutes off the main road, and you can park right by the lake"* ⭐ **= "car park on a beach."** **Ladders in and out.** Indonesian: ***"yang biasa dipergunakan sebagai permandian oleh wisatawan dan warga setempat adalah Moko 1"*** — **it is the one everybody uses**, with *"an annoying amount of bottles, wrappers, and other plastic trash."* **C7.5**: blue, brackish, **10–12 m deep**, clear enough to swim without goggles, **no pale bottom, no independent turquoise reading.** ⚠️ **And the turtle population has declined** — *"dahulu banyak penyu… namun sekarang sudah jarang terlihat."* |
+| 🔴 **`Danau Ubur-Ubur Lohia`** | **15** | **14.5** | ⭐ **D8.5 — the Discovery is excellent and went UP.** Boat across Napabale, **then 2 km through forest and steep slopes**, nothing built, karst and jungle, found October 2016. **Access band 5, docked on the Misali precedent** *(the standard day trip at a published fee — Rp 10,000–35,000)*. 🔴 **C6 is why it falls: NOT ONE of nine sources gives the water a colour.** ⚠️ **And the physics points down — jellyfish lakes are plankton-rich by definition, and this file scores Mafia's plankton water at 4.** ⭐ **One photograph settles it either way** |
+
+> **174. A re-score can move the columns in opposite directions and still fall.**
+> Ubur-Ubur's Discovery went **up** a full point on better evidence about the
+> walk, and the place still dropped, because the Colour was never evidenced at
+> all. ⭐ **Report the columns, not the total** — *"it went down"* hides that the
+> approach is one of the best on Muna.
+
+### The eleven that do NOT go in
+
+| | |
+|---|---|
+| 🔴 **`Gua Koo`** | **FAILS THE WATER GATE. The pools now supply drinking water to one kelurahan and three villages, and SWIMMING HAS BEEN BANNED.** ⭐ **Impossibility is disqualifying** — the Mata Jitu and Moromaho precedent. **It is a fifteen-minute slippery descent to a pool you cannot get into.** *(Desa Lantongau, Mawasangka Tengah. Named after **La Koo**, who found it. Morning light — *"air terlihat gelap"* at midday.)* |
+| **`Pantai Wantopi`** | **D6 + C8.5 = 14.5.** ⭐ **The best Colour on the whole list** — white sand, calm waveless bay in Teluk Lasori, sand exposed at low tide, *"Pantai Paling Jernih di Sulawesi?"* — **that is the physics of turquoise.** 🔴 **And it is a beach you drive to, with a Rp 10,000 ticket.** Weak-link flag on Discovery 6, **and the reason is stated: car park on a beach** |
+| 🔴 **`Danau Napabale`** | **D5.5 + C7 = 12.5. NOT a destination — but it IS THE GATEWAY**: the boat, the tunnel and the jellyfish lake all start here and the fee is paid here. **Ticketed since at least 2014** *(Rp 5,000/bike + Rp 5,000 parking, or Rp 10,000 pp; boat Rp 3–5,000; **the tunnel Rp 50,000**)*. 🔴 ***"Dipadati pengunjung"*, *"primadona libur Lebaran"*, packed on 22 March 2026, "some spots looked fairly crowded."* **Elafonissi's rung exactly.** ⚠️ **Crowd is scored on the trip's dates and late September is not a holiday** — but Access band 2 is about what is *sold*, and plenty is |
+| 🔴 **`Permandian Wakumoro`** *(Fotuno Rete)* | **D5 + C6.5 = 11.5.** Kel. Wakumoro, Parigi — **50 km and 1–2 h south of Raha.** **Three separate ANTARA headlines about crowds** — *"Padati"*, *"Ramai Dikunjungi"*, *"Serbu"* — **hundreds after Idul Fitri from three regencies.** The blog: *"too crowded and littered to be anything special"*, plastic in the car park **and in the water**. ⭐ **Two independent sources, one Indonesian and one English, agreeing on crowding. That is the strongest negative on the page** |
+| ⚠️ **`Gua Laumehe`** | **GATE UNPROVEN, and capped anyway.** Desa Wantopi, Mawasangka Timur. Stalactites, **86 m to the deepest point**, **helmets provided**, **Rp 25,000**, torch needed. 🔴 **Sources split — some call it a DRY cave, others mention a brackish pool.** **The blog mentions no water at all.** ⭐ **Rule 72: at Build 2 with a metal walkway and a ticket, Discovery is 5–6, so even a perfect Colour gives ~14.5. Capped and stopped** |
+| ⚠️ **`Liwu Wandala`** | **NOT SCORED — one English source and no other.** ⭐ **Its line is the best colour sentence on the page** — *"bright turquoise water. It looks like Raja Ampat"* — **and no Indonesian source carries the name at all.** 🔴 **Worse: the Indonesian route is *"boat across Napabale lake, then 2 km"* with no third lake and no open-sea crossing. It may be part of the Napabale system already.** **The Mauwang shape. A lead** |
+| 🔴 **`Danau Pasi Bungi`** | **NOT SCORED. No Indonesian source exists, and the blog fails it in its own words:** ***"There doesn't seem to be much to do there except maybe fly a drone."*** ⭐ **That is the DNA verbatim — *something to do when you get there rather than something to look at*** |
+| **Bajo villages** | **A settlement on sandbars.** 2 h by car **plus** 30 min by boat, *"almost a full day endeavor."* **Build is against it before Colour is asked** |
+| ⭐ **`Liang Metanduno` + `Liang Kabori`** | **NO WATER — they fail the gate and they are the best thing on the island.** ⭐ **A hand stencil in Metanduno was *"recently identified by researchers"* as THE OLDEST KNOWN HUMAN ART IN THE WORLD, at least 67,800 years old.** **5 and 10 minute walks.** **They go in the itinerary as facts, the way the cave walk at Niamembe does.** 🔴 **And NO Adventure column is added to catch them** — that trap is named in CLAUDE.md and it stays shut |
+| **Moko #4 and #5** | **The blog says five lakes, three swimmable.** ⚠️ **Indonesian sources say THREE Mokos exist.** ⭐ **The disagreement is about the count; both agree only #1 is used.** **#4 and #5 are not scored and may not exist** |
+
+### 🔴 A debt recorded, not paid: `Danau Maobu 16`
+
+**Incidental to this research**: *"Permandian Maobu, **Wisata Buteng di Bibir
+Jalan Mawasangka**"* — ⭐ ***"at the lip of the Mawasangka road"*** — plus a
+*permandian*, **20 m from Pantai Maobu**, depth 8 m, brackish, **a listed village
+tourism asset.** 🔴 **That reads like Discovery ~6, not whatever supports 16.**
+⚠️ **The number is NOT moved** — Maobu was not researched this pass and is not on
+the route *(rule 32)*. **The contradiction is on the row. Settle it before anyone
+plans around Maobu.**
+
+### 🔴 And a TENTH check, because the ninth printed a wrong number and smiled
+
+**These two carries were written in a format the below-bar regex does not match,
+and `save_15plus.py` printed *"plus 6 carried below the bar"* while the heading
+said 8.** **Every other check passed.** ⭐ **Check 10 now asserts the heading's
+count equals the rows parsed.** **Tested both ways: it passes clean, and when a
+carry is malformed it fires and says what the format must be.**
+
+> **175. A parser that silently drops a row is worse than one that crashes,
+> because the number it prints still looks like an answer.** 🔴 **Rule 82 said a
+> check that validates a value does not notice its absence. This is the same
+> failure one layer down: the check validated the eight it could see.** ⭐ **When
+> a document states a count, assert it.**
+
+### The arithmetic
+
+| | |
+|---|---|
+| **At 15+** | 177 → ⭐ **181** *(+6 new, −2 demoted)* |
+| **Sulawesi at 15+** | 48 → ⭐ **52** |
+| **Below-bar carries** | 6 → **8** |
+| **All rows** | **189** · **29 flagged** · **columns stored for 25** |
+| **Checks** | ⭐ **all TEN pass**; the rule-63 Haji Buang warning prints as always |
+
+⭐ **Muna's two rows became six over the bar plus two carried under it — eight
+waters on one island, where pass 244 costed the block on two.** **Rule 172 is
+now paid for.**

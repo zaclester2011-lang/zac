@@ -155,6 +155,22 @@ if CARRIED:
     print(f'plus {len(CARRIED)} carried below the bar: '
           + ', '.join(f'{n.strip()} {s}' for n, _, s in CARRIED))
 
+# Check 10 (rule 82's family, again): the below-bar heading states a count, so
+# assert the parser found that many. Pass 249 added two carries in a format the
+# regex above did not match; every other check passed and the run printed "plus
+# 6" when the heading said 8. A parser that silently drops a row is worse than
+# one that crashes, because the number it prints still looks like an answer.
+_hdr = re.search(r'### Below the bar, carried on Zac\'s instruction — (\d+)', text)
+if _hdr:
+    _said = int(_hdr.group(1))
+    assert _said == len(CARRIED), (
+        f'below-bar heading says {_said} but the parser found {len(CARRIED)} — '
+        'a carry is written in a format the regex does not match. Each one must '
+        'read exactly: **Name** *(region)* — **score**  (marks may follow)')
+    print(f'below-bar heading agrees with the rows parsed: {_said}')
+elif CARRIED:
+    raise AssertionError('below-bar rows parsed but the heading is missing')
+
 with open(MD, 'w') as f:
     f.write('# Indonesia — every place scored 15+\n\n')
     f.write(f'**{counted} places.** Generated from `{SRC}` by '

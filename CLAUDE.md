@@ -80,6 +80,17 @@ in 2016.
 **Trip shape: as many as we can.** Fit in every water body the days allow.
 Rest days are what flights and ferries force on you, not a target.
 
+🔴 **And one geography rule, added pass 249, because the file has been wrong
+about it for a hundred passes: a REGENCY IS NOT THE ISLAND IT IS NAMED AFTER.**
+**Kabupaten Buton Tengah is on the southern part of PULAU MUNA**, not on Buton.
+⭐ **So `Danau Maobu`, the forbidden `Danau Fotu`, `Gua Inoli`, `Gua Koo`,
+`Gua Kotaeono`, `Gua Bidadari`, `Gua Laumehe` and `Pantai Wantopi` are all on
+Muna Island**, and the crocodile population at Fotu is **in Gua Inoli's and Gua
+Koo's own subdistrict.** **Rule 81 — ask the gate question of the island — makes
+that a live question for every water on Muna, and Napabale, Moko and Randano
+Ghaghe are all brackish and tunnel-connected to the sea.** **Check the landmass,
+not the administrative label.**
+
 ## Judgement sits on top of the bands
 
 The bands set the number. **Judgement moves it, and must say so** — an
@@ -764,7 +775,13 @@ measured since.
 
 ### The Indonesia list, as of pass 158
 
-⭐ **176 rows, 168 of them plannable.** 174 at 15+, plus **Danau Paisu Pok 13**,
+⭐ **189 rows, 181 of them at 15+** *(pass 249)*. **8 are carried below the bar
+on Zac's instruction** — Danau Ubur-Ubur Lohia 14.5 · Teluk Kawalu 14 · Mata Air
+Paisu Batango 14 · Danau Moko 13.5 · Air Terjun Kamumu 13.5 · Air Terjun Moramo
+13.5 · Danau Paisu Pok 13 · Air Terjun Piala 12.5. **The line below is the
+pass-158 state, kept for its reasoning:**
+
+⭐ *176 rows, 168 of them plannable.* 174 at 15+, plus **Danau Paisu Pok 13**,
 carried below the bar on Zac's instruction and counted with everything else, **and
 `Kolam Alam Tilanga` 13.5 beside it since pass 151.**
 
@@ -1168,14 +1185,20 @@ trip can take both.
 
 | Region | Places | At 17+ | ⚠️ |
 |---|---:|---:|---:|
-| **Sulawesi** *(incl. Paisu Pok 13, Tilanga 13.5)* | **47** | 10 | 8 |
+| **Sulawesi** | ⭐ **52** | **11** | 18 |
 | **Nusa Tenggara** *(Bali → Timor, incl. Timor-Leste)* | 41 | 5 | 4 |
 | **Papua** | 32 | **13** | 1 |
 | **Maluku** | 28 | 3 | 4 |
 | **Sumatra** *(incl. **two** Java entries)* | 20 | 2 | 1 |
-| **PLANNABLE** | ⭐ **168** | **33** | **18** |
+| **PLANNABLE at 15+** | ⭐ **173** | **34** | **28** |
 | *Kalimantan — retained, not routed* | *8* | *0* | *1* |
-| *all rows* | *176* | *33* | *19* |
+| *at 15+, all groups* | *181* | *34* | *29* |
+| *plus carried below the bar* | *8* | — | — |
+| ⭐ *ALL ROWS* | ⭐ ***189*** | *34* | *29* |
+
+🔴 **Counts as of pass 249 — read them off `data/indonesia-15plus.csv`, never off
+this table** *(rule 103)*. **Sulawesi gained six and lost two in one pass**, when
+a single first-hand account took **Muna from two waters to eight.**
 
 ⭐ **Timor-Leste sits inside Nusa Tenggara** — it is on Timor, in the Lesser
 Sundas — but it is **a separate country**, so its six entries need their own

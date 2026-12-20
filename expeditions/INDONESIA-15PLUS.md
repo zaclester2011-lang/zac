@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**177 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-20.
+**181 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2026-12-20.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -17,11 +17,11 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **18** | 5 |
 | **17.5** | 8 |
 | **17** | 21 |
-| **16.5** | 40 |
-| **16** | 33 |
-| **15.5** | 38 |
+| **16.5** | 42 |
+| **16** | 34 |
+| **15.5** | 39 |
 | **15** | 32 |
-| **TOTAL** | **177** |
+| **TOTAL** | **181** |
 
 ---
 
@@ -68,13 +68,15 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Toran  —  *Fakfak*
 - Yeben Kecil  —  *Yeben, Raja Ampat*
 
-## 16.5 — 40
+## 16.5 — 42
 
 - Air Kiri  —  *Sombori, Menui, Morowali*  ⚠️ **flagged — see the pass that scored it**
 - Atauro  —  *Atauro, Timor-Leste*
 - Batu Dinding  —  *Kampar, Riau*
 - Danau Balbullol  —  *Misool, Raja Ampat*
 - Danau Haji Buang  —  *Maratua*  ⚠️ **flagged — see the pass that scored it**
+- Danau Randano Ghaghe  —  *Muna*  ⚠️ **flagged — see the pass that scored it**
+- Gua Inoli  —  *Desa Lalibo, Mawasangka Tengah, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Gua Keramat Tomolol  —  *Misool*
 - Guraici  —  *Halmahera Selatan, N Maluku*
 - Hatta  —  *Banda*
@@ -111,7 +113,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Sebakor  —  *Fakfak*
 - Urbinasi  —  *Supiori*
 
-## 16 — 33
+## 16 — 34
 
 - Air Terjun Harangur  —  *Desa Harangur, Kei Besar*
 - Air Terjun Karawawi  —  *Kaimana*
@@ -126,6 +128,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Danau Lemelu  —  *Desa Lemelu, Bulagi Selatan, Banggai Kepulauan*  ⚠️ **flagged — see the pass that scored it**
 - Danau Lenkafal  —  *Misool*
 - Danau Maobu / Goa Maobu  —  *Desa Lalibo, Mawasangka Tengah, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
+- Danau Moko 3  —  *Tongkuno, Muna*  ⚠️ **flagged — see the pass that scored it**
 - Dodola  —  *Morotai*
 - Kali Biru  —  *Waigeo, Raja Ampat*
 - Kolam Sisir  —  *Kampung Masri, Kaimana*
@@ -147,7 +150,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Tanjung Kunyit  —  *Kotabaru*
 - Twin Lagoon  —  *Labengki, Konawe Utara*
 
-## 15.5 — 38
+## 15.5 — 39
 
 - Air Terjun Inih  —  *Barito Utara, C Kalimantan*
 - Air Terjun Jeruk Manis  —  *Sikur, Lombok Timur*
@@ -159,6 +162,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Akrema  —  *Biqueli, Atauro, Timor-Leste*
 - Atecru  —  *west coast, Atauro, Timor-Leste*
 - Danau Biru Kolaka  —  *Walasiho, Kolaka Utara*
+- Danau Moko 2  —  *Tongkuno, Muna*  ⚠️ **flagged — see the pass that scored it**
 - Danau Rana  —  *Buru, Maluku*
 - Danau Tebing Makariki  —  *Seram, Maluku*
 - Friwen Wall  —  *Raja Ampat*
@@ -203,9 +207,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Tamasapi  —  *Mamuju*
 - Air Terjun Waeremat  —  *Buru, Maluku*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Weekacura  —  *Wewewa Timur, Sumba Barat Daya*
-- Danau Moko  —  *Tongkuno, Muna*  ⚠️ **flagged — see the pass that scored it**
-- Danau Ubur-Ubur Lohia  —  *Muna*
 - Goa Kolam Renang  —  *Swimming Pool Cave, Labengki Kecil*
+- Gua Bidadari  —  *Gu, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
+- Gua Kotaeono  —  *Desa Rahia, Gu, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Jikumerasa tidal lake  —  *Buru, Maluku*
 - Leuwi Tonjong  —  *Tasikmalaya, West Java*
 - Mulut Seribu  —  *Rote Ndao*
@@ -223,10 +227,12 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Teluk Cinta  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Valu Beach  —  *Lautém, Timor-Leste*
 
-## Below the bar, carried on Zac's instruction — 6
+## Below the bar, carried on Zac's instruction — 8
 
+- **14.5** — Danau Ubur-Ubur Lohia  —  *Lohia, Muna*  *(below 15; a planning decision, not a re-score)*
 - **14** — Teluk Kawalu  —  *Luk Panenteng, Bulagi Utara, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*
 - **14** — Mata Air Paisu Batango  —  *Desa Lukpanenteng, Bulagi Utara, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*
+- **13.5** — Danau Moko  —  *Moko 1, Tongkuno, Muna*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Kamumu  —  *Luwuk Utara, Banggai*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Moramo  —  *Desa Sumber Sari, Moramo, Konawe Selatan*  *(below 15; a planning decision, not a re-score)*
 - **13** — Danau Paisu Pok  —  *Luk Panenteng, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*
