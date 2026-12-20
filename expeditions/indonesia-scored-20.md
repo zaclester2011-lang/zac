@@ -19317,3 +19317,54 @@ that beats it**, and it is the same trade that was offered against Danau Biru.
 crocodile question applies. Ask locally at Tongkuno before anyone gets in.**
 
 **177 at 15+ · Sulawesi 52. Nothing changed.**
+
+---
+
+## PASS 245 — 🔴 HE IS RIGHT. "GIVE THE DAYS TO LABENGKI" WAS NEVER AN OPTION, AND MY COMPARISON WAS AGAINST NOTHING
+
+Zac: *"to do what with three more days in labengki there is nothing on the
+list."*
+
+### ✅ Checked, and it is exact
+
+**The catalogue holds twelve Labengki/Sombori rows. All twelve are on his
+list.** **There is nothing left to add there.**
+
+### 🔴 So the figure I used was an average masquerading as a marginal rate
+
+**Pass 244 said: *"three more days at Labengki returns 3.00 places a day against
+Muna's 0.67."*** 🔴 **That 3.00 is 12 places ÷ 4 days — the rate for days
+already allocated.** **A fourth, fifth or sixth extra day returns ZERO new
+places, because the twelve are already covered.**
+
+| | |
+|---|---|
+| **Labengki, marginal day** | 🔴 **0.00 places** |
+| **Muna, whole block** | **0.67 places/day** |
+
+⭐ **So Muna was being compared against nothing, and it wins by default.**
+
+> **167. A block's average rate is not its marginal rate.** Pass 244 took *12
+> places ÷ 4 days* and offered it as what an **extra** day would buy. **Extra
+> days at a finished block buy time, not places.** 🔴 **This is the twin of rule
+> 154** — pass 231 made the same mistake with Danau Biru, costing it a block's
+> two days when one was already a rest day. **Both times a block-level number
+> was used where a marginal one was needed, and both times Zac caught it.**
+
+### ⭐ What extra Labengki days WOULD buy — and it is not nothing
+
+**Not places. Time.** **Twelve water bodies in four days with four fixed
+windows** — Tobelo's low tide, Mahumalalang's 10:00–13:00, Pasir Merah's high
+tide, Pasir Panjang as the overnight camp. **The packaged trip is 3D2N built for
+six or seven spots.**
+
+⚠️ **So a fifth day at Labengki is insurance and unhurriedness, not coverage.**
+**That is worth something on a once-in-a-lifetime trip — but it is not worth
+trading two places, a turtle, a jellyfish lake and the longest walk on the
+itinerary for.**
+
+### The verdict, now properly grounded
+
+⭐ **KEEP MUNA.** **The only trade ever offered against it does not exist.**
+
+**177 at 15+ · Sulawesi 52. Nothing changed.**
