@@ -18703,3 +18703,64 @@ Olele` **15.5** *(Gorontalo)*.
 bug in the check, not in the data.)*
 
 **177 at 15+ · Sulawesi 52. No score changed; one stale document corrected.**
+
+---
+
+## PASS 235 — 📄 HIS GROUPS AS A PDF. ⭐ AND `BATU BELAH 16` IS THE FIND THE TRIP NEEDED
+
+`expeditions/zac-sulawesi-groups.pdf` — **28 places, five groups, three A4
+pages**, built from his own list and wording.
+
+⭐ **Every score he quoted matches the index exactly.** Twenty-five names
+checked against `data/indonesia-15plus.csv`, zero mismatches.
+
+### What his version changes
+
+| | |
+|---|---|
+| ➕ **`Batu Belah` 16** | **NEW — not in the catalogue.** Langaro Bajo, Wawonii Barat |
+| ➕ **`Teluk Lalong`** | **back, with no score** |
+| ➖ | `Pulau Bandang Besar` 16.5 · `Teluk Kawalu` 14 · `Air Terjun Moramo` 13.5 *(the last as instructed)* |
+| **Groups** | renumbered 1–5 with the south's gap closed |
+
+### ⭐ `Batu Belah 16` answers pass 233's complaint directly
+
+Pass 233 counted **only six walks in 29 places** and called the trip a boat
+trip. **His description is the first new arrival in weeks that is neither:**
+
+> *"**50 m over coastal rock** off the main road near Langara *(unmarked
+> turnoff)* into a **20 m limestone fissure and sea-level cave tunnel passing
+> beneath the road.** 5 m deep crystal-clear turquoise water; time with **high
+> tide and midday sun** for overhead light shafts."*
+
+**A walk, a fissure, a cave tunnel under a road, and a tidal light window.**
+⭐ **And it is on Wawonii — the same island as `Tumburano 17`, which was
+previously a one-place out-and-back on a four-hour ferry.** **That leg now
+carries two.**
+
+⚠️ **It is his score, not the file's.** Web search hit its weekly limit before
+it could be checked *(pass 232)*. **Marked in the PDF as his find.**
+
+### 🔴 Three corrections carried into the document, not buried
+
+1. **`Teluk Lalong` is printed with no score and a warning in red:** *"**It
+   fails the water gate.** Locals report crocodiles, so photograph it from the
+   rocks and swim elsewhere. **A view, not a swim.**"* He skipped it at pass 223
+   and has put it back — **as a stop on the Tanjung Gundul boat that is
+   legitimate; as a swim it is not.**
+2. **`Mata Air Paisu Batango` is shown unscored in his list — the catalogue has
+   it at 14**, below the bar. Noted on the row.
+3. 🔴 **The Kolaka note said *"200 km north of Kolaka town."*** **That is the
+   description corrected in pass 200** — Danau Biru is at **Desa Walasiho, Kec.
+   Wawo, SOUTHERN Kolaka Utara, 51.8 km from Lasusua**, reached by **~3 h north
+   from KXB.** **Fixed in the PDF.**
+
+> **157. When the user hands back a document, diff it — do not just reformat
+> it.** His list carried **one genuinely new place, one place he had already
+> declined, and one stale geography note I had corrected 35 passes ago.**
+> ⭐ **Printing it unchecked would have published all three.**
+
+**Verified: 28 of 28 names present · 3 pages · the crocodile warning renders.**
+
+**177 at 15+ · Sulawesi 52.** ⚠️ **`Batu Belah` is not added to the catalogue** —
+it needs the research that search credits blocked.
