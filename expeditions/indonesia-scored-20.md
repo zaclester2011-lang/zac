@@ -19863,3 +19863,37 @@ water, near Nirwana, 🔴 **closed on weekdays** — he thinks weekends only)*
 
 **Nothing scored. Buton is a removed region and reopening it is Zac's call.**
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 251 — ⭐ A–E AUDITED. ONE REAL OMISSION, AND ONE "GAP" WAS A GROUP I ALREADY HAD
+
+Zac: *"ive seen his buton one it looks weak. just is the abcde everything he has
+in muna."*
+
+🔴 **Buton closed on his judgement.** **He read the article and called it weak.
+That is the scale's author looking at the evidence himself — rule 118. No pass
+reopens it.**
+
+### Answer: yes for every named place, with three footnotes and one of them matters
+
+| | |
+|---|---|
+| ⭐ **The northern karst complex** | 🔴 **NOT a missing place — it IS Group A.** *"An entire complex of karst hills and caves in the northern part of the island"* is **the sentence that introduces Liang Metanduno and Liang Kabori.** ⭐ **And it is far bigger than the two he names: the site custodian La Ode Samada says the survey started with NINE identified caves and now stands at 66, *"masih berpotensi bertambah."*** Official inventories: **38–48 caves and *ceruk* with prehistoric painting.** ⭐ **Metanduno and Kabori are the best two of sixty-six** |
+| ⚠️ **A cave behind `Kadena Glamping Dive Resort`** | ***"There's even a cave behind the resort."*** **Unnamed. The ONLY real omission.** South end, **near Wamengkoli**, so it sits on the road to Groups D and E or at the Buton ferry. **A cave-diving resort** |
+| 🔴 **The interactive *"Map Of Sights In Buton & Muna"*** | **Unread, and the only remaining unknown on the page.** ⚠️ **It may pin places neither article names** |
+
+**Not places:** ⭐ ***"Muna is famous for cave diving"*** *(he did none)* · the
+Moko 1 turtle *(Group B)* · Raha, Wamengkoli, Lombai *(towns)* · Moko #4 and #5
+*(the blog counts five, Indonesian sources three)*.
+
+⭐ **And an independent confirmation worth having: detik carries *"Jejak Manusia
+67.800 Tahun Lalu di Liang Kabori"*** — **the 67,800-year figure is in Indonesian
+sources, not only his.**
+
+> **178. "Is that everything" is a question to answer by re-reading, not by
+> re-listing.** ⭐ **One of the three supposed gaps was a group already in hand**,
+> and the same re-read **turned two art caves into sixty-six.** 🔴 **Re-listing
+> would have produced the same list and the same confidence.**
+
+**No score moved. 181 at 15+ · Sulawesi 52.**

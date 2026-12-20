@@ -20,8 +20,9 @@ even possible."*
 | **second Napabale lake** | — | Through the tunnel. **Unnamed in every source** |
 | ⚠️ **Liwu Wandala** | **unscored** | ⭐ **The best colour line on the page** — *"bright turquoise water. It looks like Raja Ampat"* — 🔴 **and ONE English source carries it. No Indonesian source has the name at all**, and the Indonesian route describes no third lake. **A lead** |
 | † **Danau Ubur-Ubur Lohia** | **14.5** ⚠️ | ⭐ **D8.5 — among the best approaches on Muna.** Ashore, then **2 km through forest and steep slopes**; nothing built; found Oct 2016. 🔴 **C6 because NOT ONE of nine sources gives the water a colour**, and jellyfish lakes are plankton-rich by definition. **Thousands of stingless jellyfish.** No jumping in, no touching |
-| **Liang Metanduno** | **no water** | ⭐ **A hand stencil *"recently identified by researchers"* as THE OLDEST KNOWN HUMAN ART IN THE WORLD — 67,800+ years.** Desa Liangkabori, **Lohia — the same kecamatan**, 10–17 km from Raha. **5 min walk. Free now** *(was ticketed)* |
+| **Liang Metanduno** | **no water** | ⭐ **A hand stencil *"recently identified by researchers"* as THE OLDEST KNOWN HUMAN ART IN THE WORLD — 67,800+ years**, and ⭐ **detik carries the same figure in Indonesian**, so the date is not just his. Desa Liangkabori, **Lohia — the same kecamatan**, 10–17 km from Raha. **5 min walk. Free now** *(was ticketed)* |
 | **Liang Kabori** | **no water** | The second art cave, **10 min walk.** See Metanduno first |
+| ⭐ **the rest of the complex** | **no water** | 🔴 **His *"entire complex of karst hills and caves in the northern part of the island"* is THIS** — not a separate place. ⭐ **And it is far bigger than two caves: the site custodian La Ode Samada says the survey began with NINE identified caves and now stands at 66, "masih berpotensi bertambah."** Official inventories give **38–48 caves and ceruk with prehistoric painting.** **Metanduno and Kabori are the best two of sixty-six** |
 
 **Over the bar: 0.** ⭐ **And it is still a day you take** — the tunnel, the
 jellyfish and the oldest art on earth are all *something to do*, which no column
@@ -92,6 +93,29 @@ Mawasangka at **40–50 km**. 🔴 **Treat it as an estimate, not a figure**
 | **Permandian Wakumoro** *(Fotuno Rete)* | **11.5** | Kel. Wakumoro, Parigi — **50 km / 1–2 h south of Raha**, so **on the road to Buton Tengah.** ⭐ **A 20-minute stop if you pass it, nothing more.** 🔴 **Three ANTARA crowd headlines** — *"Padati"*, *"Ramai Dikunjungi"*, *"Serbu"* — **hundreds after Idul Fitri from three regencies**; the blog: *"too crowded and littered to be anything special"*, plastic in the car park **and in the water.** ⭐ **Two independent accounts, one Indonesian and one English, agreeing. The strongest negative on the page** |
 | **Danau Pasi Bungi** | **—** | **No Indonesian source exists**, and the blog fails it in its own words: ***"There doesn't seem to be much to do there except maybe fly a drone."*** ⭐ **The DNA verbatim** |
 | **Bajo villages** | **—** | A settlement on sandbars, NW Muna. **2 h by car *plus* 30 min by boat**, *"almost a full day endeavor."* **Build decides it before Colour is asked** |
+
+---
+
+## ⭐ Is A–E everything on the Muna page? Audited, pass 251
+
+**Every NAMED place on the article is in Groups A–E or the skip list.** **Three
+things sat outside it, and only one is actually a missing place:**
+
+| | |
+|---|---|
+| ⭐ **The northern karst complex** | 🔴 **NOT missing — it IS Group A's art caves.** *"An entire complex of karst hills and caves in the northern part of the island"* is the sentence that introduces Metanduno and Kabori. ⭐ **And the complex is 66 caves, not two** |
+| ⚠️ **A cave behind `Kadena Glamping Dive Resort`** | ***"There's even a cave behind the resort."*** **Unnamed, and the only real omission.** South end, **near Wamengkoli** — so it is on the road to Groups D and E, or at the Buton ferry. **He stayed there; it is a cave-diving resort** |
+| 🔴 **The interactive *"Map Of Sights In Buton & Muna"*** | **Could not be read.** ⚠️ **It may pin places the text never names. The only remaining unknown on the page** |
+
+**Also on the page, not places:** ⭐ ***"Muna is famous for cave diving"*** — **he
+did none himself**, and it is an activity, not an entry · the Moko 1 turtle
+*(already in Group B)* · **Raha**, **Wamengkoli** and **Lombai** as towns · and
+**Moko lakes #4 and #5**, which the blog counts and Indonesian sources do not.
+
+> **178. "Is that everything" is a question to answer by re-reading, not by
+> re-listing.** ⭐ **One of the three gaps turned out to be a group I already had
+> — and re-reading is what showed it, and what turned two art caves into
+> sixty-six.**
 
 ---
 
