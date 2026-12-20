@@ -19111,3 +19111,65 @@ removal notes.**
 documents that argue FROM the thing."* **`SULAWESI-TRANSPORT.md` was eleven
 passes stale on the south; `SULAWESI-DAY-BY-DAY.md` was six passes stale on his
 own revision.** 🔴 **The itinerary is hand-maintained and nothing checks it.**
+
+---
+
+## PASS 242 — 🧭 PANTAI KAMPA → RAHA IS A FULL DAY AND TWO FERRIES. 🔴 AND I MIS-SOLD THE TOROBULU CROSSING
+
+*"How do we get from homestay Pantai Kampa to Raha where we will stay."*
+
+### ⭐ First, where Pantai Kampa is
+
+**`Desa Wawobili, Kecamatan Wawonii Barat, Konawe Kepulauan` — on WAWONII**, not
+Muna. **15–20 minutes by road from Langara**, the regency capital where the
+ferry lands. A registered *Desa Wisata* on `sultra.jadesta.com`, **Rp 300,000 a
+room**, with BAKTI internet at 4–10 Mbps.
+
+⭐ **It is in the same kecamatan as `Batu Belah 16`** *(Langaro Bajo, Wawonii
+Barat)* — **so it is the right base for the Wawonii block, not a detour.**
+
+### The route — and there is no direct link
+
+| | | |
+|---|---|---|
+| **road** | **15–20 min** | Pantai Kampa → **Langara** |
+| 🚢 **FERRY** | **~2–4 h** | **Langara → KENDARI** — the only way off Wawonii |
+| **road** | **~1.5–2 h** | Kendari → **Pelabuhan Torobulu** |
+| 🚢 **FERRY** | 🔴 **2.5–3.5 h** | **Torobulu → Tampo**, across the **Selat Tiworo** |
+| **road** | short | Tampo → **RAHA** |
+
+🔴 **No direct Langara → Raha boat exists in any source searched.** **You go
+back through Kendari.**
+
+**Total: roughly 8–11 hours and two ferries. A full travel day, minimum.**
+
+### 🔴 The correction: Torobulu → Tampo is not "the short crossing"
+
+**Pass 241 called it that** when Buton was cut. **It is 2.5–3.5 hours.
+`Amolengo → Labuan` was 30–35 minutes — five times shorter.**
+
+⭐ **The Muna route is still right, and for the reason given**: it skips **400 km
+of driving down and back up Buton.** **But the crossing itself is long, and the
+itinerary now says so.** ⚠️ **4–5.5 h Kendari → Tampo, before you have reached
+Raha.**
+
+> **164. "Short" is a comparison, and it inherits whatever it was compared
+> against.** Torobulu → Tampo was called short because the thing it replaced
+> involved 400 km of driving. **Six passes later that context was gone and the
+> word was still there, on a 3-hour sea crossing.** ⭐ **Put the number next to
+> the adjective, every time.**
+
+### ⚠️ What this means for the plan — nothing, as it happens
+
+**The itinerary already has Muna *(Mon 20 – Wed 22)* and Wawonii *(Fri 24 – Sun
+26)* as separate out-and-backs from Kendari.** 🔴 **Going Wawonii → Muna
+directly routes through Kendari anyway, so it saves nothing.**
+
+⭐ **If he wants Pantai Kampa as a base, the blocks simply swap order** —
+Wawonii first, then Muna. **Neither has a tidal constraint, so the swap is
+free.** The 22–23 September neap is still waited out either way.
+
+**Sailing times at Torobulu: first ~07:00, last ~19:00, and Tuesday and Friday
+differ** — ⚠️ **worth checking against whichever days the blocks land on.**
+
+**177 at 15+ · Sulawesi 52.**

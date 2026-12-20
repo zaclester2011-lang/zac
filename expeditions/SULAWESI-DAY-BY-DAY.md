@@ -112,8 +112,12 @@ Maobu 16, and the trip still has eight hikes.**
 ### **Mon 20 Sep** — Kendari → Torobulu → Tampo
 
 **Kendari → Pelabuhan Torobulu, ~1.5–2 h by road** *(Konawe Selatan)*. Then
-**KMP Cendrawasih / Nuku / Tunu Pratama Jaya, Torobulu → Tampo**, **2–6
-sailings a day.**
+**KMP Cendrawasih / Nuku / Tunu Pratama Jaya, Torobulu → Tampo** across the
+**Selat Tiworo** — 🔴 **2.5–3.5 h, NOT a short hop.** **4–5 sailings a day,
+first ~07:00, last ~19:00; Tuesday and Friday run different schedules.**
+
+⚠️ **With the road it is 4–5.5 h Kendari → Tampo, then a short run to Raha.
+Budget the whole day.**
 
 🔴 **This replaces the entire Amolengo → Labuan → drive-the-length-of-Buton
 chain.** **No tidal constraint anywhere in this block — which is why it still
