@@ -19897,3 +19897,79 @@ sources, not only his.**
 > would have produced the same list and the same confidence.**
 
 **No score moved. 181 at 15+ · Sulawesi 52.**
+
+---
+
+## PASS 252 — 🔴 NO. NOT EVEN CLOSE. AND THREE OF THE MISSES WERE IN MY OWN CSV.
+
+Zac: *"is that abserloutely everything on muna that he found and u can find."*
+
+🔴 **Three layers, and I failed the second one.**
+
+### ① What HE found — yes, A–E covers it
+
+Every named place, plus the unnamed **cave behind Kadena resort** and the
+**unread map.** **Pass 251 stands.**
+
+### 🔴 ② MY OWN CATALOGUE — THREE ROWS ON MUNA ISLAND THAT A–E NEVER SHOWED HIM
+
+| | | |
+|---|---:|---|
+| 🔴 **`Pulau Gala Kecil`** | **16.5** | **Maginti, MUNA BARAT.** ⭐ **Joint-highest on the whole island, level with Randano Ghaghe and Gua Inoli — and not even flagged** |
+| 🔴 **`Pantai Labobo`** | **15.5** | **Buton Tengah.** ⭐ **It became a Muna place at pass 249**, when the regency rule landed, **and nothing picked it up** |
+| 🔴 **`Pulau Indo`** | **15** | **Tiworo, MUNA BARAT** |
+
+⭐ **So Muna Island holds 10 at 15+ and 2 carried — TWELVE waters, not eight.**
+
+> **179. Grouping from a document inherits the document's blind spots.** 🔴 **I
+> built A–E from the article, so the groups stop where the article stops.** **The
+> article never mentions Muna Barat — a whole regency on the same island — and
+> neither did I, with a 16.5 sitting in the CSV the entire time.** ⭐ **Group from
+> the PLACE, then check the document against it.** **And rule 173's consequence
+> was never swept: when Buton Tengah moved onto Muna, every Buton Tengah row
+> became a Muna row, and only the ones the blog named got looked at.**
+
+### 🔴 ③ BEYOND BOTH — and the headline is a number
+
+🔴 **Buton Tengah is *"Negeri Seribu Gua"* and the estimate is MORE THAN 200
+CAVES, wet and dry.** ⭐ **About 35 underwater cave sites have been explored and
+around 25 are open to the public.** **The blog named four of them.**
+
+| lead | |
+|---|---|
+| ⭐⭐ **`Gua Loba-Loba`** | 🔴 ***"Ikon paling terkenal"* — the most famous cave in the regency, and no pass has ever heard of it.** **22–27 m deep**, and ⭐ **its far end opens into a small FRESHWATER LAKE.** **The single best new lead on the island** |
+| ⭐ **`Pulau Maginti`** | **Muna Barat.** A quiet island, clean beaches, **snorkelling and camping**, sunrise *and* sunset from it |
+| ⭐ **`Pasir Timbul Maginti`** | **A sandbar on Pulau Bungintaburi**, Desa Bangko, Maginti |
+| **`Gua Lapahia`** · **`Gua Kaponda Ponda`** | **Underground-river cave-dive sites** in Buton Tengah |
+| **`Pantai Mutiara`** | Buton Tengah, named in the regency's own Lebaran listings beside Gua Laumehe |
+| **`Danau Gempol`** | Desa Katangana, Tiworo Selatan. ⚠️ **Developed by the village BUMDes — Build is against it** |
+| **`Gua Wabayango`** | A historical cave, Kel. Waumere, Tiworo Kepulauan |
+| **`Benteng Tiworo`** | A fort — **no water** |
+| **`Pulau Gala`** *(besar?)* | ⚠️ **We hold `Pulau Gala Kecil`. If there is a *Kecil* there may be a *Besar*** |
+
+**Two confirmations, both useful:**
+
+⭐ **`Pantai Pajala` = `Pantai Pasir Merah` = `Bone Kadea`**, Desa Pajala,
+Maginti — **red sand and mangrove.** **CLAUDE.md's own Bone Kadea finding —
+*"pasir merah is iron-rich and dark"* — comes from here, and it holds.** **Rule
+71: three names, one water.**
+
+🔴 **`Gua Maobu` is described as *"gua VERTIKAL dengan air tawar, meski ada jalan
+tembus ke laut."*** ⭐ **That confirms CLAUDE.md's dangling lead — *"Gua Maobu
+Besar, reportedly reached by a 25 m vertical descent on rope."*** **It is the
+same cave system, and it is vertical.**
+
+⚠️ **And `Gua Koo` is *"gua paling luas di Buton Tengah"* at ~30 m deep with
+clear water.** **The swimming ban still disqualifies it. It is the biggest cave
+on the island and you cannot get in.**
+
+### The answer
+
+| | |
+|---|---|
+| **Everything he found?** | ⭐ **Yes** |
+| **Everything in my own file?** | 🔴 **No — three rows, one a 16.5** |
+| **Everything findable?** | 🔴 **No. A regency of 200+ caves and ~25 open underwater sites, and we have four of them** |
+
+**Nothing scored this pass. 181 at 15+ · Sulawesi 52 · no row changed.**
+⭐ **Muna Island, corrected: 10 at 15+, 2 carried, 9 live leads.**

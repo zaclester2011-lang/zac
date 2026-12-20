@@ -96,6 +96,51 @@ Mawasangka at **40–50 km**. 🔴 **Treat it as an estimate, not a figure**
 
 ---
 
+## 🔴 GROUP F — WHAT A–E MISSED · added pass 252
+
+🔴 **A–E was built from the ARTICLE, so it stops where the article stops.**
+**Three rows were in the CSV the whole time:**
+
+| | /20 | |
+|---|---:|---|
+| 🔴 ⭐ **Pulau Gala Kecil** | **16.5** | **Maginti, MUNA BARAT** — ⭐ **joint-highest on the island, and not even flagged.** A small island in **Selat Tiworo** |
+| 🔴 **Pantai Labobo** | **15.5** | **Buton Tengah** — ⭐ **it became a Muna place at pass 249** when the regency rule landed, and nothing picked it up |
+| 🔴 **Pulau Indo** | **15** | **Tiworo, Muna Barat** — reached by **hiring a fishing boat from the Tiworo coast** |
+
+⭐ **Muna Island therefore holds TEN at 15+ and two carried — twelve waters.**
+
+### 🔴 And nine live leads neither the article nor the catalogue has
+
+🔴 **Buton Tengah is *"Negeri Seribu Gua"* — the estimate is MORE THAN 200
+caves, with ~35 underwater sites explored and ~25 open to the public.**
+**The article named four.**
+
+| | |
+|---|---|
+| ⭐⭐ **`Gua Loba-Loba`** | 🔴 ***"Ikon paling terkenal"* — the regency's most famous cave, and this file had never heard of it.** **22–27 m deep**, and ⭐ **its far end opens into a small FRESHWATER LAKE.** **Chase this one first** |
+| ⭐ **`Pulau Maginti`** | Muna Barat. Quiet island, clean beaches, **snorkelling and camping**, sunrise *and* sunset |
+| ⭐ **`Pasir Timbul Maginti`** | **A sandbar on Pulau Bungintaburi**, Desa Bangko, Maginti |
+| **`Gua Lapahia`** · **`Gua Kaponda Ponda`** | **Underground-river cave-dive sites**, Buton Tengah |
+| **`Pantai Mutiara`** | Buton Tengah — in the regency's own listings beside Gua Laumehe |
+| **`Danau Gempol`** | Desa Katangana, Tiworo Selatan. ⚠️ **Developed by the village BUMDes** |
+| **`Gua Wabayango`** | Historical cave, Kel. Waumere, Tiworo Kepulauan |
+| **`Pulau Gala` (besar?)** | ⚠️ **We hold a *Kecil*, so there may be a *Besar*** |
+| **`Benteng Tiworo`** | A fort — **no water** |
+
+⭐ **Two confirmations:** `Pantai Pajala` = `Pantai Pasir Merah` = `Bone Kadea`
+*(Desa Pajala, Maginti — red sand and mangrove; the file's own "pasir merah is
+iron-rich and dark" finding comes from here and it holds)*, and ⭐ **`Gua Maobu`
+is *"gua VERTIKAL dengan air tawar, meski ada jalan tembus ke laut"*** — which
+confirms the dangling *"Gua Maobu Besar, a 25 m vertical descent on rope"* lead.
+
+⚠️ **`Gua Koo` is *"gua paling luas di Buton Tengah"*, ~30 m deep, clear water.**
+**It is the biggest cave on the island and you still cannot get in.**
+
+> **179. Grouping from a document inherits the document's blind spots.** ⭐ **Group
+> from the PLACE, then check the document against it** — not the other way round.
+
+---
+
 ## ⭐ Is A–E everything on the Muna page? Audited, pass 251
 
 **Every NAMED place on the article is in Groups A–E or the skip list.** **Three
