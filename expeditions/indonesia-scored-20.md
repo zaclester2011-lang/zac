@@ -18971,3 +18971,61 @@ feature; the fifty metres is just getting out of the car.
 came from Zac, not from the file.**
 
 **177 at 15+ · Sulawesi 52. No score changed.**
+
+---
+
+## PASS 240 — ❓ CUT LAKADAO? 🔴 THE REAL FINDING IS THAT IT IS THE ONLY THING KEEPING BUTON ISLAND IN THE TRIP
+
+*"Should we cut lakadao."*
+
+### 🔴 The structural fact nobody had stated
+
+**The Amolengo ferry lands at `Labuan, Buton UTARA` — the north end. `Pantai
+Lakadao` is `Desa Burangasi, Lapandewa, Buton SELATAN` — the far south.** You
+drive the length of the island, then come back north to cross to Muna.
+
+**And nothing else in that group is on Buton:**
+
+| | |
+|---|---|
+| `Danau Moko` 15 · `Danau Ubur-Ubur Lohia` 15 | **MUNA** |
+| `Air Terjun Tumburano` 17 · `Batu Belah` 16 | **WAWONII** — a different ferry entirely |
+
+🔴 **So Pulau Buton is being entered, crossed and recrossed for one place at
+15.5.**
+
+### The three options, and the itinerary currently has the worst one
+
+| | | cost | gets |
+|---|---|---|---|
+| **A — CUT it** | **No Buton island at all.** Reach Muna by the **short Torobulu → Tampo crossing** instead of Amolengo → Labuan | ⭐ **saves ~2 days** | nothing |
+| 🔴 **B — KEEP it alone** | **Drive 200+ km each way down Buton for a single 15.5** | **~2 days** | **1 place** |
+| ⭐ **C — KEEP it and make it pay** | **`Danau Maobu` 16 ⚠️ and `Pantai Labobo` 15.5 are BUTON TENGAH** — between Labuan and Buton Selatan, **on that same road** | **the same ~2 days** | **3 places, best 16** |
+
+### The recommendation
+
+🔴 **B is indefensible. Choose A or C.**
+
+**For C:** `Lakadao` is **Discovery 7.5 with 80 m cliffs** — ⭐ **one of only
+nine hikes on the trip**, and you asked about hikes four messages ago. Add two
+places on a road you are already driving and the crossing pays for itself.
+
+**For A:** ⚠️ **Lakadao carries two trajectory flags** — it won **first place in
+the *Lomba Promosi Desa Wisata Nusantara 2022***, which this file treats as a
+crowd signal, and ***"tiket masuk belum diberlakukan karena masih dalam proses
+pengurusan"*** — **a fee in progress, Build about to rise from 1 to 2.** And
+cutting it removes a ferry, two long drives and about two days.
+
+⭐ **My call: C, if the hike matters to you. A, if it does not.** **Not B.**
+
+> **162. Ask what a place is holding up, not only what it is worth.** Lakadao
+> scores 15.5 and looks like a marginal keep. **It is the sole reason an entire
+> island, a ferry and two 200 km drives are in the itinerary** — so the question
+> is not whether a 15.5 is worth two days, but **whether that island should be
+> in the trip at all, and if it is, what else should be on it.**
+
+⚠️ **Caveats on C:** `Danau Maobu`'s access is unrecorded and it is **brackish
+with the Flores Sea**, so the crocodile question applies; `Pantai Labobo` has no
+access detail either. **Both are blocked on search credits.**
+
+**177 at 15+ · Sulawesi 52. Nothing changed.**
