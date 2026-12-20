@@ -114,27 +114,62 @@ DNA is explicit that *a boat you run yourself* is part of what earns a place.
 
 ---
 
-## Group 5 — the Buton run · 5 places
+## Group 5 — Muna · 2 places
 
-**Four of the five chain. One does not.**
+🔴 **REWRITTEN, PASS 246. This section carried the Buton run as live for five
+passes after it was cut** — Moramo, Amolengo, the Labuan crossing and
+`Pantai Lakadao` are all **removed** *(Moramo on Zac's instruction; Buton and
+Lakadao at pass 241)*. **It is the second time this file went stale on a cut
+leg** — pass 234 was the Toraja one. **What is left of Group 5 is Muna: `Danau
+Moko` 15 and `Danau Ubur-Ubur Lohia` 15.**
 
-### The run: Kendari → Moramo → Amolengo → Buton → Muna
+### Getting to Muna — Kendari → Raha, by sea only
 
-| | |
-|---|---|
-| `Air Terjun Moramo` | **60–70 km, 1.5–2 h** from Kendari on the Jalan Poros Kendari–Moramo, then **1.2–2 km on foot** |
-| **Pelabuhan Amolengo** | Kolono Timur — **92 km, ~2 h** from Kendari, **further down the same coast road** |
-| **The crossing** | **30–35 min** to **Labuan, Buton Utara** · **5 sailings a day, first 08:00** · ASDP, KMP Semumu + KMP Rajawali |
+🔴 **There is no flight.** Traveloka publishes a **KDI → RAQ** route page; it
+shows **a duration of 0 hours, no fare and no schedule**, which makes it a
+template, not a service. A second search confirmed no commercial Kendari–Raha
+route.
 
-⚠️ **Amolengo lands at the north end of Buton.** `Pantai Lakadao` is **Buton
-Selatan** — the far south, past Baubau. That is a long drive down the island.
+⚠️ **`Bandara Sugimanuru` (RAQ) is real but points the wrong way** — it is in
+**Muna Barat**, and it flies to **Makassar**, not Kendari. **Fly Jaya** opened
+**UPG → RAQ on Sunday 20 December 2026**, Thursdays and Sundays, **11:15 → 12:25
+(70 min)**, returning 12:50 → 14:00, **from Rp 956,000**. Sriwijaya Air is
+reported Tue/Thu/Sat since 15 January 2026. *(Sat 18 Sep 2027 is a Sriwijaya
+day and not a Fly Jaya one — relevant only if Muna is ever moved to the front of
+the trip, which it is not.)*
+
+### 🔴 The fastest boat is not the first to arrive
+
+| | departs Kendari | crossing | **arrives Raha** |
+|---|---|---|---|
+| **`KM Bahari 6E`** | **07:30** | 3.5–4 h | ⭐ **~11:00–11:30** |
+| `Express Cantika 07` | 13:00 | **2.5 h** | ~15:30 |
+| `KM Bahari 5E` | 13:00 | 3.5–4 h | ~16:30–17:00 |
+| Pelni ferry | — | ~4 h 40 | — |
+
+⭐ **The Cantika is the quickest crossing by an hour and a quarter. The 07:30
+Bahari gets you there four hours earlier.** Both departures are confirmed by
+**RRI, May 2025** — *"dua jadwal keberangkatan setiap hari, yaitu pukul 07.30
+dan 13.00"* — which is the most recent independent source on the 07:30.
+
+**Fares:** Cantika **Rp 160,000 executive**, Rp 250–260,000 VIP. Pelni about
+$10–13.
+
+**Ports:** `Pelabuhan Nusantara Kendari` *(Jl. Kongasa, Kelurahan Kandai)* →
+`Pelabuhan Raha` *(Jl. By Pass Kota Raha)*. **Raha's own port — no onward
+transfer.**
+
+🔴 **The vehicle ferry still exists and is not the answer**: road to Torobulu
+1.5–2 h, then **Torobulu → Tampo 2.5–3.5 h**, 4–5 sailings ~07:00–19:00.
+**Four to five and a half hours, and it lands at Tampo, not Raha.** Only worth
+it if you are moving a car.
 
 ### Wawonii stands apart
 
-`Air Terjun Tumburano 17` is on **Wawonii (Konawe Kepulauan)**, north-east of
-Kendari — **KMP Bahteramas to Langara, about 4 h.** Different direction,
-different ferry. **You come back through Kendari for it**, so it is its own
-out-and-back, not part of the Buton run.
+`Air Terjun Tumburano 17` and `Batu Belah 16` are on **Wawonii (Konawe
+Kepulauan)**, north-east of Kendari — **KMP Bahteramas to Langara, about 4 h.**
+Different direction, different ferry. **You come back through Kendari for it**,
+so it is its own out-and-back.
 
 ---
 

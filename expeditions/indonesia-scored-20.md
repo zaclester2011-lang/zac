@@ -19368,3 +19368,81 @@ itinerary for.**
 ⭐ **KEEP MUNA.** **The only trade ever offered against it does not exist.**
 
 **177 at 15+ · Sulawesi 52. Nothing changed.**
+
+---
+
+## PASS 246 — ⭐ THE QUICKEST WAY TO MUNA, AND THE FASTEST BOAT IS THE WRONG ONE
+
+Zac: *"keep muna but what is quickest way to get there."*
+
+### 🔴 First, there is no flight — and the page that says there is, isn't one
+
+**Traveloka publishes a `KDI → RAQ` route page.** ⚠️ **It shows a duration of
+0 hours, no fare and no schedule.** That is **a template, not a service**, and a
+second independent search found no commercial Kendari–Raha route at all.
+
+⚠️ **`Bandara Sugimanuru` (RAQ) is real and points the wrong way.** It is in
+**Muna Barat**, and it flies to **Makassar**:
+
+| | |
+|---|---|
+| **Fly Jaya** | **UPG → RAQ 11:15 → 12:25** *(70 min)*, **Thu & Sun**, from **Rp 956,000** |
+| | return **12:50 → 14:00** · opened **Sunday 20 December 2026** |
+| Sriwijaya Air | reported **Tue/Thu/Sat** since 15 January 2026 |
+| Wings Air | reported Mon/Wed/Fri/Sun — **old, probably lapsed** |
+
+⭐ **Sat 18 Sep 2027 is a Sriwijaya day and not a Fly Jaya one** — noted once and
+not pursued, because using it means putting Muna before Kolaka and Kendari and
+re-cutting the whole route. **Rule 137: offer it once with its cost, then stop.**
+
+### 🔴 So it is the sea — and here is the finding
+
+| | departs Kendari | crossing | **arrives Raha** |
+|---|---|---|---|
+| ⭐ **`KM Bahari 6E`** | **07:30** | 3.5–4 h | ⭐ **~11:00–11:30** |
+| `Express Cantika 07` | 13:00 | **2.5 h** | ~15:30 |
+| `KM Bahari 5E` | 13:00 | 3.5–4 h | ~16:30–17:00 |
+| Pelni ferry | — | ~4 h 40 | — |
+
+🔴 **Pass 243 picked the Cantika because it is the fastest crossing. It is also
+the worst arrival.** **It saves 75 minutes afloat and costs four hours of
+daylight**, because it does not sail until 13:00. **Both departures are
+confirmed by RRI, May 2025** — *"dua jadwal keberangkatan setiap hari, yaitu
+pukul 07.30 dan 13.00"* — the most recent independent source on the 07:30.
+
+> **168. "Quickest" is a question about arrival, not about speed.** Pass 243
+> compared crossings and called the answer. ⭐ **A journey is departure time plus
+> duration, and on a once-a-day boat the departure dominates** — the slower boat
+> here lands you **four hours earlier**. **Compare arrivals.**
+
+⭐ **What it buys: Mon 20 Sep stops being a dead travel day.** Ashore by 11:30
+puts **Lohia within reach that afternoon**, and `Danau Moko` is 69 km and 2 h
+each way so it owns a day whatever happens. ⚠️ **Honest caveat** — Lohia is *"2
+km through dense forest and an extreme climb"* with *"tidak ada fasilitas
+memadai"*, which is a lot after four hours at sea. **Treat it as buffer you have,
+not a slot you must fill.** **The block stays at 3 days.**
+
+### 🔴 `SULAWESI-TRANSPORT.md` was stale AGAIN — second time, same failure
+
+**"Group 5 — the Buton run · 5 places" was live five passes after the leg was
+cut**, carrying `Moramo`, `Pelabuhan Amolengo`, the Labuan crossing and
+`Pantai Lakadao` as if they were still on the route. **Pass 234 was the Toraja
+one.** Rewritten as **"Group 5 — Muna · 2 places"**, with the boat table and the
+no-flight finding.
+
+> **169. A reference document decays in exactly one direction: it keeps what was
+> removed.** Both failures were **cut legs left standing**, never invented ones.
+> ⭐ **After any removal, grep every prose document for the leg — not for the
+> place.** `save_15plus.py` verifies nine properties of the index and **cannot
+> see a prose document**, so nothing catches this but the grep.
+
+### ⭐ And the day-by-day header was wrong on two counts
+
+It read *"Depart London ~17 Sep · 29 water bodies"*. **The flight is EK30 on
+16 Sep**, and **the count is 26**: the 28 on the grouped PDF, minus
+`Pantai Lakadao` *(cut 241)* and minus `Teluk Lalong` *(still on the route as a
+look from the rocks — crocodiles — and not a swim)*. **Verified against the live
+CSV: 25 of 26 are catalogue rows at their stored scores; `Batu Belah 16` is
+Zac's own number and is still not in the catalogue.**
+
+**177 at 15+ · Sulawesi 52. No score moved.**

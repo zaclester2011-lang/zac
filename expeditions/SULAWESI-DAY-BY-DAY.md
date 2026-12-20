@@ -1,6 +1,14 @@
 # Sulawesi — day by day
 
-**Depart London ~17 Sep · in Indonesia 19 Sep – 12 Oct 2027 · 29 water bodies**
+**Depart London 16 Sep · in Indonesia 17 Sep – 12 Oct 2027 · ⭐ 26 water bodies**
+
+🔴 *Header corrected at pass 246: it read "~17 Sep" and "29 water bodies". The
+real departure is **EK30, 16 Sep**, and the count is **26** — the 28 on the
+grouped PDF, minus `Pantai Lakadao` (Buton, cut at pass 241) and minus `Teluk
+Lalong`, which is still on the route as a **look from the rocks** and is not a
+swim. **Verified against the live CSV: 25 of the 26 are catalogue rows at their
+stored scores; `Batu Belah 16` is your own number and is not in the
+catalogue.***
 
 Makassar in · **Kolaka (KXB)** → **Kendari** → **Luwuk** → Banggai Laut ·
 **Luwuk → Jakarta** out.
@@ -109,31 +117,47 @@ Maobu 16, and the trip still has eight hikes.**
 
 ⭐ **Muna is now reached by the SHORT crossing.**
 
-### **Mon 20 Sep** — Kendari → Torobulu → Tampo
+### **Mon 20 Sep** — Kendari → Raha, by boat
 
-⭐ **TAKE THE FAST BOAT, NOT THE FERRY — pass 243.**
+🔴 **TAKE THE 07:30, NOT THE FAST BOAT — pass 246, and it reverses pass 243.**
 
-**`Express Cantika 07`** *(PT Pelayaran Dharma Indah)* runs **Kendari → Raha
-direct in ~2.5 h**, from **Pelabuhan Nusantara Kendari** *(Jl. Kongasa,
-Kelurahan Kandai)* to **Pelabuhan Raha** *(Jl. By Pass Kota Raha)*, **from
-~Rp 160,000.**
+⭐ **There is no flight to Muna from Kendari.** Traveloka's KDI → RAQ page shows
+**0 hours, no fare, no schedule** — a template, not a service. `Bandara
+Sugimanuru` is real, is in **Muna Barat**, and flies to **Makassar**: Fly Jaya
+Thu & Sun, **UPG → RAQ 11:15–12:25**, from Rp 956,000. **Wrong direction for
+this trip.** So it is the sea.
 
-| | |
-|---|---|
-| **Kendari → Raha** | **departs 13:00 WITA** |
-| Raha → Kendari | departs 09:00 WITA |
-| ⚠️ | **once a day at launch** |
+| | departs | crossing | **arrives Raha** |
+|---|---|---|---|
+| ⭐ **`KM Bahari 6E`** | **07:30** | 3.5–4 h | ⭐ **~11:00–11:30** |
+| `Express Cantika 07` | 13:00 | **2.5 h** | ~15:30 |
+| `KM Bahari 5E` | 13:00 | 3.5–4 h | ~16:30–17:00 |
 
-⭐ **This lands you at Raha's own port and deletes both the 1.5–2 h road to
-Torobulu and the 2.5–3.5 h Selat Tiworo crossing.**
+🔴 **The Cantika is the fastest crossing and the worst arrival.** It saves 75
+minutes afloat and costs **four hours of daylight at the other end**, because it
+does not leave until 13:00. **Both departures confirmed by RRI, May 2025** —
+*"dua jadwal keberangkatan setiap hari, yaitu pukul 07.30 dan 13.00."*
 
-⚠️ **Older fallbacks, data ~2 years stale:** `KM Bahari 6E` **07:30** and
-`KM Bahari 5E` **13:00**, 3–4 h. **`KFC Jetliner`** also runs Kendari – Raha –
-Wakatobi.
+⭐ **What the 07:30 buys: Mon 20 Sep stops being a dead travel day.** Ashore by
+11:30 puts **Lohia within reach the same afternoon** — it is the near one, and
+Danau Moko is 69 km and 2 h each way, so Moko has to own a whole day regardless.
+**This does not shorten the block. It gives it a spare half-day** on an island
+whose only two places both carry warnings.
 
-🔴 **The ferry route still exists** — Kendari → Torobulu by road, then
-**Torobulu → Tampo, 2.5–3.5 h, 4–5 sailings from ~07:00 to ~19:00** — **but it
-is only worth taking if you are moving a vehicle.**
+⚠️ **Honest caveat:** Lohia is *"2 km through dense forest and an extreme
+climb"* with *"tidak ada fasilitas memadai"*, and that is a lot to ask after
+four hours at sea. ⭐ **Treat the afternoon as buffer you have rather than a slot
+you must fill** — the value of the 07:30 is the option, and the option is worth
+having whether or not you use it.
+
+**Both boats dock at `Pelabuhan Raha`** *(Jl. By Pass Kota Raha)* from
+`Pelabuhan Nusantara Kendari` *(Jl. Kongasa, Kelurahan Kandai)*. **Fares:**
+Cantika Rp 160,000 executive / Rp 250–260,000 VIP; Pelni about $10–13.
+**`KFC Jetliner`** also runs Kendari – Raha – Wakatobi.
+
+🔴 **The vehicle ferry is not the answer** — road to Torobulu 1.5–2 h, then
+**Torobulu → Tampo 2.5–3.5 h**, 4–5 sailings ~07:00–19:00. **Four to five and a
+half hours, and it lands at Tampo, not Raha.** Only if you are moving a car.
 
 🔴 **This replaces the entire Amolengo → Labuan → drive-the-length-of-Buton
 chain.** **No tidal constraint anywhere in this block — which is why it still
