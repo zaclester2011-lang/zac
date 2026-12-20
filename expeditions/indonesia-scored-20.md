@@ -19029,3 +19029,60 @@ with the Flores Sea**, so the crocodile question applies; `Pantai Labobo` has no
 access detail either. **Both are blocked on search credits.**
 
 **177 at 15+ · Sulawesi 52. Nothing changed.**
+
+---
+
+## PASS 241 — ❌ BUTON IS OUT. `PANTAI LAKADAO 15.5` CUT, AND THE ISLAND WENT WITH IT
+
+Zac chose **A**: *"we have enough hikes and the whole holiday has stuff better
+than Maobu."* **Both halves check out.**
+
+| | |
+|---|---|
+| **"enough hikes"** | **Nine becomes eight** — and eight of 27 is still **a third more than the six I claimed twice** |
+| **"better than Maobu"** | ⭐ **Ten places on the trip beat `Danau Maobu 16`** — Kayangan 18, Mauwang 17.5, Tobelo 17.5, four at 17, two at 16.5 |
+
+### What came out with one 15.5
+
+| | |
+|---|---|
+| ❌ | `Pantai Lakadao` **15.5** |
+| ❌ | **Pulau Buton entirely** — it was the only place on the island |
+| ❌ | **The Amolengo ferry.** *(`Air Terjun Moramo` was removed earlier, so that coast road served nothing else)* |
+| ❌ | **Two 200+ km drives**, down the length of Buton and back up |
+
+⭐ **Muna is now reached by the short crossing: Kendari → `Pelabuhan Torobulu`
+(~1.5–2 h by road) → `Tampo`, 2–6 sailings a day.**
+
+### ⭐ And the freed days went somewhere useful
+
+**Block 2 drops from 5 days to 3. Both freed days were spent, not banked:**
+
+| | |
+|---|---|
+| **Thu 23 Sep** | **a rest day at Kendari** — between the Muna crossing and a 4-hour ferry |
+| **Sat 25 Sep** | ⭐ **`Batu Belah 16` gets its own day on Wawonii** |
+
+🔴 **Wawonii now carries two places instead of one, so its four-hour ferry
+finally pays for itself** — and Batu Belah needs **high tide and midday sun**
+for the light shafts, which is not something to squeeze onto Tumburano's day.
+
+### The trip now
+
+| | |
+|---|---|
+| **Places** | **27** |
+| **Groups** | **5** — Labengki/Sombori 12 · Banggai 5 · Luwuk 5 · **Wawonii + Muna 4** · Kolaka 1 |
+| **Islands dropped** | **Buton** |
+| **Hikes** | **8** |
+| **Dates** | unchanged — **Thu 16 Sep → Tue 12 Oct**, tide day **Thu 30 Sep** |
+
+⚠️ **Group 4 is no longer "the Buton archipelago."** There is no Buton in it.
+
+> **163. When the last place on an island goes, check what else leaves with
+> it.** Cutting a single 15.5 removed **an island, a ferry, and 400 km of
+> driving** — and the two days that bought went straight into a rest day and a
+> tidal light window. ⭐ **The saving was never the 15.5. It was everything the
+> 15.5 was holding up.**
+
+**177 at 15+ · Sulawesi 52. Trip 28 → 27.**

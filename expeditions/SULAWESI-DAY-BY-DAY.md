@@ -99,79 +99,81 @@ hours of travel and a long arrival day. Ahead: five days of ferries.
 
 ---
 
-## Block 2 — the Buton run · 5 days
+## Block 2 — Muna · 3 days
 
-**No tidal constraint anywhere in this block — which is exactly why it comes
-first.** A late-September arrival puts you on the **22–23 September neap tide**,
-the worst water of the month for Labengki's cave. **This block waits it out.**
+🔴 **BUTON IS OUT — pass 241.** `Pantai Lakadao 15.5` was the **only** place on
+Pulau Buton, and it was the sole reason for the **Amolengo ferry** and **two
+200+ km drives down and back up the island.** Zac: *"we have enough hikes and
+the whole holiday has stuff better than Maobu."* **Both true — ten places beat
+Maobu 16, and the trip still has eight hikes.**
 
-### **Mon 20 Sep** — Moramo, then the ferry road
+⭐ **Muna is now reached by the SHORT crossing.**
 
-**`Air Terjun Moramo` 13.5 †** — Desa Sumber Sari, **60–70 km / 1.5–2 h** from
-Kendari on the Jalan Poros Kendari–Moramo, inside **Hutan Suaka Alam Tanjung
-Peropa**. Then **1.2–2 km on a flat shaded path.**
+### **Mon 20 Sep** — Kendari → Torobulu → Tampo
 
-**Seven main tiers and about sixty small ones — roughly 67 in all, 100 m high.**
-⭐ **The safe swimming pool is on the second tier.**
+**Kendari → Pelabuhan Torobulu, ~1.5–2 h by road** *(Konawe Selatan)*. Then
+**KMP Cendrawasih / Nuku / Tunu Pratama Jaya, Torobulu → Tampo**, **2–6
+sailings a day.**
 
-Then **on down the same coast road to Pelabuhan Amolengo** *(Kolono Timur,
-92 km / ~2 h from Kendari)*. **Overnight near Amolengo.**
+🔴 **This replaces the entire Amolengo → Labuan → drive-the-length-of-Buton
+chain.** **No tidal constraint anywhere in this block — which is why it still
+comes first, to wait out the 22–23 September neap.**
 
-### **Tue 21 Sep** — cross to Buton
+### **Tue 21 Sep** — Danau Moko
 
-**ASDP ferry Amolengo → Labuan, Buton Utara. 30–35 min. Five sailings a day,
-first at 08:00.** KMP Semumu or KMP Rajawali.
+**`Danau Moko` 15 ⚠️** — Tongkuno, Muna, **69 km and 2 h from Raha.** *"Biru
+tosca"*, clear, and ⭐ **you swim with a resident old turtle called Lalah
+Bento.** 🔴 **Brackish and tidal, so the crocodile flag stands — ask locally
+before anyone gets in.**
 
-⚠️ **Labuan is the NORTH end of Buton and Lakadao is Buton Selatan.** This is a
-long drive south past Baubau. **Overnight Baubau or Buton Selatan.**
-
-### **Wed 22 Sep** — Lakadao
-
-**`Pantai Lakadao` 15.5** — Buton Selatan, the far south of the island.
-
-### **Thu 23 Sep** — cross to Muna · Danau Moko
-
-**`Danau Moko` 15 ⚠️** — Tongkuno, Muna. The resident turtle.
-🔴 **Crocodile flag on this row. Ask locally before anyone gets in.**
-
-### **Fri 24 Sep** — the jellyfish lake, back to Kendari
+### **Wed 22 Sep** — the jellyfish lake, back to Kendari
 
 **`Danau Ubur-Ubur Lohia` 15** — Lohia, Muna. **2 km through dense forest and an
 extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
 
-⭐ *Zac's naming point:* ubur-ubur *is simply the Indonesian for jellyfish, so
+⭐ *Your naming point:* ubur-ubur *is simply the Indonesian for jellyfish, so
 "Danau Ubur-Ubur" is a description, not a name.*
 
-**Then back to Kendari.**
+**Then back across to Kendari.**
 
 ---
 
-## Block 3 — Wawonii · 2 days
+## Block 3 — Wawonii · 3 days
 
-### **Sat 25 Sep** — out to Langara
+⭐ **Wawonii now carries two places, not one** — `Batu Belah 16` joined
+`Tumburano 17` in pass 235 — **so the four-hour ferry finally pays for itself.**
+**Konawe Kepulauan**, a different island on a different ferry from Muna.
 
-**KMP Bahteramas, Kendari → Langara, ~4 h.** Wawonii is **Konawe Kepulauan** —
-a different island on a different ferry from Buton, which is why it is its own
-out-and-back.
+### **Thu 23 Sep** — ⭐ REST DAY, Kendari
+
+**Two days freed by cutting Buton land here.** Behind: 35 h door to door, a
+Kolaka drive, and the Muna crossing. **Ahead: a 4-hour ferry and a canyon.**
+
+### **Fri 24 Sep** — out to Langara
+
+**KMP Bahteramas, Kendari → Langara, ~4 h.**
+
+### **Sat 25 Sep** — Batu Belah
+
+**`Batu Belah` 16** *(Langaro Bajo, Wawonii Barat)* — **50 m over coastal rock**
+off the main road near Langara, **unmarked turnoff**, into a **20 m limestone
+fissure and sea-level cave tunnel passing beneath the road.** **5 m deep,
+crystal-clear turquoise.**
+
+🔴 **Time it with HIGH TIDE and MIDDAY SUN** for the overhead light shafts.
+⚠️ **Your find and your score — not yet in the catalogue.**
 
 ### **Sun 26 Sep** — Tumburano, back to Kendari
 
 **`Air Terjun Tumburano` 17** — ⭐ **you climb to the third tier.** Swimming,
 jumping, canyoning among water-smoothed boulders, ***"hijau toska jernih."***
+⭐ **Start at Tier 3 and swim top-down.**
 
 ✅ **Dry season wanted — less flow, much clearer — and late September is peak
-dry.** ⚠️ **But SE Sulawesi reaches drought alert in September.** The risk here
-is not too much water. It is too little.
+dry.** ⚠️ **But SE Sulawesi reaches drought alert in September.** The risk is
+too little water, not too much.
 
 **Back to Kendari.**
-
-### **Mon 27 – Tue 28 Sep** — ⭐ TWO SPARE DAYS, Kendari · repack
-
-⭐ **Two days of slack before four days on a boat carrying twelve places and
-four fixed windows. This is where the early Wings arrival went.** Laundry, provisions, and **confirm the tide with the skipper.**
-
-⚠️ **This day is also the shock absorber.** If the Wawonii ferry slips, it lands
-here and the Labengki block still opens on time.
 
 ---
 
