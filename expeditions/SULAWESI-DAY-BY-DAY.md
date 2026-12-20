@@ -111,13 +111,29 @@ Maobu 16, and the trip still has eight hikes.**
 
 ### **Mon 20 Sep** — Kendari → Torobulu → Tampo
 
-**Kendari → Pelabuhan Torobulu, ~1.5–2 h by road** *(Konawe Selatan)*. Then
-**KMP Cendrawasih / Nuku / Tunu Pratama Jaya, Torobulu → Tampo** across the
-**Selat Tiworo** — 🔴 **2.5–3.5 h, NOT a short hop.** **4–5 sailings a day,
-first ~07:00, last ~19:00; Tuesday and Friday run different schedules.**
+⭐ **TAKE THE FAST BOAT, NOT THE FERRY — pass 243.**
 
-⚠️ **With the road it is 4–5.5 h Kendari → Tampo, then a short run to Raha.
-Budget the whole day.**
+**`Express Cantika 07`** *(PT Pelayaran Dharma Indah)* runs **Kendari → Raha
+direct in ~2.5 h**, from **Pelabuhan Nusantara Kendari** *(Jl. Kongasa,
+Kelurahan Kandai)* to **Pelabuhan Raha** *(Jl. By Pass Kota Raha)*, **from
+~Rp 160,000.**
+
+| | |
+|---|---|
+| **Kendari → Raha** | **departs 13:00 WITA** |
+| Raha → Kendari | departs 09:00 WITA |
+| ⚠️ | **once a day at launch** |
+
+⭐ **This lands you at Raha's own port and deletes both the 1.5–2 h road to
+Torobulu and the 2.5–3.5 h Selat Tiworo crossing.**
+
+⚠️ **Older fallbacks, data ~2 years stale:** `KM Bahari 6E` **07:30** and
+`KM Bahari 5E` **13:00**, 3–4 h. **`KFC Jetliner`** also runs Kendari – Raha –
+Wakatobi.
+
+🔴 **The ferry route still exists** — Kendari → Torobulu by road, then
+**Torobulu → Tampo, 2.5–3.5 h, 4–5 sailings from ~07:00 to ~19:00** — **but it
+is only worth taking if you are moving a vehicle.**
 
 🔴 **This replaces the entire Amolengo → Labuan → drive-the-length-of-Buton
 chain.** **No tidal constraint anywhere in this block — which is why it still

@@ -19173,3 +19173,72 @@ free.** The 22–23 September neap is still waited out either way.
 differ** — ⚠️ **worth checking against whichever days the blocks land on.**
 
 **177 at 15+ · Sulawesi 52.**
+
+---
+
+## PASS 243 — ⭐ THERE IS A DIRECT KENDARI → RAHA FAST BOAT. THE TOROBULU ROUTE WAS NEVER NECESSARY
+
+*"How can we quicken it."* **The answer is bigger than the leg he asked about.**
+
+### ⭐ `Express Cantika 07`
+
+**PT Pelayaran Dharma Indah. Kendari → Raha DIRECT in ~2.5 hours**, from
+**Pelabuhan Nusantara Kendari** *(Jl. Kongasa, Kelurahan Kandai)* to
+**Pelabuhan Raha** *(Jl. By Pass Kota Raha)*. **From ~Rp 160,000.**
+
+| | |
+|---|---|
+| **Kendari → Raha** | **13:00 WITA** |
+| Raha → Kendari | 09:00 WITA |
+| ⚠️ | **once a day at launch** |
+
+**Older fast boats, ~2 years stale:** `KM Bahari 6E` 07:30, `KM Bahari 5E`
+13:00, 3–4 h. **`KFC Jetliner`** runs Kendari – Raha – Wakatobi.
+
+### 🔴 This deletes two legs the itinerary was carrying
+
+| | old | new |
+|---|---|---|
+| Kendari → Pelabuhan Torobulu | **1.5–2 h by road** | ❌ **gone** |
+| Torobulu → Tampo | **2.5–3.5 h ferry** | ❌ **gone** |
+| Tampo → Raha | a road run | ❌ **gone** |
+| | | ⭐ **Kendari → Raha, 2.5 h, one boat, lands at Raha's own port** |
+
+🔴 **Passes 241 and 242 routed Muna via Torobulu and never asked whether a boat
+went to Raha itself.** **Raha is a port town and the regency capital.** ⭐ **Rule
+143 said ask how to get from A to B, not just how to reach each — this is the
+same failure one level down: I asked how to reach the ISLAND and never asked how
+to reach the TOWN.**
+
+### His actual question: Pantai Kampa → Raha in one day
+
+| | |
+|---|---|
+| **~06:30** | leave Homestay Pantai Kampa |
+| **08:00** | **Langara → Kendari**, KMP Bahteramas, **~4 h** |
+| **~12:00** | land Kendari |
+| ⚠️ **~1 h** | **transfer across Kendari to Pelabuhan Nusantara** |
+| **13:00** | **Kendari → Raha**, Express Cantika 07, **2.5 h** |
+| ⭐ **~15:30** | **Raha** |
+
+**~9 hours — about the same clock time as the old route, but it lands
+mid-afternoon at Raha's own port instead of late at Tampo with a drive still to
+do.**
+
+### 🔴 The catch, and it is sharp
+
+**Express Cantika 07 runs ONCE A DAY at 13:00, and the Langara ferry arrives
+~12:00.** ⚠️ **That is a one-hour connection between two different Kendari
+ports.** **Miss it and the day is gone** — the next Langara departure is 15:30,
+which lands long after the boat has sailed.
+
+⭐ **Mitigations:** check whether `KM Bahari 5E` **also** runs at 13:00, and
+whether **`KFC Jetliner`** gives a second daily option. ⚠️ **All these schedules
+are operator-published and change — confirm with Dharma Indah or KSOP Kendari.**
+
+> **165. Ask whether a boat goes to the TOWN, not just to the island.** The
+> itinerary reached Muna by the vehicle ferry because that is what "how do I get
+> to Muna" returns. ⭐ **"How do I get to Raha" returns a 2.5-hour fast boat that
+> deletes a road leg and a three-hour crossing.**
+
+**177 at 15+ · Sulawesi 52.**
