@@ -18570,3 +18570,76 @@ they are on the road you are already driving. **Offered once, per rule 137.**
   **Waigeo, Raja Ampat** — ⭐ **not the Mosolo one, which would be Wawonii.**
 
 **177 at 15+ · Sulawesi 52.**
+
+---
+
+## PASS 233 — 🔴 ONLY SIX OF THE 29 INVOLVE A WALK. THE TRIP IS A BOAT TRIP
+
+*"In my itinerary how many hikes or walks to hidden water bodies are there."*
+**Counted properly against every row's recorded access. The answer is
+uncomfortable.**
+
+| how you arrive | places |
+|---|---:|
+| 🔴 **WALK or CLIMB to the water** | **6** *(5 once Moramo goes)* |
+| **CAVE entry** | 4 |
+| 🔴 **BOAT drop** | **10** |
+| **ROADSIDE / built** | 4 |
+| ⚠️ **UNKNOWN — no access detail recorded** | **5** |
+
+### ⭐ The six walks, and two of them are real
+
+| | | |
+|---|---|---|
+| **17** | `Air Terjun Tumburano` | ⭐ **you climb to the third tier** — swimming, jumping, canyoning |
+| **17** | `Laguna Mahumalalang` | forest walk, then **a climb over sharp coral to get in** |
+| **16** | `Air Terjun Mokokawa` | **30–45 min trek** on a narrow rocky dirt road |
+| **15.5** | `Danau Biru Kolaka` | car park 200 m, then **hundreds of steps down** |
+| **15** | `Danau Ubur-Ubur Lohia` | ⭐ **2 km through dense forest and an extreme climb** — the longest approach on the trip |
+| *13.5* | *`Air Terjun Moramo`* | *1.2–2 km on a flat shaded path* — **he is removing it** |
+
+🔴 **`Lohia` and `Tumburano` are the only two that would read as a hike to
+anyone who walks.** **Nothing on this itinerary is more than 2 km on foot.**
+
+### 🔴 What that means against the DNA
+
+> *"It has to be **earned** — a secluded road, a descent, a gorge, **a boat you
+> run yourself** — and ten minutes down a cliff earns it as completely as two
+> hours does."*
+
+⭐ **The DNA admits boats, so ten of the 29 are not disqualified.** **But it
+says a boat you RUN YOURSELF**, and the Labengki trip as currently costed is a
+**shared open trip at Rp 1.2–1.4 m pp on a boat of about sixteen.**
+
+🔴 **On an open trip you are a passenger, not a skipper.** **Seven of the twelve
+Labengki/Sombori places arrive that way** — the single biggest block on the
+trip, and the one where the DNA's *earned* clause is weakest.
+
+> **155. A catalogue scored on Discovery can still produce an itinerary that is
+> mostly boat drops.** Access band 5 is *"nothing in view, and a boat or
+> permission is required"* — **the top of the ladder.** So boat-access places
+> score **highest**, get selected **most**, and the finished trip arrives at
+> three quarters of its water **by being driven to it.** ⭐ **The scale is not
+> wrong; it simply never asked how you get out of the boat.**
+
+### ⭐ The two things that would change this, and both are available
+
+1. 🔴 **Charter the Labengki boat.** It converts ten arrivals from *passenger*
+   to *a boat you run yourself*, and it buys the tide order on 30 September,
+   which is not optional anyway. **This is the single highest-value change left
+   in the plan.**
+2. ⚠️ **Five rows have no recorded access at all** — `Pulo Dua`, `Pantai
+   Lakadao`, `Danau Moko`, `Air Terjun Kamumu`, and `Air Terjun Laumarang`,
+   which has **no confirmed location**. **Any of them could be a walk.**
+   **Nobody has checked**, and at 17% of the itinerary that is the biggest
+   unknown left.
+
+### And the caves are their own answer
+
+**Four cave entries** — `Laguna Tobelo` *(wade in through a cave at low tide)*,
+`Gua Allo`, `Goa Berlian`, `Goa Kolam Renang` *(a pool you swim into)*.
+⭐ **These are not walks, but they are the most earned arrivals on the trip**,
+and the file's own precedent is the Niamembe cave walk: *the adventure gets
+written down as a fact, not a number.*
+
+**177 at 15+ · Sulawesi 52. Nothing changed.**
