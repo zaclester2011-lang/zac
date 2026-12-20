@@ -19242,3 +19242,78 @@ are operator-published and change — confirm with Dharma Indah or KSOP Kendari.
 > deletes a road leg and a three-hour crossing.**
 
 **177 at 15+ · Sulawesi 52.**
+
+---
+
+## PASS 244 — ❓ IS MUNA WORTH IT — 🔴 BY SCORE IT IS THE WEAKEST BLOCK. ⭐ BY THE DNA IT IS NOT
+
+### The arithmetic, against every other block
+
+| block | days | places | best | mean | per day |
+|---|---:|---:|---:|---:|---:|
+| **Labengki + Sombori** | 4 | **12** | **18** | 16.4 | **3.00** |
+| Luwuk roads | 3 | 5 | 16 | 14.5 | 1.67 |
+| Banggai Laut + Peleng | 5 | 4 | 17 | 15.2 | 0.80 |
+| Wawonii | 3 | 2 | **17** | **16.5** | 0.67 |
+| 🔴 **MUNA** | **3** | **2** | 🔴 **15** | 🔴 **15.0** | 0.67 |
+| Kolaka | 2 | 1 | 15.5 | 15.5 | 0.50 |
+
+🔴 **Both Muna places sit exactly on the bar.** **Wawonii costs the same three
+days and returns a 17 and a 16.** **Muna is the lowest-ceiling block on the
+trip.**
+
+### 🔴 And the block is 3 days whether you do one place or two
+
+| | |
+|---|---|
+| **Day 1** | Kendari 13:00 → **Raha 15:30.** Nothing else — the boat lands too late |
+| **Day 2** | **`Danau Moko` 15** — **69 km, 2 h EACH WAY** from Raha. **Four hours of driving for one 15**, ⚠️ with a **crocodile flag** |
+| **Day 3** | **`Danau Ubur-Ubur Lohia` 15** — 15 km from Raha — then **Raha 09:00 → Kendari** |
+
+⭐ **So cutting `Danau Moko` saves nothing. It pays the same three days for one
+place instead of two.** **Keep both or cut the block.**
+
+### ⭐ But the DNA does not score what Muna actually offers
+
+> *"There has to be **something to do** when you get there rather than something
+> to look at."*
+
+| | |
+|---|---|
+| **`Danau Moko`** | ⭐ **You swim with a resident old turtle called Lalah Bento** |
+| **`Danau Ubur-Ubur Lohia`** | ⭐ **A stingless jellyfish lake, reached by 2 km of dense forest and an extreme climb — the longest approach on the entire trip** |
+
+🔴 **Neither of those is in either column.** **This file's own precedent is
+explicit** — *"the adventure gets written down, as a fact in the description
+rather than a number: the cave walk at Niamembe, the rock at Seitan high enough
+to jump from."* **The arch at Tanjung Gundul is carried the same way.**
+
+**Swimming with a turtle and a jellyfish lake at the end of a forest climb are
+exactly that kind of fact.** ⭐ **They are why Muna is a 15 twice and feels
+like more.**
+
+> **166. When the weakest block by score is the one carrying the best stories,
+> the score is doing its job and answering the wrong question.** Muna returns
+> 0.67 places a day and the lowest ceiling on the trip. **It also holds the
+> only turtle, the only jellyfish, and the longest walk.** ⭐ **The scale was
+> built to rank water, not days — and a day is what is being spent.**
+
+### The verdict
+
+⭐ **Keep it.** Not because the numbers justify it — **they do not** — but
+because:
+
+1. **The block is indivisible at 3 days**, so there is no cheaper version
+2. **`Lohia` is one of only eight hikes**, and the longest
+3. **Two genuinely unrepeatable things to DO**, which is the DNA's core clause
+4. ⭐ **The fast boat found in pass 243 has already made it as cheap as it can
+   be** — the Torobulu road and the 3-hour Tiworo crossing are gone
+
+🔴 **Cut it only if you would rather have three more days at Labengki**, which
+returns **3.00 places a day against Muna's 0.67.** **That is the only trade
+that beats it**, and it is the same trade that was offered against Danau Biru.
+
+⚠️ **One thing to settle either way: `Danau Moko` is brackish and tidal, and the
+crocodile question applies. Ask locally at Tongkuno before anyone gets in.**
+
+**177 at 15+ · Sulawesi 52. Nothing changed.**
