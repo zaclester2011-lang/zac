@@ -18885,3 +18885,52 @@ block, both with no recorded access. ⚠️ **Still blocked on search credits.**
 
 **177 at 15+ · Sulawesi 52. No score changed; three access facts recorded from
 Zac.**
+
+---
+
+## PASS 238 — ⭐ YES, ALMOST CERTAINLY — AND LAKADAO'S OWN SCORE SAID SO ALL ALONG
+
+Zac: *"is lakadao not one."*
+
+### 🔴 Its Discovery score encodes the answer
+
+**`Pantai Lakadao` is Discovery 7.5 · Colour 8 = 15.5.** The Discovery ladder:
+
+| | |
+|---|---|
+| **7.5–8** | ***"A gorge, a ravine, a cliff descent, a coast path — the same, shorter or less committing"*** |
+| 6 | *"Car park on a beach"* |
+
+🔴 **A beach you drive to scores 6. Lakadao scores 7.5.** **The score cannot be
+what it is unless there is an earned arrival.**
+
+⭐ **And the file already has the physical fact:** pass 72 recorded ***"its
+cliffs are 80 m, which is a real figure and supports its Discovery."***
+**Desa Burangasi, Lapandewa, reached via Desa Wabula.** **A beach at the foot of
+80-metre cliffs is reached by going down them.**
+
+### 🔴 So the error is the same one, a third time
+
+**Passes 233, 236 and 237 all filed Lakadao as UNKNOWN access** — while its
+**own stored Discovery number was sitting there encoding a cliff descent.**
+
+> **160. The Discovery score already contains the access — read it before
+> calling the access unknown.** Band 6 is a car park; 7.5–8 is a descent or a
+> coast path; 8.5–9 conceals the place until you arrive. ⭐ **"Access unknown"
+> is only honest when the Discovery score is unknown too** — and for 25 of the
+> 28 it is not.
+
+**The count is very likely 10 of 28, not 9.** ⚠️ **Stated as an inference from
+the file's own ladder and the 80 m figure, not as a researched fact** — the
+approach itself has never been described in any source the file holds.
+
+### The last one: `Danau Moko` 15
+
+**Tongkuno, Muna — 69 km and 2 h from Raha.** *"Biru tosca"*, clear, and ⭐ **you
+swim with a resident old turtle called Lalah Bento.** ⚠️ Brackish and tidal, so
+the crocodile flag.
+
+🔴 **Discovery is not stored for it**, so rule 160 cannot be applied. **The only
+recorded access is the two-hour drive. Genuinely unknown.**
+
+**177 at 15+ · Sulawesi 52. No score changed.**
