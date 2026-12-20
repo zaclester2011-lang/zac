@@ -18764,3 +18764,66 @@ it could be checked *(pass 232)*. **Marked in the PDF as his find.**
 
 **177 at 15+ · Sulawesi 52.** ⚠️ **`Batu Belah` is not added to the catalogue** —
 it needs the research that search credits blocked.
+
+---
+
+## PASS 236 — STILL SIX WALKS, BUT BETTER ONES. ⭐ AND THE REAL NUMBER IS ~4–5 km IN 24 DAYS
+
+Recounted against his updated 28.
+
+| how you arrive | |
+|---|---:|
+| 🔴 **WALK / CLIMB** | **6** |
+| **CAVE entry** | 4 |
+| 🔴 **BOAT drop** | **10** |
+| **ROADSIDE** | 3 |
+| ⚠️ **UNKNOWN** | **5** |
+
+### The count did not move, but the quality did
+
+**`Air Terjun Moramo` out, `Batu Belah` in — one flat shaded path swapped for
+50 m over coastal rock into a limestone fissure.** ⭐ **Six either way, and a
+better six.**
+
+| | | |
+|---|---|---|
+| **17** | `Air Terjun Tumburano` | climb to the **third tier**, swim top-down |
+| **17** | `Laguna Mahumalalang` | forest walk, then a climb over **sharp coral** |
+| ⭐ **16** | **`Batu Belah`** | **50 m over coastal rock into a 20 m fissure and a sea-level cave tunnel** |
+| **16** | `Air Terjun Mokokawa` | **30–45 min trek** |
+| **15.5** | `Danau Biru Kolaka` | 200 m, then **hundreds of steps down** |
+| **15** | `Danau Ubur-Ubur Lohia` | ⭐ **2 km dense forest and an extreme climb** |
+
+### 🔴 The number that actually answers the question
+
+**Where the distance is recorded:** Lohia **2 km** · Mokokawa **~2 km** · Danau
+Biru **200 m** · Batu Belah **50 m**.
+
+🔴 **That is roughly 4–5 kilometres on foot across a 24-day trip**, plus two
+unmeasured — Tumburano's tier climb and Mahumalalang's forest walk.
+
+⚠️ **Nothing on this itinerary is a hike in the sense of a day out walking.**
+**The longest single approach is 2 km.** They are **approaches**, not hikes —
+and the DNA is explicit that this is allowed: *"ten minutes down a cliff earns
+it as completely as two hours does, because what counts is what the arrival
+asks of you and never how long it takes."*
+
+> **158. The scale rewards what the arrival asks, so it never accumulates
+> distance.** Six approaches that each satisfy the DNA sum to **under five
+> kilometres**, because *"a boat you run yourself"* and *"ten minutes down a
+> cliff"* both score full marks. ⭐ **If Zac wants a trip with walking in it,
+> that is a separate criterion the file has never measured — and it would not
+> be wrong to add one.**
+
+### ⭐ The 5 unknowns are the live lever, and they are 18% of the list
+
+**`Pulo Dua` 15.5 · `Pantai Lakadao` 15.5 · `Danau Moko` 15 · `Air Terjun
+Laumarang` 15 · `Air Terjun Kamumu` 13.5** — **no access detail recorded for any
+of them**, and Laumarang has **no confirmed location at all.**
+
+**Two are waterfalls, which in this file usually means a walk.** 🔴 **If
+Kamumu and Laumarang turn out to have real approaches, the count goes from six
+to eight.** **Nobody has ever checked.** ⚠️ Blocked on search credits
+*(pass 232)*.
+
+**177 at 15+ · Sulawesi 52. Nothing changed.**
