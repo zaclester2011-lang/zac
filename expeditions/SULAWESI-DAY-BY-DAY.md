@@ -107,7 +107,13 @@ hours of travel and a long arrival day. Ahead: five days of ferries.
 
 ---
 
-## Block 2 — Muna · 3 days
+## Block 2 — ⭐ WAWONII FIRST · 3 days
+
+🔴 **BLOCKS 2 AND 3 ARE SWAPPED — pass 247, on Zac's *"the journey is wawonii to
+raha."*** **As written, this document never had that journey**: it ran Kendari →
+Raha → Kendari → Langara → Kendari, with Muna first. **He told me at pass 242 he
+would be at `Homestay Pantai Kampa` and crossing from there to Raha**, which puts
+**Wawonii first**, and the order was never changed. **Fixed here.**
 
 🔴 **BUTON IS OUT — pass 241.** `Pantai Lakadao 15.5` was the **only** place on
 Pulau Buton, and it was the sole reason for the **Amolengo ferry** and **two
@@ -115,89 +121,23 @@ Pulau Buton, and it was the sole reason for the **Amolengo ferry** and **two
 the whole holiday has stuff better than Maobu."* **Both true — ten places beat
 Maobu 16, and the trip still has eight hikes.**
 
-⭐ **Muna is now reached by the SHORT crossing.**
+### **Mon 20 Sep** — Kendari → Langara
 
-### **Mon 20 Sep** — Kendari → Raha, by boat
+**KMP Bahteramas, Kendari → Langara, ~4 h, Rp 31,000.** Departures from Kendari
+run **~08:00, 11:30 and 15:30**, varying by fortnight. ⭐ **Take the 08:00** —
+ashore about midday, then **15–20 minutes by road to Pantai Kampa**, or 10
+minutes by fishing boat.
 
-🔴 **TAKE THE 07:30, NOT THE FAST BOAT — pass 246, and it reverses pass 243.**
+**Ports:** `Pelabuhan Ferry Kendari`, Jl. Pembangunan, Kendari Barat →
+`Pelabuhan Langara`, Desa Langara Laut, Wawonii Barat.
 
-⭐ **There is no flight to Muna from Kendari.** Traveloka's KDI → RAQ page shows
-**0 hours, no fare, no schedule** — a template, not a service. `Bandara
-Sugimanuru` is real, is in **Muna Barat**, and flies to **Makassar**: Fly Jaya
-Thu & Sun, **UPG → RAQ 11:15–12:25**, from Rp 956,000. **Wrong direction for
-this trip.** So it is the sea.
+🏨 **`Homestay Pantai Kampa`** — Desa Wawobili, Wawonii Barat, on the Sulawesi
+Tenggara *Desa Wisata* register: private bathroom, fan, mushola. ⚠️ **One source
+puts Kampa at Desa Sukarela Jaya, Wawonii Tenggara instead** — the village
+contact is on the Jadesta listing, so **confirm the village when you book.**
+Entry Rp 2,000–15,000 depending on who you ask.
 
-| | departs | crossing | **arrives Raha** |
-|---|---|---|---|
-| ⭐ **`KM Bahari 6E`** | **07:30** | 3.5–4 h | ⭐ **~11:00–11:30** |
-| `Express Cantika 07` | 13:00 | **2.5 h** | ~15:30 |
-| `KM Bahari 5E` | 13:00 | 3.5–4 h | ~16:30–17:00 |
-
-🔴 **The Cantika is the fastest crossing and the worst arrival.** It saves 75
-minutes afloat and costs **four hours of daylight at the other end**, because it
-does not leave until 13:00. **Both departures confirmed by RRI, May 2025** —
-*"dua jadwal keberangkatan setiap hari, yaitu pukul 07.30 dan 13.00."*
-
-⭐ **What the 07:30 buys: Mon 20 Sep stops being a dead travel day.** Ashore by
-11:30 puts **Lohia within reach the same afternoon** — it is the near one, and
-Danau Moko is 69 km and 2 h each way, so Moko has to own a whole day regardless.
-**This does not shorten the block. It gives it a spare half-day** on an island
-whose only two places both carry warnings.
-
-⚠️ **Honest caveat:** Lohia is *"2 km through dense forest and an extreme
-climb"* with *"tidak ada fasilitas memadai"*, and that is a lot to ask after
-four hours at sea. ⭐ **Treat the afternoon as buffer you have rather than a slot
-you must fill** — the value of the 07:30 is the option, and the option is worth
-having whether or not you use it.
-
-**Both boats dock at `Pelabuhan Raha`** *(Jl. By Pass Kota Raha)* from
-`Pelabuhan Nusantara Kendari` *(Jl. Kongasa, Kelurahan Kandai)*. **Fares:**
-Cantika Rp 160,000 executive / Rp 250–260,000 VIP; Pelni about $10–13.
-**`KFC Jetliner`** also runs Kendari – Raha – Wakatobi.
-
-🔴 **The vehicle ferry is not the answer** — road to Torobulu 1.5–2 h, then
-**Torobulu → Tampo 2.5–3.5 h**, 4–5 sailings ~07:00–19:00. **Four to five and a
-half hours, and it lands at Tampo, not Raha.** Only if you are moving a car.
-
-🔴 **This replaces the entire Amolengo → Labuan → drive-the-length-of-Buton
-chain.** **No tidal constraint anywhere in this block — which is why it still
-comes first, to wait out the 22–23 September neap.**
-
-### **Tue 21 Sep** — Danau Moko
-
-**`Danau Moko` 15 ⚠️** — Tongkuno, Muna, **69 km and 2 h from Raha.** *"Biru
-tosca"*, clear, and ⭐ **you swim with a resident old turtle called Lalah
-Bento.** 🔴 **Brackish and tidal, so the crocodile flag stands — ask locally
-before anyone gets in.**
-
-### **Wed 22 Sep** — the jellyfish lake, back to Kendari
-
-**`Danau Ubur-Ubur Lohia` 15** — Lohia, Muna. **2 km through dense forest and an
-extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
-
-⭐ *Your naming point:* ubur-ubur *is simply the Indonesian for jellyfish, so
-"Danau Ubur-Ubur" is a description, not a name.*
-
-**Then back across to Kendari.**
-
----
-
-## Block 3 — Wawonii · 3 days
-
-⭐ **Wawonii now carries two places, not one** — `Batu Belah 16` joined
-`Tumburano 17` in pass 235 — **so the four-hour ferry finally pays for itself.**
-**Konawe Kepulauan**, a different island on a different ferry from Muna.
-
-### **Thu 23 Sep** — ⭐ REST DAY, Kendari
-
-**Two days freed by cutting Buton land here.** Behind: 35 h door to door, a
-Kolaka drive, and the Muna crossing. **Ahead: a 4-hour ferry and a canyon.**
-
-### **Fri 24 Sep** — out to Langara
-
-**KMP Bahteramas, Kendari → Langara, ~4 h.**
-
-### **Sat 25 Sep** — Batu Belah
+### **Tue 21 Sep** — Batu Belah
 
 **`Batu Belah` 16** *(Langaro Bajo, Wawonii Barat)* — **50 m over coastal rock**
 off the main road near Langara, **unmarked turnoff**, into a **20 m limestone
@@ -207,7 +147,7 @@ crystal-clear turquoise.**
 🔴 **Time it with HIGH TIDE and MIDDAY SUN** for the overhead light shafts.
 ⚠️ **Your find and your score — not yet in the catalogue.**
 
-### **Sun 26 Sep** — Tumburano, back to Kendari
+### **Wed 22 Sep** — Tumburano
 
 **`Air Terjun Tumburano` 17** — ⭐ **you climb to the third tier.** Swimming,
 jumping, canyoning among water-smoothed boulders, ***"hijau toska jernih."***
@@ -217,7 +157,103 @@ jumping, canyoning among water-smoothed boulders, ***"hijau toska jernih."***
 dry.** ⚠️ **But SE Sulawesi reaches drought alert in September.** The risk is
 too little water, not too much.
 
-**Back to Kendari.**
+---
+
+## Block 3 — Muna · 4 days, one of them the transfer
+
+### 🔴 There is NO Wawonii → Muna boat. It is two boats through Kendari.
+
+**Checked in Indonesian.** The **id.wikipedia register of Indonesian ferry
+crossings** lists South East Sulawesi's routes — **Kendari–Langara**,
+**Torobulu–Tampo**, **Raha–Pure** — and **nothing at all between Wawonii and
+Muna.** ⭐ **That is the source that should have known** *(rule 70)*: it carries
+both islands' links and no link between them. **No speedboat on Kendari–Langara
+either** — only the ferry, with *kapal rakyat* `KM Arni` and `KM Iksan` standing
+in when it docks.
+
+**So: Langara → Kendari → Raha. About 6.5 h afloat, plus a port transfer.**
+
+### 🔴 **The DAY OF THE WEEK decides whether that is one day or two**
+
+**Langara → Kendari departures:**
+
+| | |
+|---|---|
+| **Mon · Wed · Fri · Sat** | **08:00** and 15:00 |
+| 🔴 **Sun · Tue · Thu** | **11:00 only** |
+
+| leaving Langara | in Kendari | **the 13:00 Cantika** |
+|---|---|---|
+| **08:00** | **~12:00** | ⭐ **caught, with 1 h to spare → Raha 15:30** |
+| 11:00 | ~15:00 | 🔴 **gone. Overnight in Kendari** |
+
+⚠️ **Source caveat:** the schedule page carries **no date**, gives the crossing
+as *"300 km"* and prints a **Muna** address for the Kendari ferry terminal —
+two plain errors, so **confirm the day pattern with ASDP.** The alternation
+itself is corroborated *("1-2 kali" · Tribun's "2-3 trips a day")*.
+
+### **Thu 23 Sep** — Langara → Kendari · 🔴 **the Thursday trap**
+
+🔴 **Thursday is an 11:00-only day.** Langara 11:00 → Kendari ~15:00, **two
+hours after the Cantika has sailed.** ⭐ **This costs nothing**, because the old
+plan already had a rest day in Kendari on this date. **The night was always
+here; now it has a reason.**
+
+🏨 **Kendari.** ⚠️ **If you would rather not lose it**, the alternative is to go
+out on Mon 20 and come back **Wed 22** on the 08:00 — but that leaves one day on
+Wawonii for both Batu Belah and Tumburano, and Batu Belah wants high tide at
+midday. **Not worth it.**
+
+### **Fri 24 Sep** — Kendari → Raha on the **07:30**, then Lohia
+
+⭐ **THIS is the day pass 246's finding belongs to**, because you depart from
+Kendari:
+
+| | departs | crossing | **arrives Raha** |
+|---|---|---|---|
+| ⭐ **`KM Bahari 6E`** | **07:30** | 3.5–4 h | ⭐ **~11:00–11:30** |
+| `Express Cantika 07` | 13:00 | **2.5 h** | ~15:30 |
+
+🔴 **The Cantika is the fastest crossing and the worst arrival** — it saves 75
+minutes afloat and costs four hours of daylight. **Both departures confirmed by
+RRI, May 2025:** *"dua jadwal keberangkatan setiap hari, yaitu pukul 07.30 dan
+13.00."* **Fares:** Bahari Rp 31,000-ish, Cantika Rp 160,000 executive /
+Rp 250–260,000 VIP.
+
+**`Danau Ubur-Ubur Lohia` 15** — Lohia, Muna. **2 km through dense forest and an
+extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
+
+⚠️ **It is a lot to ask after four hours at sea.** ⭐ **Treat the afternoon as
+buffer you have rather than a slot you must fill** — the 07:30's value is the
+option.
+
+⭐ *Your naming point:* ubur-ubur *is simply the Indonesian for jellyfish, so
+"Danau Ubur-Ubur" is a description, not a name.*
+
+### **Sat 25 Sep** — Danau Moko
+
+**`Danau Moko` 15 ⚠️** — Tongkuno, Muna, **69 km and 2 h from Raha** — ⭐ **so it
+owns a whole day whatever else happens.** *"Biru tosca"*, clear, and ⭐ **you swim
+with a resident old turtle called Lalah Bento.** 🔴 **Brackish and tidal, so the
+crocodile flag stands — ask locally before anyone gets in.**
+
+### **Sun 26 Sep** — Raha → Kendari
+
+**Cantika departs Raha 09:00**; Bahari ~09:30 and ~14:30. **Mon 27 and Tue 28
+are slack before Labengki.**
+
+🔴 **No tidal constraint anywhere in Blocks 2 or 3 — which is why they still
+come first, to wait out the 22–23 September neap.**
+
+🔴 **There is no flight to Muna.** Traveloka's `KDI → RAQ` page shows **0 hours,
+no fare, no schedule** — a template, not a service. `Bandara Sugimanuru` is real,
+is in **Muna Barat**, and flies to **Makassar**: Fly Jaya Thu & Sun, **UPG → RAQ
+11:15–12:25**, from Rp 956,000. **Wrong direction for this trip.**
+
+🔴 **The vehicle ferry is not the answer either** — road to Torobulu 1.5–2 h,
+then **Torobulu → Tampo 2.5–3.5 h**, 4–5 sailings ~07:00–19:00. **Four to five
+and a half hours, and it lands at Tampo, not Raha.** Only if you are moving a
+car.
 
 ---
 

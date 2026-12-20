@@ -123,7 +123,12 @@ Lakadao at pass 241)*. **It is the second time this file went stale on a cut
 leg** — pass 234 was the Toraja one. **What is left of Group 5 is Muna: `Danau
 Moko` 15 and `Danau Ubur-Ubur Lohia` 15.**
 
-### Getting to Muna — Kendari → Raha, by sea only
+### Getting to Muna — by sea only, and ⚠️ **from KENDARI, not from Wawonii**
+
+⚠️ **This table is the Kendari leg.** In the live itinerary Muna is reached from
+Wawonii, which means **two boats through Kendari** — see *"Wawonii comes FIRST"*
+below for that journey. **The 07:30 below is only reachable on a day you start in
+Kendari**, which in the itinerary is **Fri 24 Sep**, not the Langara transfer day.
 
 🔴 **There is no flight.** Traveloka publishes a **KDI → RAQ** route page; it
 shows **a duration of 0 hours, no fare and no schedule**, which makes it a
@@ -164,12 +169,38 @@ transfer.**
 **Four to five and a half hours, and it lands at Tampo, not Raha.** Only worth
 it if you are moving a car.
 
-### Wawonii stands apart
+### 🔴 Wawonii comes FIRST, and Wawonii → Muna goes through Kendari
 
-`Air Terjun Tumburano 17` and `Batu Belah 16` are on **Wawonii (Konawe
-Kepulauan)**, north-east of Kendari — **KMP Bahteramas to Langara, about 4 h.**
-Different direction, different ferry. **You come back through Kendari for it**,
-so it is its own out-and-back.
+**Pass 247, on Zac's *"the journey is wawonii to raha."*** `Air Terjun Tumburano
+17` and `Batu Belah 16` are on **Wawonii (Konawe Kepulauan)**, and he is staying
+at **`Homestay Pantai Kampa`** *(Desa Wawobili, Wawonii Barat — 15–20 min by road
+from Langara, or 10 min by fishing boat)*, so **Wawonii is Block 2 and Muna is
+Block 3.**
+
+🔴 **There is no Wawonii → Muna boat.** The **id.wikipedia register of Indonesian
+ferry crossings** lists South East Sulawesi's routes — **Kendari–Langara**,
+**Torobulu–Tampo**, **Raha–Pure** — and **nothing between Wawonii and Muna.**
+⭐ **The source that should have known** *(rule 70)*. **No speedboat on
+Kendari–Langara either**: the ferry, plus *kapal rakyat* `KM Arni` and `KM Iksan`
+when it docks.
+
+| | |
+|---|---|
+| **Kendari ⇄ Langara** | **`KMP Bahteramas`, ~4 h, Rp 31,000** *(adult; Rp 56,000 by the 2022 Pergub tariff)* · 1–3 sailings a day |
+| **from Kendari** | ~**08:00 · 11:30 · 15:30**, varying by fortnight |
+| **from Langara** | ⭐ **Mon/Wed/Fri/Sat 08:00 + 15:00** · 🔴 **Sun/Tue/Thu 11:00 only** |
+| **Ports** | `Pelabuhan Ferry Kendari` *(Jl. Pembangunan, Kendari Barat)* ⇄ `Pelabuhan Langara` *(Desa Langara Laut, Wawonii Barat)* |
+
+🔴 **The day of the week decides whether Langara → Raha is one day or two.**
+Leave Langara at **08:00** and you are in Kendari ~12:00, across to
+`Pelabuhan Nusantara` and onto the **13:00 Cantika** with an hour to spare —
+**Raha 15:30.** Leave at **11:00** and you reach Kendari ~15:00, **two hours
+after it has sailed.**
+
+⚠️ **Confirm the day pattern with ASDP.** The page it comes from carries **no
+date**, gives the crossing as *"300 km"* and prints a **Muna** address for the
+Kendari terminal. The alternation is corroborated *("1-2 kali" · Tribun's "2-3
+trips")*; the specific hours are not.
 
 ---
 

@@ -19446,3 +19446,89 @@ CSV: 25 of 26 are catalogue rows at their stored scores; `Batu Belah 16` is
 Zac's own number and is still not in the catalogue.**
 
 **177 at 15+ · Sulawesi 52. No score moved.**
+
+---
+
+## PASS 247 — 🔴 THE JOURNEY IS WAWONII → RAHA, AND I ANSWERED THE WRONG LEG TWICE
+
+Zac: *"the journey is wawonii to raha."*
+
+### 🔴 He is right, and the document never had that journey in it
+
+**`SULAWESI-DAY-BY-DAY.md` ran Kendari → Raha → Kendari → Langara → Kendari.**
+**Muna was Block 2 and Wawonii was Block 3**, so there was no Wawonii → Raha leg
+anywhere. ⭐ **He told me at pass 242 he would be at `Homestay Pantai Kampa` and
+crossing from there to Raha** — Kampa is on **Wawonii** — **and the block order
+was never changed.** Pass 246 then costed **Kendari → Raha**, faithfully, off a
+stale document.
+
+> **170. When the user asks a travel question twice, check whether it is the same
+> journey.** Pass 242 was *"homestay pantai kampa → raha"*, pass 246 was
+> *"quickest way to Muna"* — **the same leg, and I gave two different origins.**
+> **Rules 141 and 143 already said to establish the origin and ask A → B.**
+> 🔴 **Having the rule is not having the habit. The document is where the origin
+> is supposed to be stored, so when it is stale the rule fires on bad data.**
+
+### 🔴 There is no Wawonii → Muna boat, and the register proves it
+
+**The `id.wikipedia` register of Indonesian sea, lake and river crossings** lists
+South East Sulawesi's routes — **Kendari–Langara**, **Torobulu–Tampo**,
+**Raha–Pure** — and **nothing between Wawonii and Muna.** ⭐ **That is rule 70's
+shape: the source that should have known** — it carries *both* islands' links and
+no link between them. **And no speedboat on Kendari–Langara either**: only
+`KMP Bahteramas`, with *kapal rakyat* `KM Arni` and `KM Iksan` standing in when
+it docks.
+
+**So it is two boats: Langara → Kendari → Raha. ~6.5 h afloat plus a port
+transfer.**
+
+### 🔴 The DAY OF THE WEEK decides whether that is one day or two
+
+**Langara → Kendari departures:**
+
+| | |
+|---|---|
+| ⭐ **Mon · Wed · Fri · Sat** | **08:00** and 15:00 |
+| 🔴 **Sun · Tue · Thu** | **11:00 only** |
+
+| leaving Langara | in Kendari | the 13:00 Cantika |
+|---|---|---|
+| **08:00** | ~12:00 | ⭐ **caught, 1 h spare → Raha 15:30** |
+| 11:00 | ~15:00 | 🔴 **gone. Overnight in Kendari** |
+
+⚠️ **Confirm with ASDP.** The schedule page has **no date**, gives the crossing as
+*"300 km"* and prints a **Muna** address for the Kendari terminal. **The
+alternation is corroborated** *("1-2 kali" · Tribun's "2-3 trips")*; **the hours
+are not.**
+
+> **171. A source with a plain error in one field is weaker in all of them.** Two
+> checkable facts on that page are wrong. **Take the shape of what it says and
+> make the specifics a confirmation item.**
+
+### ⭐ Pass 246's 07:30 boat is not wasted — it belongs to a different day
+
+🔴 **Nothing lands you in Kendari before 07:30**, so from Wawonii the **13:00
+Cantika is the right boat after all** — **the opposite conclusion from the same
+evidence, because the origin changed.** ⭐ **The 07:30 now applies to Fri 24 Sep,
+the day you set out from Kendari**, where it lands you at Raha by 11:30 and puts
+**Lohia** in that afternoon.
+
+### The blocks, swapped
+
+| | |
+|---|---|
+| **Block 2 — Wawonii** | **Mon 20** Kendari → Langara *(08:00, ashore ~12:00, Kampa)* · **Tue 21** `Batu Belah` 16 *(high tide + midday sun)* · **Wed 22** `Tumburano` 17 |
+| **Block 3 — Muna** | 🔴 **Thu 23** the **Thursday trap** — 11:00 only, overnight Kendari · **Fri 24** the **07:30**, then `Lohia` 15 · **Sat 25** `Danau Moko` 15 ⚠️ · **Sun 26** Raha 09:00 → Kendari |
+
+⭐ **The Thursday night costs nothing: the old plan already had a rest day on that
+exact date.** **Mon 27 and Tue 28 stay as slack before Labengki, and the
+Thu 30 Sep new moon is untouched.**
+
+⭐ **`Homestay Pantai Kampa`** — Desa Wawobili, Wawonii Barat, on the Sultra
+*Desa Wisata* register: private bathroom, fan, mushola. ⚠️ **One source puts
+Kampa at Desa Sukarela Jaya, Wawonii Tenggara instead — confirm the village when
+booking.**
+
+**Verified after the reorder: 26 water bodies, 25 of them catalogue rows at their
+stored scores, `Batu Belah` still Zac's own; dates monotonic, no accidental
+duplicate, the new-moon line intact. 177 at 15+ · Sulawesi 52. No score moved.**
