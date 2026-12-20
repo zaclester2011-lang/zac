@@ -19765,3 +19765,101 @@ carry is malformed it fires and says what the format must be.**
 ⭐ **Muna's two rows became six over the bar plus two carried under it — eight
 waters on one island, where pass 244 costed the block on two.** **Rule 172 is
 now paid for.**
+
+---
+
+## PASS 250 — 🔴 NO. THERE IS A SECOND ARTICLE, IT IS ABOUT BUTON, AND ZAC WAS READING IT WEEKS AGO
+
+Zac: *"is that everything he suggested."* 🔴 **No.** **Full list in
+`expeditions/BUTON-THE-OTHER-ARTICLE.md`.**
+
+### 🔴 Three gaps on the Muna page
+
+| | |
+|---|---|
+| ⚠️ **A cave behind Kadena Glamping Dive Resort** | *"There's even a cave behind the resort."* Unnamed, south end |
+| ⚠️ **A karst and cave complex in northern Muna** | ***"An entire complex of karst hills and caves in the northern part of the island."*** **Unnamed — and it is `Danau Randano Ghaghe`'s own corner** |
+| 🔴 **The interactive *"Map Of Sights In Buton & Muna"*** | **Could not be read.** ⚠️ **It may pin places neither article names. The largest remaining unknown** |
+
+### 🔴 And a SECOND ARTICLE, which is the real answer
+
+**`theworldtravelguy.com/buton-island/`**, published **2 May 2026**, modified
+**9 December 2026**, **same trip, same guides, same driver.** ⭐ **~35 places,
+~25 of them visited.**
+
+🔴 **Buton was cut at pass 241 because `Pantai Lakadao 15.5` was *"the only place
+on Pulau Buton."*** **That was true of the catalogue and false of Buton.**
+⭐ **Rule 172 firing a second time inside ten passes, on the same trip, for the
+same reason.**
+
+### 🔴 AND HE ALREADY HAD THIS SOURCE. I NEVER FOUND IT.
+
+⭐ **Earlier this session he asked for *"samporano waterfall and tirta rumba and
+air terjun pelanga"*, then *"find and score lagawuna and lapangan."***
+
+**Samparona · Tirta Rimba · Lapangan · Kogawuna** *(= "lagawuna")* — ⭐ **all four
+are on this page.** 🔴 **He was reading it and I scored five names blind.** He
+said ***"None of them"*** and ***"Remove them all just forget abt it"*** —
+**which is what a person says when the scores are bad, and they were bad because
+I had no source.**
+
+> **176. When several unfindable names arrive together, they came from one
+> document — find the document.** **Five names in two messages, four on one
+> page.** ⭐ **Rule 61 says a search returning nothing has not proved nothing
+> exists; this adds: a CLUSTER of nothings is a citation you have not located
+> yet.** **Ask where the list came from.**
+
+### The strongest things on it, unscored
+
+| | |
+|---|---|
+| ⭐ **Batu Buti** | ***"The water here is gorgeous and it's so nice for swimming."*** **A 2-minute ride in a fishing boat**, 15 min from Baubau. ⭐ **He names it the FIRST place he would go on a return trip** |
+| ⭐ **Samparona Waterfall** | ***"A nice turquoise pool"*** after 🔴 **~2.5 HOURS of hiking EACH WAY** — ⭐ **the longest approach of anything in this file** · **Kantongara** is 1 h in on the same trek · **a bat cave 30 min above it, thousands of bats and PYTHONS** |
+| ⭐ **Liwutonkidi** | **A deserted island**, white sand round most of it, *"super calm and nice for swimming"* |
+| ⭐ **Buata** | ***"The water was pristine"* · *"bright turquoise water"*** 🔴 and a lot of trash |
+| ⭐ **Napang Sangia** | **15-min cliff path with one wooden ladder, through a cave.** ⭐ ***"We didn't see any other tourists, foreign or local"*** |
+| **Bahari Beach** | *"Shallow, beautiful water"*, rocks he compares to Raja Ampat. ⭐ *"We spent hours swimming there"* — **with a 1-year-old** |
+| **Walupi Cave** | ***"A secret spot most people don't know about"***, **under 15 min from the road**, not fully explored |
+| ⭐ **`Pantai Lakadao`** | **Our own 15.5, confirmed first-hand:** ***by boat is "a lot easier"***, land trekking *"apparently"* possible and **he cannot describe it.** **A shack on a rock you can jump from** |
+
+### 🔴 TWO GATE FACTS, and one is a crocodile
+
+🔴 **`Sampolawa river`, south Buton:** *"the water is so colorful it's almost
+teal"* — and ***"I'd be too scared of crocodiles to try swimming there."***
+⭐ **A first-hand crocodile report on Buton**, at **a river mouth**, which is the
+exact mechanism the Raja Ampat tourism department named. **Rule 81: it is a
+question about the island.** 🔴 **`Lakasa Cave`** — *"beautiful stalactites and a
+natural swimming pool"*, **locals no longer go**, and his guide feared it
+*"might collapse"* from nearby construction. *"Proceed at your own risk."*
+
+### 🔴 THE FINDING THAT MATTERS MOST — and it is not about Buton
+
+> 🔴 **Dry season is May–October. He went in LATE APRIL — three weeks in — and
+> `Kandawu Ndawuna` and `Lantangahi` were ALREADY DRY.** He recommends
+> ***"the start or middle of March"*** for waterfalls with flow.
+
+⭐ **We go at the END of September: five further months of dry.**
+
+⚠️ **`Air Terjun Tumburano 17` already carries *"SE Sulawesi reaches drought
+alert in September — the risk is too little water, not too much."*** **This is
+independent confirmation from somebody standing in the region.**
+
+> **177. A first-hand dry-season report is evidence about every waterfall on the
+> route, not only the ones it names.** 🔴 **Re-read Tumburano, Mokokawa, Piala,
+> Kamumu and Laumarang against it** — **five of the itinerary's places are
+> waterfalls and the trip is dated at the dry end of the dry season.**
+
+### Logistics worth having either way
+
+⭐ **Makassar → Baubau (BUW) is "a little over 1 hour"** · **Kendari → Baubau
+fast ferry TWICE DAILY, 6 h** · ⭐ **Baubau ⇄ Wamengkoli (Muna) is "a short 30
+minute ferry ride"** with vehicles · **Grab AND Maxim in Baubau** · **BNI ATMs**
+· ⭐ **malaria *"recently eliminated in Buton island"***, 2025 BMC Medicine ·
+hotels **Zenith Premiere**, **The Galton**, **Galaxy Inn**.
+
+⚠️ **Name collision recorded: Buton has a `Moko Cave`** *(open ceiling, blue
+water, near Nirwana, 🔴 **closed on weekdays** — he thinks weekends only)*
+**which is NOT the Muna Moko lakes. Do not merge them** *(rule 71)*.
+
+**Nothing scored. Buton is a removed region and reopening it is Zac's call.**
+**181 at 15+ · Sulawesi 52. No row changed.**
