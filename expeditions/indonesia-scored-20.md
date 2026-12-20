@@ -19532,3 +19532,88 @@ booking.**
 **Verified after the reorder: 26 water bodies, 25 of them catalogue rows at their
 stored scores, `Batu Belah` still Zac's own; dates monotonic, no accidental
 duplicate, the new-moon line intact. 177 at 15+ · Sulawesi 52. No score moved.**
+
+---
+
+## PASS 248 — 🔴 MUNA IS AN ELEVEN-WATER ISLAND AND THE CATALOGUE HAD TWO ROWS FOR IT
+
+Zac: *"muna could be a bit longer"* + the link to
+`theworldtravelguy.com/muna-island/`, *"list all the things he says."*
+
+⭐ **Full list in `expeditions/MUNA-THE-WHOLE-ISLAND.md`.** The source is a
+**dated first-hand account** — published 6 May 2026, last modified 9 December
+2026, visit *"mid to late April"* — which CLAUDE.md weights **above every
+operator page.** ⭐ **And it behaves like one**: it calls two of its own places
+littered and crowded and says one *"desperately needs a cleanup."*
+
+### 🔴 `Danau Moko` is FIVE lakes. Rule 89, third time.
+
+*"Five lakes, all within a 1.5 kilometer stretch, but only three of them are
+good for swimming."* **Our 15 is almost certainly #1** — *"the biggest, and the
+easiest to reach"*, **5 minutes off the main road, park at the lake**, ladders,
+**the turtle**, and 🔴 *"an annoying amount of bottles, wrappers, and other
+plastic trash."*
+
+⭐ **#2 and #3 are different waters and both sound better than the one we
+scored** — **#2** 300 m away, *"a lot more natural"*, **nobody there, "almost no
+trash", "almost totally undeveloped"**; **#3** five minutes away, bigger,
+*"surrounded by jungle"*, ***"The water is so blue!"***, *"pristine"*.
+
+### 🔴 And the jellyfish lake has a second way in — by boat
+
+**Our `Danau Ubur-Ubur Lohia 15` says *"2 km through dense forest and an extreme
+climb."*** **He goes by boat and a 15-minute hike**, and says ***"Multiple
+routes exist."*** ⭐ **The boat route is shorter and collects three more waters on
+the way** — the **Napabale lagoon**, a **tide-worn tunnel you may have to lie
+down in**, a **second Napabale lake**, then across open sea to **`Liwu Wandala
+Lake`**, ***"bright turquoise water. It looks like Raja Ampat."*** ⚠️ **Low tide
+needed** — *"otherwise I'm not sure if this is even possible."* **Napabale is in
+Lohia kecamatan; same corner.**
+
+### ⭐ New, and the two best are ones he has NOT been to
+
+| | |
+|---|---|
+| ⭐⭐ **`Inoli Lalibo Cave`** | *"an extremely blue pool inside"*, ⭐ ***"even more blue"* than Koo**, *"pristine and mostly untouched"* · trek, then an **"extremely steep route"** to the bottom · 🔴 *"It could be dangerous."* |
+| ⭐⭐ **`Randano Ghaghe Lake`** | north Muna, ⭐ ***"still mostly unknown even to locals"***, ***"a crazy color of green and turquoise"***, **requires trekking** |
+| ⭐ **Koo Cave** *(Ko'o)* | **two blue pools** in a giant cave · stairway 5–10 min, then ⭐ **15 min of steep, *"awkward and slippery"* descent — *"we each fell at least once"*** · ***"It's incredibly blue!"***, morning light · ⚠️ **swimming not stated** |
+| `Gua Bidadari` | *"several pools of clear water"*, **open ceiling**, 5 min walk · 🔴 ⚠️ **he places it in "south Buton" under the Muna heading — CHECK THE MAP** |
+| `Kotaeono Cave` | 5 min off the road; a lagoon, and **a cave that leads to the ocean** |
+| `Permandian Wakumoro` | clear water, giant trees · 🔴 *"too crowded and littered to be anything special"* |
+| `Wantopi Beach` | *"a crescent shaped sandbar"*, near Laumehe |
+| **Not water** | `Gua Laumehe` *(stalactites, helmets, no water mentioned)* · `Liang Metanduno` + `Liang Kabori` — ⭐ **cave art, one hand stencil "recently identified" as THE OLDEST KNOWN HUMAN ART IN THE WORLD, 67,800+ years.** **A fact for the itinerary, like Niamembe's cave walk. Not an entry.** |
+| **Fails** | 🔴 `Pasi Bungi Lake` — *"There doesn't seem to be much to do there except maybe fly a drone."* **The DNA failing it in his own words.** · **Bajo villages** — a village, 2 h + 30 min boat, *"almost a full day"* |
+
+### Transport, and two conflicts with pass 246
+
+🔴 ***"One flight per day from Makassar to Raha, as of 2026"*** — **pass 246 had
+Fly Jaya Thu & Sun and Sriwijaya Tue/Thu/Sat. Daily is a stronger claim than
+either.** ⭐ ***"Fast ferry from Kendari twice daily"***, *"about 3 hours"* —
+**corroborates the two Kendari departures from the other end.** And ⭐ **Baubau
+(BUW) → `Wamengkoli`, Muna's south end, is "only 30 minutes"** and takes
+vehicles — **a southern door to the island that no pass had found.**
+
+**Roads** *"in pretty good condition now"*. **Maxim** in Raha. **ATMs scarce** —
+Raha or Lombai. **Malaria *"majorly reduced"***, citing a 2025 BMC Medicine
+study. **Muna is famous for cave diving.**
+
+### 🔴 Crocodiles: not mentioned once
+
+**In a long article by a man who swam in three Moko lakes and a jellyfish lake.**
+⚠️ **This does NOT clear `Danau Moko`'s flag** — the gate is asked of the place,
+not of one writer's luck, and Moko is brackish and tidal. **But a first-hand
+swimmer saying nothing is evidence and it sits beside the flag. Still ask
+locally.**
+
+### What it does to pass 244
+
+🔴 **Pass 244 ranked Muna fifth of six blocks at 0.67 places a day — off two
+rows.** **One page takes the island to eleven waters plus two serious leads.**
+⭐ **"Muna could be a bit longer" was right before the evidence arrived.**
+
+> **172. A block scored on two rows is a block nobody researched.** The catalogue
+> is a record of **what has been looked at**, not of what is there. ⭐ **Before
+> cutting a block for thinness, read one first-hand account of the place.**
+
+**Nothing scored yet and no row changed — 177 at 15+, Sulawesi 52.** **The
+scoring is the next job, and `Danau Moko` has to be split before anything else.**
