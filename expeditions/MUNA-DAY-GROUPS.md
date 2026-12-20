@@ -117,7 +117,7 @@ caves, with ~35 underwater sites explored and ~25 open to the public.**
 
 | | |
 |---|---|
-| ⭐⭐ **`Gua Loba-Loba`** | 🔴 ***"Ikon paling terkenal"* — the regency's most famous cave, and this file had never heard of it.** **22–27 m deep**, and ⭐ **its far end opens into a small FRESHWATER LAKE.** **Chase this one first** |
+| 🔴 **`Gua Loba-Loba`** | **RESEARCHED PASS 253 — IT FAILS THE GATE.** Desa One Waara, Lakudo; **15 min by boat from Wamengkoli.** 🔴 **The entrance is ~27 m BELOW SEA LEVEL and *"wisatawan harus memiliki lisensi selam khusus untuk masuk"* — *"ini bukan tempat berenang biasa."*** **Cave certification is 18+; nobody in the party can enter.** ⚠️ **It also runs beneath a village of ~1,000.** ⭐ **But its far end comes out at a freshwater telaga ON LAND, *"tersembunyi di tengah hutan lebat"* — unnamed, unscored, and the lead worth keeping** |
 | ⭐ **`Pulau Maginti`** | Muna Barat. Quiet island, clean beaches, **snorkelling and camping**, sunrise *and* sunset |
 | ⭐ **`Pasir Timbul Maginti`** | **A sandbar on Pulau Bungintaburi**, Desa Bangko, Maginti |
 | **`Gua Lapahia`** · **`Gua Kaponda Ponda`** | **Underground-river cave-dive sites**, Buton Tengah |

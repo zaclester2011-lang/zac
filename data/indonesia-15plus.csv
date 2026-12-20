@@ -127,7 +127,7 @@ score,place,region,group,discovery,colour,flagged,blocked
 15.5,Laguna Gayau,"Teluk Kiluan, Tanggamus, Lampung",Sumatra,,,,
 15.5,Mursala,"Tapanuli Tengah, N Sumatra",Sumatra,,,,
 15.5,Pantai Abadi,"Boltim, N Sulawesi",Sulawesi,,,,
-15.5,Pantai Labobo,Buton Tengah,Sulawesi,,,,
+15.5,Pantai Labobo,Buton Tengah,Sulawesi,,,FLAG,
 15.5,Pantai Lakadao,Buton Selatan,Sulawesi,,,,
 15.5,Pantai Lambu / Pink Lambu,Bima,Nusa Tenggara,,,,
 15.5,Pantai Pasir Merah,"Labengki, Konawe Utara",Sulawesi,7,8.5,FLAG,

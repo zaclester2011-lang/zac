@@ -170,7 +170,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Laguna Gayau  —  *Teluk Kiluan, Tanggamus, Lampung*
 - Mursala  —  *Tapanuli Tengah, N Sumatra*
 - Pantai Abadi  —  *Boltim, N Sulawesi*
-- Pantai Labobo  —  *Buton Tengah*
+- Pantai Labobo  —  *Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Pantai Lakadao  —  *Buton Selatan*
 - Pantai Lambu / Pink Lambu  —  *Bima*
 - Pantai Pasir Merah  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**

@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 15.5 — 39
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Moko 2** *(Tongkuno, Muna)* ⚠️ · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Pasir Merah** *(Labengki, Konawe Utara)* ⚠️ · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Moko 2** *(Tongkuno, Muna)* ⚠️ · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* ⚠️ · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Pasir Merah** *(Labengki, Konawe Utara)* ⚠️ · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
 ### 15 — 32
 
@@ -19973,3 +19973,76 @@ on the island and you cannot get in.**
 
 **Nothing scored this pass. 181 at 15+ · Sulawesi 52 · no row changed.**
 ⭐ **Muna Island, corrected: 10 at 15+, 2 carried, 9 live leads.**
+
+---
+
+## PASS 253 — 🔴 GUA LOBA-LOBA FAILS THE GATE AT 27 METRES. BUT IT POINTS AT SOMETHING THAT MIGHT NOT.
+
+Zac: *"Just Loba-Loba."*
+
+### 🔴 It is not a swimming spot. It is a technical cave dive.
+
+**`Gua Loba-Loba`, Desa One Waara, Kecamatan Lakudo, Buton Tengah.** **16 km from
+Labungkari by road**, or ⭐ **~15 minutes by boat from Pelabuhan Wamengkoli.**
+Kemenpar's **Sisparnas** register carries it, 06:00–00:00, bookings on site or by
+social media, a named PIC.
+
+| | |
+|---|---|
+| 🔴 **The entrance** | ***~27 metres BELOW SEA LEVEL.*** Depth given as **22–27 m**, one source **30 m** |
+| 🔴 **To enter** | ***"Wisatawan harus memiliki lisensi selam khusus untuk masuk"*** — **a special cave-diving licence.** And plainly: ***"ini bukan tempat berenang biasa"*** |
+| **What it is** | **An underwater cave running beneath the village.** Kompas TV: ***"Satu-satunya di Dunia! menyelam dalam Goa di Bawah Permukiman Warga"*** |
+
+⭐ **It fails on *who is going*, which is the cleanest version of this the file
+has had.** **Cave-diving certification is 18+**, and **27 m is past the depth
+limit for a junior diver before the licence is even discussed.** **Jacob cannot.
+Zac at 15 cannot hold the cave ticket. Nobody in the party can enter.**
+
+🔴 **Impossibility is disqualifying** — **Mata Jitu, Moromaho, and `Gua Koo` four
+passes ago.** ⚠️ **And even if it could be entered, it runs under a settlement of
+~1,000 people: Build is against it.** **NOT ADDED.**
+
+> **180. "The most famous X in the region" is a claim about fame, not about
+> access.** ⭐ **Loba-Loba is the icon of a 200-cave regency and the party cannot
+> get into it.** **Rule 69 said routing a region audits it in a way scoring never
+> did; this is the same thing one step earlier — ask *can we get in* of a lead
+> before chasing it, not after.**
+
+### ⭐ But there is a second water at the end of it, and it is on the SURFACE
+
+**Every source says the cave's far end comes out at fresh water on land:**
+
+> ***"Ujungnya bermuara pada sebuah danau air tawar kecil yang tersembunyi di
+> tengah hutan lebat"*** — *a small freshwater lake hidden in the middle of dense
+> forest.*
+>
+> ***"Sebuah kolam air tawar yang ada di daratan"*** — *a freshwater pool on
+> land.*
+>
+> ***"Muncul dari celah-celah bebatuan karst yang kemudian membentuk telaga"*** —
+> *water emerges from karst crevices and forms a telaga.*
+
+⭐ **Karst spring-fed, freshwater, hidden in dense forest, no infrastructure named
+— that is the shape of the best things in this catalogue.** 🔴 **And it has no
+name of its own in any source.** **It exists only as the cave's terminus.**
+
+⚠️ **NOT SCORED, and honestly so:** **nothing says you can swim in it**, **nothing
+gives it a colour**, and **nothing says how you reach it on foot** rather than
+through 27 m of water. **It is a lead with one good sentence and three unknowns.**
+
+> **181. When a lead fails the gate, check whether the same source describes a
+> second water that does not.** ⭐ **The dive site is unreachable and its own
+> description hands you a surface telaga in dense forest.** **The sentence that
+> kills a place can contain the next one.**
+
+### 🔴 And a flag went on `Pantai Labobo 15.5` while I was there
+
+**It has a Traveloka destination page with *tiket masuk* and location guidance,
+parking at Rp 5,000 a motorbike and Rp 10,000 a car, and is marketed on
+*"pasir putih berkilau."*** ⭐ **That is Build ≥ 1 and somebody selling it, which
+a 15.5 may not survive.** **The ⚠️ is on the row in this same edit** *(the rule
+five missed flags paid for)*. **The number is not moved — Labobo was surfaced
+yesterday and has not been researched.**
+
+**Nothing added. 181 at 15+ · Sulawesi 52.** ⭐ **Open Muna leads now 8, plus the
+unnamed One Waara telaga.**
