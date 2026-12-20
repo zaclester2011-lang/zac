@@ -18934,3 +18934,40 @@ the crocodile flag.
 recorded access is the two-hour drive. Genuinely unknown.**
 
 **177 at 15+ · Sulawesi 52. No score changed.**
+
+---
+
+## PASS 239 — ❌ `BATU BELAH` IS NOT A HIKE. 50 m IS NOT A DISTANCE
+
+Zac: *"batu belah is not."* **Correct, and the error is a scale one.**
+
+**His own description:** *"**50 m** over coastal rock off the main road near
+Langara into a 20 m limestone fissure and sea-level cave tunnel."*
+
+🔴 **Fifty metres off a main road is a roadside scramble.** Pass 236 filed it as
+a WALK on the phrase *"over coastal rock"* — **and never compared the number to
+the others in the column.** `Mokokawa` is **~2 km**. `Lohia` is **2 km**.
+**Batu Belah is a fortieth of those.**
+
+⭐ **It moves to CAVE**, where it belongs — the fissure and the tunnel are the
+feature; the fifty metres is just getting out of the car.
+
+> **161. A distance in a description is not a category until you compare it to
+> the column.** "50 m over coastal rock" and "2 km of dense forest" both read as
+> *walking* in prose. **One of them is a car park.** ⭐ **Sort the column by
+> magnitude before labelling anything in it.**
+
+### The count, corrected
+
+| | |
+|---|---:|
+| 🔴 **WALK / CLIMB** | **9** |
+| **CAVE** | **5** *(Batu Belah joins)* |
+| BOAT | 10 | 
+| ROADSIDE | 3 |
+| ⚠️ UNKNOWN | **1** — `Danau Moko` |
+
+**Four counts in four passes — 6, then 9, then 10, now 9 — and every revision
+came from Zac, not from the file.**
+
+**177 at 15+ · Sulawesi 52. No score changed.**
