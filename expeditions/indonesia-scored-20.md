@@ -19086,3 +19086,28 @@ for the light shafts, which is not something to squeeze onto Tumburano's day.
 > 15.5 was holding up.**
 
 **177 at 15+ · Sulawesi 52. Trip 28 → 27.**
+
+### 🔴 And a sync error caught in the same pass
+
+**The day-by-day was still running MY list, not his.** His revised 28 *(pass
+235)* **dropped `Pulau Bandang Besar 16.5` and `Teluk Kawalu 14` and added
+`Teluk Lalong`** — **the PDF reflected that; the itinerary did not.**
+
+**Three passes of the day-by-day since** *(228, 230, 241)* **and none noticed.**
+
+**Now synced:**
+
+| | |
+|---|---|
+| ❌ `Teluk Kawalu` | removed from the Peleng day — **Luk Panenteng is two waters now, not three** |
+| ❌ `Pulau Bandang Besar` | removed from the Banggai day |
+| ➕ `Teluk Lalong` | **in, as a LOOK not a swim** — *"locals report crocodiles, photograph it from the rocks and swim elsewhere"* |
+| | **Sat 9 Oct is now "Oyama, and Teluk Lalong from the rocks"** |
+
+**Verified: 27 of 27 present. The four dropped names appear once each, as
+removal notes.**
+
+⭐ **This is rule 156 again — three days later.** *"A removal propagates to the
+documents that argue FROM the thing."* **`SULAWESI-TRANSPORT.md` was eleven
+passes stale on the south; `SULAWESI-DAY-BY-DAY.md` was six passes stale on his
+own revision.** 🔴 **The itinerary is hand-maintained and nothing checks it.**

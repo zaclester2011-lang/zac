@@ -279,11 +279,9 @@ Luwuk before setting out.**
 ⭐ **Speedboat Luwuk → Luk Panenteng, 1–1.5 h.** **Not** the Salakan ferry, which
 is 3.5–4 h plus an 80–89 km road — **6–7 h for the same village.**
 
-**Three waters in one village**, which Tribun Palu calls *"Surga Tiga
-Destinasi"*:
-
-**`Teluk Kawalu` 14 † ⚠️** — ⭐ ***"air berwarna pirus"*** — turquoise, stated
-plainly. ⚠️ SUP hire on the beach is what holds its Discovery to 6.
+**Two waters five minutes apart** in Desa Luk Panenteng, which Tribun Palu
+calls *"Surga Tiga Destinasi"*. ⚠️ **`Teluk Kawalu 14` is the third and you
+dropped it** *(pass 235)*:
 
 **`Mata Air Paisu Batango` 14 †** — **spring water rising from crevices in giant
 rocks**, **2–5 m deep**, *"kejernihan air… membuat warnanya tampak biru dari
@@ -306,16 +304,22 @@ is 80–89 km further west. **This estimate is not sourced — confirm it.**)*
 ⭐ **Speedboat Tobing → Banggai town, 30 min, ~Rp 80,000 pp.** Alternative jetty:
 **Kalongan Kalumbatan.** 🔴 **The 8–9 hour overnight ferry is never used.**
 
-### **Sat 9 Oct** — Oyama and Bandang Besar
+### **Sat 9 Oct** — Oyama, and Teluk Lalong from the rocks
 
 **`Pantai Oyama` 17** — ⭐ ***"hanya bisa dicapai dengan perahu, sehingga hampir
 selalu sepi"*** — **1½ h by boat from Banggai port** to Desa Lokotoy. **White
 sand**, a ***"gradasi biru-toska"***, ***"air sejernih kaca."*** ⚠️ Flagged
 *"viral di Instagram"* — a trajectory warning, not a present crowd.
 
-**`Pulau Bandang Besar` 16.5** — ⭐ **~20 minutes on from Lokotoy.**
-**Uninhabited**, soft white sand along the whole shoreline, and ***"its shallow
-seabed and clear water make underwater scenery easy to see."***
+⚠️ **`Pulau Bandang Besar 16.5` sat here and you dropped it** *(pass 235)* —
+uninhabited, white sand the whole shoreline, ~20 min on from Lokotoy.
+
+🔴 **`Teluk Lalong` — a LOOK, not a swim.** A rock-enclosed turquoise lagoon
+right beside Tanjung Gundul, on the same boat charter. ***"Locals report
+crocodiles, so photograph it from the rocks and swim elsewhere."*** **It has no
+score because it fails the water gate. Do not get in.**
+
+
 
 ### **Sun 10 Oct** — Tanjung Gundul
 
