@@ -20107,3 +20107,51 @@ stays out with the contradiction recorded against it, not buried.**
 
 **Nothing added. 181 at 15+ · Sulawesi 52.** ⭐ **Muna open leads: 8 — the One
 Waara telaga is closed, `Oe Mamba` replaces it.**
+
+---
+
+## PASS 255 — ⭐ THE MUNA RESEARCH IS CLOSED ON ZAC'S INSTRUCTION
+
+Zac: *"no none of them we have everything."*
+
+🔴 **Three open leads are closed and no future pass reopens them:** **`Oe Mamba`**
+*(the second cave with a lake above it)* · **`Gua Koo`'s swim contradiction**
+*(GeoKepo's "Berenang di Kolam Kristal" against two outlets' ban — it stays OUT,
+with the contradiction recorded and not chased)* · **`Telaga Kotaeono`'s
+kecamatan conflict** *(Gu vs Sangiawambulu — the row keeps "Gu" and its 15)*.
+
+⚠️ **The remaining Muna leads stay written down and unresearched:** Pulau
+Maginti · Pasir Timbul Maginti · Gua Lapahia · Gua Kaponda Ponda · Pantai Mutiara
+· Danau Gempol · Gua Wabayango · a possible Pulau Gala Besar · the Kadena resort
+cave · the unread Buton–Muna map. **Recorded, not pursued.**
+
+> **184. The catalogue is finished when the person going says it is.** ⭐ **Six
+> passes took Muna from two waters to twelve and surfaced about twenty more
+> leads.** **There is always another regency listicle.** 🔴 **Rule 32 already said
+> it: verify the itinerary, not the catalogue. The research phase ends on his
+> word, not on running out of search results.**
+
+### Where Muna actually stands
+
+| | |
+|---|---|
+| **At 15+ on the island** | ⭐ **10** — Gala Kecil 16.5 · Randano Ghaghe 16.5 ⚠️ · Gua Inoli 16.5 ⚠️ · Maobu 16 ⚠️ · Moko 3 16 ⚠️ · Moko 2 15.5 ⚠️ · Labobo 15.5 ⚠️ · Bidadari 15 ⚠️ · Kotaeono 15 ⚠️ · Pulau Indo 15 |
+| **Carried below** | **2** — Ubur-Ubur Lohia 14.5 · Moko 1 13.5 |
+| **The itinerary still says** | 🔴 **3 days, 2 places, best 15** |
+
+⚠️ **Three of the ten are NOT on his must-do list** — `Pulau Gala Kecil`,
+`Pantai Labobo` and `Pulau Indo`, all in Muna Barat or Buton Tengah. **Rule 79:
+a list from Zac is a decision about where to go, not a claim about scores.
+Surfaced, his call, not added to any route.**
+
+### 🔴 Still outstanding, and neither is a catalogue question
+
+1. ⭐ **The dry-season risk from pass 250 has not been applied.** **Two waterfalls
+   were already dry in late April, three weeks into a May–October dry season, and
+   we go at the END of September.** **Five itinerary places are waterfalls:**
+   `Tumburano 17` · `Mokokawa 16` · `Pulo Dua 15.5`'s area · `Kamumu 13.5` ·
+   `Piala 12.5` · `Laumarang 15`. **None has been read against it.**
+2. ⚠️ **Raha → Mawasangka is still my estimate, not a figure** — 130–160 km,
+   3–4 h. **Groups D and E hang on it.**
+
+**181 at 15+ · Sulawesi 52 · 189 rows. Nothing changed.**
