@@ -220,8 +220,22 @@ RRI, May 2025:** *"dua jadwal keberangkatan setiap hari, yaitu pukul 07.30 dan
 13.00."* **Fares:** Bahari Rp 31,000-ish, Cantika Rp 160,000 executive /
 Rp 250–260,000 VIP.
 
-**`Danau Ubur-Ubur Lohia` 15** — Lohia, Muna. **2 km through dense forest and an
-extreme climb**, *"tidak ada fasilitas memadai"*. **Stingless jellyfish.**
+🔴 **LOW TIDE for everything below** — the Napabale tunnel does not open without
+it. *"Otherwise I'm not sure if this is even possible."*
+
+**`Danau Napabale` 12.5** — ⭐ **the GATEWAY, not a destination.** The boat, the
+tunnel and the jellyfish lake all start here and the fee is paid here. Ticketed
+since 2014; *"primadona libur Lebaran."*
+
+⭐ **The tunnel** — tide-worn and *"incredibly narrow"*: ***"watch your head"***,
+you *"might even have to lie down."* **Rp 50,000.** Then a **second Napabale
+lake**, unnamed in every source.
+
+**† `Danau Ubur-Ubur Lohia` 14.5 ⚠️** — Lohia, Muna. **2 km through dense forest
+and an extreme climb**, *"tidak ada fasilitas memadai"*. **Thousands of
+stingless jellyfish — no jumping in, no touching them.** 🔴 **Re-scored at pass
+249: Discovery went UP to 8.5 on the approach, and Colour is 6 because NOT ONE of
+nine sources gives the water a colour.** **Carried below the bar.**
 
 ⚠️ **It is a lot to ask after four hours at sea.** ⭐ **Treat the afternoon as
 buffer you have rather than a slot you must fill** — the 07:30's value is the
@@ -230,12 +244,40 @@ option.
 ⭐ *Your naming point:* ubur-ubur *is simply the Indonesian for jellyfish, so
 "Danau Ubur-Ubur" is a description, not a name.*
 
-### **Sat 25 Sep** — Danau Moko
+### ⭐ **The same day, on the Mabolu–Kontunaga road** — no water, go anyway
 
-**`Danau Moko` 15 ⚠️** — Tongkuno, Muna, **69 km and 2 h from Raha** — ⭐ **so it
-owns a whole day whatever else happens.** *"Biru tosca"*, clear, and ⭐ **you swim
-with a resident old turtle called Lalah Bento.** 🔴 **Brackish and tidal, so the
-crocodile flag stands — ask locally before anyone gets in.**
+⭐ **`JEMBATAN GANTUNG PUNCAK KARS MASALILI` — added on Zac's instruction, pass
+258.** **A wooden suspension bridge between TWO KARST PEAKS more than 40 m
+apart**, the peaks themselves *"setinggi hampir 40 meter."* **Desa Masalili,
+Kecamatan Kontunaga**, ~40 min from Raha. 🔴 **No water, so it holds no score —
+the Puncak Kayangan ruling. It is here as a FACT, like the cave walk at
+Niamembe.**
+
+**`Liang Metanduno`** — ⭐ **a hand stencil identified as THE OLDEST KNOWN HUMAN
+ART IN THE WORLD, at least 67,800 years old**, a figure detik carries in
+Indonesian too. **5 min walk.** **`Liang Kabori`** *(= Liang Kobori)* — 10 min
+walk, see Metanduno first. ⭐ **Two of SIXTY-SIX caves in the complex**, per the
+custodian La Ode Samada.
+
+⚠️ **Not free access, probably:** *"situs ini tidak dijadikan sebagai tempat
+wisata yang dapat dikunjungi oleh semua orang dengan bebas."* **Arrange it
+through the juru pelihara.** ⭐ **All three are on the same road — Liang Kabori is
+reached *"dari poros Mabolu–Kontunaga"*, which is Masalili's road.**
+
+### **Sat 25 Sep** — the Moko lakes
+
+🔴 **There are THREE, not one, and we had scored the worst of them.**
+⭐ **Tongkuno, 69 km and 2 h from Raha — and all three sit within 1.5 km.**
+
+| | |
+|---|---|
+| ⭐ **`Danau Moko 3` 16 ⚠️** | **5 min drive from #1**, bigger than #2, *"surrounded by jungle"*, a rocky path to the water. ***"The water is so blue!"*** · *"pristine"* |
+| **`Danau Moko 2` 15.5 ⚠️** | **300 m from #1.** *"A lot more natural"*, no ladders — ⭐ **nobody there, *"almost no trash"*, *"almost totally undeveloped"*** |
+| **† `Danau Moko` 13.5 ⚠️** *(Moko 1)* | ⭐ **The turtle, Lalah Bento, is here.** *"Biru"*, brackish, **10–12 m deep**, clear enough to swim without goggles. 🔴 **But: park right by the lake, ladders fitted, *"the one tourists and locals use"*, and *"an annoying amount of bottles, wrappers, and other plastic trash."*** ⚠️ **Sharp rock all round and NO SHALLOW AREA FOR CHILDREN** |
+
+🔴 **Brackish and tidal, so the crocodile flag stands — ask locally before anyone
+gets in.** ⚠️ **The turtle population has declined:** *"dahulu banyak penyu…
+sekarang sudah jarang terlihat."*
 
 ### **Sun 26 Sep** — Raha → Kendari
 

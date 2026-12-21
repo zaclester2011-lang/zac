@@ -20280,3 +20280,44 @@ it**, and ⭐ **it is a reason to go sooner rather than later.**
 
 **Nothing added. 181 at 15+ · Sulawesi 52.** ⭐ **Group 1 gains the Masalili
 bridge as a fact.**
+
+---
+
+## PASS 258 — ⭐ THE MASALILI BRIDGE IS ADDED. AS A FACT, BECAUSE THAT IS WHAT THE SCALE ALLOWS.
+
+Zac: *"yes thats it jembatan pls add it."*
+
+⭐ **Done — it is on the trip.** **`Jembatan Gantung Puncak Kars Masalili` is in
+the Fri 24 Sep Lohia day of `SULAWESI-DAY-BY-DAY.md`**, with the two art caves,
+on the shared **Mabolu–Kontunaga** road.
+
+🔴 **It carries NO score and it never will, and that is not me declining him.**
+**There is no water.** ⭐ **CLAUDE.md has this exact precedent three times over —
+`Puncak Kayangan 1 & 2`, `Puncak Kimaboe`, `Liang Metanduno` and `Liang Kabori`
+all go in *"as facts, never as entries, and no Adventure column is added to catch
+them."*** **The bridge is the fourth. Adding it to the route is the whole of what
+"add it" can mean, and it is done.**
+
+> **187. "Add it" means add it to the trip, not to the index.** ⭐ **A thing with
+> no water cannot hold a /20 — but it can absolutely hold a morning.** **The
+> itinerary is where the adventure lives; the catalogue only ranks water.**
+> 🔴 **Answering "it fails the gate" and stopping there would have been a refusal
+> dressed as a ruling.**
+
+### ⭐ And the Lohia day was five passes stale — fixed in the same edit
+
+🔴 **The day-by-day still read *"`Danau Ubur-Ubur Lohia` 15"*** and had **no
+Napabale, no tunnel, no art caves**, and ***"`Danau Moko` 15"* as a single lake.**
+**All of it is now current:**
+
+| | |
+|---|---|
+| **Fri 24 Sep** | **Napabale 12.5 as the gateway** · the tunnel at Rp 50,000 · the second lake · **† Ubur-Ubur 14.5 ⚠️** with the D8.5/C6 reason stated · ⭐ **the bridge + both art caves on the Mabolu–Kontunaga road**, with the access caveat |
+| **Sat 25 Sep** | 🔴 **THREE Mokos, not one** — **Moko 3 at 16**, **Moko 2 at 15.5**, **† Moko 1 at 13.5** with the turtle, the ladders and the litter · the crocodile flag · the declining turtle population |
+
+⚠️ **Still outstanding and not done in this pass:** the Muna block is **3 days in
+a document whose own research now says 6**, and **Muna Barat, Buton Tengah and
+Randano Ghaghe are not in the itinerary at all.** ⭐ **That rebuild is a separate
+job and he has not asked for it yet.**
+
+**Nothing added to the index. 181 at 15+ · Sulawesi 52 · 189 rows.**
