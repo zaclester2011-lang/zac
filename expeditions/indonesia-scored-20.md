@@ -20321,3 +20321,58 @@ Randano Ghaghe are not in the itinerary at all.** ⭐ **That rebuild is a separa
 job and he has not asked for it yet.**
 
 **Nothing added to the index. 181 at 15+ · Sulawesi 52 · 189 rows.**
+
+---
+
+## PASS 259 — ⭐ THE WHOLE TRIP IN DAYS, WITH THE CLOCK ON EVERY ONE
+
+Zac: *"list everything we have in days that are time kept to do and ENJOY TO THE
+FULLEST and of course regionalised."*
+
+📁 **`expeditions/SULAWESI-THE-DAYS.md`** — **27 days, eight regions, every hard
+time constraint marked ⏰.** **Verified: every score matches the live CSV, all 27
+date references are monotonic, and every weekday name matches the real 2027
+calendar.**
+
+### 🔴 The finding: Muna has FOUR usable days, not six
+
+**Thu 23 is burned by the Thursday ferry trap** *(Langara sails 11:00 only →
+Kendari ~15:00, two hours after the Cantika)*. **Tue 28 is burned getting back**
+*(Raha → Kendari 09:00, and Labengki meets at 07:00 on Wed 29)*. ⭐ **Fri 24 · Sat
+25 · Sun 26 · Mon 27 — four days, six day-regions, ten waters over the bar.**
+
+> **188. "Enjoy to the fullest" is a constraint, not a wish.** ⭐ **Asked for days
+> that are not crammed, the honest count fell from six to four** — and the
+> pressure landed on the arrival day, which had a 4-hour crossing, a 2 km forest
+> walk and a tide window stacked on it. 🔴 **A day that technically fits is not a
+> day you enjoy.**
+
+### ⭐ What that produced, and it is better than the version that fitted on paper
+
+| | |
+|---|---|
+| ⭐ **Fri 24 is now the culture afternoon** | Ashore 11:30, then **the Mabolu–Kontunaga road**: the **Masalili bridge**, **`Liang Metanduno`** *(**the oldest known human art on Earth**)* and **`Liang Kabori`**. 🔴 **No water, no hike, no tide — the right afternoon after four hours at sea.** ⭐ **The bridge Zac asked for turned out to be the thing that makes the arrival day work** |
+| **Sat 25 gets Lohia whole** | Napabale, the tunnel, Liwu Wandala and the jellyfish lake's **2 km of forest** — **one tide window, one full day** |
+| **Sun 26 gets Tongkuno** | **Three Mokos inside 1.5 km**, 2 h each way |
+| 🔴 **Mon 27 is a straight choice** | **`Randano Ghaghe` 16.5** *(the better single place, ~2 h + forest + foot)* **vs `Pulau Gala Kecil` 16.5 + `Pulau Indo` 15** *(1 h 25 road + 30 min boat)*. ⭐ **Recommended: Muna Barat — two places to one, the only verified travel figure of the pair, and a boat you take yourself** |
+
+### 🔴 And BUTON TENGAH is out, on arithmetic rather than quality
+
+**Five waters** — Inoli 16.5 ⚠️, Maobu 16 ⚠️, Labobo 15.5 ⚠️, Kotaeono 15 ⚠️,
+Bidadari 15 ⚠️ — **3–4 h each way, so an overnight, so two of the four days.**
+⭐ **Taking it costs Tongkuno and Mon 27: five places for five. No gain, on a
+drive nobody has verified.** 🔴 **And the `Jembatan Buton–Muna` means it may all
+become day-trippable from Baubau — a reason to come back, not to squeeze it in.**
+
+### Carried forward in the document, not resolved
+
+1. ⭐ **The drought risk touches SIX places** — `Tumburano 17`, `Mokokawa 16`,
+   `Laumarang 15`, `Kamumu 13.5`, `Piala 12.5` and Pulo Dua's area. **Two
+   waterfalls were already dry in late April and we arrive at the end of
+   September. Still unexamined.**
+2. ⚠️ **Three travel times are estimates, not figures:** Raha → Mawasangka
+   *(decides five places)* · Luk Panenteng → Tobing *(decides Fri 8 Oct)* · the
+   Langara departure hours *(from a page with no date that also says "300 km")*.
+
+**The count: 27 days · 24–25 waters over the bar · best 18.**
+**181 at 15+ · Sulawesi 52. No row changed.**
