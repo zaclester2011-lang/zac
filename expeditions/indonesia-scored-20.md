@@ -20218,3 +20218,65 @@ is still my estimate.**
 
 **No score moved. 181 at 15+ · Sulawesi 52.** ⭐ **`Pantai Labobo` now has a
 kecamatan and a day. Three of the twelve waters had no day before this pass.**
+
+---
+
+## PASS 257 — ⭐ "KOBORI BRIDGE" RESOLVES TO TWO THINGS, AND NEITHER IS AN ENTRY
+
+Zac: *"add kobori bridge?"*
+
+### ⭐ First: "Kobori" is `Liang Kabori`. Same cave, alternate spelling.
+
+**Turisian, lajur, wisato and Kiat Indonesia all write *"Liang Kobori."***
+⭐ **It is already in Group 1.** **Rule 71 again — check the supplied name against
+the index before researching it.**
+
+### 🔴 And there is no bridge at Kabori. There is a bridge NEARBY, and it fails the gate.
+
+**`Jembatan Gantung Puncak Kars Masalili`** — ⭐ **a wooden suspension bridge
+linking TWO KARST PEAKS more than 40 m apart**, the peaks themselves *"setinggi
+hampir 40 meter."* **Desa Masalili, Kecamatan Kontunaga** *(one source puts
+Masalili in Lohia, flanking Liang Kabori with Desa Mabodo)*, **~40 min from
+Raha.**
+
+🔴 **No water. It fails the gate outright** — **the Puncak Kayangan and Puncak
+Kimaboe ruling, third time.** ⭐ **It goes in the itinerary as a FACT, like the
+cave walk at Niamembe, and no Adventure column is added to catch it.**
+
+⭐ **And it is well placed:** **Liang Kabori is reached *"dari poros
+Mabolu–Kontunaga"*** — **the art caves and the bridge are on the same road.**
+**Group 1 takes it at no cost.** *(Masalili is also known for `tenun Masalili`,
+its weaving.)*
+
+> **186. When he asks for "X bridge" and X is already an entry, the bridge is a
+> different object.** 🔴 **I nearly searched for a rock arch at Kabori.** ⭐ **Ask
+> what KIND of thing the modifier names** — here it was a man-made walkway
+> between two summits, 40 minutes away, and the only connection to Kabori is the
+> road.
+
+### ⚠️ Two things found while resolving it, both worth the row
+
+🔴 **`Liang Kabori` may NOT be free-access.** **My Group 1 note says *"free
+now."*** ⚠️ **One source says *"situs ini tidak dijadikan sebagai tempat wisata
+yang dapat dikunjungi oleh semua orang dengan bebas"*** — **the site is not an
+open tourist attraction anyone may visit freely.** ⭐ **It has a *juru pelihara*
+— La Ode Samada, the custodian who gave the 66-cave count — so an escort or
+permission is likely.** **Distances given range 10 · 12 · 17 · 20 km and 25 min
+to ~1 h.** **Recorded against the Group 1 line; it is a cultural-heritage site,
+not a swim, so no score moves.**
+
+🔴 **THE BUTON–MUNA BRIDGE IS A TRAJECTORY FINDING ON FIVE OF OUR ROWS.**
+**`Jembatan Buton–Muna`: 2,969 m, `Desa Baruta` (Buton Tengah) ↔ `Desa Palabusa`
+(Baubau), Rp 6.1 trillion**, a 50-year design life, on the governor's priority
+list, and the PU minister has said **construction starts 2026** — ⚠️ **while
+central funding is *"belum ada kepastian"* and the plan is *"masih berproses."***
+
+⭐ **If it is built, the 30-minute Wamengkoli ferry becomes a road**, and
+**`Gua Inoli 16.5`, `Danau Maobu 16`, `Pantai Labobo 15.5`, `Gua Kotaeono 15` and
+`Gua Bidadari 15` all become day-trippable from Baubau.** 🔴 **That is *"where it
+is heading, not only where it is"* at regional scale** — the Vumawimbi-resort
+shape, five rows at once. **No score moved. Recorded so the next pass cannot miss
+it**, and ⭐ **it is a reason to go sooner rather than later.**
+
+**Nothing added. 181 at 15+ · Sulawesi 52.** ⭐ **Group 1 gains the Masalili
+bridge as a fact.**

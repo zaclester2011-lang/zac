@@ -20,10 +20,19 @@ one island's worth of days and not three trips.
 | **second Napabale lake** | — | Through the tunnel. Unnamed in every source |
 | ⚠️ **Liwu Wandala** | **unscored** | *"Looks like Raja Ampat"* — **one English source, zero Indonesian** |
 | † **Danau Ubur-Ubur Lohia** | **14.5** ⚠️ | **D8.5** — boat, then **2 km of forest and steep slope.** **Thousands of stingless jellyfish.** 🔴 **C6: no source gives the water a colour** |
-| **Liang Metanduno** | no water | ⭐ **Oldest known human art on Earth — 67,800 yrs**, confirmed in Indonesian by detik. **Free now** |
-| **Liang Kabori** | no water | ⭐ **Two of SIXTY-SIX** caves in the complex |
+| **Liang Metanduno** | no water | ⭐ **Oldest known human art on Earth — 67,800 yrs**, confirmed in Indonesian by detik |
+| **Liang Kabori** *(= Liang Kobori)* | no water | ⭐ **Two of SIXTY-SIX** caves in the complex. 🔴 ⚠️ **NOT necessarily free access** — *"situs ini tidak dijadikan sebagai tempat wisata yang dapat dikunjungi oleh semua orang dengan bebas."* **There is a *juru pelihara*, so expect an escort or permission.** Distances given: 10 · 12 · 17 · 20 km, 25 min to ~1 h |
+| ⭐ **Jembatan Gantung Puncak Kars Masalili** | **no water** | **ADDED PASS 257 as a FACT, not an entry.** ⭐ **A wooden suspension bridge between TWO KARST PEAKS more than 40 m apart**, the peaks *"setinggi hampir 40 meter."* **Desa Masalili, Kontunaga**, ~40 min from Raha. ⭐ **Liang Kabori is reached *"dari poros Mabolu–Kontunaga"* — the caves and the bridge are on the same road.** 🔴 **Fails the gate: a summit walkway, no water** — the Puncak Kayangan ruling |
 
 ⭐ **FORCED:** the jellyfish lake is only reachable **through** Napabale.
+
+🔴 **TRAJECTORY WARNING ON THE WHOLE SOUTH — `Jembatan Buton–Muna`.** 2,969 m,
+**Desa Baruta (Buton Tengah) ↔ Desa Palabusa (Baubau)**, Rp 6.1 trillion, 50-year
+design life, on the governor's priority list, and the PU minister says
+**construction starts 2026** ⚠️ *(central funding "belum ada kepastian", the plan
+"masih berproses")*. ⭐ **If built, the 30-minute Wamengkoli ferry becomes a road
+and Inoli, Maobu, Labobo, Kotaeono and Bidadari all become day trips from
+Baubau.** **Five rows at once. A reason to go sooner.**
 
 ---
 
