@@ -20046,3 +20046,64 @@ yesterday and has not been researched.**
 
 **Nothing added. 181 at 15+ · Sulawesi 52.** ⭐ **Open Muna leads now 8, plus the
 unnamed One Waara telaga.**
+
+---
+
+## PASS 254 — 🔴 THE TELAGA COMES BACK EMPTY. THE CHASE DID NOT.
+
+Zac: *"Chase the telaga."*
+
+### 🔴 It has no name, and the sources that should name it do not
+
+**Every mention of it in existence is as the far end of `Gua Loba-Loba`:**
+*"ujungnya bermuara pada sebuah danau air tawar kecil yang tersembunyi di tengah
+hutan lebat"* · *"sebuah kolam air tawar yang ada di daratan"* · *"tersambung
+dengan telaga air tawar yang ada di permukaan."*
+
+🔴 **No name. No access route on foot. No fee. No photograph. No colour word. No
+tourism listing of any kind.**
+
+⭐ **And this is rule 70's exact shape — the negative that matters is the source
+that should have known.** **Buton Tengah's tourism coverage names its waters
+generously:** `Telaga Kotaeono` is named · `Gua Koo`'s telaga is named ·
+`Oe Mamba`'s lake is described · **and dozens of listicles name caves, telagas
+and beaches one by one.** 🔴 **Not one of them lists a telaga at One Waara as
+somewhere to go.** ⚠️ **It is almost certainly a sump — the water table the cave
+surfaces into, on private forest land, not a swimming hole.**
+
+**NOT SCORED. NOT ADDED. The lead is closed.**
+
+⚠️ **One thing against that, recorded rather than leaned on:** a YouTube video
+titled ***"Swimming & Snorkeling di Desa One Waara, BUTENG."*** ⭐ **First-hand
+swimming at the village** — **but *snorkeling* points at the sea, not a forest
+telaga, and an unwatched title is not evidence about which water.**
+
+> **182. A water with no name in a region that names its waters is not hidden —
+> it is not a place.** ⭐ **The Wayag test asks why fame has not converted. This
+> is the inverse: ask why a place with a striking description has never been
+> listed.** **Sometimes the answer is that it is a feature of another place.**
+
+### ⭐ But three things came out of chasing it, and one is against me
+
+| | |
+|---|---|
+| ⭐ **`Oe Mamba` — NEW** | **Another Buton Tengah underwater cave**, and its water is ***"payau karena bercampur dengan air tawar dari danau di atasnya"*** — **brackish, because it mixes with fresh water from THE LAKE ABOVE IT.** ⭐ **The same shape as Loba-Loba, and this time the lake is explicitly on top.** ⚠️ **Still a dive site, so the gate question is the same one** |
+| 🔴 **`Gua Koo` — MY RULING IS CONTRADICTED** | **Pass 249 cut it on a swimming ban. Two outlets support that** *(the pools now supply one kelurahan and three villages; Liputan6: **"meskipun memiliki telaga yang indah, warga setempat melarang mandi"**)*. 🔴 **But GeoKepo carries a section headed *"Berenang di Kolam Kristal"* — *swimming in the crystal pool* — and calls the water *"sangat jernih dengan gradasi warna biru muda hingga toska."*** ⚠️ **That is a direct contradiction and a Colour reading I did not have.** **It also gives a THIRD village: Desa Lantari, Lakudo** *(against Lantongau, Mawasangka Tengah)* |
+| ⚠️ **`Telaga Kotaeono` — and a kecamatan conflict** | **Our row reads *"Desa Rahia, Gu."*** **A source calls it *"Desa Rahia, Kecamatan SANGIAWAMBULU"*** — same village, different kecamatan. ⭐ **And it is described as a *telaga* with *"air jernih dan menyegarkan yang muncul dari celah bebatuan kapur"*** — **so gua and telaga are one water** *(rule 71)*, **which supports the 15 rather than threatening it** |
+
+### 🔴 On Gua Koo, plainly: I may have been wrong
+
+**I am not flipping it on one aggregator page against two news outlets** — and
+**GeoKepo's page may simply predate the water-supply scheme.** ⚠️ **But the
+honest position is that the gate ruling rests on sources I have not dated against
+each other.** ⭐ **What would settle it: the date on the kelurahan water scheme,
+and whether the ban is a village rule or a regency one.** **Until then `Gua Koo`
+stays out with the contradiction recorded against it, not buried.**
+
+> **183. Chasing a dead lead is cheap when it runs through a region you have
+> barely read.** ⭐ **The telaga produced nothing and the search around it produced
+> a new cave, a colour reading, a village conflict and a challenge to my own
+> ruling four passes old.**
+
+**Nothing added. 181 at 15+ · Sulawesi 52.** ⭐ **Muna open leads: 8 — the One
+Waara telaga is closed, `Oe Mamba` replaces it.**
