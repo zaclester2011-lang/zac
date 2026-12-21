@@ -20155,3 +20155,66 @@ Surfaced, his call, not added to any route.**
    3–4 h. **Groups D and E hang on it.**
 
 **181 at 15+ · Sulawesi 52 · 189 rows. Nothing changed.**
+
+---
+
+## PASS 256 — 🔴 NO. A–E WAS WRONG IN STRUCTURE, NOT JUST INCOMPLETE.
+
+Zac: *"are they all regionalised correctly into the only possible days."*
+
+⭐ **The question exposed a bigger error than the last one did.** **I looked up
+the two distances I had never checked, and the shape changes.**
+
+### ⭐ The two facts that were missing
+
+| | |
+|---|---|
+| 🔴 **`Pantai Labobo` is in MAWASANGKA** | **Desa Balobone, Kecamatan Mawasangka** *(some sources Mawasangka Tengah)* — ⭐ **the same kecamatan as `Gua Inoli` and `Danau Maobu`.** **34 km / ~45 min from Labungkari.** No public transport. Rp 5,000 or free depending on who you ask. **It belongs in Group E, and now it has a home** |
+| ⭐ **Muna Barat IS a day** | **Raha → Pelabuhan Pajala ~1 h 25–30 by road**, then **Dermaga Pajala → Maginti ~30 min by boat** *(one source ~1 h)*, **~14 km of sea.** **Raha → Desa Bangko 70 km, 2.5–3 h.** `Pulau Indo` is **10–15 min by traditional boat from the Tiworo coast**, fisherman's boat hired on the spot. ⚠️ **No figure found for `Pulau Gala` itself** — it is in Selat Tiworo, Kecamatan Maginti, so the same coast |
+
+### 🔴 AND THE REAL ERROR: THE SOUTH IS NOT TWO DAY TRIPS
+
+**A–E had Group D *(Gu)* and Group E *(Mawasangka)* as two separate days.**
+🔴 **Both are 3–4 h each way from Raha — and they are UNDER AN HOUR APART**, both
+on the Lakudo–Mawasangka trunk road *(Lakudo → Mawasangka 34–50 km)*.
+
+⭐ **Day-tripping them from Raha means six to eight hours of driving to see two
+caves. The only sane shape is DRIVE DOWN AND SLEEP IN BUTON TENGAH.**
+
+⭐ **And that is where the Kadena resort cave finally fits** — **Kadena Glamping
+Dive Resort is at the south end near Wamengkoli**, which is exactly where you
+would sleep. **`Permandian Wakumoro` is on the road down** *(Parigi, 50 km south
+of Raha)*, so it is a stop, never a destination.
+
+### The corrected shape — ⭐ six units, not five
+
+| | base | |
+|---|---|---|
+| **1 · Lohia** | Raha | 15–20 km. Napabale + the tunnel + the jellyfish lake + the two art caves |
+| **2 · Tongkuno** | Raha | 69 km. ⭐ **Moko 1, 2 and 3 — 300 m and 5 min apart, cannot be split** |
+| **3 · North Muna** | Raha | ~2 h + forest. `Randano Ghaghe 16.5` |
+| ⭐ **4 · Muna Barat** | Raha | **NEW.** 1.5 h road + 30 min boat. **`Pulau Gala Kecil 16.5` + `Pulau Indo 15`** |
+| 🔴 **5–6 · Buton Tengah** | **SLEEP THERE** | **Two days, one overnight.** **Gu**: `Kotaeono 15`, `Bidadari 15`. **Mawasangka**: `Gua Inoli 16.5`, `Danau Maobu 16`, `Pantai Labobo 15.5`. **Wakumoro on the road down** |
+
+### What is actually forced, and what is not
+
+⭐ **Forced, and these are the parts A–E got right:** **the three Mokos** *(300 m
+and 5 minutes — one stop)* · **the Lohia cluster** *(the jellyfish lake is only
+reachable THROUGH Napabale)* · **`Gua Inoli` + `Danau Maobu`** *(the same
+village)* · **Gala Kecil + Pulau Indo** *(both need a boat off the same coast)*.
+
+🔴 **NOT forced, and still unknown:** **whether `Randano Ghaghe` (north) and
+Muna Barat (west) combine** — both are 1.5–2 h from Raha in *different*
+directions and no source gives the road between them · ⚠️ **whether Gu and
+Mawasangka are one long day or two** · ⚠️ **the Raha → Buton Tengah time, which
+is still my estimate.**
+
+> **185. A day group is a claim about a road, and a road has to be looked up.**
+> 🔴 **A–E was grouped by which section of an article a place appeared in**, and
+> two of its five days were **3–4 hours from their own base and 45 minutes from
+> each other.** ⭐ **Before calling a cluster a day, check the distance from the
+> base AND between the clusters — the second one is what turns two day trips
+> into an overnight.**
+
+**No score moved. 181 at 15+ · Sulawesi 52.** ⭐ **`Pantai Labobo` now has a
+kecamatan and a day. Three of the twelve waters had no day before this pass.**
