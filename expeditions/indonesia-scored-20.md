@@ -23317,3 +23317,64 @@ pool with the famous shaft; Koo is the 30 m vertical with two pools.**
 > and is still a swim in clear water 8 km from the hotel, repeatable at noon any
 > other day. Koo without light is nothing and is 46 km away, one chance.** ⭐ **A
 > loss is not a loss if the thing underneath it survives.**
+
+---
+
+## PASS 311 — ⭐ KOO CUT. HIS ARGUMENT BEAT MINE.
+
+Zac: *"we will have a massive inoli exibition in the rainforest. maobu is
+similar and swimmable. and bidadari view is similar to koo and swimmable and
+defo happening. koo or maobu."*
+
+🔴 **Pass 310 argued for keeping Koo on its light, and that argument was correct
+and irrelevant.** ⭐ **He found the better one: Koo's VIEW is duplicated and its
+SWIM does not exist.**
+
+| | `GUA KOO` | ⭐ `GUA MAOBU` |
+|---|---|---|
+| Score | 🔴 **not scored — fails the gate** | ⭐ **16** |
+| Get in? | 🔴 **no** | ⭐⭐ **yes — 8 m, jump it** |
+| Walk | **20–25 min**, *"awkward and slippery"* | ⭐ **2–3 min, roadside** |
+| Cost | **45 min + 15 min driving out** | ⭐ **20 min, zero detour** |
+| Lands at | 🔴 **14:30, after 3 h of Inoli** | ⭐ **10:15, legs fresh** |
+
+### 🔴 The argument that decided it, and he did not make it
+
+⭐⭐ **Koo falls immediately after the Inoli expedition — 4 km of rainforest and a
+cave descent — and the next thing the day asks for is a fifteen-minute descent
+the only first-hand account calls *"awkward and slippery, we each fell at least
+once."*** 🔴 **That is where somebody actually gets hurt.** **A three-child party
+with a four-year spread does not do that at 14:30.**
+
+### ⭐ His two reasons, audited
+
+**"Bidadari view is similar to Koo and swimmable"** — ⭐⭐ **correct, and it is the
+same MECHANISM: a hole in the roof, light falling vertically onto water in a
+cave.** **Bidadari is Koo with a swim in it.**
+**"Maobu is similar and swimmable"** — ⭐ **half right: Maobu is an OPEN basin
+ringed by dry cliffs, not a roofed cave.** **Same idea, jumpable.**
+
+### ⭐ Where the hour went
+
+**45 min at Koo + 15 min driving to Lantongau = 60.** ⭐ **Twenty back into
+`Gua Maobu`, now FORTY minutes because it is the 16 and the jumpable one; forty
+off the finish. 16:25 → 15:45, 13 blocks, no gaps.**
+
+⭐⭐ **`Gua Maobu Besar` is now the day's best open lead — 50 m from Maobu Kecil,
+reportedly a 25 m vertical rope descent nobody has written up.** 🔴 **If it is
+real and they will take him, that is what Koo was cut for.**
+
+**No row added, removed or moved — `Gua Koo` was never in the catalogue.
+181 at 15+ · Sulawesi 52.**
+
+> **273. Winning the argument you were asked is not the same as being right.**
+> **Pass 310 proved Koo's light works at 14:30 and declared it a keep.** 🔴 **The
+> question was never whether the light works — it was whether a look-only stop
+> earns an hour next to two swimmable versions of the same idea.** ⭐ **When he
+> reframes, drop your own frame rather than defending it.**
+
+> **274. Score the ORDER a stop sits in, not just the stop.** **Koo's descent is
+> survivable at 07:40 and a hazard at 14:30 after four kilometres of rainforest
+> — the same forty-five minutes, a different risk.** ⭐ **Fatigue is a planning
+> input and the file has never had it as one. Who is going decides it: four
+> years between the boys.**
