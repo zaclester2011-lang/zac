@@ -21507,3 +21507,44 @@ hours in the car, this is the rest day in disguise.**
 
 **181 at 15+ · Sulawesi 52. No row changed — the two caves have no water and hold
 no score, by the same ruling as Puncak Kayangan.**
+
+---
+
+## PASS 280 — 🔴 BRIDGE FIRST. HE IS RIGHT AND MY REASONING WAS BACKWARDS.
+
+Zac: *"we will do the bridge then the cave."*
+
+### 🔴 I argued caves-first on the light. That was the wrong conclusion from the right fact.
+
+**My case was: *"the caves need a torch and do not care about the sun, so do them
+first and give the bridge the good afternoon light."*** 🔴 **Three things wrong
+with it:**
+
+| | |
+|---|---|
+| ⭐⭐ **The climb goes in the cool** | **Two karst peaks of nearly 40 m is the ONLY physical thing in the day, and I had put it at 14:00 — the hottest hour.** ⭐ **At 09:10 it is a climb; at 14:00 it is a slog** |
+| ⭐⭐ **The open-ended block goes LAST** | 🔴 **I had *"ask the custodian for more caves"* in the MIDDLE, where it cannot overrun without pushing the bridge into the dark.** ⭐ **At the end it can run to 17:00 and cost nothing** |
+| ⭐ **Light-independence is an asset, not a reason to go early** | 🔴 **The right conclusion from *"caves do not need light"* is the OPPOSITE of mine: put the thing that needs light where the light is good, and let the torch-lit part absorb whatever is left** |
+
+⚠️ **The cost is ~20 minutes of backtracking** — Masalili is the far stop and
+Liangkabori sits between it and Raha. ⭐ **Twenty minutes against a cool climb and
+a block that can overrun.**
+
+> **212. A fact that makes something flexible is a reason to put it LAST, not
+> first.** 🔴 **I used "the caves don't need daylight" to justify doing them in the
+> daylight.** ⭐ **The flexible block belongs where overrun is free — and the
+> inflexible one belongs where its conditions are best.**
+
+### ⭐ The day, reversed
+
+**08:00 pickup** *(torch each, no swim kit)* · **08:30–09:10 drive to Masalili** ·
+⭐⭐ **09:10–10:45 the bridge and both summits, in the cool** · ⭐ **10:45–11:30
+`tenun Masalili`** · **11:30–11:50 back to Liangkabori** · **11:50 the juru
+pelihara** · ⭐⭐ **12:00–12:45 `LIANG METANDUNO`** · ⭐ **13:00–13:45 `LIANG
+KABORI`** · **13:45 lunch** · ⭐⭐ **14:15–16:00 THE OTHER SIXTY-FOUR, open-ended** ·
+⭐ **16:30 hotel.**
+
+**Verified: clock runs forward, 80 minutes of daylight spare, and the open-ended
+block can run to 17:00 without touching anything.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
