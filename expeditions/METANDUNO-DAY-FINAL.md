@@ -1,6 +1,10 @@
 # Puncak Kars Masalili, Liang Metanduno and Liang Kabori
 
-**Bridge · zip lines · Metanduno · Kabori. 09:15 out, 17:30 back — exact.**
+**Bridge · zip lines · Metanduno · Kabori. 09:15 out, 16:15 back — exact.**
+⭐ **CAVES CUT TO 50 + 40 AT PASS 287, because they are SHELTERS, not systems:**
+**Metanduno is 23 m deep behind a single 21 m dome entrance; Kabori is ~50 m deep
+with a 2–5 m ceiling.** 🔴 **There is nothing to explore — the time is looking at
+a wall — so it comes home an hour and a quarter EARLIER than asked.**
 ⭐ **Built on YOUR travel figures: hotel → bridge 30 min with lunch picked up en
 route · bridge → caves 15 min · caves → hotel 30 min.**
 
@@ -53,19 +57,19 @@ the access is controlled.
 | | |
 |---|---|
 | **13:40 – 13:45** | **Walk to Metanduno — 5 minutes** |
-| ⭐⭐ **13:45 – 15:15** | **`LIANG METANDUNO` — NINETY MINUTES.** ⭐ ***"Gua bagi kaum laki-laki"* — the men's cave, named for its HORNED ANIMALS.** **~250 images** *(a 1984 survey counted **316**)* |
+| ⭐⭐ **13:45 – 14:35** | **`LIANG METANDUNO` — FIFTY MINUTES.** ⚠️ **A CEILING, not a target: stay if the custodian is walking you through it, leave if he is not.** **23 m deep, one dome entrance 21 m wide, 7–8 m at the highest — you can see the back from the front.** ⭐ ***"Gua bagi kaum laki-laki"* — the men's cave, named for its HORNED ANIMALS.** **~250 images** *(a 1984 survey counted **316**)* |
 | | ⭐⭐ **THE HAND STENCIL.** **BRIN and Australian researchers put it at 67,800 years — Kompas, 22 February 2026, as the oldest painting in the world.** ⚠️ **No independent scientific publication has surfaced, so hold it lightly — but this is a named study, not a travel blog.** ⭐ **Find the hand. Torch on the wall** |
-| **15:15 – 15:25** | **Walk back out** |
-| **15:25 – 15:35** | **Walk to Kabori — 10 minutes** |
-| ⭐⭐ **15:35 – 16:50** | **`LIANG KABORI` — SEVENTY-FIVE MINUTES.** ⭐ ***"Gua perempuan"* — the women's cave, because it holds paintings of WOMEN.** **130–133 paintings.** ⭐ **The two are deliberately a pair: his animals, her figures** |
-| **16:50 – 17:00** | **Walk out, back at the car** |
+| **14:35 – 14:45** | **Walk back out** |
+| **14:45 – 14:55** | **Walk to Kabori — 10 minutes** |
+| ⭐⭐ **14:55 – 15:35** | **`LIANG KABORI` — FORTY MINUTES.** ⚠️ **Also a ceiling.** **~50 m deep and ~30 m wide but only 2–5 m high — a long LOW shelter.** ⭐ ***"Gua perempuan"* — the women's cave, because it holds paintings of WOMEN.** **130–133 paintings.** ⭐ **The two are deliberately a pair: his animals, her figures** |
+| **15:35 – 15:45** | **Walk out, back at the car** |
 
 ## Home
 
 | | |
 |---|---|
-| **17:00 – 17:30** | **Drive the caves → hotel** *(30 min, your figure)* |
-| ⭐ **17:30** | **HOTEL. Exactly on your number** — **20 minutes before sunset, and the only thing after the caves was a drive** |
+| **15:45 – 16:15** | **Drive the caves → hotel** *(30 min, your figure)* |
+| ⭐ **16:15** | **HOTEL** — ⭐ **an hour and a quarter earlier than the 17:30 you asked for, and a free afternoon in Raha.** **Sunset is not even a factor** |
 
 ---
 
@@ -75,13 +79,14 @@ the access is controlled.
 |---|---|
 | **Driving, all day** | ⭐ **75 min on your figures** — 30 + 15 + 30 *(mine were 40 + 20 + 25 = 85)* |
 | ⭐ **Bridge and zip lines** | **2 h 30** |
-| ⭐ **The caves, with their walks** | **3 h 20** |
+| ⭐ **The caves, with their walks** | **2 h 05** *(was 3 h 20)* |
 | **Lunch** | **45 min** |
-| ⭐ **Finish** | **17:30 — built forwards from 09:15 and it lands exactly, with no gaps** |
+| ⭐ **Finish** | ⭐ **16:15 — built forwards from 09:15 and it lands exactly, with no gaps** |
 
-⭐ **Your shorter drives bought the later start.** **At my 85 minutes this day began
-at 08:00; at your 75 it begins at 09:15 and still ends on 17:30** — **and 10:00 is
-still comfortably before the heat for a climb and two zip lines.**
+⭐ **Your shorter drives bought the 09:15 start, and the honest cave timings bought
+the early finish.** 🔴 **A 10:30 start would have bought a lie-in instead and put
+two 40-metre summits and a zip line at 11:15–13:45, the hottest part of the day.**
+⭐ **The climb stays in the cool and the afternoon comes back free.**
 
 ## ⚠️ One oddity in the figures, worth a glance at a map
 
