@@ -22930,3 +22930,74 @@ Lantongau is an estimate and is flagged as one.**
 > slippery descent.** ⭐ **The gate decides whether a place gets a SCORE, not
 > whether it is worth an hour — Kelimutu was cut from the catalogue, not from
 > anyone's itinerary.** **Carry it as a stop with no number on it.**
+
+---
+
+## PASS 305 — 🔴 "DO I WANT THEM ALL OR WILL IT BE REPETITIVE?" — RESEARCHED
+
+Zac asked the Liang Kabori question again, and rule 214 says find the answer
+rather than assert one.
+
+### ⭐ Sorted by what you actually DO, not by what they are called
+
+| | The experience | |
+|---|---|---|
+| `Gua Koo` | **steep descent in a cave → blue pool** | 🔴 **DUPLICATE** |
+| `Gua Inoli` | **steep descent in a cave → blue pool** | 🔴 **DUPLICATE** |
+| `Gua Maobu` | **open-air karst basin, dry cliffs, 8 m — you JUMP** | ✅ |
+| `Gua Kotaeono` | **submerged mouth, snorkel a tunnel TO THE SEA** | ✅ |
+| `Gua Bidadari` | **2 m under a hole in the roof — wade, not swim** | ✅ |
+| `Gua Laumehe` | **86 m of DRY passage, helmets, maybe no water** | ✅ |
+
+🔴 **Koo and Inoli are the same thing and the sources know it: Inoli is
+*"even more blue than Koo."*** ⭐ **You do not compare two places that way unless
+they are the same kind of place.**
+
+### 🔴 But the duplication cancels itself — cut `Laumehe` instead
+
+- 🔴 **`Gua Koo` IS NOT A SWIM.** ***"Ada aturan ketat… larangan mandi,
+  mencuci"*** — **confirmed across several Indonesian outlets.** ⭐ **So it does
+  not repeat Inoli's swim; it is a look at a thing you then swim a better version
+  of.**
+- ⭐⭐ **And Koo has what Inoli has not: TWO pools side by side,
+  *"bentuknya mirip paru-paru manusia jika dilihat dari atas"* — shaped like a
+  pair of lungs from above — stalactites, a wartime hiding place, and reportedly
+  opened by President B. J. Habibie.**
+- 🔴 **Koo is BETTER EVIDENCED than Inoli.** ⚠️ **`Gua Inoli` has NO Indonesian
+  description anywhere — it appears only as a NAME in lists of Buteng caves.**
+  **The 16.5 rests entirely on one English blogger's paragraph.**
+
+⭐⭐ **So the cut, if he makes one, is `GUA LAUMEHE`: the only one that may have no
+water, ticketed Rp 25,000 with helmets and a metal walkway, not in the
+catalogue, and the biggest driving detour in the day** *(35 min to Wantopi then
+50 on to Gu, against a direct Lalibo → Gu run)*. **~70 minutes saved.**
+
+### 🔴 A light conflict that could restructure the day
+
+| | |
+|---|---|
+| **"Morning"** | ***"Saat siang hari air gua ini terlihat gelap… sebaiknya di pagi hari"*** |
+| **"Midday"** | **the colour changes *"saat matahari tepat berada di atas gua"*** |
+
+⚠️ **Both describe a hole in the roof and they cannot both be right.** **The day
+is built on the morning reading, which is why it starts at 06:00.** 🔴 **If midday
+is right, Koo and Bidadari want the same hour 40 km apart and the two-day split
+becomes the only answer.** ⚠️ **Depth also contested: 3–8 m against 30 m.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **257. "Is it repetitive" is answered by sorting on the VERB, not the noun.**
+> **Six things all called "gua" turn out to be a descent, a jump, a snorkel, a
+> wade and a dry walk — plus one genuine repeat.** ⭐ **Write down what you
+> physically do at each, and the duplicates fall out on their own.**
+
+> **258. A duplicate that fails the gate is not a duplicate.** **Koo repeats
+> Inoli only if you can swim in both, and you cannot swim in Koo.** ⭐ **Two
+> places can be the same kind of place and still be different experiences when
+> one of them is a look.**
+
+> **259. The best-documented place is not always the best-scoring one, and that
+> asymmetry is itself information.** **Koo has five Indonesian outlets and a
+> presidential anecdote; Inoli, scored 16.5, has one English paragraph and no
+> Indonesian coverage at all.** ⭐ **When the lower-scoring neighbour is far
+> better evidenced, the higher score is the one to doubt.**

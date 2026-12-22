@@ -76,6 +76,67 @@ are the two that may not be swimmable.**
 
 ---
 
+# ⭐⭐ "WILL IT BE REPETITIVE?" — RESEARCHED, PASS 305
+
+⭐ **Short answer: there is ONE real duplicate, and it is not the one the
+schedule would make you suspect. The other four are four different things.**
+
+## ⭐ The six sorted by WHAT YOU ACTUALLY DO
+
+| | The experience | |
+|---|---|---|
+| 🔴 **`Gua Koo`** | **Steep descent inside a cave → a blue pool** | 🔴 **DUPLICATE** |
+| 🔴 **`Gua Inoli`** | **Steep descent inside a cave → a blue pool** | 🔴 **DUPLICATE** |
+| ⭐ **`Gua Maobu`** | **An OPEN-AIR karst basin ringed by dry cliffs. 8 m deep. You jump in** | ✅ distinct |
+| ⭐ **`Gua Kotaeono`** | **A cleft between cliffs with a SUBMERGED MOUTH. You snorkel a tunnel to the sea** | ✅ distinct |
+| ⭐ **`Gua Bidadari`** | **A shallow 2 m pool under a HOLE IN THE ROOF. Wade, not swim** | ✅ distinct |
+| ⚠️ **`Gua Laumehe`** | **86 m of DRY passage with stalactites. Helmets. Possibly no water at all** | ✅ distinct |
+
+🔴 **Koo and Inoli are the same thing, and the sources know it — Inoli is
+described as *"even more blue than Koo."* You do not compare two places like
+that unless they are the same kind of place.**
+
+## 🔴 BUT DO NOT CUT EITHER OF THOSE TWO — cut `Laumehe`
+
+⭐⭐ **Because the duplication cancels itself:**
+
+| | |
+|---|---|
+| 🔴 **`Gua Koo` is NOT a swim** | **Bathing and washing are forbidden — *"ada aturan ketat… larangan mandi, mencuci"*, confirmed across several Indonesian outlets.** ⭐ **So it does not repeat Inoli's swim. It is a look at a thing you then go and swim in a better version of** |
+| ⭐⭐ **And it has things Inoli has not** | **TWO pools side by side — *"bentuknya mirip paru-paru manusia jika dilihat dari atas"*, shaped like a pair of lungs from above.** **Stalactites.** **A hiding place for fighters in the colonial war.** **Reportedly opened by President B. J. Habibie** |
+| 🔴 **And Koo is BETTER EVIDENCED than Inoli** | ⚠️ **`Gua Inoli` has NO Indonesian description anywhere — it appears only as a NAME in lists of Buton Tengah caves.** **The 16.5, the highest score in this day, rests entirely on one English blogger's paragraph** |
+
+⭐⭐ **So the one to cut, if you cut one, is `GUA LAUMEHE`:** **it is the only one
+that may have no water, it is ticketed at Rp 25,000 with helmets and a metal
+walkway, it is not in the catalogue, and it is the biggest driving detour in the
+day** *(35 min out to Wantopi, then 50 min on to Gu — against a direct Lalibo →
+Gu run)*. 🔴 **Cutting it saves roughly 70 minutes and loses the only one nobody
+can confirm is wet.**
+
+⭐ **Keep it only if you want one piece of proper dry caving for variety — which
+is a real reason, just not a water reason.**
+
+## 🔴 A CONFLICT THAT COULD RESTRUCTURE THE WHOLE DAY
+
+**Two Indonesian sources disagree about `Gua Koo`'s light, and they disagree
+flatly:**
+
+| | |
+|---|---|
+| 🔴 **"Morning"** | ***"Saat siang hari air gua ini terlihat gelap… sebaiknya di pagi hari"*** — at midday the water looks DARK |
+| 🔴 **"Midday"** | **The colour changes *"saat matahari tepat berada di atas gua"* — when the sun is directly above the cave** |
+
+⚠️ **Both are about a hole in the roof; they cannot both be right.** ⭐ **This day
+is built on the MORNING reading, which is why it starts at 06:00.** 🔴 **If midday
+is correct, Koo and Bidadari want the same hour 40 km apart and the two-day split
+becomes the only sensible answer.** **Worth one question to a Buteng driver
+before you commit to a 06:00 start.**
+
+⚠️ **Depth is also contested: one source says 3–8 m, another 30 m.** ⭐ **Moot
+while you cannot get in.**
+
+---
+
 # ⭐⭐ THE DAY
 
 ⭐ **Furthest first, working back towards base: Mawasangka Tengah → Mawasangka
