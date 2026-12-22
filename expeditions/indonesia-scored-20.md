@@ -20685,3 +20685,65 @@ are worth the walk, but "twelve waters" is twelve places, not twelve swims.**
 
 **`MUNA-YOUR-LIST.md` corrected throughout. 181 at 15+ · Sulawesi 52. No row
 changed.**
+
+---
+
+## PASS 266 — ⭐ HE BUILT THE LOHIA DAY HIMSELF. FOUR OF HIS FIGURES BEAT MINE. ONE VOIDS THE DAY.
+
+Zac came back with a **23-block minute-by-minute Lohia day** and asked if it is
+right. 📁 **`expeditions/LOHIA-DAY-AUDIT.md`.**
+
+### 🔴 THE ONE THAT KILLS IT: he has the tunnel at MID-TIDE
+
+> ***"Terowongan tersebut hanya dapat dilalui saat air laut sedang SURUT. Karena
+> itu, jadwal kunjungan sebaiknya disesuaikan dengan tabel pasang surut."***
+
+🔴 **LOW tide, explicitly, and the first-hand account went at low tide and said
+*"otherwise I'm not sure if this is even possible."*** **Two independent sources,
+neither saying mid.** ⚠️ **And the 09:45–10:15 slot has no date behind it, so the
+whole day pivots on a 30-minute window nobody has checked against BMKG.**
+
+### ⭐⭐ FOUR THINGS HE FOUND THAT I HAD NOT
+
+| | |
+|---|---|
+| ⭐⭐ **SUPs ARE REAL AT NAPABALE — I doubted them and was wrong** | `Tribunnewssultra`: **paddle board Rp 30–40,000 per 30 min** *(Rp 50,000/hour)*, ⭐ **life jacket and waterproof phone pouch included**; **kayaks Rp 30,000/30 min**; **a drone-documentation package at Rp 100,000.** **A *wahana baru* at the lake** |
+| ⭐ **"30-metre tunnel"** | **The majority reading — 30 m long, 9 m wide.** 🔴 **I had been carrying "more than 40 m" for four passes. His figure is better** |
+| ⭐ **The ocean-side white sand is real** | Sources describe **boat passage to the *pasir putih* in SELAT BUTON, ~Rp 50,000** — ⭐ **almost certainly his "Wandala"** |
+| ⭐⭐ **IN through the tunnel, OUT at the road** | ⭐ **The cleverest thing in the plan and nothing in this file had thought of it: a rising tide cannot strand you, because the inner lagoon has the car park on it** |
+
+**Also exact:** Raha → Lohia **15 km / 20–30 min** · **rash guard with ZERO
+sunscreen** *(correct jellyfish protocol, worked out himself)* · **midday sun for
+the swim** · **2 L pp, packed lunch, no shade at the trailhead.** ⭐ **And 45
+minutes for the hike is a sensible middle between the first-hand "~15 minutes"
+and the Indonesian "2 km of dense forest and steep slopes."**
+
+> **196. When he does the work himself, audit it against the sources, not against
+> my own draft.** ⭐ **Four of his figures beat mine.** 🔴 **And one is wrong in a
+> way that voids the day, which is exactly what an audit is for.**
+
+### ⚠️ The rest, ranked
+
+🔴 **No fees budgeted** — Napabale Rp 5–10k + parking · **the tunnel Rp 50,000** ·
+**SUP Rp 30–40k per board per 30 min** · boat round the lake Rp 100,000 · the
+Selat Buton run ~Rp 50,000 · 🔴 **the jellyfish lake Rp 10,000 to enter or
+Rp 35,000 to swim.** ⭐ **He budgets only the captain and the guide — call it
+Rp 400,000 in small notes for three.**
+
+⚠️ **"Wandala" is in no Indonesian source** — **ask for *pasir putih*, not the
+name.** *(A third name, `Teluk Muna`, appears adjacent to the lake, 15 min by
+katinting from Pelabuhan Raha.)* · ⚠️ **"Golden jellyfish" is imported** — sources
+say **two species, stingless**, and *Mastigias* is the Palau animal · ⚠️ **the
+published rules are no jumping in and no touching** · ⚠️ **the 20–25 min coastal
+boat leg is unsourced** · 🔴 **zero buffer in 23 back-to-back blocks** ·
+🔴 **and as written it cannot be Day 6** — it ends at the Raha hotel 16:15 and
+**Day 6 must catch the 14:30 to Kendari.** ⭐ **He calls it "Day 1", so Lohia may
+be moving to the front.**
+
+### What I would change, and only this
+
+**① Put a date on it and build outward from BMKG's low water. ② Add 45 minutes of
+slack. ③ Rp 400,000 in small notes. ④ Ask for *pasir putih*.**
+**Everything else stands.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
