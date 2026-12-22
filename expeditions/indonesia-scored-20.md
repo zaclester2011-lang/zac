@@ -22240,3 +22240,89 @@ research pass that reads arbitrary pages will meet this again.**
 > coincidence.** ⭐ **A mapping is a judgement like any other and must say what
 > would falsify it — here, that any of the other four sinkholes also sits about
 > 300 m from the bathing place.**
+
+---
+
+## PASS 294 — 🔴 THERE ARE **TWO** MOKO CLUSTERS ON MUNA, 33 KM APART
+
+Zac: *"how many mokos in the area r there."*
+
+🔴 **The "fourth Moko" is not in the area at all.** **`Danau Moko Kawu-kawu Kecil`
+pins to −4.93286, 122.75971 — Desa Lakarinta, Kecamatan LOHIA.** ⭐ **That is
+`Pantai Meleura`'s village, and its register page lists Meleura, Puncak Masalili
+and Tanjung Labora as its neighbours — the LOHIA and MASALILI days, not this
+one.**
+
+### ⭐⭐ The two clusters, measured
+
+| | From Raha | |
+|---|---:|---|
+| **TONGKUNO — the Moko day** | | **span 1.18 km** |
+| `Permandian Moko` *(= "Moko 1", 13.5)* | 40.0 km | |
+| `Danau Moko Morete` *(= register's Moko 3, 16)* | 39.7 km | |
+| `Danau Moko Panjang` *(= "Moko 2", 15.5)* | 38.8 km | |
+| **LOHIA — a different cluster** | | **4.3 km apart** |
+| `Danau Mokolatu` *(Desa Lohia)* | 7.1 km | ⭐ **1.8 km from Napabale** |
+| `Danau Moko Kawu-kawu Kecil` *(Desa Lakarinta)* | 11.2 km | ⭐ **2.5 km from Napabale** |
+
+**The clusters are 33 km apart.**
+
+### ⭐⭐ And it resolves the tunnel claim
+
+**A source says *"terdapat terowongan yang menghubungkan danau dengan Pantai
+Napabale"* — a tunnel connecting the lake to Pantai Napabale.** 🔴 **Impossible for
+Tongkuno: Napabale is 30+ km away.** ⭐⭐ **But the Lohia mokos are 1.8 and 2.5 km
+from Napabale, and Napabale is itself tunnel-connected to the sea.** **So the
+tunnel claim attaches to a LOHIA moko and has been propagating onto the Tongkuno
+ones.**
+
+⭐ **Pass 292 logged `Danau Mokolatu` as "a name collision, NOT one of the Mokos."
+Half right.** **It is not in this day — but it IS a moko, in a second cluster, and
+calling it a collision was the wrong reason for the right conclusion.**
+
+### ⭐ The count
+
+| | |
+|---|---:|
+| **Tongkuno, pinned and in the day** | ⭐ **3** |
+| **Tongkuno, claimed to exist** *(Hipwee, "only one often visited")* | **~7** |
+| **Lohia, pinned** | **2** |
+| ⭐ **Individually identified, both clusters** | ⭐ **5** |
+| **Named but not a water** | `Moko Lebar` — an adjective *(pass 293)* |
+
+⭐⭐ ***Kecil* means SMALL — so a `Danau Moko Kawu-kawu BESAR` should exist.** **Never
+searched. A sixth by implication.**
+
+### ⚠️ Two names dropped as unreliable
+
+**A search result offered `Danau Wakumoro` and `Danau Kandawuhano Ndoke` as
+Tongkuno lakes.** 🔴 **Wakumoro is a village in Kecamatan PARIGI, and what is there
+is a spring-fed pool, `Fotuno Rete` — not a lake and not Tongkuno.**
+**`Kandawuhano Ndoke` returns nothing anywhere.** ⭐ **Both dropped; neither is
+evidence of a Tongkuno lake.** ⚠️ **`Fotuno Rete` is a real unscored lead though —
+*"airnya sangat biru"*, Parigi, never looked at.**
+
+### ⭐ A third source puts Moko 1 first
+
+***"Di antara tiga Danau Moko yang berdekatan, Danau Moko 1 adalah danau yang
+paling bagus."*** ⭐ **Three Indonesian sources now rank the bathing lake best,
+against the English blog that ranks it last.** **Pass 291's withdrawal was
+right.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **232. "In the area" is a question about coordinates, not about names.** **The
+> fourth Moko shared a name, a regency and a register with the other three and
+> sat 33 km away beside a different day's stops.** ⭐ **Pin a candidate before
+> counting it into a cluster — the name is what made it look adjacent.**
+
+> **233. A fact that is impossible where you filed it may be true where it came
+> from.** **The Napabale tunnel is nonsense for Tongkuno and sits 1.8 km from a
+> Lohia moko.** ⭐ **When a detail cannot be true of the place you have attached
+> it to, look for the place it IS true of before discarding it — a wrong fact and
+> a misfiled one look identical.**
+
+> **234. A diminutive in a name implies its opposite exists.** ***Kawu-kawu
+> Kecil* is small, so there should be a *Besar*.** ⭐ **Read the adjectives in a
+> register entry as leads: *kecil*, *besar*, *panjang*, *lebar* each assert a
+> sibling.**
