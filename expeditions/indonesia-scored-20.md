@@ -21971,3 +21971,106 @@ regardless.**
 > the paragraph on how to take the hit instead.**
 
 **181 at 15+ · Sulawesi 52. No row changed — no water in this day.**
+
+---
+
+## PASS 291 — 🔴 THE MOKO DAY, AND TWO FINDINGS THAT BROKE MY OWN DRAFT
+
+Zac: *"lets do moko."*
+
+### ⭐⭐ PINNED: `Danau Moko 3` at −5.17109, 122.58341
+
+**Sisparnas** *(Kementerian Pariwisata register, `/p/102679`, marked "Diverifikasi
+Dinas Pariwisata")* — **Desa Oempu, Kec. Tongkuno.** ⭐ **The second hard pin in the
+file after Labengki.** **39.6 km straight-line from Raha, which CORROBORATES the
+catalogue's 69 km by road** *(1.74× detour factor, 34 km/h average — high, but a
+regency road going round, not through)*. ⭐ **Checked BEFORE building the day,
+because four hours of driving is most of it, and it held.**
+
+**Register fields: Pusat Informasi Ada · Tempat Ibadah Ada · *Paket Wisata Ada* ·
+0 public toilets · no evacuation route · no visitor insurance · activity
+"Pemandian Alam".** ⚠️ **"Paket Wisata: Ada" is a trajectory signal.** ⭐ **And
+"Pemandian Alam" is the register agreeing it is swimmable.**
+
+### 🔴 FINDING ONE: the turtle. There were two, and tourists killed one
+
+> ***"Dahulu danau ini memiliki 2 penyu namun 1 telah mati karena sering di
+> sentuh oleh para wisatawan."***
+
+🔴 **The draft told him to tap the water and bring the turtle up, and said nothing
+about this.** ⭐ **The tapping stays — it is a real local custom in several
+sources. "Do not touch" is now in the day in red, twice.**
+
+### 🔴 FINDING TWO: the Indonesian sources rank the three lakes the OTHER way
+
+**Indonesian sources report `Moko 1` as the clearest and most beautiful of the
+three and the one actually used for swimming. The catalogue has it at 13.5 and
+`Moko 3` at 16.** ⚠️ **Via search summary, not read first-hand — a flag, not a
+fact.**
+
+⭐ **They are measuring different things, and that is the resolution:**
+
+| | Ranked on | Verdict |
+|---|---|---|
+| The English blog *(Zac's source)* | trash, development, crowds — **Discovery** | #3, #2, then #1 |
+| The Indonesian corpus | clarity, swimmability — **Colour** | **#1** |
+
+🔴 **So the 16 survives and a sentence of mine does not.** **The draft called #3
+*"the best water on Muna"* — that rested on one blogger's *"so blue"* and
+*"pristine"* against a larger corpus saying #1 is clearest.** ⭐ **Withdrawn. #3's
+16 is a Discovery score. The day now gives BOTH contested lakes good light rather
+than picking between them** — #2 first *(colour unevidenced in either language,
+so light matters least)*, **#1 at 11:45–13:15** *(peak, plus the ladders, the
+turtle and the only people to ask about crocodiles)*, **#3 at 14:00** — and lunch
+is designated as the half hour to surrender if #3 is obviously the better water
+on sight.
+
+### ⭐ The gate question, asked
+
+**No crocodile report at Walengkabola or Tongkuno.** **The nearest attack is
+Desa Labokolo, Kec. Tiworo Tengah — MUNA BARAT, a different corner, a mangrove
+river mouth** *(the exact mechanism the Raja Ampat tourism department named)*.
+⭐ **Still to be asked at #1, where the locals are: rule 81, same island as the
+forbidden `Danau Fotu`.**
+
+### ⭐ Two things the register turned up that nobody asked for
+
+🔴 **A FOURTH MOKO: `Danau Moko Kawu-kawu Kecil`** *(Sisparnas `/p/102668`)*.
+**He asked for "all three Mokos" and nothing in the file knew there was a
+fourth.** **Not researched, not scored, not in the day — logged as a lead and put
+to him.**
+
+⚠️ **`Danau Mokolatu`** *(Sisparnas `/p/102665`)* — **Desa Lohia, Kec. Lohia,
+−4.89463, 122.75282, 7 km from Raha.** 🔴 **NOT one of the Mokos: it is in the
+LOHIA day's kecamatan, 40+ km away.** ⭐ **Logged so a later pass cannot merge it
+with these three.**
+
+### ⚠️ The size question, asked this time without being made to
+
+**The only area figure anywhere is ~600 m², about 25 m square.** ⭐ **Rule 217 was
+written three passes ago off exactly this mistake at Metanduno, so it was asked
+up front — and the answer is different: water holds time in a way a cave wall
+does not.** **Five hours stands, with the honest caveat in the document that the
+third hour is swimming for its own sake, and a stated fallback: drop #2, home by
+16:15.**
+
+**Verified: 13 blocks, no gaps, 07:45 → 17:15 exact. Scores checked against the
+live CSV. 181 at 15+ · Sulawesi 52. No row changed.**
+
+> **223. Verify the travel figure the day is mostly made of, before building the
+> day on it.** **Four of this day's nine and a half hours are driving.** ⭐ **The
+> pin confirmed it — but the point is that it was checked first, when it could
+> still have changed the shape, rather than after the blocks were written.**
+
+> **224. When two source corpora rank the same places in opposite orders, they
+> are usually scoring different columns.** **The English travel web ranked the
+> Mokos on trash and development; the Indonesian web ranked them on clarity.**
+> ⭐ **Neither is wrong and the scores survive — but a sentence claiming the
+> Discovery winner is also the best WATER does not.** **Check which column a
+> ranking is really about before repeating it.**
+
+> **225. A custom that is safe to perform is not automatically safe to extend.**
+> **Tapping the water to call the turtle is harmless and widely reported.
+> Touching him killed the other one.** ⭐ **When a source describes an
+> interaction with an animal, look for what the interaction has already cost
+> before putting it in an itinerary.**
