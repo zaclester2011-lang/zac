@@ -1,12 +1,13 @@
-# Liang Metanduno, Liang Kabori and the Masalili bridge
+# Liang Metanduno, Liang Kabori and Puncak Kars Masalili
 
-**Two caves and the bridge. 08:00 out, 17:30 back at the hotel — exact.**
+**Two caves, a suspension bridge and a two-line flying fox. 08:00 out, 17:30 back
+at the hotel — exact.**
 🔴 **No water in this day at all** — ⭐ **which is the point: after Randano's 3 h 30
 on foot and Moko's four hours of driving, this is the rest day in disguise.**
 
 | | |
 |---|---|
-| **`Jembatan Gantung Puncak Kars Masalili`** | Desa Masalili, Kec. Kontunaga · **~40 min from Raha** — **the far stop, done first** |
+| **`Puncak Kars Masalili`** | Desa Masalili, Kec. Kontunaga · **~40 min from Raha** — **the far stop, done first.** ⭐ **A suspension bridge AND a two-line flying fox** · **open 24 h** |
 | **`Liang Metanduno` + `Liang Kabori`** | Desa Liangkabori, Kec. Lohia · **~25 min from Raha**, so it sits between Masalili and home |
 
 ⭐ **Same road** — *"dari poros Mabolu–Kontunaga"*. **Bridge first on your
@@ -36,8 +37,11 @@ which is why the access is controlled.
 | **08:00 – 08:15** | **Hotel pickup in Raha.** 🔴 **No swim kit.** ⭐ **A TORCH EACH — the paintings are in the dark** |
 | **08:15 – 08:30** | **Minimart.** Packed lunch, snacks, **2 L of water per person** ⭐ *(no hiking today)* |
 | **08:30 – 09:10** | **Drive Raha → Desa Masalili** *(~40 min)* |
-| ⭐⭐ **09:10 – 11:10** | **`JEMBATAN GANTUNG PUNCAK KARS MASALILI` — two full hours.** **A wooden suspension bridge between TWO KARST PEAKS more than 40 m apart**, the peaks themselves *"setinggi hampir 40 meter."* |
-| | ⭐ **WHAT TO DO: cross it, and stand on BOTH summits.** ⭐ **09:10 is why the order changed — two 40-metre karst peaks in the cool is a climb; at 14:00 it is a slog** |
+| ⭐⭐ **09:10 – 11:10** | **`PUNCAK KARS MASALILI` — two full hours, and they are now properly filled.** |
+| | ⭐⭐ **① THE SUSPENSION BRIDGE.** **A wooden bridge joining two hills, given as 36 m HIGH** *(and the peaks as "setinggi hampir 40 meter" — sources vary, but it is high)*. **Cross it, and stand on BOTH summits** |
+| | ⭐⭐ **② THE FLYING FOX — TWO LINES, 80 M AND 100 M.** 🔴 **Zac found this and the file did not have it.** ⭐ **Do both.** **This is the first thing on Muna that is an ACTIVITY rather than a water body or a wall — *something to do when you get there*, which is the DNA's own test** |
+| | ⭐ **09:10 is why the order changed** — **a climb and two zip lines in the cool beat the same thing at 14:00** — ⭐ **and if there is ever a queue, being first matters.** ⚠️ **Open 24 hours, so no closing-time risk** |
+| | ⚠️ **Fees are charged separately and the sources are 4–7 years old:** **entry ~Rp 5,000 pp · the bridge Rp 10,000–25,000 pp · the flying fox Rp 15,000–20,000 pp.** ⭐ **Ask on arrival; and ask whether the flying fox is still running** |
 | ⭐ **11:10 – 12:00** | **`Tenun Masalili`** — **the weaving village.** **Bank Indonesia Sultra has been pushing it alongside the Liang Kabori site** |
 
 ## Midday — across to the caves

@@ -21628,3 +21628,46 @@ Patani · 15:45–17:05 permission to stay, not an obligation.**
 | ⭐⭐ **NATIONAL heritage status** | **The Kementerian Kebudayaan has designated the Liangkabori–Metanduno complex a *Situs Cagar Budaya Peringkat Nasional*.** ⭐ **Which explains the access restriction** — **and is a crowd signal on the Desa Labengki ADWI reasoning** |
 
 **181 at 15+ · Sulawesi 52. No row changed — none of these holds water.**
+
+---
+
+## PASS 284 — ⭐⭐ HE IS RIGHT: THERE IS A FLYING FOX, AND IT HAS TWO LINES
+
+Zac: *"it looks like u can do ziplining across the bridge at a different
+section."*
+
+### ⭐⭐ Confirmed, and the file did not have it
+
+| | |
+|---|---|
+| ⭐⭐ **Flying fox** | **TWO ROUTES — an 80-metre line and a 100-metre line.** **Rp 15,000 pp** *(one source Rp 20,000)*. ⭐ **His "different section" is exactly right: the zip lines are separate from the bridge span** |
+| **The suspension bridge** | **Given as 36 m HIGH, joining two hills.** **Rp 25,000 pp** *(one source Rp 10,000)* |
+| **Entry** | **~Rp 5,000 pp** · ⭐ **OPEN 24 HOURS — no closing-time risk** |
+| ⚠️ **Age of the data** | **The articles are 1,400–2,700 days old — four to seven years.** ⭐ **Ask whether the flying fox is still running** |
+
+### ⭐⭐ What it does to the day
+
+🔴 **The two-hour bridge block was the one block in the plan I could not justify
+by content. Now I can.** ⭐ **Cross the bridge, both summits, AND two zip lines.**
+
+⭐⭐ **And it is the first thing on Muna that is an ACTIVITY rather than a water
+body or a wall** — ***"something to do when you get there rather than something to
+look at"*** **is the DNA's own test, and this is the only item on the island that
+passes it without being a swim.**
+
+⭐ **It also strengthens the bridge-first order again:** **a climb and two zip
+lines in the cool beat the same thing at 14:00**, **and if there is ever a queue,
+being first matters.**
+
+> **215. The adventure gets written down as a fact, not a number — but it still
+> has to be FOUND.** ⭐ **CLAUDE.md forbids an Adventure column and says the
+> adventure goes in the description instead.** 🔴 **Eight passes described this
+> place as "a bridge between two peaks" and none asked what you can DO there.**
+> **The rule says write it down; it does not excuse not looking.**
+
+⚠️ **One correction carried:** **the file said *"two karst peaks more than 40 m
+apart, peaks nearly 40 m high."*** **A source now gives the bridge as 36 m
+HIGH.** ⭐ **Sources vary and it is high either way — recorded, not resolved.**
+
+**181 at 15+ · Sulawesi 52. No row changed — no water, no score, by the Puncak
+Kayangan ruling.** ⭐ **`METANDUNO-DAY-FINAL.md` still lands exactly on 17:30.**
