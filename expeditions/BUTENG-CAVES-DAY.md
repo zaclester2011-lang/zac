@@ -76,6 +76,29 @@ back to a 15:45 finish and costs nothing but the decision.**
 
 ---
 
+# ⭐ IS THE DAY REPETITIVE? **NO**
+
+⭐⭐ **Sorted on the VERB, there are five different ones, and your two structural
+points are both right.**
+
+| | | What you DO |
+|---|---|---|
+| **①** | **`BIDADARI`** | ⭐ **WADE** — 2 m under a hole in the roof |
+| **②** | **`LAUMEHE`** | ⭐⭐ **WALK, DRY, UNDERGROUND** — 83 steps up, 73 down, 400 m of lit passage, stalactites, rock art. **No water at all** |
+| **③** | **`MAOBU`** | ⭐⭐ **JUMP** — 8 m, open air, ringed by dry cliffs |
+| **④** | *(`KOO`)* | **LOOK** — down a 30 m shaft. **The only one you cannot enter** |
+| **⑤** | **`INOLI`** | ⭐⭐ **HIKE, DESCEND, SWIM** — 2 km of rainforest each way, three hours |
+
+🔴 **The only pair that could read as a repeat is Bidadari and Maobu — both blue
+water in a karst hole.** ⭐⭐ **And you have put the DRY cave between them, which
+is exactly what stops it.**
+
+⭐ **Inoli last is the other half of it: three hours against forty-to-sixty
+minutes, so the day is four short, varied stops and then one long expedition.**
+**Nothing in it feels like the thing before it.**
+
+---
+
 # ⭐⭐ THE DAY
 
 | | |

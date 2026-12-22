@@ -23473,3 +23473,34 @@ could change this is whether the morning ran to time.**
 > three turns of it.** ⭐ **He then asked for a verdict in one word, which is a
 > message about format as much as content. Lead with the word; the reasoning is
 > a line or two underneath, not a case.**
+
+---
+
+## PASS 314 — 🔴 IS THE BUTENG DAY REPETITIVE? **NO**
+
+Zac: *"is it the day too repetetive yes or no… laumehe being completely
+different and inoli hike splits it up a lot."*
+
+⭐⭐ **Both his structural points check out. Sorted on the VERB (rule 257) there
+are five different ones:**
+
+| | | The verb |
+|---|---|---|
+| ① | `BIDADARI` | **WADE** — 2 m under a roof hole |
+| ② | `LAUMEHE` | ⭐⭐ **WALK, DRY, UNDERGROUND** — 400 m of lit passage, stalactites, rock art, no water |
+| ③ | `MAOBU` | **JUMP** — 8 m, open air |
+| ④ | *(`KOO`)* | **LOOK** — the only one you cannot enter |
+| ⑤ | `INOLI` | ⭐⭐ **HIKE, DESCEND, SWIM** — 2 km rainforest, three hours |
+
+🔴 **The only pair that could repeat is Bidadari and Maobu, both blue water in a
+karst hole** — ⭐⭐ **and he has put the DRY cave between them, which is precisely
+what breaks it.** ⭐ **Inoli last does the rest: three hours against forty-to-sixty
+minutes, so it is four short varied stops and then one expedition.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **279. When he proposes the reason as well as the question, audit the reason
+> and say whether it holds.** **"Laumehe is completely different" and "Inoli
+> splits it up" are both structurally true, and saying so is more useful than
+> re-deriving the answer from scratch.** ⭐ **Confirming his mechanism teaches the
+> next decision; confirming only his conclusion does not.**
