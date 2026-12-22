@@ -23814,3 +23814,50 @@ moved. 181 at 15+ · Sulawesi 52.**
 > + 15 out" is one he can argue with.** ⭐ **Four of this file's sizing errors
 > would have been visible immediately if the block had been itemised when it was
 > written.**
+
+---
+
+## PASS 321 — ⭐ THE DAYS MERGED, AND LOHIA TURNS OUT NEVER TO HAVE BEEN WRITTEN
+
+Zac: *"merge them please."*
+
+📁 **`expeditions/MUNA-FIVE-DAYS-MERGED.md`** — **every finished day in one file,
+north to south down Muna, ending at Buton Tengah for the Wamengkoli ferry.**
+**Schedules lifted verbatim and re-verified for gaps on extraction.**
+
+| | | Out | Back |
+|---|---|---|---|
+| **DAY 2** | Masalili + Metanduno | 10:45 | 17:15 |
+| **DAY 3** | Randano Ghaghe | 08:30 | 17:15 |
+| **DAY 4** | The six Mokos + Pantai Morano | 07:45 | 17:20 |
+| **DAY 5** | Buton Tengah | 06:40 | 17:20 |
+
+### 🔴🔴 DAY 1 IS MISSING, AND THE MERGE IS HOW IT WAS FOUND
+
+**`LOHIA-DAY-PLAN-NOTES.md` is an AUDIT, not a day.** **It holds three layers —
+my proposed fix, his version 2, and the no-guide decision — and NO single
+authoritative schedule.** 🔴 **The first merge attempt pulled the "revised
+sequence" table, which predates both his v2 and the guide decision, and would
+have handed him a superseded draft formatted as final.**
+
+⭐ **Caught on a sanity check: the extracted Day 1 started at 07:15 where an
+earlier scan of the same file had shown 08:30. Two different start times from
+one file is two different schedules in it.**
+
+⭐ **Left out deliberately, with what IS settled listed in its place:** **one loop
+not three out-and-backs · the tide-dependent 40 m tunnel with a CONTESTED tide
+state · Napabale, the *pasir putih* on Selat Buton, `Liwu Wandala`, the
+jellyfish lake at two hours · no guide · the hike contested between "~15
+minutes" and "2 km of dense forest".**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **292. Merging is an audit.** **Four days merged cleanly and the fifth turned
+> out not to exist — six passes of Lohia work left notes ABOUT a day rather than
+> a day.** ⭐ **Collecting finished work into one place is the cheapest way to
+> find out which of it is not finished.**
+
+> **293. If one file yields two different start times, it contains two
+> different plans.** **The check that caught this was comparing a number against
+> an earlier scan of the same file, not reading the file.** ⭐ **When extracting
+> a schedule programmatically, assert that the document holds exactly one.**
