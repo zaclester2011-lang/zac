@@ -21853,3 +21853,59 @@ Zac: *"do the times of the bridge and zipline separate."*
 > block.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 289 — 🔴 HE CUT THE BRIDGE FROM 75 TO 30 AND HE IS RIGHT
+
+Zac: *"why do we need 75 mins on a bridge is say 30 minutes then do each run of
+the zipline twice."*
+
+🔴 **The 75 minutes was not a sourced figure.** **Pass 286 fixed the morning block
+at 2 h 30 before anything in it had been costed, and pass 288 then split that
+block into parts that happened to add up to it — so the bridge was given 75
+minutes because 150 − 15 − 45 − 15 = 75, not because a 36-metre crossing between
+two hills takes that long.** ⭐ **The caves were sized by asking how big the rooms
+are; the bridge never got the same question.**
+
+### ⭐ What the four runs actually cost
+
+| | |
+|---|---|
+| Harness and brief | 5 |
+| Line A — 80 m, run 1, + walk back up | 5 + 10 |
+| Line A — run 2, + walk back up | 5 + 10 |
+| Line B — 100 m, run 1, + walk back up | 5 + 10 |
+| Line B — run 2, + walk out | 5 + 5 |
+| ⭐ **Total** | ⭐ **60 min** |
+
+### ⭐ The trade
+
+**Bridge 75 → 30 frees 45. The flying fox takes 15 of it to go from two runs to
+four. The other 30 comes off the day.**
+
+| | Pass 288 | ⭐ **Pass 289** |
+|---|---|---|
+| Bridge + both summits | 75 | ⭐ **30** |
+| Flying fox | 45 *(2 runs)* | ⭐ **60 *(4 runs)*** |
+| Finish | 16:15 | ⭐ **15:45** |
+
+**Verified: 16 timed blocks, no gaps or overlaps, 09:15 → 15:45 exact.**
+
+🔴 **The freed time deliberately did NOT become a later start.** **A 10:00 pickup
+would put the bridge at 10:45–11:15 and four runs at 11:15–12:15 — solar noon is
+11:45 and both summits and both lines are exposed karst with no shade.**
+
+> **219. A block sized before its contents are costed will have its contents
+> sized to fit it.** **Pass 286 set 2 h 30, pass 288 split it, and the split
+> inherited a total nobody had checked — so one item silently absorbed the
+> remainder.** ⭐ **Cost every item independently FIRST, then add them up and let
+> the block be whatever that comes to.** **The caves got this treatment and came
+> down by 75 minutes; the bridge did not and was 45 minutes over.**
+
+> **220. The second run is cheaper than the first.** **Going from two zip-line
+> runs to four costs 15 minutes, not another 45 — the harnessing, the briefing
+> and the queue are paid once.** ⭐ **When he asks to repeat something, price the
+> repeat, not the activity.**
+
+**181 at 15+ · Sulawesi 52. No row changed — no water in this day.**
