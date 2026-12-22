@@ -1,17 +1,25 @@
-# Muna — your fourteen, designed into days
+# Muna — your fourteen in SIX days, and why five is not a thing
 
 **Your list:** Inoli · Maobu · Koo · Kotaeono · Bidadari · Laumehe · Napabale ·
 Liwu Wandala · the jellyfish lake · Metanduno · all three Mokos · Randano Ghaghe
 · the bridge.
 
-✅ **DECIDED, pass 263: SIX DAYS — Danau Biru stays.** ⭐ **Days 1–6 are the trip
-and deliver ELEVEN of the fourteen.** 🔴 **Dropped: `Danau Randano Ghaghe` 16.5,
-`Liang Metanduno`, and the Masalili bridge.** **Days 7 and 8 are kept below as
-the record of what two more days would have bought.**
+🔴 **"Condense to five" buys you NOTHING, and that is the whole answer.** **The
+day you would free is Tue 28 — and `Labengki` sails Wed 29 whatever you do.**
+⭐ **There is no prize for finishing early, so the question is only how much fits
+in six.**
+
+✅ **SIX DAYS NOW DELIVERS THIRTEEN OF THE FOURTEEN** — up from eleven, because
+two things changed: ⭐ **`Gua Kotaeono` moves to Friday's arrival afternoon**, and
+⭐ **the bridge AND Metanduno both ride on Monday's drive north.**
+
+🔴 **The one casualty is `Danau Randano Ghaghe` 16.5** — **2 h out and 2 h back in
+the opposite direction from everything else, with forest legs nobody has
+measured.** **It is the only item on your list that cannot share a day with
+anything.**
 
 ⚠️ **Daylight at Raha near the equinox: sunrise ~05:45 · noon ~11:45 · sunset
 ~17:50.** *(Calculated.)*
-
 ---
 
 ## ⭐ THE BIG STRUCTURAL CHANGE: GO IN AT BAUBAU, COME OUT AT RAHA
@@ -62,28 +70,29 @@ saves two days.**
 | **13:30** | Baubau (BUW). ⭐ **Grab and Maxim both work here. BNI ATMs — the last reliable ones** |
 | **14:30** | **Baubau → Wamengkoli, 30 min**, vehicles carried, tickets on the spot |
 | **15:30** | Into Buton Tengah. 🏨 **`Kadena Glamping Dive Resort`** *(south end near Wamengkoli — "pricey by Indonesian standards")* or Lakudo |
-| **16:30** | ⭐ **There is a cave behind the Kadena resort.** Unnamed, and the only Muna site nothing has ever listed. **Look at it** |
+| ⭐ **15:30** | **`Gua Kotaeono` 15** ⚠️ — Desa Rahia, Gu. ⭐ **MOVED HERE from Saturday, and it is why the fourteenth place now fits.** *"Reachable via either the Wamengkoli port or the Raha port"* — so it is the one cave on the road in. **A narrow passage running between cliffs, the mouth BELOW the waterline, a passage through to the sea, clear turquoise, brackish at high water** |
+| | ⭐ **WHAT TO DO:** **swim the passage** · **hire the small boat, Rp 20,000 a head**, through the cleft · **snorkel the submerged mouth.** ⚠️ **Late afternoon in a cleft between cliffs will be dim — if the light has gone, swim it anyway and come back Saturday for the colour** |
+| **17:30** | 🏨 Buton Tengah. ⭐ **And there is an unnamed cave behind the Kadena resort — the only Muna site nothing has ever listed. Look at it** |
 
 ---
 
-## DAY 3 · SAT 25 SEP — ⭐ KECAMATAN GU + MAWASANGKA TIMUR
+## DAY 3 · SAT 25 SEP — ⭐ GU + MAWASANGKA TIMUR
 
-**Three caves, all with water, all short walks. ⭐ The gentlest day of the six.**
+⭐ **Two caves and a short day, on purpose.** **Kotaeono was done on the way in,
+so this is the one day with slack in it.**
 
 | | |
 |---|---|
-| **07:30** | Leave. **Labungkari → Mawasangka is 34–50 km, ~45 min**; Gu is between |
-| ⭐ **08:15** | **`Gua Kotaeono` 15** ⚠️ — Desa Rahia. ⭐ **A narrow passage running between cliffs on both sides, not a round lagoon.** **The cave mouth is BELOW the waterline** and a passage links the lagoon to the sea. **Clear turquoise** across three 2025 outlets · **brackish at high water** |
-| | ⭐ **WHAT TO DO:** **swim the passage** · **hire the small boat, Rp 20,000 a head**, and take it through the cleft · **snorkel the submerged mouth** |
-| **11:00** | Drive on |
-| ⭐ **11:45** | **`Gua Bidadari` 15** ⚠️ — ~20 km from Lakudo, **5 min walk**, a rocky path down. **A dead-end cave with a round pool at the end, ~2 m deep, *"biru jernih"*, and an OPEN CEILING letting the sun in** — ⭐ **the Kuza Cave shape, which anchors Colour 10** |
-| | ⭐ **WHAT TO DO:** **swim it** — it is only 2 m deep, so this is the one the youngest will like best. **Midday, for the shaft of light through the open roof** |
-| **13:30** | Lunch |
+| **08:30** | Leave. **Labungkari → Mawasangka is 34–50 km, ~45 min**; Gu is between |
+| ⭐ **11:00** | **`Gua Bidadari` 15** ⚠️ — ~20 km from Lakudo, **5 min walk**, a rocky path down. **A dead-end cave, a round pool at the end, ~2 m deep, *"biru jernih"*, and an OPEN CEILING letting the sun in** — ⭐ **the Kuza Cave shape, which anchors Colour 10** |
+| | ⭐ **WHAT TO DO: swim it, at midday, for the shaft of light through the open roof.** **2 m deep, so this is the one Jacob will like best** · 🔴 **Village conflicts three ways — Wadiabero, Kolowa or Lalibo. Pin it with the driver** |
+| **13:00** | Lunch |
 | **14:30** | **`Gua Laumehe`** ⚠️ — Desa Wantopi, Mawasangka Timur. **Rp 25,000. Helmets provided.** **A metal walkway and stairs to ~86 m in**, stalactites and stalagmites *"still growing"*, **torch needed**, and the walkway **dead-ends before the cave does** — *"not fully explored yet"* |
-| | ⚠️ **Sources split on whether there is water: some say a dry cave, others a brackish pool. Bring swim kit and expect nothing** |
+| | ⚠️ **Sources split on whether there is water: some say a dry cave, others a brackish pool. Bring swim kit and expect nothing.** ⭐ **Light-independent, which is why it is the late one** |
 | **17:00** | 🏨 Buton Tengah |
 
----
+⭐ **If Friday's light was gone at Kotaeono, the slack in this day is where you go
+back for it.**
 
 ## DAY 4 · SUN 26 SEP — ⭐⭐ MAWASANGKA TENGAH · the best day in the south
 
@@ -109,29 +118,44 @@ brackish and sea-connected.**
 
 ---
 
-## DAY 5 · MON 27 SEP — ⭐ NORTH THROUGH THE ISLAND · the three Mokos
+## DAY 5 · MON 27 SEP — ⭐⭐ NORTH THROUGH THE ISLAND · the Mokos, the bridge and Metanduno
 
-⭐ **Tongkuno is on the way to Raha, so this is a driving day with the best water
-on Muna in the middle of it.**
+⭐⭐ **The day that makes the whole thing fit.** **Tongkuno is on the road from
+Buton Tengah to Raha, and Kontunaga is on the last stretch of it** — so **three
+lakes, a bridge and the oldest art on Earth all ride on one drive.**
+
+🔴 **This is the longest day of the six and it is deliberate** — it is a driving
+day with stops, not a day of walking.
 
 | | |
 |---|---|
-| **06:30** | Leave Buton Tengah ⚠️ **Buton Tengah → Tongkuno is not in any source. Allow 3 h** |
-| **09:30** | Arrive the Moko lakes. 🔴 **Do them in this order, not the signposted one** |
-| **09:45** | **`Danau Moko 2` 15.5** ⚠️ — **300 m from the main lake.** *"A lot more natural"*, no ladders, a rocky path in. ⭐ ***"Almost no trash"*, *"almost totally undeveloped"*, and nobody there.** **First, because its colour is the least evidenced** |
-| ⭐⭐ **11:15** | **`Danau Moko 3` 16** ⚠️ — **5 min on**, bigger, *"surrounded by jungle."* ***"The water is so blue!"* · *"pristine."*** ⭐ **The best water on Muna, and it gets 11:15–13:45, the peak of the light. Two and a half hours** |
-| | ⭐ **WHAT TO DO:** **10–12 m deep and clear enough to swim without goggles** — dive it. **The Mokos are a cave-diving destination**, so there is more under you than you can see |
-| **14:00** | Lunch |
-| **15:00** | **† `Danau Moko` 13.5** ⚠️ *(Moko 1)* — ⭐ **the turtle, Lalah Bento.** *"Tepuk permukaan air tiga kali"* is how the locals call him up. **Park at the water, ladders in and out.** 🔴 **The one everybody uses, and *"an annoying amount of bottles, wrappers, and other plastic trash."*** ⭐ **Last on purpose — the crowd does not matter when you are leaving** |
-| **16:15** | Drive on, **2 h to Raha** |
-| **18:15** | 🏨 Raha *(NES Inn or DJ Hotel)* |
+| **06:00** | Leave Buton Tengah ⚠️ **Buton Tengah → Tongkuno is in no source. Allow 3 h** |
+| **09:00** | The Moko lakes. 🔴 **This order, not the signposted one** |
+| **09:15** | **`Danau Moko 2` 15.5** ⚠️ — **300 m from the main lake**, a rocky path in, no ladders. ⭐ ***"Almost no trash"*, *"almost totally undeveloped"*, nobody there.** **First, because its colour is the least evidenced** |
+| ⭐⭐ **10:30** | **`Danau Moko 3` 16** ⚠️ — **5 min on**, bigger, *"surrounded by jungle."* ***"The water is so blue!"* · *"pristine."*** ⭐ **The best water on Muna, and it gets 10:30–12:45, straddling the peak of the light** |
+| | ⭐ **WHAT TO DO: 10–12 m deep and clear enough to swim without goggles — dive it.** **The Mokos are a cave-diving destination, so there is more under you than you can see** |
+| **12:45** | **† `Danau Moko` 13.5** ⚠️ *(Moko 1)* — ⭐ **the turtle, Lalah Bento.** *"Tepuk permukaan air tiga kali"* is how the locals call him up. **Park at the water, ladders in and out.** 🔴 **The one everybody uses, with *"an annoying amount of bottles, wrappers, and other plastic trash."*** **An hour, and lunch here** |
+| **14:00** | ⭐ **Drive on toward Raha — and the road runs through Kontunaga** |
+| ⭐ **15:30** | **`JEMBATAN GANTUNG PUNCAK KARS MASALILI`** — ⭐ **the one you asked for by name.** **A wooden suspension bridge between TWO KARST PEAKS more than 40 m apart**, the peaks *"setinggi hampir 40 meter."* **Desa Masalili, Kontunaga** |
+| | ⭐ **WHAT TO DO: cross it, and stand on both summits.** 🔴 **No water — it is here because you wanted it, and it earns its hour** · ⭐ *Masalili is the weaving village: `tenun Masalili`* |
+| ⭐ **16:45** | **`Liang Metanduno`** — **5 min walk.** ⭐ **A hand stencil identified as THE OLDEST KNOWN HUMAN ART IN THE WORLD, at least 67,800 years old** *(detik carries the figure in Indonesian too)*. **Horses and other animals. Take a torch** |
+| | ⭐ **`Liang Kabori` is ten minutes further and you did not ask for it** — **the two are the best of SIXTY-SIX in the complex, up from nine at the first survey.** **Twenty minutes if the light holds** |
+| **17:30** | 🏨 Raha *(NES Inn or DJ Hotel)*. **Sunset 17:50** |
+
+🔴 ⚠️ **THE WHOLE DAY RESTS ON ONE UNVERIFIED THING: that Masalili and
+Liangkabori sit on the Tongkuno → Raha approach.** **Liang Kabori is reached
+*"dari poros Mabolu–Kontunaga"* and Masalili is in Kontunaga, and you come north
+through the south-west — so it should hold.** ⭐ **ASK THE DRIVER ON FRIDAY. If it
+does not, the bridge and Metanduno come off and you are back to twelve.**
+
+⚠️ **Arrange Metanduno with the *juru pelihara* from Kendari on Thursday** —
+*"situs ini tidak dijadikan sebagai tempat wisata yang dapat dikunjungi oleh semua
+orang dengan bebas."*
 
 ⚠️ ***"Dikelilingi batu cadas yang tajam dan tidak memiliki area dangkal untuk
-anak-anak"*** — **sharp rock all round and no shallow area for children.**
-⚠️ **The turtles have thinned:** *"dahulu banyak penyu… sekarang sudah jarang
-terlihat."*
-
----
+anak-anak"*** — **sharp rock all round the Mokos and no shallow area for
+children.** ⚠️ **The turtles have thinned:** *"dahulu banyak penyu… sekarang sudah
+jarang terlihat."*
 
 ## DAY 6 · TUE 28 SEP — 🔴 LOHIA · the tide day
 
@@ -159,111 +183,47 @@ the afternoon.** ⭐ *(30 Sep is the new moon, so the range is already building.
 
 ---
 
-## DAY 7 · 🔴 **A DAY THAT DOES NOT EXIST YET** — ⭐⭐ NORTH MUNA · Randano Ghaghe
+## 🔴 THE ONE THAT DOES NOT FIT — `Danau Randano Ghaghe` 16.5 ⚠️
 
-🔴 **Days 7 and 8 have no date, because Wed 29 Sep is the Labengki departure and
-Thu 30 Sep is the new moon.** **These are the two days the gap at the foot is
-about.**
-
-| | |
-|---|---|
-| **06:00** | Leave Raha **with the guide and motorbikes arranged in Raha the night before** |
-| **08:00** | ~2 h to the trailhead |
-| 🔴 **08:30** | **Motorbike through forest, then on foot.** ⚠️ **NO SOURCE GIVES THE LENGTH OF EITHER LEG. This is the one unknown that can ruin a day** |
-| ⭐⭐ **mid-morning** | **`Danau Randano Ghaghe` 16.5** ⚠️ — *"sole of the foot"*, from the shape on Google Maps. **Found by a hiking club in March 2016.** ⭐ ***"Akses menuju danau belum dibuka"*** — the access has never been opened · *"still mostly unknown even to locals"* · ***"a crazy color of green and turquoise."*** **Salty, with a tunnel to the sea** |
-| | ⭐ **WHAT TO DO:** **swim a lake with no path to it.** ⭐ **This is the DNA entry on Muna — nothing built, nothing sold, nobody there, and an arrival that is a motorbike through forest.** 🔴 **Ask the guide about crocodiles: it is brackish and sea-connected** |
-| **~16:00** | 🏨 Raha |
-
----
-
-## DAY 8 · 🔴 **THE SECOND DAY THAT DOES NOT EXIST YET** — ⭐ the Mabolu–Kontunaga road, then out
-
-⭐ **The 14:30 Raha boat buys this whole morning.**
+⭐ **Everything else on your list now rides on a day that was already happening.
+This cannot.**
 
 | | |
 |---|---|
-| **06:30** | Leave Raha on the **poros Mabolu–Kontunaga** |
-| ⭐ **07:15** | **`Jembatan Gantung Puncak Kars Masalili`** — ⭐ **a wooden suspension bridge between TWO KARST PEAKS more than 40 m apart**, the peaks *"setinggi hampir 40 meter."* ~40 min from Raha |
-| | ⭐ **WHAT TO DO: cross it.** **Both summits, and the bridge in the early light.** 🔴 **No water — it is here because you asked, and it earns the morning** · ⭐ *Masalili is the weaving village: `tenun Masalili`* |
-| **09:00** | Back along the road |
-| ⭐ **09:30** | **`Liang Metanduno`** — **5 min walk.** ⭐ **A hand stencil identified as THE OLDEST KNOWN HUMAN ART IN THE WORLD, at least 67,800 years old** *(detik carries the figure in Indonesian too)*. **Horses and other animals. Take a torch** |
-| | ⭐ **`Liang Kabori` is 10 minutes away and you did not ask for it** — **the two are the best of SIXTY-SIX in the complex**, up from nine at the first survey. **It costs twenty minutes** |
-| **11:30** | Back to Raha, lunch |
-| ⏰ **13:45** | Pelabuhan Raha |
-| ⏰ **14:30** | **Sails** *(one source says 14:30, another 16:00 for Raha–Baubau; **Raha–Kendari is 09:00 and 14:30**)* |
-| **~18:00** | Kendari. 🏨 Kendari |
+| **Where** | **North Muna — the opposite direction from Buton Tengah, Tongkuno and Lohia** |
+| **Cost** | **~2 h out, ~2 h back, plus motorbike through forest, plus an unmeasured walk** |
+| 🔴 **Why it cannot share** | **Nothing else on the island is near it.** **It is the only item that needs a day of its own** |
+| ⭐ **What you lose** | *"Sole of the foot"*, found by a hiking club in **March 2016**. ⭐ ***"Akses menuju danau belum dibuka"*** — the access has never been opened · *"still mostly unknown even to locals"* · ***"a crazy color of green and turquoise."*** 🔴 **The purest DNA entry on Muna** |
+| ⚠️ **And the risk it carried** | **No source gives the length of either leg.** ⭐ **It is the one day that could have gone wrong** |
 
-⚠️ **Kabori and Metanduno are probably not open access** — *"situs ini tidak
-dijadikan sebagai tempat wisata yang dapat dikunjungi oleh semua orang dengan
-bebas."* **Arrange it on the first Kendari evening, not on the day.**
+**It stays in the catalogue at 16.5 and comes out of the plan.**
 
----
-
-# ✅ DECIDED — SIX DAYS. DANAU BIRU STAYS.
-
-**Zac, pass 263: *"Keep Danau Biru."*** ⭐ **Settled. Days 1–6 above are the
-trip; days 7 and 8 do not happen.**
-
-## 🔴 What that costs, stated plainly
+# ✅ WHERE IT LANDS
 
 | | |
 |---|---|
-| 🔴 **`Danau Randano Ghaghe` 16.5** ⚠️ | ⭐ **The purest DNA thing on Muna** — access never opened, unknown to locals, *"a crazy color of green and turquoise."* **It also had the one unknown that could have ruined a day** *(nobody publishes the length of its forest legs)*, **so of the three this is the one losing least** |
-| 🔴 ⭐ **The Masalili bridge** | ⚠️ **THIS IS THE ONE YOU ASKED TO ADD BY NAME** — *"yes thats it jembatan pls add it."* **It is 40 minutes beyond Raha on the Mabolu–Kontunaga road and there is no afternoon left that reaches it.** **Flagged because the two decisions were four turns apart** |
-| 🔴 **`Liang Metanduno`** | **The oldest known human art on Earth, 5 minutes' walk.** ⚠️ **But see the rescue below** |
+| ⭐ **Days** | **SIX** — Thu 23 to Tue 28. 🔴 **Five buys nothing: the day you free is Tue 28 and Labengki sails Wed 29 regardless** |
+| ⭐ **Of your fourteen** | **THIRTEEN are in** |
+| 🔴 **Out** | **`Danau Randano Ghaghe` 16.5** — the only one that cannot share a day |
+| ✅ **Danau Biru stays** | **Kolaka is untouched.** ⭐ **The bridge is back in without paying for it** |
 
-## ⭐ One possible rescue — worth one question to a driver
-
-🔴 **`Liang Metanduno` may survive on Monday's drive.** **Liangkabori is 10–17 km
-from Raha on the *poros Mabolu–Kontunaga*, and Monday comes north from Tongkuno
-into Raha.** ⚠️ **Whether Liangkabori sits on that approach is NOT in any
-source.**
-
-**If it does:** shorten Moko 1 by an hour *(it is the 13.5, the busy one)*, leave
-Tongkuno **15:00**, **Metanduno ~16:45** *(5 min walk)*, **Raha 17:30.**
-🔴 **The bridge still cannot be rescued — it is a further 40 minutes out and the
-light goes at 17:50.**
-
-> **192. A decision made four turns after a request can quietly cancel it.**
-> ⭐ **The bridge was added on his instruction at pass 258 and removed by a
-> trade he agreed at pass 263, and nothing in between connected the two.**
-> 🔴 **When a choice drops something the user asked for by name, say so in the
-> same breath as the choice.**
-
-## For the record — where the two days could have come from
-
-
-
-**Eight days were designed. The Muna block is six — Thu 23 to Tue 28 — because
-🔴 Labengki sails Wed 29 Sep and Thu 30 Sep is the NEW MOON that the whole trip
-is dated for.** **That cannot move.**
-
-### What six days delivers
-
-**Days 1–6 exactly as above**, ending with the Lohia tide day on **Tue 28**, then
-the **09:00 boat on Wed 29** — 🔴 **which collides with the 07:00 Labengki
-start.** ⭐ **So six days really means ending Lohia at midday Tue 28 and taking
-the 14:30.**
+## ⭐ How it got from eleven to thirteen
 
 | | |
 |---|---|
-| ⭐ **In** | Kotaeono · Bidadari · Laumehe · Koo · **Inoli** · **Maobu** · **Moko 2** · **Moko 3** · Moko 1 · Napabale · the tunnel · Liwu Wandala · **the jellyfish lake** |
-| 🔴 **Out** | **`Danau Randano Ghaghe` 16.5** · **`Liang Metanduno`** · **the bridge** |
+| **`Gua Kotaeono` → Friday's arrival** | *"Reachable via the Wamengkoli port"*, so it is the cave on the road in. ⭐ **Frees Saturday** |
+| **The bridge + Metanduno → Monday's drive** | **Tongkuno is on the Buteng→Raha road and Kontunaga is on its last stretch.** ⭐ **Three lakes, a bridge and the oldest art on Earth on one drive** |
 
-### Where two days could come from
+## 🔴 The three things to confirm before this is booked
 
 | | |
 |---|---|
-| 🔴 **Nowhere in October** | Peleng's 2 days and Luwuk's Wed 6 deliver **nothing over the bar** — but they are **after** Labengki and on a different island group. **September days cannot be taken from October** |
-| ⚠️ **Wawonii** *(Mon 20 – Wed 22)* | **3 days, 2 places.** **Cannot compress** — a 4-hour ferry each way |
-| 🔴 ⭐ **KOLAKA** *(Sat 18 – Sun 19)* | **2 days, ONE place: `Danau Biru Kolaka` 15.5.** ⭐ **This is the only September flex there is.** **Flying CGK → Kendari instead of CGK → UPG → KXB frees exactly the two days** — and costs **Danau Biru**, plus a flight rebooking |
+| 🔴 **The Napabale tide, Tue 28 — BMKG** | **Day 6 is locked at BOTH ends now: low water at the front, the 14:30 sailing at the back.** ⭐ **If the low is in the afternoon, Day 6 cannot run and Lohia must swap with Day 5** |
+| 🔴 **That Masalili and Liangkabori are on the Tongkuno → Raha approach** | ⭐ **The whole thirteen rests on it.** **If not, the bridge and Metanduno come off and you are back to twelve** |
+| ⚠️ **Buton Tengah → Tongkuno** | **In no source. 3 h allowed.** **Ask the driver on Friday** |
 
-### ⭐ So the trade is one sentence
-
-> 🔴 **`Danau Biru Kolaka` 15.5 and two days of driving**
-> **for**
-> ⭐ **`Danau Randano Ghaghe` 16.5, the oldest human art on Earth, and the bridge.**
-
-⚠️ **And if nothing moves, the three that drop are the three I would fight
-hardest for** — **Randano Ghaghe is the purest DNA thing on the island**, and the
-bridge is the one you asked for by name.
+> **193. Condensing only pays if the freed day has somewhere to go.** ⭐ **Asked to
+> cut Muna from six days to five, the right answer was that the sixth day is free
+> — Labengki's date is fixed, so there is no prize for finishing early.** 🔴 **The
+> useful question was never "how few days" but "how much fits in the days that
+> already exist."**

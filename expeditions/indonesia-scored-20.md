@@ -20573,3 +20573,68 @@ lake**)* **then the 14:30 out.**
 
 **Verified: Day 6's clock still runs forward and ends on the 14:30.**
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 264 — ⭐⭐ THIRTEEN OF FOURTEEN IN SIX DAYS. AND "CONDENSE TO FIVE" BUYS NOTHING.
+
+Zac: *"no i want everything and condense the days to 5 i like evrything its
+amazing."*
+
+### 🔴 First, the honest answer to the five
+
+**Nothing.** 🔴 **The day you would free is Tue 28, and `Labengki` sails Wed 29
+whatever you do.** ⭐ **There is no prize for finishing early.**
+
+> **193. Condensing only pays if the freed day has somewhere to go.** ⭐ **Asked to
+> cut six days to five, the right answer was that the sixth is free.** 🔴 **The
+> useful question was never "how few days" but "how much fits in the days that
+> already exist."**
+
+### ⭐⭐ And asking it that way got the bridge back for free — eleven to THIRTEEN
+
+| | |
+|---|---|
+| ⭐ **`Gua Kotaeono` → Friday's arrival afternoon** | *"Reachable via either the Wamengkoli port or the Raha port"* — **it is the one cave on the road in.** **15:30 after the 30-minute ferry.** ⚠️ *A cleft between cliffs will be dim late, so Saturday keeps the slack to go back for the colour.* ⭐ **This frees Saturday** |
+| ⭐⭐ **The bridge AND `Liang Metanduno` → Monday's drive** | **Tongkuno is on the Buton Tengah → Raha road and Kontunaga is on its last stretch.** ⭐ **Three lakes, a bridge and the oldest human art on Earth all ride on one drive**: Mokos 09:15–14:00, **bridge 15:30**, **Metanduno 16:45**, Raha 17:30, sunset 17:50 |
+
+⭐ **So the bridge he asked for by name at pass 258 — which pass 263 had to
+cancel — is back, and Danau Biru never had to pay for it.**
+
+> **194. When a trade looks forced, look for a stop that rides on a journey you
+> are already making.** 🔴 **Pass 262 priced the bridge at a whole day and offered
+> to sell Kolaka for it. It costs an hour and twenty minutes of a drive that was
+> already happening.**
+
+### 🔴 The one casualty, and it is the right one
+
+**`Danau Randano Ghaghe` 16.5** ⚠️ — **North Muna, the opposite direction from
+Buton Tengah, Tongkuno and Lohia.** **~2 h out, ~2 h back, plus motorbike through
+forest, plus an unmeasured walk.** ⭐ **It is the only item on the list that cannot
+share a day with anything** — **and the only one whose legs nobody has measured,
+so it is also the one that could have gone wrong.** **Stays at 16.5 in the
+catalogue, out of the plan.**
+
+### 🔴 Day 6 is now locked at BOTH ends
+
+**Low water at the front and the 14:30 sailing at the back** *(the 09:00 on Wed 29
+lands four and a half hours after Labengki has gone)*. ⭐ **If BMKG puts the low in
+the afternoon, Day 6 cannot run and Lohia must swap with Day 5.**
+
+### The six
+
+**1 Thu 23** Langara → Kendari · **2 Fri 24** Kendari 07:30 → Baubau 13:30 →
+Wamengkoli → ⭐ **Kotaeono 15:30** · **3 Sat 25** Bidadari *(midday, the open
+roof)* + Laumehe, ⭐ **with slack** · ⭐ **4 Sun 26** Koo *(morning only)* +
+**Inoli 16.5** + Maobu · ⭐⭐ **5 Mon 27** three Mokos + **the bridge** +
+**Metanduno** · 🔴 **6 Tue 28** Lohia tide day, out on the 14:30.
+
+### 🔴 Three things to confirm before booking
+
+**The Napabale tide (BMKG)** · ⭐ **that Masalili and Liangkabori sit on the
+Tongkuno → Raha approach — THE WHOLE THIRTEEN RESTS ON IT** · **Buton Tengah →
+Tongkuno, which is in no source.**
+
+**Verified: all 15 named asks present · scores matching the live CSV · clocks
+forward in all six days · weekdays matching the 2027 calendar.**
+**181 at 15+ · Sulawesi 52. No row changed.**
