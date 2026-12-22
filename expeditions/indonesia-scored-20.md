@@ -21714,3 +21714,63 @@ total — and if the caves turn out closer than 30 min, the time lands at Kabori
 > has asked for twice.** 🔴 **Arguing the ten minutes would have cost the hour.**
 
 **181 at 15+ · Sulawesi 52. No row changed — no water in the day.**
+
+---
+
+## PASS 286 — 🔴 NO, THEY DO NOT GO DEEP. 23 METRES, ONE ENTRANCE, NOTHING TO EXPLORE.
+
+Zac: *"its going to take that long in both caves to do it fully? Do the caves go
+deep."* ⭐ **Fair question, and I had allocated the time off PAINTING COUNTS, not
+off cave size.**
+
+### 🔴 The dimensions
+
+| **`LIANG METANDUNO`** | |
+|---|---|
+| **Depth / length** | **23 m** *(en.wikipedia "Length: 23 m"; Turgo 24 m)* |
+| **Mouth** | ⭐ ***"A single entrance with a dome shape measuring 21 metres wide"*** · **2.8–4 m high** |
+| **Ceiling high point** | **7–8 m** · belly width 17.5 m |
+
+| **`LIANG KABORI`** | |
+|---|---|
+| **Depth** | **~50 m** · **width ~30 m** · 🔴 **ceiling only 2–5 m** |
+
+⭐⭐ **So: ONE dome-shaped entrance, 23 metres deep — you can see the back from the
+front.** **Kabori is deeper but LOWER: a long low shelter, not a system.**
+🔴 **There is nothing to explore. The whole of the time is LOOKING AT A WALL.**
+
+> **217. "How long" is a question about the space, not about the inventory.**
+> 🔴 **I budgeted 90 and 75 minutes from 250 and 130 paintings and never asked how
+> big the rooms were.** ⭐ **Rock art is in SHELTERS, not cave systems** — *the
+> inventory even counts them as "gua dan ceruk"* — **and a shelter you can cross
+> in two minutes does not take ninety.**
+
+### 🔴 So is 90 + 75 right? Only with the custodian.
+
+| | 90 + 75 | ⭐ **50 + 40** |
+|---|---|---|
+| **Metanduno, 250 images** | 22 s each | **12 s each** |
+| **Kabori, 130 paintings** | 35 s each | **18 s each** |
+
+⭐⭐ **The honest answer: it depends entirely on the *juru pelihara*.** **With him
+walking you through 250 images and the 67,800-year dating, 90 minutes goes fast.
+Without him you have seen it in half an hour and the rest is standing in a
+shelter.** 🔴 **He is not just the access condition — he IS the content.**
+
+### ⭐ What the freed time should buy, and it is not a lie-in
+
+| start | caves | home | bridge + zip lines |
+|---|---|---|---|
+| 09:15 | 90 + 75 | **17:30** | **10:00–12:30 — COOL** |
+| ⭐⭐ **09:15** | ⭐ **50 + 40** | ⭐ **16:15** | ⭐ **10:00–12:30 — COOL** |
+| 10:30 | 50 + 40 | **17:30** | 🔴 **11:15–13:45 — HOT** |
+
+⭐⭐ **Recommended: keep 09:15, cut the caves to 50 + 40, and come home at 16:15** —
+**an hour and a quarter EARLIER than he asked for, with a free afternoon in Raha.**
+🔴 **A 10:30 start buys the lie-in and puts the climb and two zip lines in the
+hottest part of the day. Not worth it.**
+
+⭐ **And the cave blocks become ceilings rather than targets: stay if the custodian
+is engaged, leave if he is not.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
