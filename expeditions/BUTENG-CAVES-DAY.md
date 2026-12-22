@@ -1,6 +1,6 @@
 # Buton Tengah from Kadena — checked
 
-**06:30 out, 17:05 back.** 🔴 **Start moved ten minutes earlier: Bidadari's walk is 10 min each way, not 5.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
+**06:45 out, 17:20 back — exact.** 🔴 **Start moved ten minutes earlier: Bidadari's walk is 10 min each way, not 5.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
 
 🏨 **`Kadena Glamping Dive Resort`, Jalan Poros Lombe, Desa Kamama / Wakea Kea,
 KECAMATAN GU.** ⭐ **`Gua Kotaeono` is 1.6 km away — walk to it before breakfast.**
@@ -97,63 +97,63 @@ MAOBU`, for `Maobu Besar`.**
 
 | | |
 |---|---|
-| **06:30 – 06:45** | **Pickup at Kadena.** ⭐ **A TORCH EACH.** **Swim kit, towels, 3 L each, gloves for Inoli** |
-| **06:45 – 07:00** | **Minimart in Lombe or Labungkari** *(4 km)*. **Packed lunches — no food out west** |
-| **07:00 – 07:20** | **DRIVE → `Gua Bidadari`, Desa Wadiabero** *(20 min)* |
+| **06:45 – 07:00** | **Pickup at Kadena.** ⭐ **A TORCH EACH.** **Swim kit, towels, 3 L each, gloves for Inoli** |
+| **07:00 – 07:15** | **Minimart in Lombe or Labungkari** *(4 km)*. **Packed lunches — no food out west** |
+| **07:15 – 07:35** | **DRIVE → `Gua Bidadari`, Desa Wadiabero** *(20 min)* |
 
 ## ① Bidadari — 60 minutes
 
 | | |
 |---|---|
-| 🔴 **07:20 – 07:30** | 🚶 **Walk in — 10 min, NOT 5.** ⭐ **You park on a *JALAN TANI* — a farm track — and walk 100–250 m** *(sources give both)* **down a rocky descending path.** 🔴 **NO STEPS: *"jalan berbatu menurun dan jalur miring menuju dalam gua"*** |
+| 🔴 **07:35 – 07:45** | 🚶 **Walk in — 10 min, NOT 5.** ⭐ **You park on a *JALAN TANI* — a farm track — and walk 100–250 m** *(sources give both)* **down a rocky descending path.** 🔴 **NO STEPS: *"jalan berbatu menurun dan jalur miring menuju dalam gua"*** |
 | | 🔴🔴 **AND THERE IS NOTHING BUILT HERE AT ALL: *"tak ada lampu sorot buatan, TIDAK ADA TANGGA LOGAM, dan belum ada fasilitas resmi yang dibangun pemerintah"*** — **no floodlights, no metal stairs, no government facilities** |
 | | ⚠️ ***"Belum ada penunjuk jalan yang jelas, dan parkir belum tersedia secara khusus. Jadi disarankan memakai PEMANDU LOKAL."*** **No signage, no real car park. Take someone from the village — this is the one stop where you will not find it yourself** |
-| ⭐ **07:30 – 08:10** | **`GUA BIDADARI` 15 — 40 min.** **A dead-end cave with a small clear pool at the back, 2 m deep.** ***"Biru jernih dan terasa dingin karena tidak terkena sinar matahari"*** |
+| ⭐ **07:45 – 08:25** | **`GUA BIDADARI` 15 — 40 min.** **A dead-end cave with a small clear pool at the back, 2 m deep.** ***"Biru jernih dan terasa dingin karena tidak terkena sinar matahari"*** |
 | | ⚠️ **No light shaft at 07:35.** ⭐ **Confirmed noon — *"sekitar jam 12 siang"*. Come back at midday on the arrival or departure day** |
-| **08:10 – 08:20** | 🚶 **Walk out — 10 min, back up the rocky track** |
-| **08:20 – 09:10** | **DRIVE → Desa Wantopi, Mawasangka Timur** *(50 min — checked against BPS, holds)* |
+| **08:25 – 08:35** | 🚶 **Walk out — 10 min, back up the rocky track** |
+| **08:35 – 09:25** | **DRIVE → Desa Wantopi, Mawasangka Timur** *(50 min — checked against BPS, holds)* |
 
 ## ② Laumehe — 90 minutes
 
 | | |
 |---|---|
-| **09:10 – 09:20** | 🚶 **Walk in — 10 min.** ***"Mendaki sejauh 70 meter"* from the village road** — **83 steps up, 73 down to the mouth** |
-| ⭐⭐ **09:20 – 10:30** | **`GUA LAUMEHE` — 70 MIN INSIDE.** **~400 m of lit corridor, and *"di ujungnya terdapat KOLAM AIR PAYAU"* — a brackish pool at the end** |
+| **09:25 – 09:35** | 🚶 **Walk in — 10 min.** ***"Mendaki sejauh 70 meter"* from the village road** — **83 steps up, 73 down to the mouth** |
+| ⭐⭐ **09:35 – 10:45** | **`GUA LAUMEHE` — 70 MIN INSIDE.** **~400 m of lit corridor, and *"di ujungnya terdapat KOLAM AIR PAYAU"* — a brackish pool at the end** |
 | | ⭐ **One source claims the cave runs over 1 KM with visitors allowed to 300 m, plus a further 200 m tunnel that is NOT lit** |
 | | ⭐⭐ **PREHISTORIC ROCK ART** *(an academic paper exists on it)*. ⭐ **Your ticket includes a LOCAL GUIDE — ask him to show you** |
 | | ⭐ **Rp 25,000 / Rp 10,000: helmet, torch, guide** · ⚠️ **no published opening hours; transport runs *"dari pagi hingga menjelang magrib"*** |
-| **10:30 – 10:40** | 🚶 **Walk out — 10 min** |
-| **10:40 – 11:10** | **DRIVE → Desa Lalibo, Mawasangka Tengah** *(**30 min, your figure**)* |
+| **10:45 – 10:55** | 🚶 **Walk out — 10 min** |
+| **10:55 – 11:25** | **DRIVE → Desa Lalibo, Mawasangka Tengah** *(**30 min, your figure**)* |
 
 ## ⭐ ③ Maobu — 55 minutes. YOU WERE RIGHT, IT IS SMALL
 
 | | |
 |---|---|
-| **11:10 – 11:13** | 🚶 **Walk in — 3 min.** **Right on the Labungkari–Mawasangka road, car park, a few steps down** |
-| ⭐ **11:13 – 12:03** | **`GUA MAOBU` 16 — 50 MINUTES: 30 for the pool, 20 for `Maobu Besar`.** 🔴 **CUT FROM 65 — you called it and the sources agree** |
+| **11:25 – 11:28** | 🚶 **Walk in — 3 min.** **Right on the Labungkari–Mawasangka road, car park, a few steps down** |
+| ⭐ **11:28 – 12:18** | **`GUA MAOBU` 16 — 50 MINUTES: 30 for the pool, 20 for `Maobu Besar`.** 🔴 **CUT FROM 65 — you called it and the sources agree** |
 | | 🔴🔴 ***"Pintu masuk Gua Maobu bukan GUA TERTUTUP, melainkan lebih menyerupai KOLAM PEMANDIAN yang dipayungi tebing karang."*** **It is NOT a cave system. There is no passage to explore — it is an open bathing pool under karst cliffs** |
 | | ⭐ **20–30 m across, 3–8 m deep** *(Telisik, Pigiblog, Parentsguide all agree on the order)*. **Brackish, connected to the Flores Sea** |
 | | ⭐⭐ **`MAOBU CLIFF JUMPING` is a named attraction here, and the site was an API Award 2021 nominee.** **That is what the thirty minutes is for** |
 | | 🔴 ***"Diperuntukan bagi yang mahir berenang saja"* — for competent swimmers only.** **8 m with no shallow end. Watch Jacob** |
 | | ⭐ **Sisparnas lists it open 08:00–22:00 daily, with DIVING registered as an activity** · ⚠️ **a rumoured passage from the cave to the beach, *"belum ada yang membuktikan"*** |
 | | ⭐⭐ **THE OTHER TWENTY ARE FOR `GUA MAOBU BESAR`** — **50 m away, a reported 25 m VERTICAL ROPE DESCENT nobody has written up.** 🔴 **Ask the moment you arrive** |
-| | ⭐ **If it is not real, you leave at 11:43 and come home at 16:45** |
-| **12:03 – 12:05** | 🚶 **Walk out — 2 min** |
-| **12:05 – 12:50** | **LUNCH at Lalibo — 45 min.** ⭐ **Eat properly. The next block is three and a half hours** |
+| | ⭐ **If it is not real, you leave at 11:58 and come home at 17:00** |
+| **12:18 – 12:20** | 🚶 **Walk out — 2 min** |
+| **12:20 – 13:05** | **LUNCH at Lalibo — 45 min.** ⭐ **Eat properly. The next block is three and a half hours** |
 
 ## ⭐⭐ ④ Inoli — the expedition
 
 | | |
 |---|---|
-| 🔴 **12:50 – 13:30** | 🚶 **HIKE IN — 40 min. ~2 km of rainforest** |
-| **13:30 – 13:50** | 🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope** |
-| ⭐⭐ **13:50 – 15:20** | **`GUA INOLI` 16.5 — 90 MIN AT THE POOL.** ***"Gua terluas"* — the widest cave. *"An extremely blue pool"*, *"pristine and mostly untouched"*, *"even more blue"* than Koo** |
+| 🔴 **13:05 – 13:45** | 🚶 **HIKE IN — 40 min. ~2 km of rainforest** |
+| **13:45 – 14:05** | 🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope** |
+| ⭐⭐ **14:05 – 15:35** | **`GUA INOLI` 16.5 — 90 MIN AT THE POOL.** ***"Gua terluas"* — the widest cave. *"An extremely blue pool"*, *"pristine and mostly untouched"*, *"even more blue"* than Koo** |
 | | 🔴 **ASK ABOUT CROCODILES BEFORE ANYONE GETS IN — Danau Fotu's own subdistrict** |
-| **15:20 – 15:40** | 🚶 **BACK UP — 20 min** |
-| **15:40 – 16:20** | 🚶 **HIKE OUT — 40 min** |
+| **15:35 – 15:55** | 🚶 **BACK UP — 20 min** |
+| **15:55 – 16:35** | 🚶 **HIKE OUT — 40 min** |
 | | ⚠️ **ASK IN LALIBO BEFORE SETTING OFF: is it open, and is there a rope?** **The village was still petitioning for road access in 2022** |
-| **16:20 – 17:05** | **DRIVE Lalibo → Kadena** *(**45 min, your figure**)* |
-| ⭐ **17:05** | **KADENA.** ⭐ **45 minutes before sunset — the 15 you just saved is FLOAT again** |
+| **16:35 – 17:20** | **DRIVE Lalibo → Kadena** *(**45 min, your figure**)* |
+| ⭐ **17:20** | **KADENA.** **30 minutes before sunset.** 🔴 **A 17:20 finish spends the 15 again — no float left** |
 
 ---
 
@@ -166,7 +166,7 @@ MAOBU`, for `Maobu Besar`.**
 | **Driving** | **2 h 25** |
 | **Lunch** | **45 min** |
 | **Pickup and minimart** | **30 min** |
-| ⭐ **Total** | ⭐ **10 h 35 · 06:30 → 17:05 · 22 blocks, no gaps** · ⭐ **+15 float** |
+| ⭐ **Total** | ⭐ **10 h 35 · 06:45 → 17:20 · 22 blocks, no gaps** · ⭐ **+15 float** |
 
 ## 🔴 The margin, honestly
 
