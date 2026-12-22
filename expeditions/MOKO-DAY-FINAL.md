@@ -68,7 +68,7 @@ that is probable, not proven.**
 |---|---|
 | ⭐ **SECURE** | **`Permandian Moko` = the file's `Danau Moko` 13.5.** **It is "the one often visited", it is what the entire Indonesian corpus describes, and it has 136 reviews to the others' 10 and 11** |
 | ⚠️ **PROBABLE, NOT PROVEN** | **Panjang → 15.5 and Morete → 16** |
-| 🔴 **UNACCOUNTED FOR** | **~7 exist. Three are pinned, a fourth is in the register (`Moko Kawu-kawu Kecil`). That leaves about three nobody has ever described** |
+| ⭐⭐ **FIVE NOW PINNED** | **Pass 295 found two more in the cluster — see the enumeration below. Two of Hipwee's seven remain unnamed** |
 
 ⭐⭐ **And why none of it changes the day: you drive to three coordinates and swim
 in three sinkholes. Whether the file calls one of them #2 or #3 changes nothing
@@ -134,6 +134,32 @@ one with a real adventure in it.**
 
 ---
 
+## ⭐⭐ PASS 295 — THE CLUSTER ENUMERATED: FIVE PINNED WATERS IN 1,428 m
+
+**North to south, as you drive in from Raha. No pair is closer than 277 m, so
+none of these is a duplicate of another.**
+
+| # | | Pinned | From Raha | |
+|---|---|---|---:|---|
+| **1** | **`Danau Moko Panjang`** *(Fongkaniwa)* | −5.16369, 122.58394 | 38.8 km | ⭐ **= the file's `Danau Moko 2` 15.5.** Google 5.0 (11). **The fallen tree.** 7–12 m |
+| **2** | **`Danau Moko 3` / `Moko Morete`** *(Oempu)* | −5.17109, 122.58306 | 39.6 km | ⭐ **= the file's 16.** **Register /p/102679** + Google 4.2 (10). Karst and big trees |
+| **3** | 🔴 **`Danau Moko`** *(Oempu)* | −5.17154, 122.57803 | 39.9 km | ⭐⭐ **NEW. Register /p/44636**, *"Pemandian Alam"* + *"Aktivitas Wisata Air"*, verified by Dinas Pariwisata. **559 m west of Morete.** No description, no photograph |
+| **4** | **`Permandian Moko`** *(Oempu)* | −5.17431, 122.58356 | 40.0 km | ⭐ **= the file's `Danau Moko` 13.5.** Google 4.6 (**136**). ⭐⭐ **PROVEN this pass:** *"danau moko 1 ATAU PERMANDIAN MOKO SEBUTAN WARGA LOKAL"* |
+| **5** | 🔴 **`Danau Oempu`** *(Oempu)* | −5.17651, 122.58474 | 40.1 km | ⭐⭐ **NEW. Register /p/102680**, *"Pemandian Alam"*. **Only 277 m from Permandian** — the nearest pair in the cluster. One source lists it as a normal stop: *"danau Moko 2 dan 3, pantai Walengkabola dan danau Oempu"* |
+| **6–7** | 🔴 **UNNAMED** | — | — | **Hipwee's seven, minus the five above.** ***"Tidak ada sebutan khusus untuk mengidentifikasi tiap danau tersebut"*** |
+
+⭐⭐ **So the honest answer to "list all 7" is five — and two cannot be listed
+because they have no names.** 🔴 **I will not pad a list to seven.**
+
+### ⚠️ Neither new one is in the day, and that is deliberate
+
+**`Danau Moko` /p/44636 and `Danau Oempu` /p/102680 have a government pin, a
+village, and the activity type *"Pemandian Alam"* — and NOTHING else. No
+description, no depth, no colour, no photograph, no visitor account in either
+language.** ⭐ **That is not enough to score, let alone to spend ninety minutes
+on.** **They go in as pins to look at on the day: Oempu is 277 m from where you
+are already parked, so walking over costs ten minutes out of the lunch block.**
+
 ## 🔴 The safety facts
 
 | | |
@@ -184,7 +210,8 @@ old plan walked back and forth; this one is a straight sweep.**
 | **13:30 – 14:00** | **Lunch at the gazebos** |
 | ⭐ **14:00 – 15:00** | **`Permandian Moko` 13.5** ⚠️ *(= the file's `Danau Moko`, = Google's "Moko 1")* — **−5.17431, 122.58356** |
 | | ⭐⭐ **THE TURTLES. *"Tepuk permukaan air tiga kali"* — tap the surface three times.** 🔴 **AND NOTHING ELSE. No touching, by anyone, for any photograph** |
-| | ⭐ **This is where Jacob gets in properly** — **walkway round the edge, 40 × 20 m, 8 m deep, and big fish in it as well as the turtles** |
+| | ⭐ **This is where Jacob gets in properly** — **walkway round the edge, 40 × 20 m, 8–12 m deep, and big fish in it as well as the turtles** |
+| | ⭐⭐ **AND THE JUMP, found at pass 295: *"tebing-tebing di sekelilingnya, setinggi 3 hingga 5 meter, sering menjadi tempat favorit untuk melompat ke dalam danau"*** — **3–5 m cliffs round the rim that people jump from.** ⭐ **That is the Seitan Limania fact — "high enough to jump from" — and it is at the EASY lake, over 8–12 m of water.** ⚠️ **Check the entry below the jump is clear of the sharp rock first** |
 | | 🔴 **It is the village's own bathing place, so it is the busy one with *"an annoying amount of bottles, wrappers and other plastic trash"*.** ⭐ **Bin bag. Take some out** |
 | | 🔴 **ASK ABOUT CROCODILES HERE — the only one of the three with people at it** |
 | **15:00 – 15:15** | ⭐ **Rinse and change — and this is why Permandian goes last: it is the only one with toilets** |

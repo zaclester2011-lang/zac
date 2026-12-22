@@ -17,7 +17,7 @@ insurance goes: if the walk runs 45 min over you get an hour at a lake you walke
 |---|---|
 | ⭐ **08:30 – 08:45** | **Hotel pickup in Raha.** Pre-booked private car and driver at the lobby |
 | **08:45 – 09:00** | **Minimart.** Alfamart or Indomaret, or a warung. **Packed lunches, snacks, and** 🔴 **4–5 LITRES of water per person** — ⭐ **not 2. Three and a half hours of karst hiking in the tropics is roughly a litre an hour, and there is nothing at the trailhead and nothing at the lake** |
-| **09:00 – 10:00** | **Drive Raha → Kecamatan Tongkuno (~53 km, 1 h).** ⭐ **The driver waits here with the car for the whole day — there is no trailhead car park, and the access *"belum dibuka"*** |
+| **09:00 – 10:00** | **Drive Raha → Desa Kotano, Kecamatan Tongkuno (1 h, your figure).** ⭐⭐ **PINNED AT PASS 295: `Danau Randano Ghaghe` is at −4.97942, 122.70872** *(Sisparnas /p/102670, Desa Kotano)* — ⭐ **15.4 km straight-line from Raha.** 🔴 **So the "~53 km" this line used to carry was WRONG: that would be a 3.4× detour factor, against 1.74× on the Moko road.** ⭐ **Expect roughly 27 km of road — and YOUR 1 HOUR STANDS, because 27 km of bad road to a trailhead with no car park is an hour.** ⭐ **It also corroborates your "40 minutes apart": the Randano and Moko clusters are 26 km apart, which is 39 km/h — exactly a 40-minute drive.** ⭐ **The driver waits here with the car for the whole day — there is no trailhead car park, and the access *"belum dibuka"*** |
 
 ---
 
@@ -86,3 +86,22 @@ and looking.**
 the walk really is 1 h 45** *(Formuna says 30 min from the motorbike parking,
 Wisato ~1 h on foot, Detiksultra ~4 km — yours reconciles them, but it has never
 been measured)*.
+
+## ⭐⭐ PASS 295 — THERE IS A SECOND LAKE 482 m FROM RANDANO GHAGHE
+
+🔴 **`Danau Wawomata`, Desa Kotano, Kecamatan Tongkuno — and the register holds it
+TWICE**: `/p/102671` at **−4.98361, 122.70762** and `/p/102672` at **−4.98410,
+122.70814**, which are **79 m apart**. ⭐ **Almost certainly one lake registered
+twice, the `Danau Moko 1` / `Permandian Moko` pattern again.**
+
+⭐⭐ **It is 482 m from Randano Ghaghe.** 🔴 **You are walking 1 h 45 each way to
+reach Randano. A lake five hundred metres further on is nearly free** — ten
+minutes' walk out of a 2 h 15 block that was explicitly built as overrun
+insurance.
+
+⚠️ **NOT SCORED AND NOT ADDED.** **The register gives it no description, no
+activity type, no photograph and no depth — both entries are blank beyond the
+name and the pin.** ⭐ **It may not even hold water year-round: Lemelu's polje
+drains for six months and nobody noticed for 78 passes.** 🔴 **So this is a lead
+to settle on the ground, not a stop to plan — ask at Kotano whether Wawomata is
+worth the extra kilometre, and go if the answer is yes.**

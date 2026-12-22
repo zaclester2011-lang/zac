@@ -22326,3 +22326,93 @@ right.**
 > Kecil* is small, so there should be a *Besar*.** ⭐ **Read the adjectives in a
 > register entry as leads: *kecil*, *besar*, *panjang*, *lebar* each assert a
 > sibling.**
+
+---
+
+## PASS 295 — ⭐⭐ TONGKUNO ENUMERATED: FIVE PINNED MOKOS, AND RANDANO PINNED TOO
+
+Zac: *"only tongkuno and list all 7."*
+
+**Walked the Sisparnas register around the Moko 3 entry — 18 pages.** ⭐ **The
+`/p/1026xx` block is one Muna batch uploaded together, so walking it enumerates
+what no article does.**
+
+### ⭐⭐ The Oempu / Fongkaniwa cluster — FIVE pinned waters in 1,428 m
+
+| # | | Pinned | From Raha | |
+|---|---|---|---:|---|
+| 1 | `Danau Moko Panjang` *(Fongkaniwa)* | −5.16369, 122.58394 | 38.8 | **= `Danau Moko 2` 15.5** |
+| 2 | `Danau Moko 3` / `Moko Morete` | −5.17109, 122.58306 | 39.6 | **= the 16**, reg /p/102679 |
+| 3 | 🔴 **`Danau Moko`** *(Oempu)* | −5.17154, 122.57803 | 39.9 | ⭐⭐ **NEW — reg /p/44636** |
+| 4 | `Permandian Moko` | −5.17431, 122.58356 | 40.0 | **= `Danau Moko` 13.5** |
+| 5 | 🔴 **`Danau Oempu`** | −5.17651, 122.58474 | 40.1 | ⭐⭐ **NEW — reg /p/102680** |
+| 6–7 | 🔴 **UNNAMED** | — | — | Hipwee's seven minus the five above |
+
+🔴 **No pair is closer than 277 m, so none of the five is a duplicate pin of
+another.** ⭐⭐ **The answer to "list all 7" is FIVE — two cannot be listed because
+they have no names, which is the same source's own statement. The list was not
+padded.**
+
+### ⭐⭐ `Permandian Moko` = `Danau Moko 1` is now PROVEN, not inferred
+
+***"Diantara tiga danau moko yang saling berdekatan, danau moko 1 ATAU PERMANDIAN
+MOKO SEBUTAN WARGA LOKAL, adalah danau yang paling bagus, dengan kedalaman
+sekitar 12 meter."*** ⭐ **An explicit identity statement.** **Pass 293 downgraded
+this mapping to "probable" because it rested on a distance coincidence — it is
+now settled, and the same sentence is a FOURTH source ranking the bathing lake
+best.**
+
+### ⭐⭐ THE JUMP — the adventure fact the Moko day was missing
+
+***"Tebing-tebing di sekelilingnya, setinggi 3 hingga 5 meter, sering menjadi
+tempat favorit untuk melompat ke dalam danau."*** ⭐ **3–5 m cliffs round the rim
+that people jump from, into 8–12 m of water, AT THE EASY LAKE.** **The Seitan
+Limania fact — "high enough to jump from".** ⭐ **Added to the Permandian block as
+a fact, not a number** *(no Adventure column — rule as written)*.
+
+### ⭐⭐ AND RANDANO GHAGHE IS PINNED — a day already closed
+
+**`Danau Randano Ghaghe` /p/102670, Desa Kotano, Kec. Tongkuno: −4.97942,
+122.70872.** ⭐ **15.4 km straight-line from Raha.**
+
+🔴 **`RANDANO-DAY-FINAL.md` carried "~53 km" and it is wrong** — that is a 3.44×
+detour factor against 1.74× on the Moko road. ⭐ **Expect ~27 km of road.** ⭐⭐ **His
+1-hour figure STANDS: 27 km of bad road to a trailhead with no car park is an
+hour. The distance was wrong, the time was right.** ⭐ **And it corroborates his
+"40 minutes away from each other": the two Tongkuno clusters are 26 km apart,
+which is 39 km/h — exactly forty minutes.**
+
+🔴 **`Danau Wawomata`, Desa Kotano — 482 m from Randano Ghaghe, and the register
+holds it TWICE** *(/p/102671 at −4.98361, 122.70762 and /p/102672 at −4.98410,
+122.70814, 79 m apart)*. ⭐ **He walks 1 h 45 each way to reach Randano; a lake
+five hundred metres on is ten minutes out of a 2 h 15 block built as overrun
+insurance.** ⚠️ **Both entries are blank beyond the name and the pin — no
+description, no activity type, no depth.** **Logged as a ground lead, not added.**
+
+### ⚠️ Register errors found while walking it
+
+**`Danau Motonuno` /p/102663 and `Danau Bumburu` /p/102664 carry IDENTICAL
+coordinates** *(−4.9254, 122.75028)* — **a copy-paste error in a government
+register.** **Both are Lohia, not Tongkuno.** **`Danau Kandawuhano Ndoke` is real
+after all — /p/45847 — but Lohia, not Tongkuno as a search had claimed.**
+⭐ **`Danau Nepa` /p/102666 and `Danau Mesolono` /p/102667 are two more Lohia
+waters, both *"Pemandian Alam"*.** 🔴 **Not pursued: he said only Tongkuno.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **235. A government register with sequential IDs is a list, and lists can be
+> walked.** **Eleven articles could not name more than three mokos; eighteen
+> register pages named five and pinned Randano Ghaghe as a by-product.** ⭐ **When
+> one entry of a batch is found, fetch its neighbours by ID — the batch is the
+> enumeration the prose never gives.**
+
+> **236. Answer "list all N" with what exists, and say why the rest cannot be
+> listed.** **Five are pinned and two have no names, on the authority of the same
+> source that said there were seven.** ⭐ **Padding to seven would have been
+> inventing two places.**
+
+> **237. A pin found for one day audits the others.** **Walking the register for
+> the Moko day corrected Randano's distance, corroborated two of his own travel
+> figures, and found a lake 482 m from a trailhead he is walking 1 h 45 to
+> reach.** ⭐ **When a research pass produces coordinates, check them against every
+> day already written, not only the one being worked on.**
