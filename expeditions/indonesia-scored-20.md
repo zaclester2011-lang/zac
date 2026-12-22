@@ -23001,3 +23001,73 @@ becomes the only answer.** ⚠️ **Depth also contested: 3–8 m against 30 m.*
 > presidential anecdote; Inoli, scored 16.5, has one English paragraph and no
 > Indonesian coverage at all.** ⭐ **When the lower-scoring neighbour is far
 > better evidenced, the higher score is the one to doubt.**
+
+---
+
+## PASS 306 — ⭐ THE WALK TO EACH BUTENG CAVE, AND WHAT LOOKING FOR IT FOUND
+
+Zac: *"make a table. how long the walk to each one is."*
+
+| | Walk from the car | Evidence |
+|---|---|---|
+| `Gua Maobu` | ⭐⭐ **2–3 min** — *"persis di tepi jalan poros Labuangkari–Mawasangka"*, car park, a few steps down | 🟢 several outlets ⚠️ **village built stairs, signboards and a rest area in 2025** |
+| `Gua Kotaeono` | **5 min** | 🟡 |
+| `Gua Bidadari` | **5 min** | 🟡 |
+| `Gua Laumehe` | ⭐ **10–15 min** — **UP ~83 steps, DOWN 73**, then **400 m of LIT walkway inside** | 🟢 two sources give 83 |
+| `Gua Koo` | ⭐ **20–25 min down** — stairway 5–10 min then 15 min *"awkward and slippery"* | 🟢 first-hand |
+| 🔴 **`Gua Inoli`** | 🔴 **~2 km each way + an unroped descent** | 🔴 **weak and alarming** |
+
+⭐ **Five of six are 25 minutes or less. Inoli is the outlier by an order of
+magnitude and is also the least documented.**
+
+### 🔴🔴 Looking for Inoli's walking time found something worse
+
+- ⭐ **A distance at last: *"kurang lebih 2 kilometer dari pantai terdapat gua
+  inoli"*, and it is called *"gua terluas"* — the widest cave.**
+- 🔴 **Around 2022 the Village Secretary of Lalibo was publicly ASKING the
+  regional government to build road access to it.** ⭐ **Nobody petitions for a
+  road to a place that has one.**
+- 🔴🔴 **A first-hand account of a blue-pool cave in Desa Lalibo:** ***"Gua ini
+  belum dibuka buat publik. Akses masuknya aja masih ketutup rerimbunan hutan.
+  Dan akses ke bawah sangat memprihatinkan, cuma ada tali rafia dan sisanya
+  koprol sendiri."*** — **not open to the public; entrance closed over by forest;
+  the way down is a RAFFIA STRING and otherwise you tumble.**
+- 🔴🔴 **NO Indonesian source says Inoli has a blue pool.** **The documented blue
+  pools in Lalibo belong to `Gua Maobu`** ⚠️ **and, in one source, to a `Gua
+  Bidadari` ALSO placed in Lalibo — against the file's "Gu". Region conflict,
+  logged.**
+
+⭐ **The 2 h 35 block is vindicated — 2 km each way plus a hand-over-hand descent
+is exactly that.** 🔴 **But the 16.5 rests on one English paragraph with no road,
+no fixed rope and a village still asking for access.**
+
+### ⚠️ Pass 305's advice nearly reversed: `Gua Laumehe` HAS ROCK ART
+
+**A paper exists: *"POTENSI HUNIAN PRASEJARAH DI PULAU BUTON: GAMBAR CADAS GUA
+LAUMEHE DAN PERSPEKTIF PENGELOLAAN."*** 🔴 **I recommended cutting Laumehe
+without knowing that.**
+
+⭐⭐ **The recommendation survives on a better reason: Laumehe's rock art
+duplicates `Liang Metanduno` and `Liang Kabori`, already on the Muna itinerary —
+a national heritage site with a hand stencil dated to 67,800 years.** **Laumehe
+repeats the METANDUNO DAY, not this one.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **260. Look for the small number and you will find the big problem.** **The
+> question was how long the walk to Inoli is. The answer brought a village
+> petitioning for a road, a cave "not open to the public", a descent on raffia
+> string, and the fact that no Indonesian source mentions its blue pool at all.**
+> ⭐ **Logistics questions interrogate a place harder than scoring questions do,
+> because they force the sources to be specific.**
+
+> **261. When new evidence nearly reverses advice, say so and re-derive it.**
+> **Laumehe has prehistoric rock art, which I did not know when I said cut it.**
+> ⭐ **The cut still stands — but on "it duplicates the Metanduno day", not on
+> "it is just a show cave".** **Keeping the conclusion while silently swapping
+> the reason is how a wrong call survives.**
+
+> **262. A repeat can span days, not just stops.** **Pass 305 compared the six
+> caves only with each other and missed that one of them repeats something two
+> days earlier.** ⭐ **Check a candidate against the whole itinerary, not against
+> its own day.**

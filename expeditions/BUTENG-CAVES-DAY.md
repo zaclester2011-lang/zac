@@ -76,6 +76,53 @@ are the two that may not be swimmable.**
 
 ---
 
+# ⭐⭐ THE WALK TO EACH ONE — PASS 306
+
+| | Walk from the car | What it is | Evidence |
+|---|---|---|---|
+| ⭐ **`Gua Maobu`** | ⭐⭐ **2–3 min** | ***"Persis di tepi jalan poros Labuangkari–Mawasangka"* — right on the roadside.** **Car park, then down a few steps** | 🟢 **Strong.** Several Indonesian outlets. ⚠️ **The village built STAIRS from the main road in 2025, plus signboards and a rest area** |
+| ⭐ **`Gua Kotaeono`** | ⭐ **5 min** | **Off the road, down to the cleft** | 🟡 One source |
+| ⭐ **`Gua Bidadari`** | ⭐ **5 min** | **A short walk to the open roof** | 🟡 One source |
+| ⭐ **`Gua Laumehe`** | ⭐ **10–15 min** | ⭐⭐ **UP about 83 steps, then DOWN 73 to the mouth.** **Then 400 m of LIT walkway inside** | 🟢 **Strong.** Two sources give 83. ⚠️ **A 2021 blog describes trekking through tall grass — the stairs are new** |
+| ⭐ **`Gua Koo`** | ⭐ **20–25 min down** | **Stairway 5–10 min, then 15 min of steep descent** — ***"awkward and slippery… we each fell at least once"*** | 🟢 First-hand |
+| 🔴🔴 **`Gua Inoli`** | 🔴 **~2 km each way, 40+ min, plus an unroped descent** | **See below — this is not a walk, it is an expedition** | 🔴 **WEAK and alarming** |
+
+⭐⭐ **Five of the six are twenty-five minutes or less from the car.** 🔴 **Inoli is
+the outlier by an order of magnitude, and it is also the one nobody can
+document.**
+
+## 🔴🔴 GUA INOLI — WHAT THE SEARCH TURNED UP, AND IT IS NOT GOOD
+
+**I went looking for a walking time. This is what came back instead:**
+
+| | |
+|---|---|
+| ⭐ **A distance at last** | ***"Kurang lebih 2 kilometer dari pantai terdapat gua inoli"*** — **about 2 km from the beach.** **Called *"gua terluas"* — the widest cave — with fresh clear water** |
+| 🔴 **There may be no road** | **Around 2022 the Village Secretary of Lalibo was publicly ASKING the regional government to build road access to Gua Inoli.** ⭐ **You do not petition for a road to a place that has one** |
+| 🔴🔴 **And a first-hand account of a blue-pool cave in Lalibo** | ***"Gua ini belum dibuka buat publik. Akses masuknya aja masih ketutup rerimbunan hutan. Dan akses ke bawah sangat memprihatinkan, cuma ada TALI RAFIA dan sisanya KOPROL SENDIRI."*** — **not open to the public, the entrance still closed over by forest, and the way down is a RAFFIA STRING and otherwise you tumble down yourself** |
+| 🔴🔴 **No Indonesian source says Inoli has a blue pool at all** | **The blue pools in Lalibo that Indonesian sources DO describe belong to `Gua Maobu`** ⚠️ **and, in one source, to a `Gua Bidadari` ALSO placed in Lalibo — which contradicts the file's "Gu". CHECK THE MAP** |
+
+🔴 **So the 16.5 — the highest score in this day — rests on one English
+blogger's *"extremely blue pool"*, with no Indonesian corroboration, no road, no
+fixed rope, and a village still asking for access.** ⭐ **The 2 h 35 block is
+justified: 2 km each way plus a hand-over-hand descent is exactly that.** 🔴 **But
+go in expecting an unmaintained scramble, ask in Lalibo whether it is open at
+all, and be ready to turn round.**
+
+## ⚠️ I NEARLY REVERSED LAST TURN'S ADVICE — `GUA LAUMEHE` HAS ROCK ART
+
+🔴 **There is an academic paper: *"POTENSI HUNIAN PRASEJARAH DI PULAU BUTON:
+GAMBAR CADAS GUA LAUMEHE DAN PERSPEKTIF PENGELOLAAN"* — prehistoric rock
+paintings in Gua Laumehe.** ⭐ **I did not know that when I told you to cut it.**
+
+⭐⭐ **But the recommendation survives, for a better reason: Laumehe's rock art
+duplicates `Liang Metanduno` and `Liang Kabori`, which you are already doing on
+Muna — and those are a national heritage site with a hand stencil dated to
+67,800 years.** 🔴 **Laumehe repeats the Metanduno day, not this one.**
+**Rp 25,000 adults, Rp 10,000 children.**
+
+---
+
 # ⭐⭐ "WILL IT BE REPETITIVE?" — RESEARCHED, PASS 305
 
 ⭐ **Short answer: there is ONE real duplicate, and it is not the one the
