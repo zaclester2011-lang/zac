@@ -1,6 +1,6 @@
 # Buton Tengah from Kadena — the day
 
-**06:10 out, 17:20 back — exact.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
+**06:10 out, 16:50 back — with 30 minutes of real float.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
 ⭐⭐ **Built BACKWARDS from your 17:20, with immersion time at every stop and
 every walk costed separately.**
 
@@ -27,11 +27,11 @@ judged it out. Two independent arguments, same answer.**
 | **`BIDADARI`** | **5** | ⭐ **60** | **5** | **70** |
 | **`LAUMEHE`** | **15** *(83 steps up, 73 down)* | ⭐ **60** *(400 m of lit passage, there and back)* | **15** | **90** |
 | **`MAOBU`** | **3** *(roadside)* | ⭐ **45** | **2** | **50** |
-| ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **160** — **20 down · 120 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **240** |
+| ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **130** — **20 down · 90 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **210** |
 
-⭐⭐ **Four hours FORTY actually at the water or in the caves — your two corrected
-drive figures bought thirty minutes and all of it went into the Inoli pool.**
-**Two hours five walking to and from them. Nothing in the day is rushed.**
+⭐ **Four hours ten actually at the water or in the caves. Two hours five walking
+to and from them.** ⭐⭐ **Plus THIRTY MINUTES OF FLOAT that belongs to no block —
+see below.**
 
 ---
 
@@ -84,14 +84,14 @@ drive figures bought thirty minutes and all of it went into the Inoli pool.**
 |---|---|
 | 🔴 **12:35 – 13:15** | 🚶 **HIKE IN — 40 min. ~2 km of rainforest** |
 | **13:15 – 13:35** | 🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope** |
-| ⭐⭐ **13:35 – 15:35** | **`GUA INOLI` 16.5 — ⭐⭐ TWO HOURS AT THE POOL.** ***"Gua terluas"* — the widest cave.** ***"An extremely blue pool"*, *"pristine and mostly untouched"*** |
-| | ⭐⭐ **This is the one, and it just went from 90 minutes to 120 on your own drive figures. Two hours is enough to swim it, sit in it, and stop looking at a watch** |
+| ⭐⭐ **13:35 – 15:05** | **`GUA INOLI` 16.5 — NINETY MINUTES AT THE POOL.** ***"Gua terluas"* — the widest cave.** ***"An extremely blue pool"*, *"pristine and mostly untouched"*** |
+| | ⭐⭐ **This is the one. Ninety minutes is enough to swim it, sit in it and stop looking at a watch** — ⭐ **and if it turns out to deserve two hours, you have the float to give it** |
 | | 🔴 **ASK ABOUT CROCODILES BEFORE ANYONE GETS IN — Danau Fotu's own subdistrict** |
-| **15:35 – 15:55** | 🚶 **BACK UP — 20 min** |
-| **15:55 – 16:35** | 🚶 **HIKE OUT — 40 min** |
+| **15:05 – 15:25** | 🚶 **BACK UP — 20 min** |
+| **15:25 – 16:05** | 🚶 **HIKE OUT — 40 min** |
 | | ⚠️ **ASK IN LALIBO BEFORE YOU SET OFF: is it open, and is there a rope?** **The village was still petitioning for road access in 2022** |
-| **16:35 – 17:20** | **DRIVE Lalibo → Kadena** *(**45 min, your figure**)* |
-| ⭐ **17:20** | **KADENA.** **30 minutes before sunset** |
+| **16:05 – 16:50** | **DRIVE Lalibo → Kadena** *(**45 min, your figure**)* |
+| ⭐ **16:50** | **KADENA.** **An hour before sunset** — ⭐ **17:20 if you spend the float** |
 
 ---
 
@@ -99,12 +99,47 @@ drive figures bought thirty minutes and all of it went into the Inoli pool.**
 
 | | |
 |---|---:|
-| ⭐ **At the water / in the caves** | ⭐ **4 h 40** |
+| ⭐ **At the water / in the caves** | ⭐ **4 h 10** |
 | **Walking to and from them** | **2 h 05** |
 | **Driving** | ⭐ **2 h 25** *(your figures)* |
 | **Lunch** | **45 min** |
 | **Pickup and minimart** | **30 min** |
-| ⭐ **Total** | ⭐ **11 h 10 · 06:10 → 17:20 · 22 blocks, no gaps** |
+| ⭐ **Total** | ⭐ **10 h 40 · 06:10 → 16:50 · 22 blocks, no gaps** · ⭐ **+30 float** |
+
+## 🔴 YOU WERE RIGHT ABOUT THE TWO HOURS — AND IT WAS MY ERROR
+
+**I gave the Inoli pool 120 minutes because your drive corrections freed 30, not
+because the pool needs it.** ⭐⭐ **I sized a block by what was left over instead
+of by what is there. That is the Metanduno mistake and the Moko mistake, for the
+third time.**
+
+### 🔴 What is actually known about the size of that pool
+
+| | |
+|---|---|
+| *"An extremely blue pool inside"* | **no size** |
+| *"Even more blue than Koo"* | **no size** |
+| *"Gua terluas"* — the widest cave | ⚠️ **about the CAVE, not the pool** |
+| *"Pristine and mostly untouched"* | **no size** |
+
+🔴 **Not one source gives a dimension or a depth.** ⭐ **Compare the things in
+this trip that DO have figures: `Gua Maobu` is 20–30 m across and 8 m deep and
+gets 45 minutes; `Permandian Moko` is 40 × 20 m and gets 30.** **A cave pool at
+the bottom of a descent is very likely that order of size.**
+
+### ⭐⭐ So: NINETY minutes at the pool, and the thirty is a FLOAT
+
+**Not pool time. Not padding between stops. A named thirty minutes you can spend
+on whichever of these the day actually hands you:**
+
+| | |
+|---|---|
+| ⭐ **The hike runs long** | **The 2 km and the descent are both estimates and neither has been timed** |
+| ⭐ **`Gua Maobu Besar` is real** | **The 25 m rope descent, 50 m from where you are standing at 11:48** |
+| ⭐⭐ **The pool earns it** | **If Inoli is as good as you think it is, stay — and come home at 17:20** |
+| ⭐ **None of the above** | **Home at 16:50, an hour before sunset** |
+
+⭐ **That is the same thirty minutes, labelled honestly.**
 
 ## ⚠️ The one block that can break it
 

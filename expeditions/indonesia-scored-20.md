@@ -23596,3 +23596,49 @@ revised.**
 > implies 61 km/h on the road west, which makes a neighbouring estimate at
 > 49 km/h look slow.** ⭐ **Say so and ask — do not quietly propagate his
 > correction into legs he did not correct.**
+
+---
+
+## PASS 317 — 🔴 HE CAUGHT ME SIZING A BLOCK BY WHAT WAS LEFT OVER. AGAIN.
+
+Zac: *"will we need all that time in the water? i could be wrong."*
+
+🔴 **He is not wrong. Pass 316 gave the Inoli pool 120 minutes because his drive
+corrections freed 30 — not because the pool needs it.** ⭐⭐ **A block sized by
+the remainder instead of by the place. That is rule 219's failure for the THIRD
+time: Metanduno's caves, the Moko lakes, now Inoli.**
+
+### 🔴 What is actually known about that pool's size
+
+| | |
+|---|---|
+| *"An extremely blue pool inside"* | no size |
+| *"Even more blue than Koo"* | no size |
+| *"Gua terluas"* — the widest cave | ⚠️ **about the CAVE, not the pool** |
+| *"Pristine and mostly untouched"* | no size |
+
+🔴 **Not one source gives a dimension or a depth.** ⭐ **Against things in the
+trip that DO have figures: `Gua Maobu` 20–30 m across, 8 m deep → 45 min;
+`Permandian Moko` 40 × 20 m → 30 min; the Moko lakes ~600–800 m² → 30 min each.**
+**A cave pool at the foot of a descent is very likely that order of size.**
+
+### ⭐⭐ Ninety at the pool, and the thirty becomes a NAMED FLOAT
+
+**06:10 → 16:50, 22 blocks, no gaps, and thirty minutes belonging to no block:**
+**spend it if the hike runs long, if `Gua Maobu Besar` turns out to be real, or
+if Inoli earns it — then home at 17:20.** **Otherwise home at 16:50, an hour
+before sunset.**
+
+**4 h 10 at the water · 2 h 05 walking · 2 h 25 driving · 45 lunch · +30 float.**
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **284. Freed time is not evidence that a block was too short.** **Pass 282
+> congratulated itself for putting spare minutes "inside the block you would cut
+> first". That was a good instinct used to disguise a bad method** — ⭐ **the
+> minutes went into the pool because they existed, and a reader could no longer
+> tell which part of 120 was researched.** **Name the float as float.**
+
+> **285. "I could be wrong" is usually him being right.** **Three times now he
+> has queried a number with that phrase and been correct every time — the cave
+> timings, the bridge, this.** ⭐ **Treat it as a flag on MY arithmetic, not as
+> hesitation in his.**
