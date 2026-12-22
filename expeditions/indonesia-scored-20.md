@@ -23861,3 +23861,45 @@ minutes" and "2 km of dense forest".**
 > different plans.** **The check that caught this was comparing a number against
 > an earlier scan of the same file, not reading the file.** ⭐ **When extracting
 > a schedule programmatically, assert that the document holds exactly one.**
+
+---
+
+## PASS 322 — 🔴 "R U SURE BIDADARI IS ONLY A 5 MIN WALK" — NO, AND IT IS NOT
+
+Zac queried it with the same hedge that has been right four times now.
+
+🔴 **My "5 min" came from ONE English blog sentence and had never been checked.**
+
+### ⭐ What a targeted search found
+
+| | |
+|---|---|
+| **Distance** | ⚠️ **two sources say ~100 m from a *jalan tani* — a FARM TRACK; Sultratop says 250 m; Pink Travelogue gives 10–15 min on foot from the village** |
+| 🔴 **The terrain** | ***"Jalan berbatu menurun dan jalur miring menuju dalam gua"*** — **a rocky DESCENDING path and a sloping route into the cave. No steps** |
+| 🔴🔴 **Nothing is built** | ***"Tak ada lampu sorot buatan, TIDAK ADA TANGGA LOGAM, dan belum ada fasilitas resmi yang dibangun pemerintah"*** — **no floodlights, no metal stairs, no government facilities** |
+| ⚠️ **And you will not find it** | ***"Belum ada penunjuk jalan yang jelas, dan parkir belum tersedia secara khusus. Jadi disarankan memakai PEMANDU LOKAL"*** — **no signage, no real car park, a local guide recommended** |
+
+⭐ **Walk corrected to 10 minutes each way.** **Start moved 06:40 → 06:30 to
+absorb it; the 17:20 finish and every block after Bidadari are unchanged.**
+**22 rows, no gaps.**
+
+### ⭐⭐ And it is a scoring finding, not just a logistics one
+
+**`Gua Bidadari` is scored D7 — "a short walk to something enclosed".** 🔴 **No
+facilities, no lights, no stairs, no signage, parking on a farm track and a
+recommendation to take a villager is NOT a 7.** ⚠️ **Access band 4 territory —
+"nothing built in view from the water".** ⭐ **Not re-scored here without asking,
+but the 15 looks low and it is logged.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **294. A one-line access figure from a foreign blog is the weakest thing in any
+> day, and it hides because it is small.** **"5 min walk" sat unexamined through
+> nineteen passes while the colour, the depth, the village and the light all got
+> researched.** ⭐ **Logistics numbers deserve a source like everything else.**
+
+> **295. Checking the walk re-scored the place.** **"No floodlights, no metal
+> stairs, no official facilities, no signage" is Build and Access evidence that
+> arrived through a question about minutes.** ⭐ **Fourth time this session a
+> logistics question has interrogated a place harder than a scoring question
+> did** *(rule 260)*. **Make the access check part of scoring, not of planning.**

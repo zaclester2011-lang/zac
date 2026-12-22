@@ -1,6 +1,6 @@
 # Buton Tengah from Kadena — checked
 
-**06:40 out, 17:20 back — exact.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
+**06:30 out, 17:20 back — exact.** 🔴 **Start moved ten minutes earlier: Bidadari's walk is 10 min each way, not 5.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
 
 🏨 **`Kadena Glamping Dive Resort`, Jalan Poros Lombe, Desa Kamama / Wakea Kea,
 KECAMATAN GU.** ⭐ **`Gua Kotaeono` is 1.6 km away — walk to it before breakfast.**
@@ -86,7 +86,7 @@ MAOBU`, for `Maobu Besar`.**
 
 | | Walk in | **At the water** | Walk out | Total |
 |---|---:|---:|---:|---:|
-| **`BIDADARI`** | **5** | ⭐ **40** *(small 2 m pool, back of a dead-end cave)* | **5** | **50** |
+| **`BIDADARI`** | 🔴 **10** *(**100–250 m of rocky descending track**, no steps)* | ⭐ **40** *(small 2 m pool, back of a dead-end cave)* | 🔴 **10** | **60** |
 | **`LAUMEHE`** | **10** *(70 m of climb; 83 steps up, 73 down)* | ⭐ **70** — ⭐⭐ **costed: 5 brief + 15 in + 15 rock art + 15 pool + 15 out = 65** | **10** | **90** |
 | ⭐ **`MAOBU`** | **3** *(roadside)* | ⭐⭐ **65** *(45 + **20 for `Maobu Besar`**)* | **2** | **70** |
 | ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **130** — **20 down · 90 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **210** |
@@ -97,19 +97,21 @@ MAOBU`, for `Maobu Besar`.**
 
 | | |
 |---|---|
-| **06:40 – 06:55** | **Pickup at Kadena.** ⭐ **A TORCH EACH.** **Swim kit, towels, 3 L each, gloves for Inoli** |
-| **06:55 – 07:10** | **Minimart in Lombe or Labungkari** *(4 km)*. **Packed lunches — no food out west** |
-| **07:10 – 07:30** | **DRIVE → `Gua Bidadari`, Desa Wadiabero** *(20 min)* |
+| **06:30 – 06:45** | **Pickup at Kadena.** ⭐ **A TORCH EACH.** **Swim kit, towels, 3 L each, gloves for Inoli** |
+| **06:45 – 07:00** | **Minimart in Lombe or Labungkari** *(4 km)*. **Packed lunches — no food out west** |
+| **07:00 – 07:20** | **DRIVE → `Gua Bidadari`, Desa Wadiabero** *(20 min)* |
 
-## ① Bidadari — 50 minutes
+## ① Bidadari — 60 minutes
 
 | | |
 |---|---|
-| **07:30 – 07:35** | 🚶 **Walk in — 5 min** |
-| ⭐ **07:35 – 08:15** | **`GUA BIDADARI` 15 — 40 min.** **A dead-end cave with a small clear pool at the back, 2 m deep.** ***"Biru jernih dan terasa dingin karena tidak terkena sinar matahari"*** |
+| 🔴 **07:20 – 07:30** | 🚶 **Walk in — 10 min, NOT 5.** ⭐ **You park on a *JALAN TANI* — a farm track — and walk 100–250 m** *(sources give both)* **down a rocky descending path.** 🔴 **NO STEPS: *"jalan berbatu menurun dan jalur miring menuju dalam gua"*** |
+| | 🔴🔴 **AND THERE IS NOTHING BUILT HERE AT ALL: *"tak ada lampu sorot buatan, TIDAK ADA TANGGA LOGAM, dan belum ada fasilitas resmi yang dibangun pemerintah"*** — **no floodlights, no metal stairs, no government facilities** |
+| | ⚠️ ***"Belum ada penunjuk jalan yang jelas, dan parkir belum tersedia secara khusus. Jadi disarankan memakai PEMANDU LOKAL."*** **No signage, no real car park. Take someone from the village — this is the one stop where you will not find it yourself** |
+| ⭐ **07:30 – 08:10** | **`GUA BIDADARI` 15 — 40 min.** **A dead-end cave with a small clear pool at the back, 2 m deep.** ***"Biru jernih dan terasa dingin karena tidak terkena sinar matahari"*** |
 | | ⚠️ **No light shaft at 07:35.** ⭐ **Confirmed noon — *"sekitar jam 12 siang"*. Come back at midday on the arrival or departure day** |
-| **08:15 – 08:20** | 🚶 **Walk out — 5 min** |
-| **08:20 – 09:10** | **DRIVE → Desa Wantopi, Mawasangka Timur** *(50 min)* ⚠️ **the one drive you have not confirmed** |
+| **08:10 – 08:20** | 🚶 **Walk out — 10 min, back up the rocky track** |
+| **08:20 – 09:10** | **DRIVE → Desa Wantopi, Mawasangka Timur** *(50 min — checked against BPS, holds)* |
 
 ## ② Laumehe — 90 minutes
 
@@ -155,11 +157,11 @@ MAOBU`, for `Maobu Besar`.**
 | | |
 |---|---:|
 | ⭐ **At the water / in the caves** | ⭐ **4 h 05** |
-| **Walking to and from them** | **1 h 55** |
+| **Walking to and from them** | **2 h 05** |
 | **Driving** | **2 h 25** |
 | **Lunch** | **45 min** |
 | **Pickup and minimart** | **30 min** |
-| ⭐ **Total** | ⭐ **10 h 40 · 06:40 → 17:20 · 22 blocks, no gaps** |
+| ⭐ **Total** | ⭐ **10 h 50 · 06:30 → 17:20 · 22 blocks, no gaps** |
 
 ## 🔴 The margin, honestly
 
