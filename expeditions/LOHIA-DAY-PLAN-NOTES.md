@@ -218,3 +218,40 @@ operators which state they run the tunnel in, then set the anchor to that.**
 🔴 **Put the guide back, send the boat through the tunnel instead of around a
 headland that is not there, and get an answer on the 3 PM return.**
 **Those three and it is done.**
+
+---
+
+# ✅ NO GUIDE — Zac's decision, pass 269
+
+**Raised once, reaffirmed. Settled, and not reopened.** ⭐ **So the job is to make
+the unguided version work.**
+
+## ⭐ He is already half way there without noticing
+
+**His own line — *"have the boat captain point out the start of the trail before
+you head up"* — is the most valuable thing in the unguided plan.** ⭐ **The
+captain knows where the trail starts, and the start is the part a map cannot
+give you.** **Build on him rather than replacing him.**
+
+## ⭐ Six things that replace what a guide was doing
+
+| | |
+|---|---|
+| ⭐⭐ **The captain WAITS, and knows your return time** | **Tell him *"we are back by 2:45."*** 🔴 **He is the only help on that coast.** ⭐ **A boat with a time written on it is most of what a guide was for** |
+| ⭐⭐ **A turnaround time, agreed before you start** | ***"If we have not found the water by 12:30, we turn round."*** 🔴 **The risk here is not the walking, it is *"multiple routes exist"* — taking the wrong one.** **A clock beats a map for that** |
+| ⭐ **Pin the LANDING, not the lake** | **Drop a GPS pin on the rocks where the boat let you off.** ⭐ **Finding the lake is optional; finding the boat is not** |
+| ⭐ **Ask at Napabale whether anyone has been lately** | ⭐ **A trail walked this month is findable. One walked in April is not.** **The SUP stall and the boat crews will know** |
+| ⭐ **Karst-specific first aid** | 🔴 **Not blisters — lacerations.** **Limestone cuts deep and the water is salt.** **Pressure dressings, tape, antiseptic, and keep them dry in the bag you take up, not the one on the boat** |
+| ⭐ **Nobody walks alone, in either direction** | **Including the scramble down the rim and back up it.** 🔴 **That ten-minute descent is the steepest thing in the day** |
+
+⚠️ **And check Telkomsel at the landing before you walk up.** **Reception was
+reported good on Buton; nothing is published for this lake.** ⭐ **If there is no
+signal, the captain's return time is not a backup — it is the only one.**
+
+## 🔴 Still open, and the guide decision does not touch them
+
+| | |
+|---|---|
+| 🔴 **The headland** | **Send the boat THROUGH the tunnel at ~09:10, ahead of the SUPs at 09:15.** **There is no other water route to the sea** |
+| 🔴 **The 3:15 PM return** | ***"If the tunnel is shut at 3 PM, where do you land us?"*** **Ask at 08:15** |
+| ⚠️ **"Strictly no katinting"** | **Ask what is available rather than specifying the hull** |

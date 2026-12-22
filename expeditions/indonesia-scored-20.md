@@ -20896,3 +20896,46 @@ still favours mid: high water costs headroom, very low water costs depth.**
 **Verdict: better. Three things left — put the guide back, tunnel instead of
 headland, and an answer on the 3 PM return.**
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 269 — ✅ NO GUIDE. HIS CALL, AND THE JOB IS NOW TO MAKE IT WORK.
+
+Zac: *"no guide."* **Raised once at pass 268, reaffirmed. Settled and not
+reopened.**
+
+### ⭐ He is already half way there without noticing
+
+**His own line — *"have the boat captain point out the start of the trail"* — is
+the most valuable thing in the unguided plan.** ⭐ **The trailhead is exactly what
+a map cannot give you, and the captain has it.** **Build on him instead of
+replacing him.**
+
+### ⭐ Six things that cover what the guide was doing
+
+| | |
+|---|---|
+| ⭐⭐ **The captain waits and knows the return time** | ***"We are back by 2:45."*** 🔴 **He is the only help on that coast** — **a boat with a time written on it is most of what a guide was for** |
+| ⭐⭐ **A turnaround time agreed before setting off** | ***"Not found the water by 12:30, we turn round."*** 🔴 **The risk is not the walking, it is *"multiple routes exist."*** **A clock beats a map for that** |
+| ⭐ **Pin the LANDING, not the lake** | ⭐ **Finding the lake is optional. Finding the boat is not** |
+| ⭐ **Ask at Napabale who has walked it lately** | ⭐ **A trail walked this month is findable; one walked in April is not.** **The SUP stall and the boat crews know** |
+| ⭐ **Karst first aid, not hiking first aid** | 🔴 **Lacerations, not blisters** — limestone cuts deep and the water is salt. **Carry it UP, not on the boat** |
+| ⭐ **Nobody walks alone, either direction** | **Including the rim scramble, which is the steepest ten minutes of the day** |
+
+⚠️ **Check Telkomsel at the landing before walking up** — **good on Buton per the
+source, unpublished for this lake.** ⭐ **No signal means the captain's return
+time is not a backup, it is the only one.**
+
+> **199. Once he has reaffirmed, stop arguing and start engineering.** ⭐ **The
+> useful output of a decision I disagreed with was six substitutes, not a second
+> objection.** 🔴 **And the best of them was already in his own plan — the captain
+> at the trailhead — which I had read past twice.**
+
+### 🔴 Three things the guide decision does not touch
+
+**The headland** *(send the boat through the tunnel at ~09:10, ahead of the SUPs)*
+· **the 3:15 PM return** *(ask at 08:15 where he lands you if it is shut)* ·
+⚠️ **"strictly no katinting"** *(ask what is available rather than specifying the
+hull)*.
+
+**181 at 15+ · Sulawesi 52. No row changed.**
