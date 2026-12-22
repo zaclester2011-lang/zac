@@ -126,3 +126,95 @@ hours, two tunnel transits instead of five.**
 ⭐ **The SUP idea survives. The no-sunscreen rule, the midday swim, the closed-toe
 shoes, the packed lunch, the 45-minute hike allowance and the drive times are all
 right.**
+
+---
+
+# ⭐ VERSION 2 — audited
+
+**Two real improvements, one regression that matters more than anything else in
+the document, and two things carried over unfixed.**
+
+## ⭐⭐ WHAT GOT BETTER
+
+| | |
+|---|---|
+| ⭐⭐ **The day now floats on the tide, not the clock** | *"Check the tide chart the night before — if morning mid-tide is earlier or later, shift this pickup so mid-tide hits around 9:15–9:45 AM."* ⭐ **This is the single most important fix and it works whichever tidal state turns out to be right.** **The whole day hangs off one anchor instead of a fixed 07:15** |
+| ⭐ **The steps are no longer climbed twice** | **Shoes, dry bags and lunch go onto the boat at 08:25.** **Twenty minutes saved and the shoe swap is gone** |
+| ⭐ **The captain points out the trailhead** | **A good addition — there is no sign and no dock** |
+| ⭐ **The boards have a way home** | *"Arranged with the Napabale SUP stall to return on the boat or at the dock."* **Thought through** |
+| ⭐ **Sunset 5:50 PM** | **Matches the calculation for Raha near the equinox** |
+
+## 🔴 THE REGRESSION — THE TRAIL GUIDE IS GONE
+
+**V1: *"Follow a local trail guide up the steep, rugged jungle trail."***
+**V2: *"Follow the rugged jungle trail… using your offline map."***
+
+🔴 **And the guide has vanished from the payment line too** — v1 paid *"the boat
+captain and trail guide"*, v2 pays *"your boat captain and SUP rental."*
+
+**Why it matters more than the tide:**
+
+| | |
+|---|---|
+| ⚠️ **The sources say *"multiple routes exist"*** | **An offline map cannot tell you which one the locals use, and the wrong one is longer and steeper** |
+| ⚠️ **The lake has *"tidak ada fasilitas memadai"*** | **No facilities, no marked path, no phone signal assumed** |
+| 🔴 **Sharp, uneven limestone karst** | **His own words.** **A fall on karst is a cut, not a bruise** |
+| 🔴 **Three people, no road, no dock, one boat** | **The nearest help is the boat captain at the shoreline** |
+
+⭐ **Put the trail guide back.** **It is the cheapest line in the day and the only
+one that is about not getting hurt.**
+
+## 🔴 CARRIED OVER UNFIXED — the headland, still
+
+**08:25 still reads *"so the captain can round the headland and wait on the outer
+side."*** 🔴 **There is no water route from the inner lagoon to the sea except
+the tunnel.**
+
+⭐ **The fix is one line, and the plan is already 95% of the way there:**
+
+> ⭐ **Send the boat THROUGH THE TUNNEL at ~09:10, just ahead of the SUPs at
+> 09:15.** **Same window, same direction, one transit each. Nothing else in the
+> day changes.**
+
+⚠️ **And the naming is inverted.** `Danau Napabale` **is** the lake — the inner
+water. **The outer side is the SELAT BUTON, open sea with a white-sand beach, not
+a second "lagoon basin."** ⭐ **That matters for what you expect when you get
+there: strait, not shelter — currents and boat traffic, and nothing published
+about either.**
+
+## 🔴 STILL UNANSWERED — the 3:15 PM return
+
+**2:50–3:15 PM motors *"back along the coast straight to the main Napabale
+landing."*** 🔴 **That is a second tunnel transit, roughly six hours after the
+first, with the tide somewhere else entirely.**
+
+> **Ask the captain at 08:15: if the tunnel is shut at 3 PM, where do you land
+> us?**
+
+⭐ **Nobody is stranded — the lake has a road — but you would be on the sea side
+with the car on the lake side.** **This is the one question the plan still does
+not have an answer to.**
+
+## ⚠️ Two smaller things
+
+| | |
+|---|---|
+| ⚠️ **"Strictly no wooden katinting boats"** | ⭐ **Right instinct for open sea** — but sources describe **katinting *(perahu bermesin)*** as the normal boat here. 🔴 **"Strictly no" may mean no boat at all.** ⭐ **Ask what is available rather than specifying the hull** |
+| ⚠️ **"Stingless golden jellyfish"** | **Sources say TWO stingless species and none says golden.** *Mastigias* **is the Palau animal.** **Harmless detail, but it is not from here** |
+
+## ⭐ On "mid-tide is mistaken for low tide"
+
+⭐ **Either way, the v2 structure already solves it.** **Because the day is now
+anchored to a tidal state rather than a clock time, it works for low, mid or
+high** — **you just shift the pickup.** 🔴 **The sources genuinely conflict**
+*(one says only at `surut`, one says at `pasang`, the geology says water moves
+both ways, nobody says mid)*, **and the physics still favours mid: high water
+costs headroom, very low water costs depth.** ⭐ **Ask the Napabale boat
+operators which state they run the tunnel in, then set the anchor to that.**
+
+## The verdict on v2
+
+⭐ **Better. The tide anchor is the right architecture and the shoe fix is clean.**
+🔴 **Put the guide back, send the boat through the tunnel instead of around a
+headland that is not there, and get an answer on the 3 PM return.**
+**Those three and it is done.**

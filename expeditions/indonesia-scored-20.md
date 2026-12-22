@@ -20823,3 +20823,76 @@ no-sunscreen rule, the midday swim, the closed-toe shoes, the packed lunch, the
 45-minute hike allowance and the drive times are all right.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 268 — ⭐ HIS V2: THE TIDE ANCHOR IS RIGHT. THE TRAIL GUIDE IS GONE, AND THAT MATTERS MORE.
+
+Zac returned a v2 and asked if it is better. ⭐ **Yes — and one change in it is
+the most important thing in the whole document, in the wrong direction.**
+
+### ⭐⭐ The architecture is now right
+
+> *"Check the tide chart the night before — if morning mid-tide is earlier or
+> later, shift this pickup so mid-tide hits around 9:15–9:45 AM."*
+
+⭐⭐ **The day now floats on the tide instead of the clock.** 🔴 **And that solves
+the contested-tide problem entirely** — **it works for low, mid or high, because
+you move the anchor, not the day.** **Also fixed: shoes, dry bags and lunch now
+go onto the boat at 08:25, so the steps are no longer climbed twice.** ⭐ **The
+captain points out the trailhead, the boards have a route home, and his 5:50 PM
+sunset matches the calculation.**
+
+### 🔴 THE REGRESSION: the local trail guide has been replaced by an offline map
+
+**V1: *"Follow a local trail guide up the steep, rugged jungle trail."***
+**V2: *"…using your offline map."*** 🔴 **And the guide is gone from the payment
+line too.**
+
+**Against:** ⚠️ ***"multiple routes exist"*** *(an offline map cannot say which
+one the locals use)* · ⚠️ ***"tidak ada fasilitas memadai"*** · 🔴 **sharp uneven
+limestone karst, his own words — a fall on karst is a cut, not a bruise** ·
+🔴 **three people, no road, no dock, and the nearest help is the captain at the
+shoreline.**
+
+> **198. When a revision drops a person, say so louder than when it drops a
+> figure.** ⭐ **V2 improved five things and quietly removed the only line in the
+> day that was about not getting hurt.** 🔴 **A guide is not a convenience on an
+> unmarked karst trail with a child in the party.**
+
+### 🔴 Carried over unfixed — the headland
+
+**08:25 still reads *"so the captain can round the headland and wait on the outer
+side."*** 🔴 **There is no water route from the inner lagoon to the sea but the
+tunnel.** ⭐ **One-line fix: send the boat THROUGH the tunnel at ~09:10, just
+ahead of the SUPs at 09:15 — same window, same direction, nothing else changes.**
+
+⚠️ **And the naming is inverted:** `Danau Napabale` **is** the inner lake; **the
+outer side is the SELAT BUTON — open sea with white sand, not a second "lagoon
+basin."** ⭐ **Strait, not shelter.**
+
+### 🔴 Still unanswered — the 3:15 PM return
+
+**A second tunnel transit six hours after the first, with the tide somewhere
+else.** ⭐ **Nobody is stranded — the lake has a road — but you would be on the sea
+side with the car on the lake side.** **Ask the captain at 08:15, not at 15:00.**
+
+### ⚠️ Two smaller
+
+⚠️ ***"Strictly no wooden katinting boats"*** — ⭐ right instinct for open sea, but
+**katinting *(perahu bermesin)* is the normal boat here**, so *"strictly no"* may
+mean **no boat at all.** **Ask what is available instead of specifying the hull.**
+· ⚠️ **"Golden jellyfish" is still imported** — two stingless species, none
+golden.
+
+### ⭐ On his *"mid tide is mistaken for low tide"*
+
+⭐ **Whichever way he means it, v2 already solves it** — the day is anchored to a
+tidal state, so it survives any of them. 🔴 **The sources do genuinely conflict**
+*(one `surut`, one `pasang`, the geology both ways, nobody mid)* **and the physics
+still favours mid: high water costs headroom, very low water costs depth.**
+**Ask the operators which state they run it in and set the anchor to that.**
+
+**Verdict: better. Three things left — put the guide back, tunnel instead of
+headland, and an answer on the 3 PM return.**
+**181 at 15+ · Sulawesi 52. No row changed.**
