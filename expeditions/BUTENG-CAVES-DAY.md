@@ -1,6 +1,6 @@
 # Buton Tengah from Kadena — checked
 
-**06:30 out, 17:20 back — exact.** 🔴 **Start moved ten minutes earlier: Bidadari's walk is 10 min each way, not 5.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
+**06:30 out, 17:05 back.** 🔴 **Start moved ten minutes earlier: Bidadari's walk is 10 min each way, not 5.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
 
 🏨 **`Kadena Glamping Dive Resort`, Jalan Poros Lombe, Desa Kamama / Wakea Kea,
 KECAMATAN GU.** ⭐ **`Gua Kotaeono` is 1.6 km away — walk to it before breakfast.**
@@ -88,7 +88,7 @@ MAOBU`, for `Maobu Besar`.**
 |---|---:|---:|---:|---:|
 | **`BIDADARI`** | 🔴 **10** *(**100–250 m of rocky descending track**, no steps)* | ⭐ **40** *(small 2 m pool, back of a dead-end cave)* | 🔴 **10** | **60** |
 | **`LAUMEHE`** | **10** *(70 m of climb; 83 steps up, 73 down)* | ⭐ **70** — ⭐⭐ **costed: 5 brief + 15 in + 15 rock art + 15 pool + 15 out = 65** | **10** | **90** |
-| ⭐ **`MAOBU`** | **3** *(roadside)* | ⭐⭐ **65** *(45 + **20 for `Maobu Besar`**)* | **2** | **70** |
+| ⭐ **`MAOBU`** | **3** *(roadside)* | ⭐ **50** *(**30** for the pool + **20 for `Maobu Besar`**)* | **2** | **55** |
 | ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **130** — **20 down · 90 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **210** |
 
 ---
@@ -125,30 +125,35 @@ MAOBU`, for `Maobu Besar`.**
 | **10:30 – 10:40** | 🚶 **Walk out — 10 min** |
 | **10:40 – 11:10** | **DRIVE → Desa Lalibo, Mawasangka Tengah** *(**30 min, your figure**)* |
 
-## ⭐⭐ ③ Maobu — 70 minutes, and the rope descent
+## ⭐ ③ Maobu — 55 minutes. YOU WERE RIGHT, IT IS SMALL
 
 | | |
 |---|---|
 | **11:10 – 11:13** | 🚶 **Walk in — 3 min.** **Right on the Labungkari–Mawasangka road, car park, a few steps down** |
-| ⭐⭐ **11:13 – 12:18** | **`GUA MAOBU` 16 — 65 MINUTES.** ⭐⭐ **8 m deep. JUMP IT.** **A karst basin 20–30 m across ringed by dry cliffs, brackish with the Flores Sea** |
-| | ⭐⭐ **FORTY-FIVE OF THOSE ARE FOR MAOBU. THE OTHER TWENTY ARE FOR `GUA MAOBU BESAR`** — **50 m away, a reported 25 m VERTICAL ROPE DESCENT nobody has written up.** 🔴 **Ask the moment you arrive** |
-| | ⭐ **If it is not real, you leave at 11:58 and come home at 17:00** |
-| **12:18 – 12:20** | 🚶 **Walk out — 2 min** |
-| **12:20 – 13:05** | **LUNCH at Lalibo — 45 min.** ⭐ **Eat properly. The next block is three and a half hours** |
+| ⭐ **11:13 – 12:03** | **`GUA MAOBU` 16 — 50 MINUTES: 30 for the pool, 20 for `Maobu Besar`.** 🔴 **CUT FROM 65 — you called it and the sources agree** |
+| | 🔴🔴 ***"Pintu masuk Gua Maobu bukan GUA TERTUTUP, melainkan lebih menyerupai KOLAM PEMANDIAN yang dipayungi tebing karang."*** **It is NOT a cave system. There is no passage to explore — it is an open bathing pool under karst cliffs** |
+| | ⭐ **20–30 m across, 3–8 m deep** *(Telisik, Pigiblog, Parentsguide all agree on the order)*. **Brackish, connected to the Flores Sea** |
+| | ⭐⭐ **`MAOBU CLIFF JUMPING` is a named attraction here, and the site was an API Award 2021 nominee.** **That is what the thirty minutes is for** |
+| | 🔴 ***"Diperuntukan bagi yang mahir berenang saja"* — for competent swimmers only.** **8 m with no shallow end. Watch Jacob** |
+| | ⭐ **Sisparnas lists it open 08:00–22:00 daily, with DIVING registered as an activity** · ⚠️ **a rumoured passage from the cave to the beach, *"belum ada yang membuktikan"*** |
+| | ⭐⭐ **THE OTHER TWENTY ARE FOR `GUA MAOBU BESAR`** — **50 m away, a reported 25 m VERTICAL ROPE DESCENT nobody has written up.** 🔴 **Ask the moment you arrive** |
+| | ⭐ **If it is not real, you leave at 11:43 and come home at 16:45** |
+| **12:03 – 12:05** | 🚶 **Walk out — 2 min** |
+| **12:05 – 12:50** | **LUNCH at Lalibo — 45 min.** ⭐ **Eat properly. The next block is three and a half hours** |
 
 ## ⭐⭐ ④ Inoli — the expedition
 
 | | |
 |---|---|
-| 🔴 **13:05 – 13:45** | 🚶 **HIKE IN — 40 min. ~2 km of rainforest** |
-| **13:45 – 14:05** | 🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope** |
-| ⭐⭐ **14:05 – 15:35** | **`GUA INOLI` 16.5 — 90 MIN AT THE POOL.** ***"Gua terluas"* — the widest cave. *"An extremely blue pool"*, *"pristine and mostly untouched"*, *"even more blue"* than Koo** |
+| 🔴 **12:50 – 13:30** | 🚶 **HIKE IN — 40 min. ~2 km of rainforest** |
+| **13:30 – 13:50** | 🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope** |
+| ⭐⭐ **13:50 – 15:20** | **`GUA INOLI` 16.5 — 90 MIN AT THE POOL.** ***"Gua terluas"* — the widest cave. *"An extremely blue pool"*, *"pristine and mostly untouched"*, *"even more blue"* than Koo** |
 | | 🔴 **ASK ABOUT CROCODILES BEFORE ANYONE GETS IN — Danau Fotu's own subdistrict** |
-| **15:35 – 15:55** | 🚶 **BACK UP — 20 min** |
-| **15:55 – 16:35** | 🚶 **HIKE OUT — 40 min** |
+| **15:20 – 15:40** | 🚶 **BACK UP — 20 min** |
+| **15:40 – 16:20** | 🚶 **HIKE OUT — 40 min** |
 | | ⚠️ **ASK IN LALIBO BEFORE SETTING OFF: is it open, and is there a rope?** **The village was still petitioning for road access in 2022** |
-| **16:35 – 17:20** | **DRIVE Lalibo → Kadena** *(**45 min, your figure**)* |
-| ⭐ **17:20** | **KADENA.** **30 minutes before sunset** |
+| **16:20 – 17:05** | **DRIVE Lalibo → Kadena** *(**45 min, your figure**)* |
+| ⭐ **17:05** | **KADENA.** ⭐ **45 minutes before sunset — the 15 you just saved is FLOAT again** |
 
 ---
 
@@ -156,12 +161,12 @@ MAOBU`, for `Maobu Besar`.**
 
 | | |
 |---|---:|
-| ⭐ **At the water / in the caves** | ⭐ **4 h 05** |
+| ⭐ **At the water / in the caves** | ⭐ **3 h 50** |
 | **Walking to and from them** | **2 h 05** |
 | **Driving** | **2 h 25** |
 | **Lunch** | **45 min** |
 | **Pickup and minimart** | **30 min** |
-| ⭐ **Total** | ⭐ **10 h 50 · 06:30 → 17:20 · 22 blocks, no gaps** |
+| ⭐ **Total** | ⭐ **10 h 35 · 06:30 → 17:05 · 22 blocks, no gaps** · ⭐ **+15 float** |
 
 ## 🔴 The margin, honestly
 

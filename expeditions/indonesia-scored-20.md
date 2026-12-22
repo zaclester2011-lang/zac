@@ -23903,3 +23903,48 @@ but the 15 looks low and it is logged.**
 > arrived through a question about minutes.** ⭐ **Fourth time this session a
 > logistics question has interrogated a place harder than a scoring question
 > did** *(rule 260)*. **Make the access check part of scoring, not of planning.**
+
+---
+
+## PASS 323 — 🔴 MAOBU CUT 65 → 50. HE WAS RIGHT, AND IT IS THE SAME ERROR A FIFTH TIME
+
+Zac: *"do we need 65 minutes in maobu. correct me if im wrong its small its just
+a pit stop."*
+
+🔴 **He is not wrong, and the sources are explicit:**
+
+> ***"Pintu masuk Gua Maobu bukan GUA TERTUTUP, melainkan lebih menyerupai KOLAM
+> PEMANDIAN yang dipayungi tebing karang."***
+
+**It is NOT a cave system — an open bathing pool under karst cliffs, with no
+passage to explore.** ⭐ **20–30 m across, 3–8 m deep, agreed across Telisik,
+Pigiblog and Parentsguide.** 🔴 **Pass 316 promoted it to 45 minutes because
+cutting Koo freed time, not because the pool needs it.** ⭐⭐ **FIFTH instance of
+sizing a block by what was available: Metanduno, the Moko lakes, the Inoli pool,
+Bidadari, now Maobu.**
+
+**Thirty for the pool and the jumping, twenty for `Maobu Besar`. 50, not 65.**
+**06:30 → 17:05, 22 blocks, no gaps, and 15 minutes of float restored.**
+
+### ⭐ What the check also turned up
+
+| | |
+|---|---|
+| ⭐⭐ **`MAOBU CLIFF JUMPING`** | **a NAMED attraction here, and the site was an API Award 2021 nominee.** **That is what the thirty minutes buys** |
+| 🔴 **Swimmers only** | ***"Diperuntukan bagi yang mahir berenang saja"*** — **8 m with no shallow end** |
+| ⭐ **Hours** | **Sisparnas: 08:00–22:00 daily, with DIVING registered as an activity** |
+| ⚠️ **A rumour** | **a passage from the cave to the beach — *"belum ada yang membuktikan"*** |
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **296. The same error five times is not carelessness, it is the default.**
+> **Every time minutes are freed they get absorbed by whichever block is nearest,
+> because a schedule with a fixed finish has nowhere else to put them.** ⭐ **The
+> fix is structural: freed time goes to a NAMED FLOAT line, never into a stop,
+> and a stop's length changes only when evidence about the stop changes.**
+
+> **297. He has now corrected five block lengths and been right five times.**
+> **Metanduno, the bridge, the Inoli pool, Bidadari's walk, Maobu.** ⭐ **He is
+> reading the schedule as a model of a place and noticing when it does not match
+> the place. That is exactly the check this file's own rule 217 asks for, and he
+> is doing it more reliably than I am.**
