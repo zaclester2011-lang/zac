@@ -21446,3 +21446,64 @@ the hour comes off `Moko 1`, the 13.5.**
 been written down.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 279 — ⭐ NOT MOKO — LIANG METANDUNO. AND IT IS THE ONLY DAY ON MUNA WITH NO LOGISTICS IN IT.
+
+Zac: *"acc its liang metanduro."* **Corrected.**
+📁 **`expeditions/METANDUNO-DAY-FINAL.md`.**
+
+### ⭐ It pairs with the bridge for free, and the order is the reverse of the old plan
+
+**`Liang Kabori` is reached *"dari poros Mabolu–Kontunaga"* and `Masalili` is in
+Kontunaga** — ⭐ **the caves are the near stop (~17 km) and the bridge the far one
+(~40 min), on the same road, so there is no backtracking.**
+
+🔴 **And the bridge goes LAST, not first.** **The caves need a torch and do not
+care about the sun; the bridge is a view, and low afternoon light on limestone
+beats flat midday.** ⭐ **The six-day plan had the bridge at 13:30 and the caves
+after. Reversed.**
+
+### ⭐ The day
+
+**08:30 pickup** *(no swim kit — ⭐ **a torch each instead**)* · **09:00–09:30
+drive** · **09:30 meet the juru pelihara** · ⭐⭐ **09:45–10:30 `LIANG METANDUNO`,
+5 min walk — the oldest known human art on Earth, 67,800+ years, a figure detik
+carries in Indonesian too** · ⭐ **10:45–11:30 `LIANG KABORI`, 10 min walk** ·
+⭐⭐ **11:30–12:45 ASK THE CUSTODIAN FOR MORE** · **12:45 lunch** · **13:30 drive
+on to Masalili** · ⭐⭐ **14:00–15:30 the bridge and both summits** · ⭐ **15:30–16:15
+`tenun Masalili`** · ⭐ **16:55 hotel, nearly an hour before sunset.**
+
+**Verified: clock runs forward, 1 h 40 of driving all day.**
+
+### ⭐⭐ The seventy-five minutes that matter most
+
+🔴 **The complex holds SIXTY-SIX caves** — *"pada awal penelusuran hanya sembilan
+gua yang teridentifikasi. Kini jumlahnya mencapai 66 gua dan masih berpotensi
+bertambah"* — **and official inventories list 38–48 with prehistoric painting.**
+⭐ **Metanduno and Kabori are the two on the tourist route.** **The custodian is
+the only way to the other sixty-four and he is already standing there. The day
+holds 75 minutes for it.**
+
+> **211. When a site has a custodian, the custodian is the attraction.** ⭐ **Two
+> named caves out of sixty-six, and the man who counted them is the one selling
+> you the ticket.** 🔴 **Every pass so far has planned this as "Metanduno 5 min,
+> Kabori 10 min" and stopped.**
+
+### 🔴 The one thing that can stop the day
+
+> ***"Situs ini tidak dijadikan sebagai tempat wisata yang dapat dikunjungi oleh
+> semua orang dengan bebas."***
+
+⭐ **Arrange it through La Ode Samada days ahead, not on the morning.** ⚠️ **Entry
+was ticketed and one source says free now — assume neither.**
+
+### ⭐ And it is deliberately the gentle one
+
+🔴 **No water, no tide, no boat, no swim kit, no guide, 1 h 40 of driving, and
+walks of 5 and 10 minutes.** ⭐ **After Randano's 3 h 30 on foot and Moko's four
+hours in the car, this is the rest day in disguise.**
+
+**181 at 15+ · Sulawesi 52. No row changed — the two caves have no water and hold
+no score, by the same ruling as Puncak Kayangan.**
