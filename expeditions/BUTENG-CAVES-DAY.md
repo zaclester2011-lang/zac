@@ -38,7 +38,36 @@ exactly why it is worth going back at noon from the tent on another day.**
 ⭐ **Good detail: *"biru jernih dan terasa DINGIN karena tidak terkena sinar
 matahari"* — clear blue and COLD, because the sun never reaches it.**
 
-## ⭐ ③ `GUA LAUMEHE` — corrected last pass, holding
+## ⭐ ③ `GUA LAUMEHE` — 70 MINUTES IS ENOUGH, AND HERE IS WHY
+
+| | |
+|---|---:|
+| Helmet, torch, guide briefing | **5** |
+| Walk in — the lit corridor | **15** |
+| The rock art, with the guide | **15** |
+| The brackish pool at the end — **A LOOK** | **15** |
+| Walk out | **15** |
+| ⭐ | ⭐ **65 → 70 is right** |
+
+🔴🔴 **AND IT IS ENOUGH BECAUSE YOU ALMOST CERTAINLY CANNOT SWIM THERE.**
+***"Tidak ada sumber yang secara tegas menyatakan pengunjung umum boleh berenang
+di kolam Gua Laumehe."*** **The local-government source calls the pool *"bagian
+dari ekosistem goa yang dijaga"* — part of a protected cave ecosystem.** ⭐ **And
+its named audience is CAVE DIVERS, not swimmers.** ⭐⭐ **If you could swim it,
+70 minutes would NOT be enough. Because you look at it, it is.**
+
+⚠️ **Length still contested: one source says the BUILT corridor is 200 m with a
+further 200 m unequipped; another says 400 m total; another says over 1 km with
+visitors allowed to 300 m.** ⭐ **Whichever is right, 70 minutes covers it.**
+
+⭐⭐ **The pool is TIDAL: *"saat air laut surut rasanya tawar, sedangkan saat
+pasang rasanya payau"* — fresh at low tide, brackish at high.** **Same mechanism
+as Maobu and the Mokos.**
+
+🔴 **A professional guide is MANDATORY — *"pemandu profesional wajib didampingi
+demi keamanan"* — and is included in the ticket.**
+
+## ⭐ Laumehe's other facts, holding
 
 **NOT a dry cave: *"di ujungnya terdapat KOLAM AIR PAYAU"*.** **Confirmed length
 ~400 m** *(one source claims over 1 km, visitors allowed to 300 m; a further
@@ -58,7 +87,7 @@ MAOBU`, for `Maobu Besar`.**
 | | Walk in | **At the water** | Walk out | Total |
 |---|---:|---:|---:|---:|
 | **`BIDADARI`** | **5** | ⭐ **40** *(small 2 m pool, back of a dead-end cave)* | **5** | **50** |
-| **`LAUMEHE`** | **10** *(70 m of climb; 83 steps up, 73 down)* | ⭐ **70** *(400 m of lit corridor to a brackish pool)* | **10** | **90** |
+| **`LAUMEHE`** | **10** *(70 m of climb; 83 steps up, 73 down)* | ⭐ **70** — ⭐⭐ **costed: 5 brief + 15 in + 15 rock art + 15 pool + 15 out = 65** | **10** | **90** |
 | ⭐ **`MAOBU`** | **3** *(roadside)* | ⭐⭐ **65** *(45 + **20 for `Maobu Besar`**)* | **2** | **70** |
 | ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **130** — **20 down · 90 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **210** |
 
@@ -142,19 +171,30 @@ spends the float, so there is no contingency left in the day.**
 🔴 **Never from the walk back. You do not want to be coming up that descent in
 the dark.**
 
+## ⭐ THE LAST DRIVE, CHECKED — IT HOLDS
+
+**You flagged `Bidadari → Wantopi` at 50 min as unconfirmed.** ⭐ **BPS puts
+Mawasangka Timur 41 km from Labungkari, and Kadena is 4 km from Labungkari — so
+the leg is about 45 km.** ⭐⭐ **At YOUR OWN 61 km/h, that is 44 minutes.**
+**My 50 holds and is slightly generous. No change.**
+
+⚠️ **One contrary data point: a source gives "two hours overland" from
+WAMENGKOLI to Laumehe.** ⭐ **That is a different start — Wamengkoli is the
+north-east ferry port, not Gu — so it does not contradict the 50, but it is a
+reminder that these roads are not fast.**
+
 ## ⚠️ Still unverified
 
-**① `Bidadari → Wantopi` at 50 min** — ⚠️ **the only drive you have not
-corrected, and your 45 min for the 46 km home implies the road runs faster** ·
-**② Inoli's 2 km and its descent — both estimates, neither timed** ·
-**③ Laumehe's opening hours — nobody publishes them.**
+**① Inoli's 2 km and its descent — both estimates, neither timed** ·
+**② Laumehe's opening hours — nobody publishes them** · **③ whether the Laumehe
+pool can be entered at all.**
 
 ## ⭐ Why it is not repetitive — four different things
 
 | | | |
 |---|---|---|
 | ① | `BIDADARI` | **WADE** — a small 2 m pool at the back of a dead-end cave |
-| ② | `LAUMEHE` | ⭐⭐ **WALK 400 m UNDERGROUND** to a brackish pool — lit corridor, helmet, guide |
+| ② | `LAUMEHE` | ⭐⭐ **WALK UNDERGROUND** to a brackish pool you LOOK at — lit corridor, helmet, mandatory guide |
 | ③ | `MAOBU` | **JUMP** — 8 m, open air, dry cliffs |
 | ④ | `INOLI` | ⭐⭐ **HIKE, DESCEND, SWIM** — three and a half hours |
 

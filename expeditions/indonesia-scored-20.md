@@ -23758,3 +23758,59 @@ it from the Maobu Besar twenty first, then the Inoli pool, never the walk back.*
 > village, because both were already written down.** ⭐ **One search changed the
 > block length and settled a location that three passes had carried as an open
 > question.**
+
+---
+
+## PASS 320 — ⭐ IS 70 MINUTES ENOUGH AT LAUMEHE? YES, AND THE REASON MATTERS
+
+Zac: *"is this all correct and is 70mins in laumehe enough."*
+
+### ⭐ Costed
+
+| | |
+|---|---:|
+| Helmet, torch, guide briefing | 5 |
+| Walk in, the lit corridor | 15 |
+| The rock art, with the guide | 15 |
+| The brackish pool at the end — **a LOOK** | 15 |
+| Walk out | 15 |
+| ⭐ | ⭐ **65 → 70 is right** |
+
+### 🔴🔴 It is enough BECAUSE you almost certainly cannot swim there
+
+***"Tidak ada sumber yang secara tegas menyatakan pengunjung umum boleh berenang
+di kolam Gua Laumehe."*** **The local-government source calls the pool *"bagian
+dari ekosistem goa yang dijaga"* — part of a protected cave ecosystem — and its
+named audience is CAVE DIVERS, not swimmers.** ⭐⭐ **If it were swimmable,
+70 minutes would not be enough. Because it is a look, it is.**
+
+⭐ **New: the pool is TIDAL — *"saat air laut surut rasanya tawar, sedangkan saat
+pasang rasanya payau"*.** **Same mechanism as Maobu and the Mokos.**
+🔴 **A professional guide is MANDATORY *"demi keamanan"*, and is in the ticket.**
+
+⚠️ **Length still contested three ways: 200 m built corridor + 200 m unequipped ·
+400 m total · over 1 km with visitors to 300 m.** ⭐ **70 minutes covers all
+three.**
+
+### ⭐ And the last unverified drive HOLDS
+
+**`Bidadari → Wantopi` at 50 min.** **BPS: Mawasangka Timur 41 km from
+Labungkari; Kadena is 4 km from Labungkari → the leg is ~45 km.** ⭐⭐ **At HIS
+OWN 61 km/h that is 44 minutes. The 50 stands, slightly generous.**
+⚠️ **Contrary data point recorded: one source gives "two hours overland" from
+WAMENGKOLI — a different start, so not a contradiction, but these roads are not
+fast.**
+
+**Day unchanged: 06:40 → 17:20, 22 blocks, no gaps. No row added, removed or
+moved. 181 at 15+ · Sulawesi 52.**
+
+> **290. "Is X long enough" is answered by what you are allowed to DO there, not
+> by how big it is.** **Laumehe's 70 minutes is right only because the pool is a
+> look — the same 400 m with swimming permitted would need two hours.** ⭐ **Check
+> the permissions before costing the time.**
+
+> **291. Cost a block in named parts and the answer defends itself.** **"70
+> minutes" is a number he has to trust; "5 brief + 15 in + 15 rock art + 15 pool
+> + 15 out" is one he can argue with.** ⭐ **Four of this file's sizing errors
+> would have been visible immediately if the block had been itemised when it was
+> written.**
