@@ -23642,3 +23642,60 @@ before sunset.**
 > has queried a number with that phrase and been correct every time — the cave
 > timings, the bridge, this.** ⭐ **Treat it as a flag on MY arithmetic, not as
 > hesitation in his.**
+
+---
+
+## PASS 318 — 🔴 "MAKE SURE LAUMEHE IS ALL CORRECT" — IT WAS WRONG IN THREE PLACES
+
+Zac asked for the itinerary with Laumehe verified. ⭐ **Three corrections, one of
+them material.**
+
+### 🔴🔴 ① IT IS NOT A DRY CAVE
+
+> ***"Total panjang gua yang sudah dipastikan adalah sekitar 400 meter, yang di
+> ujungnya terdapat KOLAM AIR PAYAU."***
+
+**A BRACKISH POOL at the end of the 400 m.** ⭐ **One outlet's headline:
+*"Stalaktit Megah dan KOLAM EKSOTIS di Perut Bumi."*** 🔴 **Every version of this
+day from pass 304 onward said "expect a dry cave — sources split on whether
+there is any water". That was wrong, and pass 314's "five verbs" table called
+Laumehe *"no water at all"*.**
+
+⭐ **It is still completely different from Bidadari and Maobu — 400 m of lit
+corridor underground with a helmet and a guide is not wading in daylight or
+jumping off a cliff — so his structural point survives, on a corrected fact.**
+
+### 🔴 ② THE "86 METRES" WAS AN OLD BLOG
+
+**Confirmed length ~400 m.** **One source claims OVER 1 KM with visitors allowed
+to 300 m.** ⭐ **And there is a further 200 m tunnel beyond the lit section that
+is NOT equipped.** **Block raised 60 → 70 minutes inside.**
+
+### ⭐ ③ THE TICKET INCLUDES A GUIDE
+
+**Rp 25,000 adults / Rp 10,000 children buys a helmet, a TORCH and a LOCAL
+GUIDE.** 🔴 **The day said "find the paintings — nobody will point them out for
+you." Wrong: ask the guide.**
+
+### ⭐ And the approach is shorter than I had
+
+***"Dari jalan poros desa, pengunjung hanya perlu mendaki sejauh 70 meter."***
+**70 m of climb from the village road — consistent with the 83 steps, but a
+10-minute walk, not 15.** ⭐ **~30 min from Mawasangka town.** ⚠️ **No published
+opening hours anywhere; one source says transport runs *"dari pagi hingga
+menjelang magrib."***
+
+**Day unchanged in total: 06:10 → 16:50, 22 blocks, no gaps, +30 float.**
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **286. "Sources split" is a reason to search again, not a finding to publish.**
+> **Laumehe sat flagged as "maybe dry" for five passes on an absence, and one
+> targeted search found a brackish pool named in two outlets.** ⭐ **A split in
+> the sources usually means the old one is stale — check the DATES before
+> reporting the disagreement.**
+
+> **287. When he says "make sure X is correct", he is telling you where the weak
+> number is.** **Laumehe was the stop with the least attention and the most
+> inherited detail, and he spotted that without seeing my working.** ⭐ **Treat a
+> verification request as a prediction that something is wrong, and go looking
+> for it rather than re-reading what is already written down.**

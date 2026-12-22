@@ -25,7 +25,7 @@ judged it out. Two independent arguments, same answer.**
 | | Walk in | **At the water** | Walk out | Total |
 |---|---:|---:|---:|---:|
 | **`BIDADARI`** | **5** | ⭐ **60** | **5** | **70** |
-| **`LAUMEHE`** | **15** *(83 steps up, 73 down)* | ⭐ **60** *(400 m of lit passage, there and back)* | **15** | **90** |
+| **`LAUMEHE`** | **10** *(**70 m of climb** from the village road)* | ⭐⭐ **70** *(**400 m of lit corridor each way, and a BRACKISH POOL at the end**)* | **10** | **90** |
 | **`MAOBU`** | **3** *(roadside)* | ⭐ **45** | **2** | **50** |
 | ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **130** — **20 down · 90 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **210** |
 
@@ -59,12 +59,13 @@ see below.**
 
 | | |
 |---|---|
-| **09:00 – 09:15** | 🚶 **Walk in — 15 min. UP about 83 steps, then DOWN 73 to the mouth** |
-| ⭐ **09:15 – 10:15** | **`GUA LAUMEHE` — AN HOUR INSIDE.** **400 m of lit walkway, 86 m to the deepest point — 800 m of walking underground there and back, so an hour is right rather than generous. Helmets provided** |
-| | ⭐⭐ **PREHISTORIC ROCK ART.** **There is an academic paper on it** *("Gambar Cadas Gua Laumehe")*. **Find the paintings — nobody will point them out for you** |
-| | ⭐ **Stalactites and stalagmites throughout.** **Rp 25,000 adults, Rp 10,000 children** |
-| | ⚠️ **Expect a DRY cave — sources split on whether there is any water in it** |
-| **10:15 – 10:30** | 🚶 **Walk out — 15 min, back up the 73** |
+| **09:00 – 09:10** | 🚶 **Walk in — 10 min.** ⭐ ***"Dari jalan poros desa, pengunjung hanya perlu mendaki sejauh 70 meter"* — only 70 metres of climbing from the village road.** **About 83 steps up and 73 down to the mouth** |
+| ⭐⭐ **09:10 – 10:20** | **`GUA LAUMEHE` — 70 MINUTES INSIDE.** 🔴 **CORRECTED: the "86 m" in my earlier versions came from an OLD blog. The confirmed length is ~400 m, one source claims over 1 KM with visitors allowed to 300 m, and there is a further 200 m tunnel beyond the lit section that is NOT equipped** |
+| | ⭐⭐⭐ **AND IT IS NOT DRY — *"di ujungnya terdapat KOLAM AIR PAYAU"*: a BRACKISH POOL at the end of the 400 m.** **One outlet's headline calls it *"stalaktit megah dan KOLAM EKSOTIS di perut bumi"*.** 🔴 **Every earlier version of this day said "expect a dry cave." That was wrong** |
+| | ⭐⭐ **PREHISTORIC ROCK ART** *(there is an academic paper on it: "Gambar Cadas Gua Laumehe")*. ⭐ **And your ticket includes a LOCAL GUIDE, so ask to be shown them** |
+| | ⭐ **Stalactites and stalagmites throughout.** ⭐⭐ **Rp 25,000 adults / Rp 10,000 children INCLUDES a helmet, a torch and a local guide** |
+| | ⚠️ **No published opening hours anywhere. One source says transport to the site runs *"dari pagi hingga menjelang magrib"*** · ⭐ **~30 min from Mawasangka town** |
+| **10:20 – 10:30** | 🚶 **Walk out — 10 min, back up the 73** |
 | **10:30 – 11:00** | **DRIVE → Desa Lalibo, Mawasangka Tengah** *(**30 min, your figure**)* |
 
 ## ⭐⭐ ③ Maobu — 50 minutes, and the jump
@@ -166,12 +167,15 @@ assumption.**
 | | | |
 |---|---|---|
 | ① | `BIDADARI` | **WADE** — 2 m under a roof hole |
-| ② | `LAUMEHE` | ⭐⭐ **WALK, DRY, UNDERGROUND** — no water at all |
+| ② | `LAUMEHE` | ⭐⭐ **WALK 400 m UNDERGROUND** to a brackish pool at the end — **lit corridor, helmet, guide** |
 | ③ | `MAOBU` | **JUMP** — 8 m, open air |
 | ④ | `INOLI` | ⭐⭐ **HIKE, DESCEND, SWIM** — three and a half hours |
 
 ⭐ **The only pair that could repeat is Bidadari and Maobu, both blue water in a
-karst hole — and the dry cave sits between them.**
+karst hole — and Laumehe sits between them.** 🔴 **I called Laumehe "the dry one"
+and it is not: it has a pool.** ⭐ **It is still completely different — 400 m of
+lit corridor underground with a guide and a helmet is not wading in daylight at
+Bidadari or jumping off a cliff at Maobu.**
 
 ## 🔴 Before the day
 
