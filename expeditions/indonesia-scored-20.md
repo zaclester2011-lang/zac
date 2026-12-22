@@ -22594,3 +22594,78 @@ renumbering.**
 > cave, and the species.** ⭐ **For karst, springs, dolines and caves, search the
 > academic literature FIRST — `inventarisasi`, `geoheritage`, `geowisata`,
 > `karstifikasi` — not the listicles.**
+
+---
+
+## PASS 299 — ⭐⭐ THE SIX-MOKO DAY, FROM HIS OWN SCREENSHOTS
+
+Zac sent three Google Maps screenshots and the day's parameters: *"the six shown
+are all i want… include the how long the hikes are and a 30 minute swim at each
+one please. 1hr 40 from hotel to first moko."*
+
+### 🔴🔴 THE SCREENSHOT BROKE PASS 295'S "PROVEN" IDENTIFICATION
+
+**Pass 295 declared `Permandian Moko` = `Danau Moko 1` PROVEN, off *"danau moko 1
+atau permandian moko sebutan warga lokal."*** 🔴 **Google carries them as TWO PINS
+~310 m apart, and the satellite imagery separates them decisively:**
+
+| | |
+|---|---|
+| `Permandian Moko` | 🔴 **A COMPOUND — red-roofed buildings on three sides, a cleared area, a track in.** **Not "a few gazebos"** |
+| `Danau Moko 1` | ⭐⭐ **Untouched forest. No buildings, no clearing, no track** |
+
+⭐⭐ **So the 13.5 was scored on the developed one, and a WILD lake sits 310 m south
+of it that nothing in the file has ever described.** ⚠️ **Build at Permandian is
+higher than Build 2 — this is a facility, and the 13.5 may be generous again.**
+
+### ⭐⭐ `DANAU MOKO 5` CONFIRMED, AND PASS 297'S PREDICTION HELD
+
+**Pass 297 predicted Moko 5 north of Moko Panjang. His screenshot puts it ~270 m
+NORTH-EAST** *(estimated off a 50 m scale bar: ~−5.1625, 122.5861)*. ⭐ **The
+northward numbering holds. He found it; the file never had it.**
+
+⚠️ **`Danau Moko morete` is marked "Closed" on Google — 4.2★ (10), National
+forest.** **Probably "no hours set", but it is the 16.**
+
+### ⭐ The day, built on his figures
+
+**07:00 → 17:15, 23 blocks, no gaps.** **200 min swimming · 79 min walking · 200
+min driving · 40 lunch · 45 cave.**
+
+**North to south, dropped at the beach, picked up at Permandian:**
+**`Pantai Morano` 20 min → Moko 5 (241 m) → Moko 4 / Panjang (270 m) → Moko 3 /
+Morete (833 m) → lunch → `Permandian Moko` (362 m) → `Danau Moko 1` (277 m) →
+the unnamed one → `Gua Kalimbungo`.** ⭐ **Walking at 3.5 km/h over karst plus
+5 min a leg to find the path.**
+
+### ⚠️ Two names taken from him, not from evidence
+
+🔴 **`Gua Kalimbungo` — NO source uses this name.** **The survey calls the spring
+cave `Gua Matano Oe`.** ⭐ **Villages nearby are called `Oekalimbungo`, so his is
+plausibly the local name for the same cave.** **Added as instructed, flagged as
+unlocated, with the gate question still open — nothing says you can get IN.**
+
+⭐ **"Pantai Moramo" read as `Pantai MORANO`** *(241 m from Moko 5, the undersea
+cave and the coral)*. 🔴 **Flagged: `Air Terjun Moramo` is a different place —
+Konawe Selatan, mainland, 13.5, not on this trip.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.** ⚠️ **`Danau Moko 2`
+still mislabelled — it is Moko 4 — and still not renamed without his say-so.**
+
+> **244. A screenshot is evidence and it outranks a quotation.** **A sentence said
+> `Permandian Moko` and `Danau Moko 1` were the same; the satellite image shows a
+> building compound and an untouched forest pool 310 m apart.** ⭐ **When a source
+> says two names are one place and a picture shows two places, believe the
+> picture — a local name can cover a cluster while the waters stay distinct.**
+
+> **245. The thing a photograph tells you that no text will is what is BUILT.**
+> **Twenty articles called Permandian Moko's facilities "beberapa gazebo". One
+> satellite view shows red roofs on three sides.** ⭐ **For the Access and Build
+> columns, look at the imagery before trusting any prose — this is the Bawe
+> failure in a form that is free to check.**
+
+> **246. When he gives figures and a list, build it and flag what you could not
+> verify — do not substitute your own.** **1 h 40, 30 minutes a lake, six lakes,
+> a 20-minute beach swim and a cave with no coordinate: the day is built exactly
+> on those, with the two unverifiable names marked in the document rather than
+> quietly corrected to the ones I had evidence for.**
