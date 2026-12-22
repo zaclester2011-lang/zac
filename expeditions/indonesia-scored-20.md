@@ -20376,3 +20376,65 @@ become day-trippable from Baubau — a reason to come back, not to squeeze it in
 
 **The count: 27 days · 24–25 waters over the bar · best 18.**
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 261 — ⭐ MUNA BARAT DAY REMOVED. AND EVERY OTHER MUNA PLACE ACCOUNTED FOR.
+
+Zac: *"but what abt all the other places listed on muna and remove this muna
+barat day its rubbish."*
+
+### ⭐ He is right about the day, and I should have seen it
+
+**A 06:00 start · 1 h 25 by road to Pajala · 30 min by boat · and a SECOND island
+nobody can confirm one charter reaches.** 🔴 **I recommended it on *"two places to
+one"* — a count — while its second place was the least certain logistics on the
+island.** ⭐ **Removing it settles Monday by elimination: `Danau Randano Ghaghe
+16.5` and no choice left to make.**
+
+⚠️ **`Pulau Gala Kecil 16.5` and `Pulau Indo 15` stay in the catalogue** — the
+day is removed, not the rows *(rule 80)*. **Said so in writing and offered to
+remove them too.**
+
+> **189. A count is not a case.** ⭐ **Pass 259 picked Muna Barat over Randano
+> Ghaghe on "two places to one" and buried the fact that one of the two depended
+> on an unconfirmed charter and the day started at six in the morning.**
+> 🔴 **When the argument for something is its arithmetic, check what the
+> arithmetic is standing on.**
+
+### ⭐ And the real answer to his question: the island, fully accounted for
+
+**`MUNA-HOURLY.md` now carries every one of the twelve island rows** — ⭐
+**verified programmatically: 12 of 12 present, no score differing from the live
+CSV.** **Five are in the four days; seven are out, each with its reason on the
+row.**
+
+🔴 **The leftovers are almost entirely ONE REGION: Buton Tengah holds five of the
+seven** — `Gua Inoli 16.5`, `Danau Maobu 16`, `Pantai Labobo 15.5`,
+`Gua Kotaeono 15`, `Gua Bidadari 15` — **plus `Pantai Wantopi 14.5`, `Gua Koo`
+(gate), `Gua Loba-Loba` (gate), `Gua Laumehe` (unproven) and `Danau Fotu`
+(never).**
+
+### 🔴 The one trade left, stated as a number rather than a sentence
+
+**Friday is fixed. Lohia is tide-locked. Buton Tengah needs two days. Three water
+days exist.**
+
+| | over the bar | gives up |
+|---|---:|---|
+| ⭐ **AS BUILT** — Lohia · Tongkuno · Randano | **3** | Buton Tengah's five |
+| Lohia · Buton Tengah | **5** | Tongkuno **and** Randano |
+| 🔴 Tongkuno · Buton Tengah | **7** | **LOHIA — the tunnel, Liwu Wandala and the jellyfish lake** |
+
+⭐ **Recommendation stays AS BUILT and the count is against it, which is stated
+plainly in the document.** **Why:** 🔴 **the jellyfish lake, the tunnel and Liwu
+Wandala have no substitute anywhere on the trip** — *something to do* is the
+DNA's own test and stingless jellyfish and a passage you lie down in are the
+maximum of it; ⭐ **Randano Ghaghe is the purest DNA thing on Muna**; and ⭐ **Buton
+Tengah is the part that can wait** — the `Jembatan Buton–Muna` would make all
+five day-trippable from Baubau.
+
+> **190. When the recommendation loses on the count, print the count.** ⭐ **3
+> against 7 is the kind of gap a paragraph can hide and a table cannot.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**

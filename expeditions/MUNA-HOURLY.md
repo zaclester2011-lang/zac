@@ -108,35 +108,29 @@ sudah jarang terlihat."*
 
 ---
 
-## MON 27 SEP · 🔴 one day, two regions, pick one
+## MON 27 SEP · ⭐⭐ NORTH MUNA — Randano Ghaghe
 
-### ⭐ OPTION A — MUNA BARAT *(recommended: two waters to one)*
-
-| | |
-|---|---|
-| **06:00** | Leave Raha |
-| **07:30** | **Pelabuhan Pajala** — **1 h 25–30 by road.** Hire a boat *(locally a **bodi batang**)* |
-| **08:00** | Sail. **~30 min, ~14 km of sea** *(one source says ~1 h)* |
-| ⭐ **08:40** | **`Pulau Gala Kecil` 16.5** — a small island in **Selat Tiworo**, Kecamatan Maginti. ⭐ **Joint-highest on Muna, and the ONLY one of its three 16.5s with no flag.** **Three hours** |
-| **12:00** | Lunch on the boat or the sand |
-| **13:00** | ⚠️ **`Pulau Indo` 15** — Tiworo. **10–15 min by traditional boat from the Tiworo coast.** 🔴 **Whether one charter reaches both is UNCONFIRMED — ask at Pajala first** |
-| **15:30** | Back to Pajala |
-| **17:30** | Raha |
-
-### OPTION B — NORTH MUNA
+🔴 **The Muna Barat day is REMOVED on Zac's instruction — *"its rubbish."***
+**He is right about the day**: a 06:00 start for a 1 h 25 drive, a 30-minute
+boat, and a **second island nobody can confirm one charter reaches.** ⭐ **That
+settles Monday by elimination — no choice left to make.**
 
 | | |
 |---|---|
 | **06:00** | Leave Raha **with a guide and motorbikes arranged the day before** |
 | **08:00** | ~2 h to the trailhead |
-| ⭐ **08:30** | **Motorbike through forest, then on foot.** 🔴 ⚠️ **NO SOURCE GIVES THE LENGTH OF EITHER LEG** |
-| ⭐ **?** | **`Danau Randano Ghaghe` 16.5** ⚠️ — *"sole of the foot"*, found by a hiking club in March 2016. ***"Akses menuju danau belum dibuka"*** · *"still mostly unknown even to locals"* · ***"a crazy color of green and turquoise."*** 🔴 **Salty, with a tunnel to the sea — ask the crocodile question** |
-| **~16:00** | Back |
+| ⭐ **08:30** | **Motorbike through forest, then on foot.** 🔴 ⚠️ **NO SOURCE GIVES THE LENGTH OF EITHER LEG — this is the one unknown that could ruin the day** |
+| ⭐ **mid-morning** | **`Danau Randano Ghaghe` 16.5** ⚠️ — *"sole of the foot"*, a footprint seen on Google Maps, **found by a hiking club in March 2016.** ⭐ ***"Akses menuju danau belum dibuka"*** — access has not been opened · *"still mostly unknown even to locals"* · ***"a crazy color of green and turquoise."*** 🔴 **Salty, with a tunnel to the sea — ask the crocodile question** |
+| **~16:00** | Back to Raha |
 
-🔴 **Why A:** **two places to one**, **the only verified travel figure of the
-pair**, and ⭐ **a boat you take yourself, which is what the DNA asks for.**
-**B is the better single place** — and **nobody can tell you how long its forest
-leg takes**, which on a four-day island is the whole argument.
+⭐ **This is the purest DNA thing on the island** — nothing built, nothing sold,
+nobody there, and an arrival that is a motorbike through forest. 🔴 **And it is
+the only day whose length nobody can tell you.** **Ask the guide in Raha on
+Friday, before Monday is committed.**
+
+⚠️ **`Pulau Gala Kecil` 16.5 and `Pulau Indo` 15 stay in the catalogue** — the
+day is removed, not the rows *(rule 80: do not quietly extend one instruction
+into a region)*. **Say the word and they come out too.**
 
 ---
 
@@ -149,6 +143,71 @@ leg takes**, which on a four-day island is the whole argument.
 | ⏰ **09:00** | **`Express Cantika 07` sails** — **2.5 h.** Backups: `KM Bahari` ~09:30 and ~14:30 |
 | **~11:30** | **Pelabuhan Nusantara Kendari.** 🏨 Kendari |
 | | ⭐ **The afternoon is free, and should stay that way** — **Labengki meets at Bandara Haluoleo at 07:00 tomorrow** and the tide day is the day after that |
+
+---
+
+## 🔴 EVERY OTHER MUNA PLACE, AND WHERE IT WENT
+
+**Twelve waters over or near the bar, and these four days hold five of them.**
+**Here is the whole island accounted for.**
+
+### ⭐ IN — the four days
+
+| | /20 | day |
+|---|---:|---|
+| ⭐ **Danau Randano Ghaghe** | **16.5** ⚠️ | **Mon 27** |
+| ⭐ **Danau Moko 3** | **16** ⚠️ | **Sun 26** |
+| **Danau Moko 2** | **15.5** ⚠️ | **Sun 26** |
+| † **Danau Ubur-Ubur Lohia** | **14.5** ⚠️ | **Sat 25** |
+| † **Danau Moko** *(#1)* | **13.5** ⚠️ | **Sun 26** |
+| **Danau Napabale** | 12.5 | **Sat 25** — the gateway |
+| ⚠️ **Liwu Wandala** | unscored | **Sat 25** |
+| **the tunnel · 2nd Napabale lake** | — | **Sat 25** |
+| ⭐ **Masalili bridge · Metanduno · Kabori** | no water | **Fri 24** |
+
+### 🔴 OUT — and exactly why
+
+| | /20 | why it is not here |
+|---|---:|---|
+| 🔴 **Gua Inoli** | **16.5** ⚠️ | **BUTON TENGAH — 3–4 h each way, so an overnight, so TWO of the four days.** ⭐ *"An extremely blue pool", "even more blue" than Koo, "pristine and mostly untouched"* — **the best thing left behind** |
+| 🔴 **Danau Maobu** | **16** ⚠️ | **Buton Tengah — Gua Inoli's own village.** ⚠️ **And a debt on the row: *"di bibir jalan Mawasangka"*** |
+| 🔴 **Pantai Labobo** | **15.5** ⚠️ | **Buton Tengah, Desa Balobone, same kecamatan again** |
+| 🔴 **Gua Kotaeono** | **15** ⚠️ | **Buton Tengah, Kecamatan Gu** |
+| 🔴 **Gua Bidadari** | **15** ⚠️ | **Buton Tengah, Kecamatan Gu** |
+| 🔴 **Pulau Gala Kecil** | **16.5** | ⭐ **Zac removed the Muna Barat day — *"its rubbish."*** Row kept |
+| 🔴 **Pulau Indo** | **15** | **Same day, same removal.** Row kept |
+| **Pantai Wantopi** | **14.5** | **Buton Tengah, and below the bar anyway** — ⭐ best Colour on the island (8.5), worst reason (a beach you drive to) |
+| **Permandian Wakumoro** | **11.5** | **On the road south, 50 km** — ⭐ *a 20-minute stop if you ever pass it.* 🔴 *"Too crowded and littered to be anything special"* |
+| 🔴 **Gua Koo** | **gate** | ⭐ ***"Gua paling luas di Buton Tengah"*** — **and swimming is banned; the pools supply four settlements** |
+| 🔴 **Gua Loba-Loba** | **gate** | ⭐ **The regency's most famous cave — and its entrance is 27 m DOWN and needs a cave licence (18+)** |
+| ⚠️ **Gua Laumehe** | **gate unproven** | Ticketed, helmeted, 86 m in. **Capped at ~14.5 anyway** |
+| 🔴 **Danau Pasi Bungi** | — | ***"Nothing to do there except maybe fly a drone"*** — the DNA refusing it in its own words |
+| 🔴 **Bajo villages** | — | **A settlement.** 2 h car **plus** 30 min boat |
+| 🔴🔴 **Danau Fotu** | **NEVER** | **Crocodile population.** Filmed sightings · *"they appear often"* · **a 16-year-old bitten, 80 stitches, 2022** |
+
+### 🔴 So the one real trade left is BUTON TENGAH, and here it is honestly
+
+**Friday is fixed** *(arrive 11:30, the road, no water)*. **That leaves Sat · Sun
+· Mon — three water days.** **Lohia is tide-locked to one of them. Buton Tengah
+needs two.**
+
+| | over the bar | what you give up |
+|---|---:|---|
+| ⭐ **AS BUILT** — Lohia · Tongkuno · Randano | **3** | Buton Tengah's five |
+| **Lohia · Buton Tengah** | **5** | **Tongkuno and Randano** — Moko 3, Moko 2, the turtle, Randano 16.5 |
+| 🔴 **Tongkuno · Buton Tengah** | **7** | **LOHIA** — the tunnel, Liwu Wandala and **the jellyfish lake** |
+
+⭐ **My recommendation stays AS BUILT, and the count is against me.** **Three
+reasons:** 🔴 **the jellyfish lake, the tunnel and Liwu Wandala have no
+substitute anywhere on this trip** — stingless jellyfish and a passage you lie
+down in are *something to do*, which is the DNA's own test; ⭐ **`Randano Ghaghe`
+is the purest DNA thing on Muna** — access not opened, unknown to locals, green
+and turquoise; and ⭐ **Buton Tengah is the part that can wait**: the
+**`Jembatan Buton–Muna`** *(2,969 m, construction said to start 2026)* **would
+make all five day-trippable from Baubau.**
+
+🔴 **But 3 against 7 is a real gap and you should see it as a number, not a
+sentence.**
 
 ---
 
