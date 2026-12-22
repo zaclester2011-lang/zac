@@ -21296,3 +21296,55 @@ accident.**
 🔴 **NO at 11:00.** ✅ **YES at 07:30 — and double the water.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 276 — ✅ THE RANDANO DAY, BACK-SOLVED FROM A 5 PM RETURN
+
+Zac: *"i want to get back fofr 5 plan the day."*
+📁 **`expeditions/RANDANO-DAY-FINAL.md`.** **Built backwards from 17:00 on his own
+figures — 1 h drive and 1 h 45 hike each way.**
+
+### ⭐ The shape, and why
+
+| | |
+|---|---|
+| **07:45** | Hotel pickup |
+| **08:00** | Minimart — 🔴 **4–5 L of water per person, not 2** |
+| **08:15–09:15** | **Raha → Kecamatan Tongkuno.** ⭐ **The driver waits HERE all day — there is no trailhead car park and the access *"belum dibuka"*** |
+| 🔴 **09:15** | **Two questions before anyone walks: crocodiles, and who has walked it lately.** ⭐ **The ojek drivers are the people who go** |
+| ⭐ **09:30–11:15** | **Hike in, 1 h 45 — deliberately in the cool** |
+| ⭐⭐ **11:30–13:30** | **TWO HOURS IN THE WATER, across the peak of the light** |
+| **13:30–14:00** | Eat on the ledge |
+| 🔴 **14:00** | **Leave, whatever happens** |
+| **14:00–15:45** | Hike out, under forest |
+| ⭐ **17:00** | **Hotel — 50 minutes before sunset** |
+
+**Verified: 23 clock entries running forward, legs matching his figures exactly,
+5 h 30 of travel, 50 minutes of daylight in hand.**
+
+### ⭐ Why it is arranged this way, and it was not free
+
+🔴 **Only one arrangement puts the swim in the best light AND keeps the climb out
+of the worst heat.** ⭐ **Walk in cool, swim at noon, walk out in shade.**
+⭐ **And the three hours at the lake are the day's only buffer: a slow walk costs
+lake time, never daylight.** 🔴 **Everything else was back-solved from 17:00 and
+had no freedom in it.**
+
+> **208. Given a finish time, solve backwards and put the slack where it can be
+> spent.** ⭐ **The lake is the only block that can absorb a bad figure, so it got
+> the hours** — **and the only unmeasured figure in the day is the walk.**
+
+### 🔴 Carried onto the day
+
+**Crocodiles, from the ojek drivers** *(salty, tunnel to the sea, on `Danau
+Fotu`'s island, same kecamatan as `Danau Moko`'s flag)* · **who has walked it
+lately** · ⚠️ **whether the walk really is 1 h 45.** ⭐ **And the ojek is still
+available if he wants an hour back each way — offered once, his call, the walk is
+the earned arrival.**
+
+⚠️ **One thing to bring back: `Randano Ghaghe`'s Colour 8 rests on ONE blog
+sentence — *"a crazy color of green and turquoise."*** ⭐ **Two hours in it at
+midday will settle the row.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
