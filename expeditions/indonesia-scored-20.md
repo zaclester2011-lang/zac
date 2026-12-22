@@ -23504,3 +23504,51 @@ minutes, so it is four short varied stops and then one expedition.**
 > splits it up" are both structurally true, and saying so is more useful than
 > re-deriving the answer from scratch.** ⭐ **Confirming his mechanism teaches the
 > next decision; confirming only his conclusion does not.**
+
+---
+
+## PASS 315 — ⭐⭐ THE BUTENG DAY, SOLVED BACKWARDS FROM 17:20
+
+Zac: *"correct drive times and correct hike to cave times and enough to in each
+place to fully immerse… i want to be home at 17:20."*
+
+### ⭐⭐ Every stop split into walk + time + walk
+
+| | Walk in | At the water | Walk out | Total |
+|---|---:|---:|---:|---:|
+| `BIDADARI` | 5 | ⭐ **60** | 5 | **70** |
+| `LAUMEHE` | **15** *(83 steps up, 73 down)* | ⭐ **60** *(800 m of lit passage there and back)* | 15 | **90** |
+| `MAOBU` | **3** *(roadside)* | ⭐ **45** | 2 | **50** |
+| ⭐⭐ `INOLI` | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **130** — 20 down · **90 at the pool** · 20 up | 🔴 **40** | ⭐ **210** |
+
+⭐ **4 h 10 at the water · 2 h 05 walking to it · 2 h 55 driving · 45 lunch.**
+**11 h 10 total, 06:10 → 17:20, 15 blocks, no gaps.**
+
+### 🔴🔴 THE ARITHMETIC SETTLED KOO INDEPENDENTLY
+
+**With immersion time at all five, Koo included, the day is 12 h 55.** 🔴 **A
+17:20 finish would need a 04:25 start — an hour and twenty before sunrise.**
+⭐⭐ **So Koo is out because it does not FIT, not because pass 313 judged it out.
+Two independent arguments reaching the same answer is the strongest form this
+file has.**
+
+### ⚠️ The block that can break the day
+
+🔴 **Inoli's 210 minutes is entirely estimated — the 2 km is one Indonesian
+sentence and nobody has timed the descent.** **The margin at the end is
+30 minutes of daylight, not two hours.** ⭐ **Instruction written in: if the hike
+in runs long, take it out of the POOL time, never out of the walk back.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **280. Give him a finish time and the schedule becomes a solver, not a
+> drawing.** **"Home at 17:20" plus honest stop lengths produced a start time of
+> 06:10 and, as a by-product, proof that the fifth stop could not fit at all.**
+> ⭐ **A fixed endpoint turns "is this too much" from a judgement into
+> arithmetic.**
+
+> **281. Split every stop into walk-in, time-there and walk-out.** **A stop
+> written as one number hides which part is padding.** ⭐ **Laumehe's "90 minutes"
+> is 30 of stairs and 60 underground; Inoli's "3 h 30" is 80 of hiking, 40 of
+> climbing and 90 in the water.** **He can now cut the right part under
+> pressure** — and that instruction is in the document.
