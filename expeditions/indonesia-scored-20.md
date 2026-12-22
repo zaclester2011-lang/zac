@@ -21394,3 +21394,55 @@ minute cut at the lake moves the pickup later and changes nothing else:**
 exactly his 1 h drive and 1 h 45 hike.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 278 — ✅ THE MOKO DAY. AND THE BEST WATER IS THE HARDEST TO GET INTO.
+
+Zac: *"next day i believe is moko."*
+📁 **`expeditions/MOKO-DAY-FINAL.md`** — **back in Raha 17:15, same as Randano.**
+
+### 🔴 Two facts shape this day before any timing
+
+| | |
+|---|---|
+| 🔴 **NO SHALLOW AREA FOR CHILDREN** | ***"Dikelilingi oleh batu cadas yang tajam dan tidak memiliki area dangkal untuk anak-anak"*** — **sharp rock all round, 10–12 m deep from the edge.** ⭐ **`Moko 1` is the ONLY one with LADDERS.** 🔴 **So the safest entry is at the worst lake and the best water is the hardest to get into** |
+| 🔴 **Brackish and tidal** | ⭐ **Ask at `Moko 1`, where the locals are, BEFORE anyone gets in at #2 or #3.** **Same island as `Danau Fotu`** |
+
+> **210. When the easiest access and the best water are different places, say
+> which is which before the timings.** ⭐ **Four passes have called `Moko 1` the
+> worst of the three on its score and none noticed it is the only one the
+> youngest can safely get into.** 🔴 **The 13.5 earns its place on the ladders
+> alone.**
+
+### ⭐ The day
+
+| | |
+|---|---|
+| **07:45** | Pickup · **08:00** minimart — ⭐ **2 L pp is enough today, there is no hiking** — **plus a bin bag** |
+| **08:15–10:15** | **Drive, 69 km, 2 h.** ⭐ **Park at `Moko 1`, the only one with road access to the water** |
+| **10:30–11:45** | **`Moko 2` 15.5** — 300 m on foot, no ladders. ⭐ **First because its colour is UNEVIDENCED: no source gives #2 its own word, so its 7.5 is inherited. Zac is the reading** |
+| ⭐⭐ **12:00–13:30** | **`Moko 3` 16 — the peak of the light, and the whole reason it sits here.** ⭐ **10–12 m and clear enough to swim without goggles — DIVE IT; the Mokos are a known cave-diving site** |
+| **13:30–14:00** | Lunch |
+| **14:00–15:00** | **† `Moko 1` 13.5 — the turtle.** ⭐ ***"Tepuk permukaan air tiga kali"*** *(he may not come: "sekarang sudah jarang terlihat")* · ⭐ **and the only ladder** · 🔴 **take some of the litter out** |
+| ⭐ **17:15** | **Hotel, 35 min before sunset** |
+
+**Verified: scores match the live CSV, 23 clock entries forward, 255 minutes at
+the lakes against 240 driving.**
+
+### ⭐ Why #2 → #3 → #1 and not the signposted order
+
+**#2 first — unevidenced colour, light matters least** · ⭐ **#3 at midday — it is
+the 16 and the only one with a real colour reading** · **#1 last — the turtle does
+not care about light and the crowd does not matter when you are leaving.**
+
+⚠️ **An 08:45 pickup still gets home by 17:15 with four hours instead of five —
+the hour comes off `Moko 1`, the 13.5.**
+
+### 🔴 To settle on the ground
+
+**Crocodiles at `Moko 1`** · ⚠️ **the village: Desa Oempu or Desa Walengkabola** ·
+⚠️ **whether 69 km / 2 h still holds** · ⭐ **and `Moko 2`'s colour, which has never
+been written down.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
