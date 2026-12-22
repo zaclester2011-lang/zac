@@ -22867,3 +22867,66 @@ finish he set.**
 > minutes early at a lake is nothing, five minutes late compounds through every
 > block after it.** ⭐ **Round walks and drives UP and swims and meals DOWN, then
 > move the start to keep the finish he asked for.**
+
+---
+
+## PASS 304 — ⭐ THE BUTON TENGAH CAVE DAY, AND WHAT SIX IN ONE COSTS
+
+Zac: *"next day we are in buton central and we have 6 caves. gua koo gua maobu
+gua inoli gua laumehe gua bidadari and gua kotaeono."*
+
+**Built: 06:00 → 17:15, 16 blocks, no gaps.** 📁 `expeditions/BUTENG-CAVES-DAY.md`
+⭐ **It fits — but it is the longest day in the trip at 11 h 15, against the Moko
+day's 9 h 35, and he only swims in four of the six.**
+
+### 🔴 TWO OF HIS SIX ARE NOT IN THE CATALOGUE, AND BOTH FOR GATE REASONS
+
+| | |
+|---|---|
+| 🔴 **`Gua Koo`** | **FAILS THE WATER GATE. The pools supply drinking water to one kelurahan and three villages and SWIMMING IS BANNED.** ⭐ **Kept in the day as a LOOK — two blue pools, *"air sebening kaca"*, *"incredibly blue"* — and placed FIRST because *"air terlihat gelap"* at midday** |
+| ⚠️ **`Gua Laumehe`** | **GATE UNPROVEN — sources split between a dry cave and a brackish pool, and the main blog mentions no water at all.** **86 m in, helmets, Rp 25,000** |
+
+**The other four are all in and all flagged: `Gua Inoli` 16.5 · `Danau Maobu` 16
+· `Gua Kotaeono` 15 · `Gua Bidadari` 15.**
+
+### 🔴 THE REAL COST OF SIX IN ONE DAY: BIDADARI'S LIGHT SHAFT
+
+⭐⭐ **Two of the six have opposite light windows and they cannot both be served.**
+
+| | Wants | Where | From base |
+|---|---|---|---:|
+| `Gua Koo` | 🔴 **MORNING** *(water goes dark at midday)* | Mawasangka Tengah | **~41 km** |
+| `Gua Bidadari` | 🔴 **MIDDAY** *(a shaft through an open roof)* | Gu | **~10 km** |
+
+🔴 **`Gua Inoli` eats 2 h 35 between them. You cannot be at Lantongau at 08:00 and
+in Gu at 12:00 with Inoli in the middle.** ⭐ **Koo's window wins because dark
+water is no water, so Bidadari gets 16:15 and loses the shaft.** **Stated in the
+document as the price, with the two-day split offered as the alternative.**
+
+### 🔴 The crocodile question lands on THREE of the six
+
+**`Danau Fotu` — filmed sightings, "they appear often", a 16-year-old bitten with
+80 stitches in 2022, swimming closed — is in MAWASANGKA TENGAH, which is `Gua
+Koo`'s, `Gua Inoli`'s AND `Danau Maobu`'s own subdistrict.** ⭐ **Rule 81. "Ask at
+Lantongau and at Lalibo, before anyone gets in" is written into the day.**
+
+### ⚠️ Distances are kecamatan-level, not village-level
+
+**BPS Buton Tengah: Mawasangka Timur 41 km from Labungkari, Mawasangka 46 km,
+Talaga Raya 77 km; the file already had 34 km / ~45 min to Mawasangka Tengah.**
+⚠️ **None of these is a village figure, so the 70-minute working drive to
+Lantongau is an estimate and is flagged as one.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **255. When two items in a list want opposite hours, say which one you are
+> sacrificing before you print the schedule.** **Koo needs morning, Bidadari
+> needs noon, and Inoli's 2½ hours sits between them 40 km apart.** ⭐ **A day
+> that quietly serves one and silently wastes the other looks complete and is
+> not.** **Name the loser and offer the split.**
+
+> **256. A place that fails the gate can still belong in the day.** **`Gua Koo`
+> cannot be swum and is still two blue pools at the bottom of a fifteen-minute
+> slippery descent.** ⭐ **The gate decides whether a place gets a SCORE, not
+> whether it is worth an hour — Kelimutu was cut from the catalogue, not from
+> anyone's itinerary.** **Carry it as a stop with no number on it.**
