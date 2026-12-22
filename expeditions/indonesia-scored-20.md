@@ -22770,3 +22770,62 @@ karst rather than open ground — but it is now the hottest thing in the day.**
 > into.** **+50 minutes changed nothing about the swims and put the day's one
 > real walk at solar noon.** ⭐ **After any time shift, find the longest
 > unsheltered block and say where it has landed.**
+
+---
+
+## PASS 302 — ⭐⭐ HIS ORDER, AND IT IS BETTER THAN MINE
+
+Zac: *"order is moko 1 then moko 2 permandian morete panjang moko 5 then
+beach."*
+
+**Flipped south→north. 07:50 → 17:20 unchanged, 22 blocks, no gaps.**
+
+### ⭐⭐ Why his order wins, and neither of us said it
+
+🔴 **It takes the day's one real walk OFF solar noon.** **The 833 m Morete ↔
+Panjang leg sat at 11:43–12:03 going north to south. In his order it falls at
+13:32–13:52** — ⭐ **and he crosses it having already swum four times rather than
+once.** **Pass 301 had just flagged that leg as "the hottest thing in the day";
+his reordering fixes it without being aimed at it.**
+
+⭐ **Two more things it buys:** **the two UNKNOWN lakes — `Moko 1` and `Moko 2`,
+which no source describes — are done first, cool, with nobody's opinion in his
+head**; and **the day finishes in the sea at the point where the whole lake
+system discharges**, having walked up it all day.
+
+**Cost: 3 minutes.** **85 min walking against 82, all of it the out-and-back from
+Moko 2 to Permandian.**
+
+### 🔴 THE RISK HIS ORDER CREATES, AND IT IS THE ONLY ONE
+
+**Dropped at `Moko Permandian` — the only road and car park — and collected at
+`Pantai Morano`, 1,465 m north.** 🔴 **If the driver cannot get to Morano, the
+walk back is 1,465 m / ~30 min and the day ends at 17:50, AT SUNSET.**
+⭐ **Fallback written in: drop the beach, finish at `Moko 5`, home 16:50.**
+**Flagged at the top of the day document, to be asked before setting off.**
+
+### ⭐ A bonus the reorder produced
+
+**`Danau Moko` /p/44636 — the seventh, 559 m west of Morete — now sits at a
+latitude he passes BETWEEN Permandian and Morete.** ⭐ **In the old order it was a
+separate trip. In his it is a short detour.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **251. Ask what an order does to the longest unsheltered block before
+> defending your own.** **Pass 301 identified the 833 m leg at solar noon as the
+> day's one heat problem and then offered the reversal as a neutral preference.**
+> ⭐ **It was not neutral — it was the fix.** **A route's order is a heat
+> decision, a crowd decision and a daylight decision, not just a distance one.**
+
+> **252. Do the unresearched thing first.** **`Moko 1` and `Moko 2` have no
+> description in any language, so they are the two where his own judgement is
+> the only evidence there will ever be.** ⭐ **His order puts them at 10:18 and
+> 10:53 — cool, fresh, and before four other lakes have set his expectations.**
+> **That is the right place for a place nobody has written down.**
+
+> **253. A drop-off and a pick-up at different points is a dependency, not a
+> detail.** **The flipped order needs the driver to reach a second location
+> 1,465 m away, and nothing in the file knows whether he can.** ⭐ **Whenever a
+> route stops being a loop, name the assumption and give the fallback in the
+> same breath.**
