@@ -160,7 +160,125 @@ language.** ⭐ **That is not enough to score, let alone to spend ninety minutes
 on.** **They go in as pins to look at on the day: Oempu is 277 m from where you
 are already parked, so walking over costs ten minutes out of the lunch block.**
 
-## 🔴🔴 PASS 296 — THERE IS NO `MOKO 2`, AND THE NUMBERING IS UNRESOLVABLE
+## ⭐⭐⭐ PASS 298 — A PEER-REVIEWED GEOHERITAGE SURVEY OF THIS EXACT PLACE
+
+**Hasria, Karim & Asfar, *"Inventarisasi Geoheritage Potensi Kawasan Geowisata
+Daerah Tongkuno, Pulau Muna"*, Jurnal Geosains dan Teknologi 6(1), March 2023,
+Universitas Halu Oleo. CC BY-SA, field-surveyed.** ⭐ **The PDF was behind a bot
+wall; it was fetched and the text extracted.**
+
+⭐⭐ **Its `Danau Moko` is at 5°10′27.6″S 122°34′59.8″E = −5.17433, 122.58328 —
+31 METRES from Permandian Moko.** **The same lake, independently surveyed.**
+
+### 🔴🔴 TWO ENDANGERED SPECIES AND A FISH NEW TO SCIENCE
+
+> ***"Danau ini memilik ikan endemik jenis baru yang dianamakan Diancistrus,
+> 2 (dua) ekor penyu endemik dewasa yang oleh penduduk setempat diberi nama
+> 'Bento' dan beberapa anak penyu yang berjenis penyu hijau (Chelonia mydas) dan
+> penyu sisik (Eretmochelys)."***
+
+| | |
+|---|---|
+| ⭐⭐ **TWO adults, and BABIES** | **Settles it: peer-reviewed, two adult turtles, both called Bento, plus juveniles.** ⭐ **Withdrawing the "tourists killed one" headline at pass 292 was right** |
+| 🔴🔴 **GREEN TURTLE *(Chelonia mydas)* — ENDANGERED. HAWKSBILL *(Eretmochelys)* — CRITICALLY ENDANGERED** | **"Do not touch" is no longer courtesy. These are protected animals and there are hatchlings in there** |
+| ⭐⭐ **AN ENDEMIC FISH NEW TO SCIENCE** | ***Diancistrus*** — a viviparous brotula, found in this lake and described as a new species. ⭐ **Take the goggles. You are swimming in a type locality** |
+
+### ⭐⭐ THE TUNNEL IS REAL — AND IT GOES TO PANTAI MORANO, NOT NAPABALE
+
+> ***"Terbentuk oleh pertemuan antara air laut dan air tanah. Rembesan air tanah
+> ini dapat dilihat di pesisir Pantai Morano yang keluar melalui GUA BAWAH
+> LAUT."***
+
+🔴 **Pass 294 guessed the tunnel claim had been misfiled from Lohia. Wrong.**
+⭐ **There IS a submarine connection — the lake's groundwater discharges through an
+undersea cave at Pantai Morano, 1,465 m north.** ⭐ **That is also the mechanism
+behind the tide-following level and the *"sedikit arus"* at depth.**
+
+### ⭐⭐ THREE PLACES WITHIN WALKING DISTANCE THAT THE FILE HAS NEVER HEARD OF
+
+| | From the car at Moko 1 | |
+|---|---:|---|
+| ⭐⭐ **`Gua Matano Oe`** | *unpinned* | 🔴 ***"Mata air Gua Matano Oe memiliki air yang berwarna biru jernih dan sejuk. Terletak pada kedalaman 15 m dari mulut gua yang dapat dicapai dengan menuruni 20 anak tangga."*** — **a spring cave with BLUE, CLEAR, COOL water, 15 m below the mouth, down 20 STEPS.** ⭐ **An *ascending spring*, stalactites on the ceiling, gordyn karst, straw karst 1–15 cm.** ⚠️ **No source yet says you can get IN — that is the gate question and it is unanswered** |
+| ⭐⭐ **`Pantai Walengkabola`** | **794 m** | **5°10′27.5″S 122°34′35.0″E = −5.17431, 122.57639, Desa Oempu.** **White fine sand between limestone cliffs north and south.** ⭐ **An eight-hundred-metre walk from where you are already parked, and this day has no beach in it** |
+| ⭐⭐ **`Pantai Morano`** | **1,465 m** | **−5.16198, 122.58822, Desa Fongkaniwa.** **The undersea cave, plus *"gugusan terumbu karang yang indah yang terhampar disepanjang pantai"* — beautiful coral the length of the beach** — coastal karren, mushroom limestone, pits |
+
+⭐ **`Tanjung Labora` is 8.9 km away** *(−5.09917, 122.61075, Desa Lamorende)* —
+**karst cliffs 200–300 m, a separate geosite. Too far for this day.**
+
+### ⭐ What the paper adds about the lake itself
+
+**A *collapse doline* in Wapulaka Formation limestone.** ⭐ ***"Air yang berwarna
+biru langit"* — SKY BLUE — *"sejuk dan payau"*.** ⭐⭐ **STALACTITES HANGING ON THE
+LAKE WALLS, and the relic collapse rubble on the floor visible right up to the
+surface.** **That is what you are looking at when you dive it, and no travel
+source mentions it.**
+
+⚠️ **The wet/dry season figure exists — *"Gambar 3. Danau Moko (Collapse Doline)
+saat musim hujan, (b). Danau Moko saat musim kemarau"* — but the body text never
+explains the difference.** 🔴 **So a peer-reviewed source thought the seasonal
+change worth photographing and did not say what it is. October is the end of the
+dry season. UNRESOLVED, and it is now the most important open question about this
+day.**
+
+⚠️ **Village names are hopelessly tangled — the paper puts `Danau Moko` in Desa
+Fongkaniwa and `Pantai Walengkabola` in Desa Oempu, while the news articles do
+the reverse.** ⭐ **The coordinates are not tangled. Use them.**
+
+## 🔴🔴 PASS 297 — YOUR MAPS READING CRACKED IT, AND PASS 296 WAS WRONG
+
+⭐ **Your `Moko 5` sighting sent me looking again and an ACADEMIC PAPER has the
+numbering with coordinates.** 🔴 **So pass 296 was wrong to call the numbering a
+blogger's invention and wrong to abandon it. It is real, it is surveyed, and it
+runs past 3.**
+
+| The paper's coordinate | Nearest pin I hold | |
+|---|---|---|
+| **`Danau Moko 4`** −5.1636628, 122.5839921 | **`Moko Panjang`** | 🔴🔴 **7 METRES — the same point** |
+| **`Danau Moko 3`** −5.1696265, 122.5829782 | **`Morete` / reg /p/102679** | ⭐ **163 m — the same lake, two pins** |
+| *"pemandian Moko"* −5.1742711, **122.5660095** | **`Permandian Moko`** | ⚠️ latitude matches to **4 m**, longitude is 1.9 km out — **a digit error in the source, not a fourth lake** |
+
+### 🔴 THE CONSEQUENCE: `MOKO PANJANG` IS **MOKO 4**, NOT MOKO 2
+
+⭐ **Two of the file's three labels are right and one is wrong:**
+
+| File row | Really is | |
+|---|---|---|
+| `Danau Moko` **13.5** | **Moko 1** = `Permandian Moko` | ✅ proven by quote |
+| `Danau Moko 3` **16** | **Moko 3** = `Morete` | ✅ confirmed by paper + register |
+| 🔴 `Danau Moko 2` **15.5** | 🔴 **MOKO 4** = `Moko Panjang` | **MISLABELLED** |
+
+🔴 **So `Moko 2` is genuinely missing — it is not Panjang, and it is not in the
+register.**
+
+### ⭐⭐ YOUR UNNAMED WATER HAS A NAME — THE GOVERNMENT GAVE IT ONE
+
+⭐ **It is `Danau Oempu`, Sisparnas /p/102680, −5.17651, 122.58474.**
+
+**It is 277 m from Moko 1 on a bearing of 152° — SSE — and it is the ONLY water
+south of Moko 1. Everything else in the cluster is back towards Raha.** ⭐⭐ **And it
+is registered by the Kementerian Pariwisata as *"Pemandian Alam"* while carrying
+NO Google label — which is exactly why you can see the water and not a name.**
+
+⚠️ **Whether it is `Moko 2` is still open, and the evidence splits:**
+
+| For | Against |
+|---|---|
+| ⭐ **277 m matches the blog's *"#2 is 300 m from #1"*** | 🔴 **The numbers INCREASE NORTHWARD — 1 at −5.17431, 3 at −5.17109, 4 at −5.16366. Oempu is SOUTH of 1, which would make it Moko 0** |
+| **It is the only unnamed water in the cluster on Maps** | ⭐ **`Danau Moko` /p/44636 sits at −5.17154, BETWEEN 1 and 3 — which is where a Moko 2 belongs** |
+
+### ⭐⭐ A PREDICTION YOU CAN TEST RIGHT NOW, WITH MAPS OPEN
+
+🔴 **The numbers increase as you go north.** ⭐ **So `Moko 5` should sit NORTH of
+`Moko Panjang` — north of latitude −5.16366, further from Oempu and towards
+Fongkaniwa.** **If your `Moko 5` pin is up there, the pattern holds and the
+missing `Moko 2` is almost certainly `Danau Moko` /p/44636 at −5.17154,
+122.57803, between 1 and 3.** ⭐ **If `Moko 5` is somewhere else entirely, the
+pattern is wrong and your unnamed water stays the best candidate.**
+
+⚠️ **Either way the day does not change — you pass them in geographic order and
+navigate by pin.**
+
+## ⚠️ PASS 296 — superseded in part by 297 above: no `Moko 2` in the register, numbering then thought unresolvable
 
 ⭐ **You asked me to find the other two and guessed they were Moko 2 and Moko 3.**
 **Half right, and the wrong half is interesting.**

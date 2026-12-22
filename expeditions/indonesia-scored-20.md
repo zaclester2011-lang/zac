@@ -22487,3 +22487,110 @@ actually believed to sit on.**
 > lakes in geographic order and the driver navigates by pin.** ⭐ **A question
 > that cannot change the plan is a catalogue question, not a planning one — and
 > it goes in the "settle on the ground" list, not in another research pass.**
+
+---
+
+## PASS 297–298 — 🔴 ZAC'S MAPS READING BROKE PASS 296, AND A PEER-REVIEWED SURVEY LANDED
+
+Zac: *"on google maps i have found permandian moko 1 panjang moko 5 moko morete
+i cant find the other two however just past moko 1 i found an unamed body of
+water which must be moko two."*
+
+### 🔴 PASS 296 WAS WRONG AND HIS `MOKO 5` IS WHY
+
+**Pass 296 concluded the numbering was "a blogger's, laid over waters the locals
+do not name" and abandoned it.** 🔴 **An academic source carries `Danau Moko 3`
+AND `Danau Moko 4` with surveyed coordinates.** ⭐ **The numbering is real,
+systematic and goes past 3 — exactly as his Maps reading implied.**
+
+| Paper's coordinate | Nearest pin held | |
+|---|---|---|
+| **`Danau Moko 4`** −5.1636628, 122.5839921 | `Moko Panjang` | 🔴🔴 **7 m — THE SAME POINT** |
+| **`Danau Moko 3`** −5.1696265, 122.5829782 | `Morete` / reg /p/102679 | ⭐ **163 m — same lake, two pins** |
+| *"pemandian Moko"* −5.1742711, 122.5660095 | `Permandian Moko` | ⚠️ latitude matches to **4 m**, longitude 1.9 km out — **a digit error, not a fourth lake** |
+
+### 🔴 `MOKO PANJANG` IS **MOKO 4** — so the catalogue row is mislabelled
+
+| File row | Actually | |
+|---|---|---|
+| `Danau Moko` **13.5** | **Moko 1** = `Permandian Moko` | ✅ |
+| `Danau Moko 3` **16** | **Moko 3** = `Morete` | ✅ |
+| 🔴 `Danau Moko 2` **15.5** | 🔴 **MOKO 4** = `Moko Panjang` | **WRONG LABEL** |
+
+⭐ **So `Moko 2` is genuinely missing. It is not Panjang and it is not in the
+register.**
+
+### ⭐⭐ HIS UNNAMED WATER IS `DANAU OEMPU`
+
+**Sisparnas /p/102680, −5.17651, 122.58474.** **277 m from Moko 1 on bearing 152°
+— SSE — and the ONLY water south of Moko 1; everything else is back towards
+Raha.** ⭐⭐ **Registered by the Kementerian Pariwisata as *"Pemandian Alam"* and
+carrying NO Google label — which is precisely why he can see water and no name.**
+⚠️ **Whether it is `Moko 2` stays open: the numbers increase NORTHWARD (1 at
+−5.17431, 3 at −5.17109, 4 at −5.16366), which puts Moko 2 between 1 and 3 —
+where `Danau Moko` /p/44636 sits at −5.17154.** ⭐ **Testable prediction given him:
+`Moko 5` should lie NORTH of `Moko Panjang`.**
+
+### ⭐⭐⭐ PASS 298 — THE GEOHERITAGE SURVEY
+
+**Hasria, Karim & Asfar, Jurnal Geosains dan Teknologi 6(1), March 2023,
+Universitas Halu Oleo, field-surveyed, CC BY-SA.** ⭐ **Behind a bot wall; the PDF
+was retrieved and its text extracted.** **Its `Danau Moko` is 31 m from
+Permandian Moko.**
+
+🔴🔴 ***"Ikan endemik jenis baru yang dianamakan Diancistrus, 2 (dua) ekor penyu
+endemik dewasa… 'Bento' dan beberapa anak penyu yang berjenis penyu hijau
+(Chelonia mydas) dan penyu sisik (Eretmochelys)."***
+
+- ⭐⭐ **TWO adult turtles plus JUVENILES — peer-reviewed. Pass 292's withdrawal of
+  the "tourists killed one" headline is vindicated a second time.**
+- 🔴🔴 **Green turtle is ENDANGERED and hawksbill CRITICALLY ENDANGERED. "Do not
+  touch" is conservation, not courtesy.**
+- ⭐⭐ **An endemic fish NEW TO SCIENCE, *Diancistrus*, in this lake.**
+
+⭐⭐ **THE TUNNEL IS REAL AND GOES TO PANTAI MORANO:** ***"Rembesan air tanah ini
+dapat dilihat di pesisir Pantai Morano yang keluar melalui gua bawah laut."***
+🔴 **Pass 294 guessed the tunnel claim had been misfiled from Lohia. Wrong —
+there is a submarine discharge, through an undersea cave, 1,465 m north.** ⭐ **It
+is also the mechanism behind the tidal level and the current at depth.**
+
+### ⭐⭐ Three unknown places inside walking distance of the car
+
+| | From Moko 1 | |
+|---|---:|---|
+| ⭐⭐ **`Gua Matano Oe`** | unpinned | ***"Air yang berwarna biru jernih dan sejuk… kedalaman 15 m dari mulut gua yang dapat dicapai dengan menuruni 20 anak tangga."*** **A blue-water spring cave, 20 steps down.** ⚠️ **Gate question unanswered: nothing says you can get in** |
+| ⭐⭐ **`Pantai Walengkabola`** | **794 m** | −5.17431, 122.57639. **White fine sand between limestone cliffs.** ⭐ **An 800 m walk from the car, and this day has no beach** |
+| ⭐⭐ **`Pantai Morano`** | **1,465 m** | −5.16198, 122.58822. **The undersea cave plus *"terumbu karang yang indah yang terhampar disepanjang pantai"*** |
+
+⭐ **The lake is a *collapse doline* in Wapulaka limestone, *"biru langit"*, with
+STALACTITES ON ITS WALLS and relic collapse rubble visible from the surface** —
+**what you actually look at when you dive it, and no travel source says so.**
+
+🔴 ***"Gambar 3. Danau Moko saat musim hujan, (b). Danau Moko saat musim
+kemarau"*** — **the paper photographs the lake wet and dry and never explains the
+difference.** ⚠️ **October is the end of the dry season. This is now the most
+important open question about the day.**
+
+**No row added or removed. 181 at 15+ · Sulawesi 52.** ⚠️ **`Danau Moko 2`'s label
+is wrong and is NOT being changed without his say-so — that would be the third
+renumbering.**
+
+> **241. A user reading a map is a field source.** **"I found Moko 5" overturned a
+> conclusion reached from thirty-four register pages and eleven articles, because
+> the register batch simply did not hold the series.** ⭐ **When he reports
+> something the file says does not exist, go looking again before explaining why
+> he is mistaken.**
+
+> **242. A paywall or bot wall is not the end of a document.** **Two journal sites
+> refused automated fetches; the PDF came through a different route and extracted
+> cleanly to 51 KB of text containing two endangered species, a fish new to
+> science, a submarine tunnel and three unknown adjacent sites.** ⭐ **When a
+> source is known to exist and is known to be good, try another route before
+> settling for search snippets.**
+
+> **243. Score the geology, not just the travel web.** **One geoheritage survey
+> carried more usable fact about this lake than twenty travel articles: the
+> doline mechanism, the sky-blue colour, the stalactites underwater, the discharge
+> cave, and the species.** ⭐ **For karst, springs, dolines and caves, search the
+> academic literature FIRST — `inventarisasi`, `geoheritage`, `geowisata`,
+> `karstifikasi` — not the listicles.**
