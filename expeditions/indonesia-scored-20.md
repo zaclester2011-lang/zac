@@ -22718,3 +22718,55 @@ driving · 40 lunch.**
 > changed the finish time and nothing else — no block resized, no order changed,
 > no slack quietly absorbed.** ⭐ **If removing one item moves several other
 > things, the plan was carrying padding somewhere it should not have been.**
+
+---
+
+## PASS 301 — ⭐ +50 MINUTES, AND ZAC'S NAMING ADOPTED
+
+Zac: *"make it all 50 mins later and please call them moko 1, moko 2 just past
+that moko permandian, moko panjang, moko morete and moko 5."*
+
+**07:00 → 07:50, 16:30 → 17:20. Every block moved, nothing changed length.
+22 blocks, no gaps.**
+
+### ⭐⭐ His naming is better than the file's and is adopted
+
+| His name | Pinned | What the file called it |
+|---|---|---|
+| `MOKO 5` | ⚠️ ~−5.1625, 122.5861 | *not in the file until he found it* |
+| `MOKO PANJANG` | −5.16366, 122.58399 | *the survey's "Moko 4"; the row `Danau Moko 2` 15.5* |
+| `MOKO MORETE` | −5.17109, 122.58306 | *the register's "Moko 3"; the row at 16* |
+| `MOKO PERMANDIAN` | −5.17431, 122.58356 | *`Permandian Moko`; the row `Danau Moko` 13.5* |
+| `MOKO 1` | ~−5.1765, 122.5847 | *the wild lake, never described anywhere* |
+| `MOKO 2` | just past Moko 1 | *the unnamed water on his map* |
+
+⭐⭐ **It keeps a number only where Google actually uses one and gives the other
+three their real names — which dissolves the 1/2/3/4 numbering argument that cost
+passes 292, 293, 296 and 297 outright.** 🔴 **Three reversals of that numbering
+were spent on a problem his naming simply does not have.**
+
+⚠️ **His list runs south→north and the day runs north→south, because that is the
+order you drive past them.** ⭐ **Offered the reverse in one line: drive to
+Permandian first, walk south to Moko 1 and 2, then north, finishing at the
+beach.**
+
+### ⚠️ What the shift costs
+
+**The 833 m Panjang → Morete leg now falls at 11:43–12:03, either side of solar
+noon.** ⭐ **It is the only leg long enough to matter, and it is under forest and
+karst rather than open ground — but it is now the hottest thing in the day.**
+**Instruction added: carry the water on that leg, not in the car.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **249. When his naming dissolves a problem, take the naming.** **Four passes
+> fought over which Moko was 2 and which was 3. He named three of them after what
+> they are — Permandian, Panjang, Morete — and numbered only the two Google
+> numbers.** ⭐ **A naming scheme that cannot be wrong beats a numbering scheme
+> that cannot be settled.** **Adopt it in the day document; leave the catalogue
+> rows alone until he says.**
+
+> **250. A shift is only neutral until you check what it moves the long leg
+> into.** **+50 minutes changed nothing about the swims and put the day's one
+> real walk at solar noon.** ⭐ **After any time shift, find the longest
+> unsheltered block and say where it has landed.**
