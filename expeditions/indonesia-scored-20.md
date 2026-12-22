@@ -23200,3 +23200,56 @@ moved. 181 at 15+ · Sulawesi 52.**
 > 15-score within walking distance of breakfast, and created a solution to a
 > light problem two passes had called unsolvable.** ⭐ **Ask where he is sleeping
 > before building any day around a drive time.**
+
+---
+
+## PASS 309 — ⭐ HIS ORDER: BIDADARI → LAUMEHE → MAOBU → INOLI → KOO
+
+**06:00 → 16:25, 14 blocks, no gaps.** ⭐ **A monotonic westward sweep — Gu, then
+Mawasangka Timur, then Mawasangka Tengah, each further than the last, with one
+long drive home.** **190 min driving against 195 for the previous order. A wash.**
+
+### ⭐⭐ What it gets right, and it is the big thing
+
+🔴 **It puts the rainforest hike at midday, which is correct.** **`Gua Inoli`
+runs 11:15–14:15, straddling solar noon — and it is 2 km under canopy, then a
+descent, then a pool.** ⭐ **Shade, shade and water.** **Against the Masalili day,
+whose midday block was two bare karst summits and a zip line, this is where you
+WANT to be at 12:00.** ⭐ **It also stacks both short stops before lunch, so the
+afternoon is one unbroken block instead of four short ones.**
+
+### 🔴 What it costs, and it is a worse trade than the previous one
+
+| | Wants | Gets | |
+|---|---|---|---|
+| `Gua Bidadari` | midday *(shaft through an open roof)* | **06:50** | ⚠️ no shaft |
+| `Gua Koo` | 🔴 morning *("siang hari air gua ini terlihat gelap")* | 🔴 **14:30** | 🔴 **dark water** |
+
+🔴🔴 **Both light-sensitive caves now sit in their wrong hour, and losing Koo's
+is worse — the gate already told us why:**
+
+> ⭐⭐ **You cannot swim in Koo. Looking at blue water is the ONLY thing it
+> offers.** **Bidadari without its shaft is still a swim; Koo without its colour
+> is a slippery descent to a dark pool.**
+
+### ⭐⭐ The recommendation: cut Koo, home at 15:25
+
+**Given up:** two pools *"mirip paru-paru manusia"*, stalactites, a wartime
+hiding place, the Habibie story. ⭐ **All real; none swimmable; at 14:30 none
+blue.** **Gained:** an hour, no 45-minute slippery descent to a dark pool, and
+Kotaeono 1.6 km from the tent for the evening. ⭐ **Kept in the schedule as he
+ordered it; cutting it is one line.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **268. A midday block is only a problem if it is exposed.** **Three passes
+> treated "straddles solar noon" as automatically bad, from the Masalili
+> summits.** 🔴 **A 2 km rainforest hike to an underground pool at noon is the
+> best possible use of that hour.** ⭐ **Ask what the block is made of — canopy,
+> rock, water or open ground — before calling its hour wrong.**
+
+> **269. When reordering moves a cost, check whether the new victim can absorb
+> it.** **The previous order sacrificed Bidadari's light; his sacrifices Koo's.
+> They are not equivalent, because Bidadari has a swim underneath its light and
+> Koo has nothing underneath its colour.** ⭐ **A stop whose only asset is the
+> one being sacrificed should be cut, not rescheduled.**
