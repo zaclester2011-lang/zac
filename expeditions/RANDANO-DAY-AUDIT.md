@@ -121,3 +121,48 @@ missing.**
 drivers about crocodiles before anyone gets in.**
 
 ⭐⭐ **And one opportunity: it is in Tongkuno with the Mokos. Pair them.**
+
+---
+
+# ⭐ ANSWER: NO as written. YES with one change.
+
+**Zac, pass 274: *"they are 40 minutes away from each other and i want them
+separate."*** ⭐ **He is right and the data agrees with him** — **the Mokos are
+69 km from Raha and Randano is ~53 km**, so **~16 km and about 40 minutes apart
+by road**, plus Randano's own 40-minute forest track and the walk. ⭐ **Same
+kecamatan is not the same stop. Kept separate. Not raised again.**
+
+## 🔴 The day as written: NO
+
+**Three sources give three walking times and the plan only survives the shortest
+one.**
+
+| the walk | his 11:00 pickup | 07:30 pickup |
+|---|---|---|
+| **Formuna 30 min** | back **17:20** — ⚠️ **30 min of margin** | back **13:50** ⭐ |
+| **Wisato ~1 h** | 🔴 back **18:20 — AFTER DARK** | back **14:50** ⭐ |
+| **Detiksultra ~4 km on karst** | 🔴 back **20:00 — two hours after dark** | back **16:30** ⭐ |
+
+🔴 **Two of the three published figures put him on a forest motorbike track in the
+dark.** ⭐ **A plan that only works if the most optimistic of three sources is the
+right one is not a plan, it is a bet.**
+
+## ✅ With a 07:30 pickup: YES
+
+⭐ **It survives all three walking times with 80 minutes to spare even on the
+worst**, and ⭐ **the swim lands in the middle of the day, which is what a *"green
+and turquoise"* lake needs.**
+
+### The two other things that are not about timing
+
+| | |
+|---|---|
+| 🔴 **The last 40 minutes is a TWO-WHEELER leg** | *"Bisa dengan kendaraan roda dua."* **The car cannot do it.** ⭐ **Arrange OJEK at Tongkuno — Wisato says the community runs them to the motorbike parking.** **The driver waits at Tongkuno, not at a trailhead** |
+| 🔴 **The crocodile question is not in the plan** | **A salty lake with a tunnel to the sea, on the island that has `Danau Fotu`, in the same kecamatan as `Danau Moko`'s identical flag.** ⭐ **Ask the ojek drivers before anyone gets in** |
+
+## ⭐ Everything else stands
+
+**The kit, the rocky-ledge entry, the dry bag, the water shoes, the salt rinse,
+the packed lunch, the 2 litres, the sunset figure — all correct.**
+⚠️ **Only the "coral formations and marine fish" line is invented; the water is
+salty and tunnel-connected and that is all anybody knows.**

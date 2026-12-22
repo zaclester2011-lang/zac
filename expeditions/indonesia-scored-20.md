@@ -21179,3 +21179,57 @@ arrange ojek at Tongkuno · ask about crocodiles before anyone gets in.**
 ⭐⭐ **And one opportunity: pair it with the Mokos.**
 
 **181 at 15+ · Sulawesi 52. No score moved; one region corrected.**
+
+---
+
+## PASS 274 — ⭐ HE IS RIGHT ABOUT THE 40 MINUTES. THE DAY IS NO AS WRITTEN, YES AT 07:30.
+
+Zac: *"its not the same they are 40 minutes away from each other and i want them
+separate and does this day work yes or no."*
+
+### ⭐ The 40 minutes: he is right, and the figures agree with him
+
+**The Mokos are 69 km from Raha; Randano's kecamatan is ~53 km** — ⭐ **about 16 km
+and 40 minutes apart by road, plus Randano's own 40-minute forest track and its
+walk.** 🔴 **Pass 273 said "pair them" off a shared kecamatan name.** ⭐ **Same
+kecamatan is not the same stop.** **Kept separate on his instruction and not
+raised again.**
+
+> **204. Fixing a wrong region does not make two places one stop.** ⭐ **Pass 273
+> corrected "North Muna" to "Tongkuno" and immediately over-claimed what the
+> correction bought.** 🔴 **A kecamatan in Sulawesi can be 16 km and a forest track
+> wide.**
+
+### 🔴 Does the day work? NO as written. ✅ YES with a 07:30 pickup.
+
+**Three sources give three walking times and his plan survives only the
+shortest:**
+
+| the walk | his 11:00 pickup | **07:30 pickup** |
+|---|---|---|
+| **Formuna 30 min** | back **17:20** — ⚠️ 30 min margin | back **13:50** ⭐ |
+| **Wisato ~1 h** | 🔴 **18:20 — AFTER DARK** | back **14:50** ⭐ |
+| **Detiksultra ~4 km on karst** | 🔴 **20:00 — two hours after dark** | back **16:30** ⭐ |
+
+🔴 **Two of three published figures put him on a forest motorbike track in the
+dark.** ⭐ **The 07:30 version survives all three with 80 minutes to spare on the
+worst, and puts the swim in the middle of the day — which is what a "green and
+turquoise" lake needs.**
+
+> **205. A plan that only works on the most optimistic of three sources is a bet,
+> not a plan.** ⭐ **Where the sources disagree, build to the slowest and spend the
+> margin if it turns out short.**
+
+### 🔴 Two things that are not about timing
+
+**① The last 40 minutes is a TWO-WHEELER leg** — *"bisa dengan kendaraan roda
+dua"* — ⭐ **so arrange OJEK at Tongkuno and leave the driver there, not at a
+trailhead that does not exist.** **② The crocodile question is still absent** on a
+salty, sea-connected lake, on the island that has `Danau Fotu`, in the same
+kecamatan as `Danau Moko`'s identical flag.
+
+⭐ **Everything else stands — the kit, the ledge entry, the dry bag, the water
+shoes, the salt rinse, the lunch, the sunset figure.** ⚠️ **Only *"coral
+formations and marine fish"* is invented.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
