@@ -23552,3 +23552,47 @@ in runs long, take it out of the POOL time, never out of the walk back.**
 > is 30 of stairs and 60 underground; Inoli's "3 h 30" is 80 of hiking, 40 of
 > climbing and 90 in the water.** **He can now cut the right part under
 > pressure** — and that instruction is in the document.
+
+---
+
+## PASS 316 — ⭐ HIS TWO DRIVE FIGURES BOUGHT HALF AN HOUR AT THE INOLI POOL
+
+Zac: *"drive back is 45 mins. 30 mins laumehe to maobu."*
+
+| | Was | ⭐ **His** |
+|---|---:|---:|
+| Lalibo → Kadena | 70 | ⭐ **45** |
+| Wantopi → Lalibo *(Laumehe → Maobu)* | 35 | ⭐ **30** |
+| | | ⭐ **30 min freed** |
+
+⭐⭐ **All thirty went into the `GUA INOLI` pool block: 90 → 120 minutes. TWO
+HOURS at the water.** **06:10 → 17:20 unchanged, 22 blocks, no gaps.**
+
+### ⭐⭐ Why the pool and not an earlier finish
+
+🔴 **The pool block is the safest thing in the day to cut.** **Inoli's 210→240
+minutes are all estimated and it is the one block that can overrun.** ⭐ **Putting
+the spare time INSIDE the thing you would sacrifice first means the margin is
+real without being idle.** **The instruction stands in the document: an overrun
+comes out of the two hours at the water, never out of the walk back.**
+
+### ⚠️ His 45 minutes raises a question about another leg
+
+**46 km in 45 min is 61 km/h.** ⚠️ **My `Bidadari → Wantopi` is 41 km in 50 min —
+49 km/h.** ⭐ **If the road west really runs at 61, that leg is ~40 min and there
+is another ten minutes in hand.** 🔴 **NOT changed — his two figures applied
+exactly as given, and the third flagged as a question rather than silently
+revised.**
+
+**Day now: 4 h 40 at the water · 2 h 05 walking · 2 h 25 driving · 45 lunch.**
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **282. Put freed time inside the block you would cut first.** **Thirty minutes
+> could have become an earlier finish, a lie-in, or padding between stops.** ⭐ **In
+> the pool block it is both immersion AND contingency — he enjoys it if the day
+> runs to time and gives it back if it does not, with no replanning.**
+
+> **283. One corrected figure audits the others around it.** **His 45 minutes
+> implies 61 km/h on the road west, which makes a neighbouring estimate at
+> 49 km/h look slow.** ⭐ **Say so and ask — do not quietly propagate his
+> correction into legs he did not correct.**

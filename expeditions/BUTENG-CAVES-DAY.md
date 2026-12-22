@@ -27,10 +27,11 @@ judged it out. Two independent arguments, same answer.**
 | **`BIDADARI`** | **5** | ⭐ **60** | **5** | **70** |
 | **`LAUMEHE`** | **15** *(83 steps up, 73 down)* | ⭐ **60** *(400 m of lit passage, there and back)* | **15** | **90** |
 | **`MAOBU`** | **3** *(roadside)* | ⭐ **45** | **2** | **50** |
-| ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **130** — **20 down · 90 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **210** |
+| ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **160** — **20 down · 120 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **240** |
 
-⭐ **Four hours ten actually AT the water or in the caves. Two hours five
-walking to and from them. Nothing in the day is rushed.**
+⭐⭐ **Four hours FORTY actually at the water or in the caves — your two corrected
+drive figures bought thirty minutes and all of it went into the Inoli pool.**
+**Two hours five walking to and from them. Nothing in the day is rushed.**
 
 ---
 
@@ -64,32 +65,32 @@ walking to and from them. Nothing in the day is rushed.**
 | | ⭐ **Stalactites and stalagmites throughout.** **Rp 25,000 adults, Rp 10,000 children** |
 | | ⚠️ **Expect a DRY cave — sources split on whether there is any water in it** |
 | **10:15 – 10:30** | 🚶 **Walk out — 15 min, back up the 73** |
-| **10:30 – 11:05** | **DRIVE → Desa Lalibo, Mawasangka Tengah** *(35 min)* |
+| **10:30 – 11:00** | **DRIVE → Desa Lalibo, Mawasangka Tengah** *(**30 min, your figure**)* |
 
 ## ⭐⭐ ③ Maobu — 50 minutes, and the jump
 
 | | |
 |---|---|
-| **11:05 – 11:08** | 🚶 **Walk in — 3 min.** **Right on the Labungkari–Mawasangka road, car park, a few steps down** |
-| ⭐⭐ **11:08 – 11:53** | **`GUA MAOBU` 16 — FORTY-FIVE MINUTES.** ⭐⭐ **8 m deep. JUMP IT.** **A karst basin 20–30 m across ringed by dry cliffs, brackish with the Flores Sea** |
+| **11:00 – 11:03** | 🚶 **Walk in — 3 min.** **Right on the Labungkari–Mawasangka road, car park, a few steps down** |
+| ⭐⭐ **11:03 – 11:48** | **`GUA MAOBU` 16 — FORTY-FIVE MINUTES.** ⭐⭐ **8 m deep. JUMP IT.** **A karst basin 20–30 m across ringed by dry cliffs, brackish with the Flores Sea** |
 | | ⭐ **16 for a three-minute walk — the best score-per-minute in the trip** |
 | | ⭐⭐ **ASK ABOUT `GUA MAOBU BESAR` — 50 m away, a reported 25 m VERTICAL ROPE DESCENT nobody has written up.** 🔴 **The day's best open lead. If it is real and they will take you, it is worth being late for** |
-| **11:53 – 11:55** | 🚶 **Walk out — 2 min** |
-| **11:55 – 12:40** | **LUNCH at Lalibo — 45 min.** ⭐ **Eat properly. The next block is three and a half hours** |
+| **11:48 – 11:50** | 🚶 **Walk out — 2 min** |
+| **11:50 – 12:35** | **LUNCH at Lalibo — 45 min.** ⭐ **Eat properly. The next block is three and a half hours** |
 
 ## ⭐⭐ ④ Inoli — three and a half hours
 
 | | |
 |---|---|
-| 🔴 **12:40 – 13:20** | 🚶 **HIKE IN — 40 min. ~2 km of rainforest** |
-| **13:20 – 13:40** | 🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope** |
-| ⭐⭐ **13:40 – 15:10** | **`GUA INOLI` 16.5 — NINETY MINUTES AT THE POOL.** ***"Gua terluas"* — the widest cave.** ***"An extremely blue pool"*, *"pristine and mostly untouched"*** |
-| | ⭐⭐ **This is the one. An hour and a half is enough to swim it, sit in it, and stop looking at a watch** |
+| 🔴 **12:35 – 13:15** | 🚶 **HIKE IN — 40 min. ~2 km of rainforest** |
+| **13:15 – 13:35** | 🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope** |
+| ⭐⭐ **13:35 – 15:35** | **`GUA INOLI` 16.5 — ⭐⭐ TWO HOURS AT THE POOL.** ***"Gua terluas"* — the widest cave.** ***"An extremely blue pool"*, *"pristine and mostly untouched"*** |
+| | ⭐⭐ **This is the one, and it just went from 90 minutes to 120 on your own drive figures. Two hours is enough to swim it, sit in it, and stop looking at a watch** |
 | | 🔴 **ASK ABOUT CROCODILES BEFORE ANYONE GETS IN — Danau Fotu's own subdistrict** |
-| **15:10 – 15:30** | 🚶 **BACK UP — 20 min** |
-| **15:30 – 16:10** | 🚶 **HIKE OUT — 40 min** |
+| **15:35 – 15:55** | 🚶 **BACK UP — 20 min** |
+| **15:55 – 16:35** | 🚶 **HIKE OUT — 40 min** |
 | | ⚠️ **ASK IN LALIBO BEFORE YOU SET OFF: is it open, and is there a rope?** **The village was still petitioning for road access in 2022** |
-| **16:10 – 17:20** | **DRIVE Lalibo → Kadena** *(~46 km — 70 min)* |
+| **16:35 – 17:20** | **DRIVE Lalibo → Kadena** *(**45 min, your figure**)* |
 | ⭐ **17:20** | **KADENA.** **30 minutes before sunset** |
 
 ---
@@ -98,12 +99,12 @@ walking to and from them. Nothing in the day is rushed.**
 
 | | |
 |---|---:|
-| ⭐ **At the water / in the caves** | ⭐ **4 h 10** |
+| ⭐ **At the water / in the caves** | ⭐ **4 h 40** |
 | **Walking to and from them** | **2 h 05** |
-| **Driving** | **2 h 55** |
+| **Driving** | ⭐ **2 h 25** *(your figures)* |
 | **Lunch** | **45 min** |
 | **Pickup and minimart** | **30 min** |
-| ⭐ **Total** | ⭐ **11 h 10 · 06:10 → 17:20 · 15 blocks, no gaps** |
+| ⭐ **Total** | ⭐ **11 h 10 · 06:10 → 17:20 · 22 blocks, no gaps** |
 
 ## ⚠️ The one block that can break it
 
@@ -111,9 +112,19 @@ walking to and from them. Nothing in the day is rushed.**
 comes from a single Indonesian sentence and nobody has timed the descent.**
 ⭐ **You have 30 minutes of daylight margin at the end, not two hours.**
 
-⭐ **If the hike in takes an hour instead of forty minutes, take it out of the
-POOL time, not out of the walk back.** **You do not want to be coming up that
-descent in the dark.**
+⭐⭐ **And this is why the thirty minutes went into the POOL rather than into an
+earlier finish: the pool block is the safest thing in the day to cut.**
+**If the hike in takes an hour instead of forty minutes, take it out of the two
+hours at the water — never out of the walk back.** **You do not want to be
+coming up that descent in the dark.**
+
+## ⚠️ YOUR 45 MINUTES RAISES A QUESTION ABOUT ANOTHER DRIVE
+
+**46 km in 45 minutes is 61 km/h.** ⚠️ **My `Bidadari → Wantopi` figure is 41 km
+in 50 minutes — 49 km/h.** ⭐ **If the road west really runs at 61, that leg is
+about 40 minutes and you have another ten in hand.** 🔴 **Not changed: your two
+figures are applied exactly as given and this one is a question, not an
+assumption.**
 
 ## ⭐ Why the day is not repetitive — five different verbs
 
