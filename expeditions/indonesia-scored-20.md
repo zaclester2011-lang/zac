@@ -22416,3 +22416,74 @@ waters, both *"Pemandian Alam"*.** 🔴 **Not pursued: he said only Tongkuno.**
 > figures, and found a lake 482 m from a trailhead he is walking 1 h 45 to
 > reach.** ⭐ **When a research pass produces coordinates, check them against every
 > day already written, not only the one being worked on.**
+
+---
+
+## PASS 296 — 🔴 NO `MOKO 2` EXISTS, AND THE NUMBERING IS ABANDONED
+
+Zac: *"find the other two i think they might called moko 2 and moko 3."*
+
+⭐ **Half right, and the wrong half is the finding.** **`Danau Moko 3` is already on
+the list — it is the register's /p/102679.** 🔴 **`Danau Moko 2` does not exist in
+the register at all.**
+
+**Thirty-four register pages walked in total across `/p/102655–102689` plus
+`/p/44636`, `/p/45847`, `/p/102663–102683`.** **Beyond /p/102680 the batch stops
+being Muna attractions — amenities, other regencies, two login pages.** ⭐ **The
+register holds exactly three Moko-cluster waters: `Danau Moko` /p/44636, `Danau
+Moko 3` /p/102679, `Danau Oempu` /p/102680.** **There is no Moko 1 and no Moko 2
+anywhere in it.**
+
+### 🔴 The question broke the numbering
+
+| From `Permandian Moko` — the **PROVEN** Moko 1 | | |
+|---|---:|---|
+| `Danau Oempu` *(found pass 295)* | **277 m** | matches the blog's *"#2 is 300 m from #1"* |
+| `Morete` — which the REGISTER calls **Moko 3** | **362 m** | also matches *"300 m"* |
+| `Danau Moko` /p/44636 | 685 m | |
+| `Moko Panjang` *(Fongkaniwa)* | **1,182 m** | ⭐ **the only *"five-minute drive"*** |
+
+🔴 **The register names the 362 m lake "Moko 3"; the blog's #3 is a five-minute
+drive. Both cannot be true of one water.** **Either the register and the blog
+number differently — so the 15.5 and the 16 sit on the wrong waters — or the
+blog's #2 is `Danau Oempu`, which did not exist in this file until yesterday.**
+
+### ⭐⭐ The decision: stop numbering, score coordinates
+
+**Pass 292 swapped #2 and #3. Pass 293 downgraded the swap to "probable". A third
+reversal on geometry alone would be worthless.** 🔴 **The numbering is abandoned as
+unresolvable from desk sources.**
+
+**Exactly one identity is proven** — ***"danau moko 1 atau permandian moko sebutan
+warga lokal"*** — **`Permandian Moko` = Moko 1 = the 13.5.** **Everything else is
+inference and is now labelled as such.**
+
+⭐⭐ **The day is unaffected, and that is the test that matters.** **You drive in
+from the north and pass them in a fixed order whatever they are called:**
+**−5.16369, 122.58394** *(the fallen tree)* → **−5.17109, 122.58306** *(karst and
+big trees)* → **−5.17431, 122.58356** *(the village lake, turtles, jumping
+cliffs)*. ⭐ **Those go in the driver's phone. Nobody local uses the numbers.**
+
+⚠️ **Rows NOT renumbered and NOT renamed — that would be the third reversal and it
+is Zac's call, not mine.** **The three rows keep their names and their scores;
+what has changed is that the file now says, in writing, which water each score is
+actually believed to sit on.**
+
+**181 at 15+ · Sulawesi 52. No row added, removed or moved.**
+
+> **238. When a register numbers an item "3", look for 1 and 2 — and treat their
+> absence as evidence, not as a gap to fill.** **No Moko 1 or Moko 2 exists in
+> thirty-four pages.** ⭐ **The numbering is a blogger's, laid over waters the
+> register names individually and the locals do not name at all.**
+
+> **239. Three reversals of the same judgement means the judgement is not
+> available.** **Two passes swapped the Moko numbering on distance evidence and a
+> third was queued up.** ⭐ **When a mapping flips every time new evidence lands,
+> stop mapping and carry the raw identifier** — here, coordinates. **The score
+> belongs to a place, and a place is a position, not a label.**
+
+> **240. Test a naming problem against the plan before spending another pass on
+> it.** **The entire numbering question changes nothing: the route passes the
+> lakes in geographic order and the driver navigates by pin.** ⭐ **A question
+> that cannot change the plan is a catalogue question, not a planning one — and
+> it goes in the "settle on the ground" list, not in another research pass.**

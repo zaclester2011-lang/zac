@@ -160,6 +160,56 @@ language.** ⭐ **That is not enough to score, let alone to spend ninety minutes
 on.** **They go in as pins to look at on the day: Oempu is 277 m from where you
 are already parked, so walking over costs ten minutes out of the lunch block.**
 
+## 🔴🔴 PASS 296 — THERE IS NO `MOKO 2`, AND THE NUMBERING IS UNRESOLVABLE
+
+⭐ **You asked me to find the other two and guessed they were Moko 2 and Moko 3.**
+**Half right, and the wrong half is interesting.**
+
+**`Danau Moko 3` is already on the list — it is row 2, the register's /p/102679.**
+🔴 **`Danau Moko 2` DOES NOT EXIST IN THE REGISTER.** **Thirty-four pages walked
+across the whole `/p/1026xx` Muna batch and either side of it; beyond /p/102680
+the block stops being Muna attractions.** **The register holds exactly three
+Moko-cluster waters: `Danau Moko` /p/44636, `Danau Moko 3` /p/102679, `Danau
+Oempu` /p/102680.**
+
+### 🔴 But asking the question broke the numbering, and that is the real finding
+
+| From `Permandian Moko` — the **PROVEN** Moko 1 | | |
+|---|---:|---|
+| **`Danau Oempu`** *(found this pass)* | **277 m** | matches the blog's ***"#2 is 300 m from #1"*** |
+| **`Morete`** — which the REGISTER calls **Moko 3** | **362 m** | also matches *"300 m"* |
+| `Danau Moko` /p/44636 | 685 m | |
+| **`Moko Panjang`** *(different village)* | **1,182 m** | ⭐ **the only *"five-minute drive"*** |
+
+🔴 **The register names the 362 m lake "Moko 3". The blog says its #3 is a
+five-minute drive. Both cannot be true of one water.** **So either the register
+and the blog number them differently — in which case the 15.5 and the 16 are on
+the wrong waters — or the blog's #2 is `Danau Oempu`, which I only found today.**
+
+🔴 **I have reversed this numbering TWICE already** *(pass 292 swapped #2 and #3;
+pass 293 downgraded the swap to "probable")*. ⭐ **I am not doing it a third time
+on geometry alone, and you should not let me.**
+
+### ⭐⭐ THE DECISION: stop numbering, score the coordinates
+
+**Only ONE identity is proven:** ***"danau moko 1 atau permandian moko sebutan
+warga lokal"*** — **Permandian Moko = Moko 1 = the 13.5.** **Everything else is
+inference.**
+
+⭐⭐ **And it changes NOTHING about the day, which is the point.** **You drive in from
+the north and pass them in a fixed order whatever they are called.** **The day
+takes the three best-evidenced waters in the order you reach them:**
+
+| | | What it actually is, independent of its number |
+|---|---|---|
+| **1st** | **−5.16369, 122.58394** | **The forest one with the fallen tree.** Fongkaniwa, 7–12 m |
+| **2nd** | **−5.17109, 122.58306** | **The karst-and-big-trees one.** Register-verified, sediment caveat |
+| **3rd** | **−5.17431, 122.58356** | **The village bathing lake.** Turtles, walkway, 3–5 m jumping cliffs, 136 reviews |
+
+🔴 **Put those three coordinates in the driver's phone. Do not ask him for "Moko
+2" — nobody local uses the numbers, and the register and the blogs disagree
+about them.**
+
 ## 🔴 The safety facts
 
 | | |
