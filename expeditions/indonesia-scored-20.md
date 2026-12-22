@@ -22074,3 +22074,96 @@ live CSV. 181 at 15+ · Sulawesi 52. No row changed.**
 > Touching him killed the other one.** ⭐ **When a source describes an
 > interaction with an animal, look for what the interaction has already cost
 > before putting it in an itinerary.**
+
+---
+
+## PASS 292 — ⭐⭐ ZAC'S PLUS CODES RESOLVED THE MOKO CLUSTER
+
+Zac pasted four Google entries with Plus Codes and read them himself: *"i have
+heard theres four however 2 could be the same so theres three."* ⭐ **He is right,
+and the codes prove it.**
+
+### ⭐⭐ Decoded against the Sisparnas pin
+
+**`Danau Moko 3` at −5.17109, 122.58341 encodes to `6Q64RHHM+H9`.** ⭐ **Its 5th–8th
+characters are `RHHM` — the same cell as Morete's `RHHM+96Q`.** **Prefix `6Q64`
+recovered, all three short codes decoded:**
+
+| Google name | Decoded | From Raha | **= the file's** |
+|---|---|---:|---|
+| `Danau Moko Panjang` *(Fongkaniwa)* 5.0 (11) | −5.16369, 122.58394 | 38.8 km | **`Danau Moko 2` 15.5** |
+| `Danau Moko Morete` *(Oempu)* 4.2 (10) | −5.17156, 122.58306 | 39.7 km | ⭐⭐ **`Danau Moko 3` 16** |
+| `Permandian Moko` *(Oempu)* 4.6 (136) OPEN | −5.17431, 122.58356 | 40.0 km | **`Danau Moko` 13.5** |
+| `Danau Moko 1` 4.3 (42) **CLOSED** | *no code* | — | 🔴 **stale duplicate of Permandian** |
+
+**Morete ↔ the Sisparnas pin: 65 m — the same water.** **Permandian ↔ Morete:
+311 m. Morete ↔ Panjang: 881 m. Permandian ↔ Panjang: 1,182 m.**
+
+🔴 **311 m and ~1.2 km is exactly the file's "300 m away and a five-minute drive"
+— so the geography was right and the NAMES were reversed. The lake 300 m from
+the bathing place is the 16, not the 15.5.** ⭐ **Rows NOT renamed: the index
+names match Zac's own source and his must-visit list. The mapping is recorded
+here and the rename is available if he wants it.**
+
+### 🔴 I led with a contested fact and have withdrawn it
+
+**Pass 291 headlined *"1 telah mati karena sering di sentuh oleh para
+wisatawan"*.** 🔴 **Kendari Info says *"menurut data saat ini, penyu di Danau Moko
+berjumlah dua ekor"*, and Zac's own Google entry says two resident turtles.**
+**Two independent sources against one.** ⭐ **"Do not touch" stands regardless —
+the mechanism is reported either way and obeying it costs nothing — but it is no
+longer presented as a finding.** **Rule 197 applied to my own headline.**
+
+### 🔴 The drive is contested, and the coordinates kill the low figure
+
+**Kendari Info: *"jaraknya sekira 30 menit dari Kota Raha."*** **Against 69 km /
+2 h from three outlets.** ⭐⭐ **Four independent positions — the Sisparnas pin and
+Zac's three Plus Codes — all land 38.8–40.0 km straight-line. Thirty minutes
+needs 80–138 km/h. Impossible.** ⚠️ **But 2 h may be padded: the same source says
+*"aspal di sepanjang jalan"*, potholed only inside Desa Oempu. 1 h 30 is
+likelier.** ⭐ **The day is built on 2 h anyway — rule 205.**
+
+### ⭐⭐ The best fact in the day, found this pass
+
+**Hipwee: `Moko Panjang` is a long lake deep in the forest, 7–12 m, with A LARGE
+FALLEN TREE TRUNK dividing it in two that you cross on, and reaching it *takes
+effort*.** 🔴 **Which contradicts Zac's Google entry — *"roughly 10 metres off the
+roadside."*** ⚠️ **A two-point Discovery swing: forest-and-effort is 7.5–8, 10 m
+off the road is 6. The 15.5 rides on it.** ⭐ **Panjang therefore gets 90 minutes
+and goes first.** ⭐ **A FIFTH name surfaced with it: *"Moko Lebar"* — wide, to
+Panjang's long. Never investigated.**
+
+### ⭐ Permandian Moko measured, and the 13.5 vindicated
+
+***"Panjang mulut danau sekira 40 meter, dan lebar sekira 20 meter"*** — **800 m²,
+8 m deep.** 🔴 ***"Di tengah perkampungan masyarakat Desa Oempu"* with *"beberapa
+gazebo, toilet, dan ada tracking di sekeliling permandian."*** **A lake in the
+middle of a village with gazebos, toilets and a perimeter walkway is Build 2 and
+Access 2.** ⭐ **The 13.5 is generous, not harsh — the catalogue was right to put
+it last.** **Lajur 2026 confirms free entry.**
+
+### ⭐ The day was reordered on the geometry
+
+**Raha is north, so you drive past Panjang, then Morete, then Permandian.**
+**Panjang 10:15–11:45 · Morete 12:00–13:15 at solar noon · Permandian 14:00–15:00
+last, because it is the only one with toilets and the light does not matter to a
+turtle.** **12 blocks, no gaps, 07:45 → 17:15 exact.**
+
+> **226. A Plus Code is a pin, and a pin dissolves a duplicate argument.** **Four
+> names and 250 passes of "is #2 or #3 the near one" collapsed in one
+> calculation: Morete is 65 m from the register pin, so it IS Moko 3.** ⭐ **When
+> a cluster has more names than waters, get coordinates for each name before
+> arguing about which is which.**
+
+> **227. Check the new evidence against the plan's biggest assumption, not just
+> its subject.** **Zac sent four lake listings; the thing they changed most was
+> the DRIVE — four positions 39 km out made a 30-minute claim impossible and a
+> 2-hour claim look padded.** ⭐ **Coordinates sent to identify places also
+> measure the journey to them.**
+
+> **228. A fact that is reported twice beats a fact that is quoted once, even
+> when the single quote is the more vivid one.** **"Tourists killed one turtle"
+> is a better sentence than "there are two turtles" and that is exactly why it
+> got headlined.** ⭐ **Count the sources before choosing the headline.**
+
+**181 at 15+ · Sulawesi 52. No row changed, no rename made.**
