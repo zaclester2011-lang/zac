@@ -61,9 +61,10 @@ backtracking and buys a cool climb and an open-ended afternoon.**
 
 | | |
 |---|---|
-| ⭐⭐ **14:15 – 17:05** | 🔴 **ASK THE CUSTODIAN FOR MORE — NEARLY THREE HOURS, on Zac's *"i could be back by half 5."*** ⭐ **Liangkabori is only 25 min from Raha, so the whole extra hour lands here rather than in the drive.** **This stops being "see two caves" and becomes an afternoon in the complex** ⭐ **The complex holds SIXTY-SIX caves** — *"pada awal penelusuran hanya sembilan gua yang teridentifikasi. Kini jumlahnya mencapai 66 gua dan masih berpotensi bertambah"* — **and official inventories list 38–48 with prehistoric painting.** ⭐ **Metanduno and Kabori are the two on the tourist route. He knows the others** |
-| | ⭐ **AND THIS IS WHY IT GOES LAST.** **It is the one open-ended block in the day, and caves do not need daylight.** ⚠️ **ASK WHETHER THE CUSTODIAN WILL STAY THAT LATE when you arrange the visit — nothing published gives the site opening hours** |
-| **17:05 – 17:30** | **Drive Liangkabori → Raha** *(~25 min, main road)* |
+| ⭐⭐ **14:15 – 14:45** | **Drive/walk the ~2 km to `GUA SUGI PATANI`** |
+| ⭐⭐ **14:45 – 15:45** | **`GUA SUGI PATANI`** *(also written Sugipatani)* — 🔴 **THE THIRD MUST-SEE, AND ALMOST NOBODY MENTIONS IT.** ⭐ ***"Tidak seperti gua lainya yang dipenuhi lukisan binatang, di gua ini hanya terdapat lukisan manusia dan LAYANG-LAYANG"*** — **unlike the other caves, which are full of animals, this one has only human figures and KITES** |
+| | ⭐⭐ **WHY IT MATTERS: Muna's *kagati* is claimed as one of the oldest kites in the world, and this cave is the evidence.** **It is a different subject, not more of the same** |
+| ⚠️ **15:45 – 17:05** | **Anything else the custodian offers — but see the note below.** ⭐ **Leave when you have had enough; the day is already complete** |
 | ⭐ **17:30** | **Hotel.** **20 minutes before sunset — and the only thing after the caves is a 25-minute drive on a made road** |
 
 ---
@@ -79,6 +80,41 @@ and his order is better in three ways:**
 | ⭐⭐ **The open-ended block goes LAST** | 🔴 **I had the "ask for more caves" block in the MIDDLE, where it could not overrun without pushing the bridge into the dark.** ⭐ **At the end it can run to 17:00 and cost nothing — because caves do not need daylight** |
 | ⭐ **Light-independence is an asset, not a reason to go early** | 🔴 **My argument was "the caves do not need light, so do them first."** ⭐ **The right conclusion from the same fact is the opposite: put the thing that needs light where the light is good, and let the torch-lit part absorb whatever is left** |
 | ⚠️ **The cost** | **About 20 minutes of backtracking** — Masalili is the far stop, Liangkabori sits between it and Raha. ⭐ **Twenty minutes against a cool climb and a block that can overrun** |
+
+## 🔴 ARE THE OTHER CAVES REPETITIVE? — researched, pass 282
+
+⭐⭐ **Mostly yes. But one is not, and it is the one nobody tells you about.**
+
+🔴 **The complex is organised by MOTIF, not by quantity:**
+
+| | |
+|---|---|
+| ⭐⭐ **`Liang Metanduno`** | ***"Gua bagi kaum laki-laki"* — the MEN'S cave, named for the HORNED ANIMALS.** **~250 images** *(one source; a 1984 exploration counted **316**)*. ⭐ **Plus the hand stencil** |
+| ⭐⭐ **`Liang Kabori`** | ***"Gua perempuan"* — the WOMEN'S cave, because it holds paintings of WOMEN.** **130–133 paintings.** ⭐ **The two are deliberately a PAIR** |
+| ⭐⭐ **`Gua Sugi Patani`** | 🔴 **~2 km from Metanduno, and GENUINELY DIFFERENT:** ***"tidak seperti gua lainya yang dipenuhi lukisan binatang, di gua ini hanya terdapat lukisan manusia dan LAYANG-LAYANG"*** — **humans and KITES, and no animals at all** |
+| 🔴 **Lakolambu · Toko · Wabose** | **60, 58 and 48 paintings** *(one blog, unverified)* — ⭐ **smaller counts of the same vocabulary.** **This is where it gets repetitive** |
+
+### ⭐ So: THREE caves, not sixty-six
+
+⭐⭐ **Ask the custodian for `Sugi Patani` BY NAME.** **It is the one that adds a
+subject rather than more of the same** — ⭐ **and Muna's *kagati* leaf kite is
+claimed as one of the oldest kites in the world, with this rock art as the
+evidence.**
+
+🔴 **Beyond those three, expect the same motifs in smaller numbers.** ⭐ **Treat
+15:45–17:05 as permission to stay, not an obligation. The day is complete after
+Sugi Patani.**
+
+> **The honest version of my own earlier line:** 🔴 **I called the other
+> sixty-four "the best thing in the day" when I had not read a single one of
+> them.** ⭐ **Three are worth it. The rest are a number.**
+
+## ⭐⭐ Two things found while answering this
+
+| | |
+|---|---|
+| ⭐⭐ **The 67,800 years is BRIN + Australian researchers** | **Kompas, 22 February 2026: *"Lukisan Tertua di Dunia Berusia 67.800 Tahun Ditemukan di Muna."*** ⭐ **A named research collaboration, not a travel-blog claim.** ⚠️ **No independent scientific publication found in the search — but this is far stronger than it was** |
+| ⭐⭐ **It is now a NATIONAL cultural heritage site** | **The Kementerian Kebudayaan has designated the Liangkabori and Metanduno complex a *Situs Cagar Budaya Peringkat Nasional*.** ⭐ **Which explains the access restriction — and is a crowd signal, the same reasoning as Desa Labengki's ADWI award** |
 
 ## ⭐ Why the extra hour goes to the caves and not to a lie-in
 

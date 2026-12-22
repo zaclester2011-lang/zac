@@ -21591,3 +21591,40 @@ with a custodian who leaves at 15:00 is a 45-minute block.**
 block 170 minutes.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 282 — ⭐⭐ MOSTLY REPETITIVE — EXCEPT ONE, AND IT IS THE ONE NOBODY MENTIONS
+
+Zac: *"are the other caves repetitive or a must see."*
+
+### 🔴 The complex is organised by MOTIF, not by quantity
+
+| | |
+|---|---|
+| ⭐⭐ **`Liang Metanduno`** | ***"Gua bagi kaum laki-laki"* — the MEN'S cave, named for its HORNED ANIMALS.** **~250 images** *(a 1984 exploration counted **316**)*, **plus the hand stencil** |
+| ⭐⭐ **`Liang Kabori`** | ***"Gua perempuan"* — the WOMEN'S cave, for its paintings of WOMEN.** **130–133 paintings.** ⭐ **The two are deliberately a pair** |
+| ⭐⭐ **`Gua Sugi Patani`** | 🔴 **~2 km from Metanduno and GENUINELY DIFFERENT:** ***"tidak seperti gua lainya yang dipenuhi lukisan binatang, di gua ini hanya terdapat lukisan manusia dan LAYANG-LAYANG"*** — **humans and KITES, no animals at all.** ⭐⭐ **Muna's *kagati* leaf kite is claimed as one of the oldest kites in the world and this rock art is the evidence** |
+| 🔴 **Lakolambu · Toko · Wabose** | **60, 58 and 48 paintings** *(one blog, unverified)* — ⭐ **smaller counts of the same vocabulary. This is where it gets repetitive** |
+
+### ⭐ The answer: THREE caves, not sixty-six
+
+⭐⭐ **Ask the custodian for `Sugi Patani` BY NAME** — **it adds a SUBJECT rather
+than more of the same.** 🔴 **Beyond those three, expect the same motifs in smaller
+numbers.** ⭐ **The day block is rebuilt: 14:15 drive the 2 km · 14:45–15:45 Sugi
+Patani · 15:45–17:05 permission to stay, not an obligation.**
+
+> **214. "How many" is not "how different".** 🔴 **I called the other sixty-four
+> "the best thing in the day" without having read one of them.** ⭐ **One search
+> found three caves organised by subject — men/animals, women/figures,
+> humans/kites — and the rest are the same vocabulary in smaller numbers.**
+> **Ask what a place HAS, not how much of it there is.**
+
+### ⭐⭐ Two things found while answering
+
+| | |
+|---|---|
+| ⭐⭐ **The 67,800 years is BRIN + Australian researchers** | **Kompas, 22 Feb 2026: *"Lukisan Tertua di Dunia Berusia 67.800 Tahun Ditemukan di Muna Sulawesi Tenggara."*** ⭐ **A named research collaboration, not a travel-blog claim** — **far stronger than when this file first carried it.** ⚠️ **No independent scientific publication surfaced in the search** |
+| ⭐⭐ **NATIONAL heritage status** | **The Kementerian Kebudayaan has designated the Liangkabori–Metanduno complex a *Situs Cagar Budaya Peringkat Nasional*.** ⭐ **Which explains the access restriction** — **and is a crowd signal on the Desa Labengki ADWI reasoning** |
+
+**181 at 15+ · Sulawesi 52. No row changed — none of these holds water.**
