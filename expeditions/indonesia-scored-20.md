@@ -22829,3 +22829,41 @@ separate trip. In his it is a short detour.**
 > 1,465 m away, and nothing in the file knows whether he can.** ⭐ **Whenever a
 > route stops being a loop, name the assumption and give the fallback in the
 > same breath.**
+
+---
+
+## PASS 303 — ⭐ TIMES ROUNDED, AND ROUNDED THE SAFE WAY
+
+Zac: *"pls round the times."*
+
+**Every time in the Moko day now lands on a five, most on a ten. 07:45 → 17:20,
+22 blocks, no gaps, checked programmatically that no boundary falls off a
+5-minute mark.**
+
+### ⭐⭐ Rounded UP, not to nearest
+
+| Leg | Real | On the schedule |
+|---|---:|---:|
+| Permandian → Moko 1 *(forest)* | 13 | ⭐ **15** |
+| Moko 2 → back to Permandian | 18 | ⭐ **20** |
+| Permandian → Morete | 11 | **10** |
+| Panjang → Moko 5 | 9 | ⭐ **10** |
+| Moko 5 → Morano | 9 | ⭐ **10** |
+| ⭐ **TOTAL** | **85** | ⭐ **90** |
+
+⭐ **Four legs up, one down. 85 real minutes are given 90 on the schedule, so the
+walks have MORE room than the arithmetic says, not less.** 🔴 **Rounding to
+nearest would have shaved the forest leg to 15 and the back-leg to 20 anyway —
+but it would also have cut Moko 5 → Morano to 10 from 9 and Permandian → Morete
+to 10 from 11, netting zero.** **Rounding up deliberately banks five minutes.**
+
+**The start moved 07:50 → 07:45 to absorb the extra five and keep the 17:20
+finish he set.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **254. Round a schedule outward, not to nearest.** **A rounded time is read as
+> a commitment, and the cost of the two directions is not symmetrical: five
+> minutes early at a lake is nothing, five minutes late compounds through every
+> block after it.** ⭐ **Round walks and drives UP and swims and meals DOWN, then
+> move the start to keep the finish he asked for.**
