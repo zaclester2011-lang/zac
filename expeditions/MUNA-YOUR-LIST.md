@@ -4,9 +4,10 @@
 Liwu Wandala · the jellyfish lake · Metanduno · all three Mokos · Randano Ghaghe
 · the bridge.
 
-🔴 **It needs EIGHT days. Muna has SIX.** **The design below is the eight-day
-version, because that is what you asked for. The gap and what closes it are at
-the foot.**
+✅ **DECIDED, pass 263: SIX DAYS — Danau Biru stays.** ⭐ **Days 1–6 are the trip
+and deliver ELEVEN of the fourteen.** 🔴 **Dropped: `Danau Randano Ghaghe` 16.5,
+`Liang Metanduno`, and the Masalili bridge.** **Days 7 and 8 are kept below as
+the record of what two more days would have bought.**
 
 ⚠️ **Daylight at Raha near the equinox: sunrise ~05:45 · noon ~11:45 · sunset
 ~17:50.** *(Calculated.)*
@@ -151,8 +152,10 @@ the afternoon.** ⭐ *(30 Sep is the new moon, so the range is already building.
 | ⭐⭐ **10:30** | **† `Danau Ubur-Ubur Lohia` 14.5** ⚠️ — ⭐ **thousands of stingless jellyfish, two species, and you swim among them.** 🔴 **No jumping in, and do not touch them.** **Entry Rp 10,000, or Rp 35,000 to swim** |
 | | ⭐ **TWO HOURS. This is the thing on Muna that exists nowhere else on the trip** |
 | **12:30** | Down, boat back |
-| **13:30** | Lunch at Napabale. ⭐ **The afternoon is deliberately empty — swim, or go back early** |
-| **17:00** | 🏨 Raha |
+| **13:00** | Quick lunch at Napabale |
+| 🔴 ⏰ **13:45** | **Pelabuhan Raha** — ⭐ **the afternoon is no longer empty: Muna ends here** |
+| 🔴 ⏰ **14:30** | **`Raha → Kendari` sails.** **This is the LAST boat that gets you to Kendari in time** — the 09:00 on Wed 29 lands ~11:30, **four and a half hours after Labengki meets at 07:00** |
+| **~17:00** | Kendari. 🏨 Kendari. ⭐ **Labengki, 07:00 tomorrow at Bandara Haluoleo** |
 
 ---
 
@@ -196,9 +199,42 @@ bebas."* **Arrange it on the first Kendari evening, not on the day.**
 
 ---
 
-# 🔴 THE GAP, AND WHAT CLOSES IT
+# ✅ DECIDED — SIX DAYS. DANAU BIRU STAYS.
 
-**This is eight days. The Muna block is six — Thu 23 to Tue 28 — because
+**Zac, pass 263: *"Keep Danau Biru."*** ⭐ **Settled. Days 1–6 above are the
+trip; days 7 and 8 do not happen.**
+
+## 🔴 What that costs, stated plainly
+
+| | |
+|---|---|
+| 🔴 **`Danau Randano Ghaghe` 16.5** ⚠️ | ⭐ **The purest DNA thing on Muna** — access never opened, unknown to locals, *"a crazy color of green and turquoise."* **It also had the one unknown that could have ruined a day** *(nobody publishes the length of its forest legs)*, **so of the three this is the one losing least** |
+| 🔴 ⭐ **The Masalili bridge** | ⚠️ **THIS IS THE ONE YOU ASKED TO ADD BY NAME** — *"yes thats it jembatan pls add it."* **It is 40 minutes beyond Raha on the Mabolu–Kontunaga road and there is no afternoon left that reaches it.** **Flagged because the two decisions were four turns apart** |
+| 🔴 **`Liang Metanduno`** | **The oldest known human art on Earth, 5 minutes' walk.** ⚠️ **But see the rescue below** |
+
+## ⭐ One possible rescue — worth one question to a driver
+
+🔴 **`Liang Metanduno` may survive on Monday's drive.** **Liangkabori is 10–17 km
+from Raha on the *poros Mabolu–Kontunaga*, and Monday comes north from Tongkuno
+into Raha.** ⚠️ **Whether Liangkabori sits on that approach is NOT in any
+source.**
+
+**If it does:** shorten Moko 1 by an hour *(it is the 13.5, the busy one)*, leave
+Tongkuno **15:00**, **Metanduno ~16:45** *(5 min walk)*, **Raha 17:30.**
+🔴 **The bridge still cannot be rescued — it is a further 40 minutes out and the
+light goes at 17:50.**
+
+> **192. A decision made four turns after a request can quietly cancel it.**
+> ⭐ **The bridge was added on his instruction at pass 258 and removed by a
+> trade he agreed at pass 263, and nothing in between connected the two.**
+> 🔴 **When a choice drops something the user asked for by name, say so in the
+> same breath as the choice.**
+
+## For the record — where the two days could have come from
+
+
+
+**Eight days were designed. The Muna block is six — Thu 23 to Tue 28 — because
 🔴 Labengki sails Wed 29 Sep and Thu 30 Sep is the NEW MOON that the whole trip
 is dated for.** **That cannot move.**
 

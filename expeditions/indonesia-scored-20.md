@@ -20514,3 +20514,62 @@ Wed 29 and the tide day is Thu 30 — immovable.**
 **Verified: all 15 of his named asks present · every score matching the live CSV
 · clock times forward within all eight days · all six real dates matching the
 2027 calendar.** **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 263 — ✅ SIX DAYS. DANAU BIRU STAYS. AND THE BRIDGE HE ASKED FOR IS WHAT PAYS FOR IT.
+
+Zac: *"Keep Danau Biru."* ⭐ **Settled. Muna is six days, Thu 23 – Tue 28, and it
+delivers ELEVEN of his fourteen.**
+
+### 🔴 The three that drop, and one of them needs saying out loud
+
+| | |
+|---|---|
+| 🔴 **`Danau Randano Ghaghe` 16.5** ⚠️ | ⭐ **The purest DNA thing on Muna.** **But it carried the one unknown that could have ruined a day** — nobody publishes the length of its forest legs — **so of the three it loses least** |
+| 🔴 ⭐ **The Masalili bridge** | ⚠️ 🔴 **HE ASKED FOR THIS BY NAME FIVE TURNS AGO** — *"yes thats it jembatan pls add it"* — **and this trade cancels it.** **40 minutes beyond Raha, and there is no afternoon left that reaches it** |
+| 🔴 **`Liang Metanduno`** | **The oldest known human art on Earth, a 5-minute walk.** ⚠️ **One possible rescue, below** |
+
+> **192. A decision made four turns after a request can quietly cancel it.**
+> ⭐ **The bridge was added on his instruction at pass 258 and removed by a trade
+> he agreed at pass 263, and nothing in between connected the two.** 🔴 **When a
+> choice drops something the user asked for by name, say so in the same breath as
+> the choice — not in a footnote he has to find.**
+
+### ⭐ The rescue, and it is worth one question to a driver
+
+🔴 **`Liang Metanduno` may survive on Monday's drive.** **Liangkabori sits 10–17
+km from Raha on the *poros Mabolu–Kontunaga*, and Day 5 comes north from Tongkuno
+into Raha.** ⚠️ **Whether Liangkabori is on that approach is in NO source.**
+**If it is:** shorten `Moko 1` *(the 13.5, the busy one)* by an hour, leave
+Tongkuno **15:00**, **Metanduno ~16:45**, **Raha 17:30.** 🔴 **The bridge still
+cannot be rescued — a further 40 minutes out, and the light goes at 17:50.**
+
+### 🔴 And Day 6 had to change, because Muna now ends on it
+
+**The Lohia tide day used to finish with *"the afternoon is deliberately
+empty."*** ⭐ **It cannot: Tue 28 is the last Muna day and `Labengki` meets at
+07:00 on Wed 29.**
+
+| | |
+|---|---|
+| ⏰ **13:45** | Pelabuhan Raha |
+| 🔴 ⏰ **14:30** | **`Raha → Kendari` sails — THE LAST BOAT THAT WORKS.** **The 09:00 on Wed 29 lands ~11:30, four and a half hours after Labengki has gone** |
+| **~17:00** | Kendari |
+
+⭐ **So the tide day is now tide-locked at BOTH ends** — the low water at the
+front and a 14:30 sailing at the back. **If BMKG puts the low in the afternoon,
+Day 6 cannot run at all and Lohia has to swap with Day 5.** **Flagged in the
+document.**
+
+### The six days as they stand
+
+**1 Thu 23** Langara → Kendari · **2 Fri 24** Kendari 07:30 → Baubau → Wamengkoli
+· **3 Sat 25** Gu + Mawasangka Timur *(Kotaeono, Bidadari, Laumehe)* · ⭐ **4 Sun
+26** Mawasangka Tengah *(Koo morning-only, **Gua Inoli 16.5**, Maobu)* · **5 Mon
+27** north through the island *(**Moko 3 at the peak light**, Moko 2, Moko 1)* ·
+🔴 **6 Tue 28** Lohia tide day *(the tunnel, Liwu Wandala, **the jellyfish
+lake**)* **then the 14:30 out.**
+
+**Verified: Day 6's clock still runs forward and ends on the 14:30.**
+**181 at 15+ · Sulawesi 52. No row changed.**
