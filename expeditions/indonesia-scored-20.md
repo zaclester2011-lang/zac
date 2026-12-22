@@ -23071,3 +23071,68 @@ repeats the METANDUNO DAY, not this one.**
 > caves only with each other and missed that one of them repeats something two
 > days earlier.** ⭐ **Check a candidate against the whole itinerary, not against
 > its own day.**
+
+---
+
+## PASS 307 — ⭐⭐ HIS TIKTOK OVERTURNS MY INOLI WARNING; KOTAEONO REMOVED
+
+Zac: *"i have seen inoli on tik tok it is a great rainforest hike. i want gua
+inoli laumehe bidadari definitely they are my three. and we can have maobu and
+koo as pit stops. remove kotaeono."*
+
+**Rebuilt: 06:00 → 16:25, 14 blocks, no gaps.** ⭐ **Fifty minutes earlier than
+the six-cave version — removing `Gua Kotaeono` cut a 45-minute stop AND shortened
+the Gu leg.**
+
+### 🔴 Pass 306's Inoli warning is overturned, and correctly
+
+**Pass 306 flagged Inoli hard: no Indonesian description of its pool, a village
+petitioning for road access in 2022, a first-hand account of a Lalibo cave
+*"belum dibuka buat publik"* with a raffia string for the descent.** 🔴 **He has
+watched it. That outranks all of it, because what I had was an ABSENCE and what
+he has is a SIGHTING.** ⭐ **The Moko 5 pattern exactly — twice in two days.**
+
+⭐⭐ **And *"a great rainforest hike"* is not colour, it is the DISCOVERY LADDER'S
+TOP RUNG: *"terrain that would be worth the trip on its own — a hike through the
+Amazon."*** **A 2 km rainforest walk to a cave pool nobody has written up is the
+best-shaped arrival in the Buteng days.** ⭐ **Inoli's block went from 2 h 35 to
+THREE HOURS on the strength of it** *(40 min in · 20 down · 60 in the water ·
+20 up · 40 out)*. ⚠️ **The access warnings stay in the document as PREPARATION —
+ask in Lalibo, expect no rope — not as doubt.**
+
+### ⭐ The structure his demotion of Koo made possible
+
+🔴 **`Gua Koo` is not really a pit stop: 20–25 min down and the same back is fifty
+minutes before you look at anything.** ⭐ **The day gives it 45 and says so — if
+he wants it shorter, cut it rather than rush the slippery part.**
+
+⭐ **`Gua Maobu` IS a true pit stop — roadside, a few steps, 20 minutes, and the
+best score-per-minute in the day at 16 for a 2-minute walk.**
+
+### 🔴 Bidadari's light: tried, and it cannot be done
+
+**Bidadari is 10 km from base; everything else is 40 km out.** **To have it at
+noon you either start there — too early for the shaft — or drive back and out
+again, 70 minutes of extra driving.** ⭐ **15:05 is the best slot on a day that
+also holds Inoli's three hours, and Koo keeps its morning instead, which matters
+more because dark water is no water.** **Stated in the document rather than
+quietly absorbed.**
+
+**No row added, removed or moved — `Gua Kotaeono` 15 stays in the catalogue, it
+is out of this DAY.** **181 at 15+ · Sulawesi 52.**
+
+> **263. An absence of evidence is not evidence, and the person going may have
+> the evidence.** **Two passes in two days have been overturned by what he could
+> see and I could not — a Maps pin and a TikTok video.** ⭐ **When a place is
+> undocumented in text, say "I cannot find it" and ASK HIM, rather than reporting
+> the silence as a finding.**
+
+> **264. When he describes what a place IS, score that description against the
+> ladder.** ***"A great rainforest hike"* maps straight onto the Discovery top
+> rung.** **It did not change Inoli's 16.5 — it changed how long the block gets,
+> because the hike turns out to be the attraction rather than the approach.**
+
+> **265. "Pit stop" is his word for priority, not for duration.** **Maobu really
+> is twenty minutes. Koo is fifty before you have looked at anything.** ⭐ **Cost
+> the stop honestly and tell him which of his pit stops is not one — demoting a
+> place does not make it closer to the car.**
