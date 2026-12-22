@@ -1,7 +1,7 @@
-# Buton Tengah from Kadena — four stops
+# Buton Tengah from Kadena — five stops
 
-**06:00 out, 15:45 back.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
-🔴 **`Gua Koo` CUT. `Gua Kotaeono` is a walk from the tent, not a stop.**
+**06:00 out, 17:00 back — or 15:45 if you drop Koo on the day.** ⭐ **Bidadari → Laumehe → Maobu → Koo → Inoli.**
+⭐ **`Gua Koo` RESTORED, at noon. `Gua Kotaeono` is a walk from the tent, not a stop.**
 
 🏨 **`Kadena Glamping Dive Resort`, Jalan Poros Lombe, Desa Kamama / Wakea Kea,
 KECAMATAN GU.** ⭐ **`Gua Kotaeono` is 1.6 km away — walk to it before breakfast.**
@@ -10,46 +10,55 @@ KECAMATAN GU.** ⭐ **`Gua Kotaeono` is 1.6 km away — walk to it before breakf
 
 ---
 
-# ⭐⭐ KOO OR MAOBU — MAOBU, AND IT IS NOT CLOSE
+# ⭐⭐ "IS KOO GOOD?" — YES. AND THERE IS A THIRD OPTION I MISSED.
 
-**You asked me to pick. I argued for keeping Koo one turn ago on its light.
-That argument was right and it does not matter, because you have found the
-better one: Koo's VIEW is duplicated and its SWIM does not exist.**
+**Straight answer first, because you should not have to guess.**
 
-| | **`GUA KOO`** | ⭐ **`GUA MAOBU`** |
-|---|---|---|
-| **Score** | 🔴 **not scored — fails the gate** | ⭐ **16** *(D8 · C8)* |
-| **Can you get in?** | 🔴 **NO.** *"Larangan mandi, mencuci"* | ⭐⭐ **YES — 8 m deep. JUMP IT** |
-| **Walk from the car** | **20–25 min**, *"awkward and slippery — we each fell at least once"* | ⭐ **2–3 min. Roadside** |
-| **Time cost** | **45 min + a 15 min drive out to Lantongau** | ⭐ **20 min, zero detour** |
-| **Unique to it** | 30 m vertical shaft · two pools · stalactite ceiling | **Brackish, sea-connected** · ⭐ **`Gua Maobu Besar` 50 m away — a 25 m rope descent nobody has written up** |
-| **Where it lands** | 🔴 **14:30, straight after three hours of Inoli** | ⭐ **10:15, before lunch, legs fresh** |
+## ⭐ Scored honestly, as if the gate let it in
 
-## 🔴 The argument that decides it, and you did not mention it
+| | | |
+|---|---:|---|
+| **Colour** | ⭐ **~8.5** | ***"Air sebening kaca"*** — **clear as glass, on the Dinas Pariwisata Sultra's own page.** ***"It's incredibly blue!"*** first-hand. **The colour changes when the sun sits directly over the shaft** |
+| **Discovery** | **~7** | **A real 15-minute slippery descent into a 30 m vertical shaft** — but **a built stairway, a *destinasi wisata andalan*, and a managed water supply** |
+| ⭐ **= about 15.5** | | 🔴 **IF you could swim. You cannot. Which is why it is not in the file at all** |
 
-⭐⭐ **Koo falls immediately after the Inoli expedition.** **By 14:30 you will have
-walked 4 km of rainforest, climbed down into a cave and climbed back out.**
-🔴 **The next thing the day asks of you is a fifteen-minute descent that the only
-first-hand account describes as *"awkward and slippery — we each fell at least
-once."*** ⭐ **That is the worst possible activity to put there, and it is the
-place where somebody actually gets hurt.**
+⭐⭐ **So: yes, Koo is good.** **Two blue pools shaped like lungs at the bottom of
+a thirty-metre hole, under a ceiling of stalactites, open to the sky.**
 
-## ⭐ And your own two reasons hold up
+🔴 **And it is the exact kind of good this trip was built to skip.** **Your own
+rule: *"it has to be something to DO when you get there rather than something to
+look at."*** **Kelimutu is one of the most spectacular things in Indonesia and it
+was cut on precisely this.**
+
+## ⭐⭐ BUT — I made you choose between two bad versions. Here is the good one.
+
+🔴 **Koo at 14:30 after Inoli was always the wrong question.** ⭐⭐ **Put it
+BEFORE Inoli, straight after Maobu, and it lands at 11:10–11:55 — solar noon is
+11:45.**
 
 | | |
 |---|---|
-| ⭐⭐ **"Bidadari view is similar to Koo and swimmable"** | **Correct, and it is the same MECHANISM — a hole in the roof with light falling vertically onto water in a cave.** ⭐ **Bidadari is Koo with a swim in it** |
-| ⭐ **"Maobu is similar and swimmable"** | **Half right — Maobu is an OPEN basin ringed by dry cliffs rather than a roofed cave.** ⭐ **But it is the same idea, a hole in the karst with blue water at the bottom, and you can jump into this one** |
+| ⭐⭐ **The light** | **That is the EXACT hour a vertical shaft wants. Not "acceptable at 14:30" — optimal** |
+| ⭐⭐ **The legs** | **Fresh. You have done two short stops and a jump, not 4 km of rainforest** |
+| ⭐ **The cost** | **75 minutes: 45 at the cave, 30 driving out and back. 15:45 → 17:00** |
 
-🔴 **Koo's only unique offer was scale — a 30 m shaft and two pools.** ⭐ **That is
-not worth an hour, a fall risk and a place in the day where you will be tired,
-when you are already doing a three-hour rainforest expedition to a cave pool.**
+🔴 **What it really spends: your Inoli buffer.** **Inoli then runs 12:50–15:50
+and you get home at 17:00 with sunset at 17:50.** ⚠️ **Inoli is the block most
+likely to overrun — no made road, possibly no rope, 2 km each way — and in this
+version a 45-minute overrun has you driving at dusk.**
 
-## ⭐ Where the saved hour went
+## ⭐⭐ MY ANSWER
 
-**45 minutes at Koo + 15 minutes driving out to Lantongau = 60.** ⭐ **Twenty of
-it goes back into `Gua Maobu` — now FORTY minutes, because it is the 16 and the
-one you can jump into. The other forty comes off the finish: 16:25 → 15:45.**
+**Take the noon version, and treat Koo as the thing you drop ON THE DAY.**
+⭐ **At 10:55 you will know whether Bidadari, Laumehe and Maobu ran to time. If
+they did, go to Koo and see it at its best hour with fresh legs. If anything
+overran, skip it and keep the buffer for Inoli.**
+
+🔴 **That way you do not spend a once-in-a-lifetime trip wondering, and you do
+not gamble the best thing in the day on a cave you cannot swim in.**
+
+⭐ **The schedule below is the WITH-KOO version. Dropping it on the day takes you
+back to a 15:45 finish and costs nothing but the decision.**
 
 ---
 
@@ -87,19 +96,31 @@ one you can jump into. The other forty comes off the finish: 16:25 → 15:45.**
 | | ⭐⭐ **8 m deep — JUMP IT.** **A karst basin 20–30 m across ringed by dry cliffs, brackish with the Flores Sea.** ⭐ **16 for a two-minute walk — the best score-per-minute in the trip** |
 | | ⭐⭐ **ASK ABOUT `GUA MAOBU BESAR` — 50 m away, reportedly a 25 m VERTICAL ROPE DESCENT nobody has written up.** 🔴 **If it is real and they will take you, THAT is what you cut Koo for** |
 | | ⚠️ **The village built stairs, signboards and a rest area here in 2025. Build is rising** |
-| **10:55 – 11:35** | **LUNCH at Lalibo** — ⭐ **early on purpose, so the hike is one unbroken block** |
+| **10:55 – 11:10** | **DRIVE → Desa Lantongau** ⭐ *(skip this and the next two rows to drop Koo)* |
 
-## ⭐⭐ ④ Inoli — the expedition
+## ⭐⭐ ④ Koo — at solar noon, legs fresh
 
 | | |
 |---|---|
-| ⭐⭐ **11:35 – 14:35** | **`GUA INOLI` 16.5 — THREE HOURS.** ⭐⭐ **~2 km of rainforest each way, then the descent, then the pool.** ***"Gua terluas"* — the widest cave** |
+| ⭐⭐ **11:10 – 11:55** | **`GUA KOO` — 45 min, AT ITS BEST HOUR.** **Stairway 5–10 min, then 15 min of steep descent** — ***"awkward and slippery — we each fell at least once."*** ⚠️ **Take it slowly; this is the fall risk in the day** |
+| | ⭐⭐ **A VERTICAL CAVE — the mouth is a *lubang besar*, a hole in the ground, and at 11:45 the sun is straight above it.** **Two blue pools *"mirip paru-paru manusia"* at the bottom of a 30 m shaft, under sharp stalactites** |
+| | 🔴 **NO SWIMMING** — ***"larangan mandi, mencuci"***, drinking water for four communities |
+| | 🔴 **ASK ABOUT CROCODILES HERE — Danau Fotu's own subdistrict** |
+| **11:55 – 12:10** | **DRIVE back → Desa Lalibo** |
+| **12:10 – 12:50** | **LUNCH at Lalibo** |
+
+## ⭐⭐ ⑤ Inoli — the expedition
+
+| | |
+|---|---|
+| ⭐⭐ **12:50 – 15:50** | **`GUA INOLI` 16.5 — THREE HOURS.** ⭐⭐ **~2 km of rainforest each way, then the descent, then the pool.** ***"Gua terluas"* — the widest cave** |
 | | ⭐ **Budget: ~40 min in · 20 down · an hour in the water · 20 up · 40 out.** **It flexes — the hike is the point** |
 | | ⭐⭐ **Canopy, a descent and a pool, straddling solar noon. There is nowhere better to be at 12:00 in this regency** |
 | | ⚠️ **ASK IN LALIBO FIRST: is it open, and is there a rope?** **The village was still petitioning for road access in 2022** |
 | | 🔴 **ASK ABOUT CROCODILES — this is Danau Fotu's own subdistrict** |
-| **14:35 – 15:45** | **DRIVE Lalibo → Kadena** *(~46 km)* |
-| ⭐ **15:45** | **KADENA.** **Two hours before sunset** |
+| | ⚠️ **THIS IS THE BLOCK THAT OVERRUNS. With Koo in the day you have 50 minutes of daylight margin, not two hours** |
+| **15:50 – 17:00** | **DRIVE Lalibo → Kadena** *(~46 km)* |
+| ⭐ **17:00** | **KADENA.** **50 minutes before sunset.** ⭐ ***Drop Koo and it is 15:45, with two hours.*** |
 
 ---
 
@@ -109,9 +130,9 @@ one you can jump into. The other forty comes off the finish: 16:25 → 15:45.**
 |---|---:|
 | ⭐ **Your three** | **5 h** — Inoli 3 h, Laumehe 1 h, Bidadari 1 h |
 | ⭐ **Maobu** | **40 min** *(was 20)* |
-| **Driving** | **2 h 55** *(was 3 h 10)* |
+| **Driving** | **3 h 25** |
 | **Lunch** | **40 min** |
-| ⭐ **Total** | ⭐ **9 h 45 · 06:00 → 15:45 · 13 blocks, no gaps** |
+| ⭐ **Total** | ⭐ **11 h · 06:00 → 17:00 · 15 blocks, no gaps** · *without Koo: 9 h 45 → 15:45* |
 
 ## 🔴 Before the day
 

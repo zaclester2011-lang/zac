@@ -23378,3 +23378,65 @@ real and they will take him, that is what Koo was cut for.**
 > — the same forty-five minutes, a different risk.** ⭐ **Fatigue is a planning
 > input and the file has never had it as one. Who is going decides it: four
 > years between the boys.**
+
+---
+
+## PASS 312 — ⭐⭐ "IS KOO GOOD?" — YES, AND THE BINARY WAS MINE, NOT THE PLACE'S
+
+Zac: *"is koo good tho. i dont want to miss out on something good in a once in
+a lifetime trip."*
+
+### ⭐ Scored honestly, as if the gate let it in
+
+| | | |
+|---|---:|---|
+| **Colour** | ⭐ **~8.5** | ***"Air sebening kaca"*** on **Dinas Pariwisata Sultra's own page** · ***"it's incredibly blue!"*** first-hand · the colour changes with the sun overhead |
+| **Discovery** | **~7** | a real 15-min slippery descent into a 30 m vertical shaft — but a built stairway, a *destinasi wisata andalan*, a managed water supply |
+| ⭐ **≈ 15.5** | | 🔴 **if you could swim. You cannot — which is why it is not in the file** |
+
+⭐⭐ **So yes, it is good — and it is the exact kind of good this trip was built
+to skip.** **His own DNA: *"something to DO when you get there rather than
+something to look at."*** **Kelimutu went on precisely that.**
+
+### 🔴🔴 But passes 309–311 offered a false choice
+
+**Every version put Koo at 14:30, AFTER Inoli, and then argued about whether that
+was worth it.** 🔴 **Nobody asked where else it could go.**
+
+⭐⭐ **Straight after Maobu, both at Mawasangka Tengah, Koo lands 11:10–11:55 —
+solar noon is 11:45.** **That is not "acceptable at 14:30", it is OPTIMAL for a
+vertical shaft, and the legs are fresh instead of four kilometres in.**
+
+| | |
+|---|---|
+| **Cost** | **75 min — 45 at the cave, 30 driving out and back. 15:45 → 17:00** |
+| 🔴 **What it really spends** | **the INOLI BUFFER.** **Inoli runs 12:50–15:50, home 17:00, sunset 17:50 — 50 minutes of margin instead of two hours.** ⚠️ **And Inoli is the block most likely to overrun: no made road, possibly no rope, 2 km each way** |
+
+### ⭐⭐ The answer given
+
+**Take the noon version and treat Koo as a DAY-OF decision.** ⭐ **At 10:55 he
+will know whether the first three ran to time. If they did, Koo at its best hour
+with fresh legs. If anything overran, skip it and keep the buffer for Inoli.**
+🔴 **He does not spend the trip wondering, and he does not gamble the best thing
+in the day on a cave he cannot swim in.**
+
+**Day rebuilt: 06:00 → 17:00, 15 blocks, no gaps; without Koo, 15:45.**
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **275. "Should I keep it or cut it" is a question about the SLOT, not the
+> place.** **Three passes argued Koo's worth and all three silently accepted
+> 14:30 as where it had to go.** ⭐ **Before answering keep-or-cut, move the thing
+> and see whether the question survives. Here it did not — at 11:10 Koo is good
+> and cheap, at 14:30 it was neither.**
+
+> **276. Answer the fear, not just the question.** ***"I don't want to miss out
+> on something good"*** **is asking whether the recommendation was made on the
+> place's merits or on the plan's convenience.** ⭐ **Score it honestly and SAY
+> the number, including when the honest number is high — "yes it is good, and
+> here is why it still might not fit" is a usable answer. "No it is fine to
+> skip" would have been a lie by omission.**
+
+> **277. Make it a decision he can take standing there.** **The data that
+> settles Koo is not in any source — it is whether the morning ran to time.**
+> ⭐ **When a stop is genuinely marginal, put it where he can judge it on the day
+> and tell him exactly what to judge it on.**
