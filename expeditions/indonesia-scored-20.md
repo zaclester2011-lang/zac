@@ -23948,3 +23948,50 @@ Bidadari, now Maobu.**
 > reading the schedule as a model of a place and noticing when it does not match
 > the place. That is exactly the check this file's own rule 217 asks for, and he
 > is doing it more reliably than I am.**
+
+---
+
+## PASS 324 — ✅ MUNA IS DONE, AND THE MERGE IS NOW GENERATED
+
+Zac: *"Yessss muna is finally done"* … *"I made lohia manually remember. I have
+it written down."*
+
+⭐⭐ **He is right and I was wrong to call it a gap.** **The Lohia day EXISTS — he
+wrote it himself and has it on paper.** 🔴 **It is missing from the repo, not
+from the trip.** **Pass 321 reported "Lohia was never written" when what was
+true is "Lohia was never written DOWN HERE."**
+
+### ⭐ `tools/merge_days.py` — the merge is a generator now
+
+🔴 **The hand-built merge went stale within two passes:** **the Buton Tengah day
+moved 06:40 → 06:45 → 06:45 and the copy inside the merge did not follow.**
+⭐ **It now lifts every schedule from the live day files and is re-run after any
+edit.**
+
+**Current state: DAY 2 Masalili 10:45–17:15 · DAY 3 Randano 08:30–17:15 ·
+DAY 4 Mokos 07:45–17:20 · DAY 5 Buteng 06:45–17:20.**
+
+### 🔴 AND THE FIRST VERSION OF ITS GUARD DID NOT FIRE
+
+**The guard was meant to refuse a file holding two schedules. It tested whether
+the clock ran BACKWARDS at the seam — and on the Lohia file it did not fire**,
+**because the strict parser silently DROPPED the second schedule's rows and
+what remained looked monotonic.**
+
+⭐⭐ **The real signal: count timed rows loosely and strictly and refuse when
+they disagree.** **Lohia gives 22 loose against 17 strict — five rows dropped.**
+**The four finished days all give an exact match.** ✅ **Tested: it fires, and
+names the count.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **298. "It is not written" and "it is not written HERE" are different
+> findings, and only one of them is a problem.** ⭐ **Before reporting work as
+> missing, ask whether it exists somewhere this file cannot see — on paper, in
+> his head, in a photo.** **He had the Lohia day the whole time.**
+
+> **299. Test the guard against the case that motivated it, or you have written
+> a comment.** **The backwards-clock check was written specifically for the
+> Lohia file and did not fire on the Lohia file.** ⭐ **Rule 82 said a check that
+> validates a value does not notice its absence; this adds the blunter version —
+> **run the new assertion against the known-bad input before committing it.**
