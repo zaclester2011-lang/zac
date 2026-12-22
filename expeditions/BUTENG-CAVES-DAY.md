@@ -1,55 +1,42 @@
-# Buton Tengah — Inoli, Laumehe, Bidadari
+# Buton Tengah from Kadena — Inoli, Laumehe, Bidadari
 
-**06:00 out, 16:25 back.** ⭐ **Your three get full time. Maobu and Koo are pit
-stops. `Gua Kotaeono` removed.**
-
-⭐⭐ **Removing Kotaeono bought fifty minutes AND shortened the Gu leg — this
-comes home 50 minutes earlier than the six-cave version.**
-
-⭐ **Remember: KABUPATEN BUTON TENGAH IS ON PULAU MUNA.** **No ferry; this follows
-straight on from the Moko days.**
-
-*Sunrise ~05:45 · solar noon ~11:45 · sunset ~17:50*
+**06:00 out, 16:30 back.** ⭐ **Your three get full time. Maobu and Koo are pit
+stops.**
 
 ---
 
-# ⭐⭐ GUA INOLI — YOUR TIKTOK OVERTURNS MY WARNING
+# 🔴🔴 KADENA IS NOT WHERE FOUR OF MY FILES SAID IT WAS
 
-**Last pass I flagged Inoli hard: no Indonesian description of its pool, a
-village petitioning for road access in 2022, and a first-hand account of a
-Lalibo cave *"belum dibuka buat publik"* with a raffia string for the descent.**
+**They say *"south end, near Wamengkoli"*. It is not.**
 
-🔴 **You have seen it, and you have seen it is a great rainforest hike. That
-outranks everything I found, because what I found was an ABSENCE and what you
-have is a SIGHTING.** ⭐ **Same as Moko 5: the file said it did not exist and you
-had it on screen.**
+> ⭐⭐ **`Kadena Glamping Dive Resort` — Jalan Poros Lombe, Desa Kamama /
+> Wakea Kea, KECAMATAN GU.** **Twelve glamping units, en-suite, A/C, hot water,
+> pool, dive services.** **From about USD 68 / Rp 1,157,000 a night.**
 
-⭐⭐ **And "rainforest hike" is not a detail — it is the thing this whole scale is
-built around.** **The Discovery ladder's top rung reads *"terrain that would be
-worth the trip on its own — a hike through the Amazon."*** **A 2 km rainforest
-walk to a cave pool nobody has written up is the best-shaped arrival in the
-Buteng days, and it is why Inoli gets THREE HOURS below and not two and a half.**
+🔴 **And the fact that changes a decision I made one turn ago:**
 
-⚠️ **What still stands, as preparation rather than doubt:** **there may be no
-made road to the trailhead; the descent may be unroped; ask in Lalibo on the
-day.** ⭐ **Take gloves if you have them.**
+> ⭐⭐ **`GUA KOTAEONO` IS 1.6 KM FROM YOUR HOTEL.** *(Tiket.com gives 1.6 km;
+> the one first-hand write-up says "less than 2 km".)*
 
----
+**I removed Kotaeono last turn because it cost 45 minutes plus a Gu detour.**
+⭐ **It costs neither. It is a twenty-minute walk from the tents.** 🔴 **Do it
+before breakfast or at sunset — it is not a day stop and never was.** **It stays
+out of the schedule below, which is the right answer for the wrong reason until
+now.**
 
-## ⭐ The five, and what each is
+### ⭐ What the real location does to the drives
 
-| | Time | Walk from the car | |
-|---|---|---|---|
-| ⭐⭐ **`GUA INOLI`** ⚠️ **16.5** | ⭐ **3 h** | 🔴 **~2 km each way through rainforest, then the descent** | **Your one. *"Gua terluas"* — the widest cave. Fresh, clear water** |
-| ⭐ **`GUA LAUMEHE`** | **1 h** | **10–15 min: UP ~83 steps, DOWN 73** | **400 m of lit walkway inside** · ⭐⭐ **PREHISTORIC ROCK ART** · Rp 25,000 / Rp 10,000 children |
-| ⭐ **`GUA BIDADARI`** ⚠️ **15** | **1 h** | **5 min** | **2 m deep under an open roof. The shallowest water of the five** |
-| **`GUA KOO`** *pit stop* | **45 min** | **20–25 min down** | 🔴 **NO SWIMMING — drinking water for four communities.** **Two pools shaped like lungs from above** |
-| **`GUA MAOBU`** ⚠️ **16** *pit stop* | **20 min** | ⭐ **2–3 min, roadside** | **8 m deep — JUMP IT.** ⭐ **The best score-per-minute in the day** |
+| From Kadena | | |
+|---|---:|---|
+| ⭐ **`Gua Kotaeono`** | **1.6 km** | ⭐ **a walk** |
+| **Labungkari** *(regency capital)* | 4 km | *journal figure, Labungkari–Lombe* |
+| **`Gua Bidadari`** | ~8 km | ⭐ **same kecamatan — 15–20 min** |
+| **Wantopi / `Gua Laumehe`** | ~41 km | **~65–70 min** *(BPS)* |
+| **Lalibo / Lantongau** | ~46 km | **~70 min** *(BPS "Mawasangka 46 km")* |
 
-🔴 **`Gua Koo` is not really a pit stop.** **Twenty-five minutes down and the same
-back up is fifty minutes before you have looked at anything.** ⭐ **45 minutes is
-the honest minimum and it is what the day gives it — if you want it shorter,
-cut it entirely rather than rushing the slippery bit.**
+⭐ **The 70-minute working drive I used holds** — 46 km at ~40 km/h. **Being in Gu
+rather than at Wamengkoli does not lengthen it, because Gu is right by the
+capital and the road west starts there.**
 
 ---
 
@@ -57,25 +44,25 @@ cut it entirely rather than rushing the slippery bit.**
 
 | | |
 |---|---|
-| **06:00 – 06:15** | **Pickup at your Buton Tengah base.** ⭐ **A TORCH EACH.** **Swim kit, 3 L each, gloves for Inoli if you have them** |
-| **06:15 – 06:30** | **Minimart.** **Packed lunches** |
-| **06:30 – 07:40** | **DRIVE → Desa Lantongau, Mawasangka Tengah** *(~41 km; estimate)* |
+| **06:00 – 06:15** | **Pickup at Kadena.** ⭐ **A TORCH EACH.** **Swim kit, 3 L each, gloves for Inoli if you have them** |
+| **06:15 – 06:30** | **Minimart in Lombe or Labungkari** *(4 km)*. **Packed lunches** |
+| **06:30 – 07:40** | **DRIVE → Desa Lantongau, Mawasangka Tengah** *(~46 km)* |
 
 ## Pit stop 1 — Koo, while the light is in it
 
 | | |
 |---|---|
-| **07:40 – 08:25** | **`GUA KOO` — 45 min.** **Stairway 5–10 min, then 15 min of steep descent** — ***"awkward and slippery… we each fell at least once."*** ⭐ **Two blue pools side by side, *"mirip paru-paru manusia"* — like a pair of lungs from above. *"Air sebening kaca."* Stalactites** |
-| | 🔴 **LOOK, DO NOT SWIM.** ***"Larangan mandi, mencuci"* — confirmed across several outlets.** ⭐ **Morning because the water goes dark at midday** |
-| | 🔴 **ASK ABOUT CROCODILES HERE — this is Danau Fotu's own subdistrict** |
+| **07:40 – 08:25** | **`GUA KOO` — 45 min.** **Stairway 5–10 min, then 15 min of steep descent** — ***"awkward and slippery… we each fell at least once."*** ⭐ **Two blue pools side by side, *"mirip paru-paru manusia"* — a pair of lungs from above. *"Air sebening kaca."* Stalactites** |
+| | 🔴 **LOOK, DO NOT SWIM** — ***"larangan mandi, mencuci"***, drinking water for four communities. ⭐ **Morning, because it goes dark at midday** |
+| | 🔴 **ASK ABOUT CROCODILES HERE — Danau Fotu's own subdistrict** |
 | **08:25 – 08:40** | **DRIVE → Desa Lalibo** |
 
 ## ⭐⭐ The main event — three hours
 
 | | |
 |---|---|
-| ⭐⭐ **08:40 – 11:40** | **`GUA INOLI` 16.5 — THREE HOURS.** ⭐⭐ **~2 km of rainforest each way, then the descent, then the pool** |
-| | ⭐ **Budget: roughly 40 min in, 20 min down, an hour in the water, 20 min up, 40 min out.** **It flexes — the hike is the point, so if it takes longer it takes longer** |
+| ⭐⭐ **08:40 – 11:40** | **`GUA INOLI` 16.5 — THREE HOURS.** ⭐⭐ **~2 km of rainforest each way, then the descent, then the pool.** ***"Gua terluas"* — the widest cave** |
+| | ⭐ **Budget: ~40 min in · 20 down · an hour in the water · 20 up · 40 out.** **It flexes — you said the hike is the point, so if it runs long it runs long** |
 | | ⚠️ **ASK IN LALIBO FIRST: is it open, and is there a rope?** **The village was still petitioning for road access in 2022** |
 | **11:40 – 12:20** | **LUNCH at Lalibo** |
 
@@ -84,30 +71,27 @@ cut it entirely rather than rushing the slippery bit.**
 | | |
 |---|---|
 | ⭐ **12:20 – 12:40** | **`GUA MAOBU` 16 — 20 min.** **Right on the Labungkari–Mawasangka road, car park, a few steps down** |
-| | ⭐⭐ **8 m deep — JUMP IT.** **A karst basin 20–30 m across, ringed by dry cliffs, brackish with the Flores Sea** |
-| | ⭐ **ASK ABOUT `GUA MAOBU BESAR` — 50 m from the Maobu Kecil road and reportedly a 25 m VERTICAL ROPE DESCENT nobody has written up** |
-| | ⚠️ **The village built stairs, signboards and a rest area here in 2025. Build is rising** |
+| | ⭐⭐ **8 m deep — JUMP IT.** **A karst basin 20–30 m across ringed by dry cliffs, brackish with the Flores Sea.** ⭐ **16 for a two-minute walk — the best score-per-minute in the trip** |
+| | ⭐ **ASK ABOUT `GUA MAOBU BESAR` — 50 m away, reportedly a 25 m VERTICAL ROPE DESCENT nobody has written up** |
 | **12:40 – 13:15** | **DRIVE → Desa Wantopi, Mawasangka Timur** |
 
 ## ⭐ Laumehe
 
 | | |
 |---|---|
-| ⭐ **13:15 – 14:15** | **`GUA LAUMEHE` — 1 h.** **Up ~83 steps, down 73 to the mouth, then 400 m of LIT walkway inside, 86 m to the deepest point. Helmets provided** |
-| | ⭐⭐ **PREHISTORIC ROCK ART — there is an academic paper on it** *("Gambar Cadas Gua Laumehe")*. ⚠️ **You are also seeing Metanduno and Kabori on Muna, which are the national heritage site — so come here for the cave, and treat the paintings as a bonus** |
-| | ⚠️ **Sources split on whether there is water in it. Expect a dry walk** |
-| | ⭐ **`Pantai Wantopi`, *"a crescent-shaped sandbar"*, is right here if you want ten minutes** |
-| **14:15 – 15:05** | **DRIVE → Gu** |
+| ⭐ **13:15 – 14:15** | **`GUA LAUMEHE` — 1 h.** **Up ~83 steps, down 73 to the mouth, then 400 m of LIT walkway, 86 m to the deepest point. Helmets. Rp 25,000 / Rp 10,000 children** |
+| | ⭐⭐ **PREHISTORIC ROCK ART** *(there is an academic paper on it)*. ⚠️ **Metanduno and Kabori on Muna are the headline version — come here for the cave, take the paintings as a bonus** |
+| | ⚠️ **Sources split on whether there is water. Expect a dry walk** · ⭐ **`Pantai Wantopi`, a crescent sandbar, is right here** |
+| **14:15 – 15:15** | **DRIVE → Gu** |
 
-## ⭐ Bidadari
+## ⭐ Bidadari, and then home
 
 | | |
 |---|---|
-| ⭐ **15:05 – 16:05** | **`GUA BIDADARI` 15 — 1 h.** **2 m deep under an open roof, several pools of clear water, 5 minutes from the car** |
-| | ⚠️ **The light shaft is a midday thing and this is 15:05 — see below** |
-| | ⚠️ **One source places a `Gua Bidadari` in LALIBO, not Gu. Check the map before the driver commits** |
-| **16:05 – 16:25** | **DRIVE → base** |
-| ⭐ **16:25** | **BASE.** **An hour and a half before sunset** |
+| ⭐ **15:15 – 16:15** | **`GUA BIDADARI` 15 — 1 h.** **2 m deep under an open roof, several pools, 5 minutes from the car** |
+| | ⚠️ **One source places a `Gua Bidadari` in LALIBO, not Gu. Check before the driver commits** |
+| **16:15 – 16:30** | **DRIVE → Kadena** |
+| ⭐ **16:30** | **KADENA.** **An hour and twenty before sunset** |
 
 ---
 
@@ -117,25 +101,28 @@ cut it entirely rather than rushing the slippery bit.**
 |---|---:|
 | ⭐ **Your three** | ⭐ **5 h** — Inoli 3 h, Laumehe 1 h, Bidadari 1 h |
 | **The two pit stops** | **65 min** |
-| **Driving** | **3 h 10** |
+| **Driving** | **3 h 15** |
 | **Lunch** | **40 min** |
-| ⭐ **Total** | ⭐ **10 h 25 · 06:00 → 16:25 · 14 blocks, no gaps** |
+| ⭐ **Total** | ⭐ **10 h 30 · 06:00 → 16:30 · 14 blocks, no gaps** |
 
-## 🔴 Bidadari's light: the honest answer
+## ⭐⭐ BIDADARI'S LIGHT — knowing where the hotel is finally solves it
 
-**I tried to give it midday and it cannot be done.** 🔴 **Bidadari is 10 km from
-base and everything else is 40 km out. To have it at noon you either START there
-— too early for the shaft — or drive back for it and out again, which is
-70 minutes of extra driving.** ⭐ **15:05 is the best slot available on a day that
-also contains Inoli's three hours.**
+**Bidadari's whole point is a shaft of light through its open roof, and that
+wants roughly 11:00–13:00. In the day above it gets 15:15.** 🔴 **On a day that
+also holds Inoli's three hours 46 km away, that cannot be fixed.**
 
-⭐ **What you gain instead: Koo keeps its morning, which matters more, because
-dark water is no water — and you are home at 16:25.**
+⭐⭐ **But Bidadari is 8 km from your tent.** **So do it at noon on the day you
+ARRIVE or the day you LEAVE: 20 minutes each way plus an hour there is about
+ninety minutes, from the hotel, at exactly the right hour.** ⭐ **Then this day
+runs Koo → Inoli → Maobu → Laumehe and gets you back at 15:25.**
+
+🔴 **That option only exists because the hotel is in Gu. It did not exist an hour
+ago, when the file thought you were sleeping at Wamengkoli.**
 
 ## 🔴 Before the day
 
 **① Ask in Lalibo whether Inoli is open and whether there is a rope** ·
-🔴 **② crocodiles, at Lantongau and Lalibo — Danau Fotu's subdistrict** ·
-⭐ **③ ask at Lalibo about `Gua Maobu Besar`** · ⚠️ **④ check whether Bidadari is
-in Gu or Lalibo** · ⚠️ **⑤ confirm the 70-minute drive — the BPS figures are
-kecamatan-level, not village-level** · ⭐ **⑥ a torch each.**
+🔴 **② crocodiles, at Lantongau and Lalibo** · ⭐ **③ ask about `Gua Maobu
+Besar`** · ⚠️ **④ is Bidadari in Gu or Lalibo?** · ⭐ **⑤ the unnamed cave BEHIND
+Kadena — the one thing on this island no list has ever named. Ask at reception**
+· ⭐ **⑥ `Gua Kotaeono` before breakfast, 1.6 km on foot.**

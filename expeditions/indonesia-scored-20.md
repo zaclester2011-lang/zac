@@ -23136,3 +23136,67 @@ is out of this DAY.** **181 at 15+ · Sulawesi 52.**
 > is twenty minutes. Koo is fifty before you have looked at anything.** ⭐ **Cost
 > the stop honestly and tell him which of his pit stops is not one — demoting a
 > place does not make it closer to the car.**
+
+---
+
+## PASS 308 — 🔴🔴 KADENA IS IN GU, NOT AT WAMENGKOLI — FOUR FILES WERE WRONG
+
+Zac named the hotel: *"hotel kadena glamping."*
+
+> ⭐⭐ **`Kadena Glamping Dive Resort` — Jalan Poros Lombe, Desa Kamama / Wakea
+> Kea, KECAMATAN GU, Buton Tengah.** **Twelve en-suite glamping units, A/C, hot
+> water, pool, dive services. From ~USD 68 / Rp 1,157,000.**
+
+🔴 **FOUR expedition files called it *"south end, near Wamengkoli"*** —
+`MUNA-THE-WHOLE-ISLAND`, `MUNA-DAY-GROUPS`, `MUNA-YOUR-LIST`,
+`BUTON-THE-OTHER-ARTICLE`. ⭐ **All four corrected in this pass.** **The error
+came from one blog sentence placing it "south, near Wamengkoli" and nothing ever
+checked it.**
+
+### 🔴 And it reverses the reason for a decision made one pass ago
+
+> ⭐⭐ **`GUA KOTAEONO` IS 1.6 KM FROM THE HOTEL** *(Tiket.com; the one first-hand
+> write-up says "less than 2 km")*.
+
+**Pass 307 removed Kotaeono because it cost a 45-minute stop plus a Gu detour.**
+🔴 **It costs neither — it is a twenty-minute WALK from the tents.** ⭐ **It stays
+out of the schedule, which was the right answer for the wrong reason, and goes in
+as a before-breakfast or sunset walk.**
+
+### ⭐ The drives, from the real location
+
+| From Kadena | | |
+|---|---:|---|
+| `Gua Kotaeono` | **1.6 km** | ⭐ **on foot** |
+| Labungkari | 4 km | *journal: Labungkari–Lombe* |
+| `Gua Bidadari` | ~8 km | **15–20 min, same kecamatan** |
+| Wantopi / `Gua Laumehe` | ~41 km | ~65–70 min *(BPS)* |
+| Lalibo / Lantongau | ~46 km | ~70 min *(BPS)* |
+
+⭐ **The 70-minute working figure HOLDS** — Gu sits beside the capital and the
+road west starts there, so being in Gu rather than Wamengkoli costs nothing.
+
+### ⭐⭐ And it finally solves Bidadari's light
+
+**Bidadari's shaft wants 11:00–13:00 and the day gives it 15:15.** 🔴 **Unfixable
+on a day that also holds Inoli's three hours 46 km away.** ⭐⭐ **But Bidadari is
+8 km from the tent — so do it at NOON on the arrival or departure day: twenty
+minutes each way plus an hour, about ninety minutes total, at exactly the right
+hour.** **Then the cave day runs Koo → Inoli → Maobu → Laumehe and is back at
+15:25.** 🔴 **That option did not exist while the file thought he was sleeping at
+Wamengkoli.**
+
+**Day rebuilt: 06:00 → 16:30, 14 blocks, no gaps. No row added, removed or
+moved. 181 at 15+ · Sulawesi 52.**
+
+> **266. Pin the BASE as carefully as the destinations.** **Six passes of
+> Buton Tengah routing ran on a hotel located by one blog's "south, near
+> Wamengkoli", and it is 40 km out in the wrong kecamatan.** ⭐ **Rule 67 says pin
+> the place before trusting the score; this adds — pin where you SLEEP, because
+> every drive in the region is measured from it.**
+
+> **267. Naming the hotel is a routing input, not an admin detail.** **One word
+> from him corrected four files, reversed the reasoning behind a removal, put a
+> 15-score within walking distance of breakfast, and created a solution to a
+> light problem two passes had called unsolvable.** ⭐ **Ask where he is sleeping
+> before building any day around a drive time.**

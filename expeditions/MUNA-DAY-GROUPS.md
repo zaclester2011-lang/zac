@@ -79,7 +79,7 @@ and UNDER AN HOUR APART** — both on the Lakudo–Mawasangka trunk road *(Lakud
 Mawasangka 34–50 km, ~45 min)*. **Day-tripping them means six to eight hours of
 driving to see two caves.**
 
-⭐ **Sleep in Buton Tengah.** **`Kadena Glamping Dive Resort` is at the south end
+⭐ **Sleep in Buton Tengah.** **`Kadena Glamping Dive Resort` is in KECAMATAN GU — ⚠️ CORRECTED pass 308, it is NOT at the south end
 near Wamengkoli** — which is exactly where you would stop — ⭐ **and it has the
 unnamed cave behind it, the one thing A–E could never place.**
 **`Permandian Wakumoro` 11.5** *(Parigi, 50 km south of Raha)* **is ON the road

@@ -112,7 +112,7 @@ re-reading against it: Tumburano, Mokokawa, Piala, Kamumu, Laumarang.**
 
 | | |
 |---|---|
-| ⚠️ **A cave behind Kadena Glamping Dive Resort** | *"There's even a cave behind the resort."* **Unnamed.** South end, near Wamengkoli |
+| ⚠️ **A cave behind Kadena Glamping Dive Resort** | *"There's even a cave behind the resort."* **Unnamed.** ⚠️ Kecamatan GU, not Wamengkoli — corrected pass 308 |
 | ⚠️ **A karst and cave complex in northern Muna** | ***"There's an entire complex of karst hills and caves in the northern part of the island."*** **Unnamed, and it is the same corner as `Danau Randano Ghaghe 16.5`** |
 | 🔴 **An interactive map — *"Map Of Sights In Buton & Muna"*** | **Could not be read.** ⚠️ **It may pin places the text never names.** **The single largest remaining unknown in both articles** |
 

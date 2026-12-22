@@ -80,7 +80,7 @@ saves two days.**
 | ⏰ **07:30** | **Sails.** Raha ~11:30, **Baubau ~13:30** |
 | **13:30** | Baubau (BUW). ⭐ **Grab and Maxim both work here. BNI ATMs — the last reliable ones** |
 | **14:30** | **Baubau → Wamengkoli, 30 min**, vehicles carried, tickets on the spot |
-| **15:30** | Into Buton Tengah. 🏨 **`Kadena Glamping Dive Resort`** *(south end near Wamengkoli — "pricey by Indonesian standards")* or Lakudo |
+| **15:30** | Into Buton Tengah. 🏨 **`Kadena Glamping Dive Resort`** *(⚠️ Jalan Poros Lombe, Desa Kamama/Wakea Kea, KECAMATAN GU — corrected pass 308 — "pricey by Indonesian standards"; ⭐ 1.6 km from Gua Kotaeono)* or Lakudo |
 | ⭐ **15:30** | **`Gua Kotaeono` 15** ⚠️ — Desa Rahia, Gu. ⭐ **MOVED HERE from Saturday, and it is why the fourteenth place now fits.** *"Reachable via either the Wamengkoli port or the Raha port"* — so it is the one cave on the road in. **A narrow passage running between cliffs, the mouth BELOW the waterline, a passage through to the sea, clear turquoise, brackish at high water** |
 | | ⭐ **WHAT TO DO:** **swim the passage** · **hire the small boat, Rp 20,000 a head**, through the cleft · **snorkel the submerged mouth.** ⚠️ **Late afternoon in a cleft between cliffs will be dim — if the light has gone, swim it anyway and come back Saturday for the colour** |
 | **17:30** | 🏨 Buton Tengah. ⭐ **And there is an unnamed cave behind the Kadena resort — the only Muna site nothing has ever listed. Look at it** |

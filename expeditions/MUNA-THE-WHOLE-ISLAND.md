@@ -94,7 +94,7 @@ this is even possible."*
 | **Roads** | *"in pretty good condition now"* after recent rework, little traffic outside town |
 | **Driving** | hire a car or motorbike, or a driver. **Maxim** for taxis in Raha; unsure about Grab or GoJek |
 | **ATMs** | *"more scarce than in Buton, and may be less reliable"* — **Raha or Lombai** |
-| **He stayed** | **Kadena Glamping Dive Resort** *(south, near Wamengkoli, for cave divers, a cave behind it, "pricey by Indonesian standards")* · also recommends **NES Inn Hotel** and **DJ Hotel**, both 2-star in Raha with breakfast |
+| **He stayed** | **Kadena Glamping Dive Resort** *(⚠️ CORRECTED pass 308: Jalan Poros Lombe, Desa Kamama/Wakea Kea, KECAMATAN GU — not Wamengkoli. For cave divers, a cave behind it, "pricey by Indonesian standards")* · also recommends **NES Inn Hotel** and **DJ Hotel**, both 2-star in Raha with breakfast |
 | **Guides** | **Aspin Chatilombuz** *(arranges drivers and boats)* · **Laode Ibnu Rajab** *(the guide on the trip)* · **Mario Kojongian / Sulawesi Eco Adventure** *(also does Labengki and Sombori)*. ⚠️ **Numbers are on the page — not copied here.** |
 | **Muna is famous for** | **cave diving** |
 | **Malaria** | *"majorly reduced"*, citing a **2025 BMC Medicine study**. He took no pills |
