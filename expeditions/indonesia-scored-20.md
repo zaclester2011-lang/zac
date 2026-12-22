@@ -23253,3 +23253,67 @@ ordered it; cutting it is one line.**
 > They are not equivalent, because Bidadari has a swim underneath its light and
 > Koo has nothing underneath its colour.** ⭐ **A stop whose only asset is the
 > one being sacrificed should be cut, not rescheduled.**
+
+---
+
+## PASS 310 — 🔴🔴 KOO IS A VERTICAL CAVE. I HAD THE LIGHT BACKWARDS.
+
+Zac: *"is koo view in the cave good enough to keep. its on you now im trusting
+you."* ⭐ **He handed over the decision, so the right response was to go and get
+the one fact never checked — where Koo's light comes from — rather than weigh
+the ones already on the table.**
+
+> ⭐⭐ ***"Gua ini masuk dalam kategori GUA VERTIKAL karena dari atas ketinggian
+> mulut gua berbentuk LUBANG BESAR."*** *(a visitor: "terbuka mengangga lebar")*
+>
+> ⭐⭐ ***"Posisi matahari TEPAT BERADA DI ATAS lubang-lubang gua, memungkinkan
+> sinar matahari masuk secara VERTIKAL."***
+
+### 🔴 The two "conflicting" sources were never in conflict
+
+| | Says | Describes |
+|---|---|---|
+| "Morning" | *"siang hari sinar matahari akan MEMBELAKANGI MULUT GUA sehingga tampak gelap"* | 🔴 **a SIDE entrance, the sun passing behind it — not Koo's shape** |
+| ⭐⭐ "Overhead" | *"warnanya berubah saat matahari tepat berada di atas gua"* | ⭐ **a vertical shaft, which is what Koo is** |
+
+🔴🔴 **Passes 304, 305, 307 and 309 all built on "Koo needs morning", and three of
+them sacrificed something to protect it.** **Pass 304 cost Bidadari its light to
+give Koo a 07:40 slot. Pass 309 then called his order a loss for Koo.**
+⭐⭐ **At 07:40 the sun is 25–30° up and cannot reach the bottom of a vertical
+shaft; at 14:30 it is ~45°. His order gives Koo FOUR TIMES the light mine did.**
+
+### ⭐⭐ VERDICT: KEEP IT
+
+**Decided, as asked.** **The light works at 14:30 and would not have at 07:40 ·
+it is the only vertical cave in the day — two blue pools *"mirip paru-paru
+manusia"* at the bottom of a 30 m shaft under sharp stalactites · and it costs
+45 minutes against a 16:25 finish with 90 minutes of daylight spare.**
+⚠️ **Caveats given with the call: 14:30 is past the ~12:00 optimum, and the
+swimming ban stands.**
+
+⭐ **And the depth conflict resolves: 3–8 m is the WATER, 30 m is the SHAFT.**
+**Both sources were right about different things.**
+
+⚠️ **Carried caution: Indonesian sources visibly mix Koo and `Gua Bidadari` up,
+and the roof-shaft imagery is more often Bidadari's.** **Bidadari is the ≤2 m
+pool with the famous shaft; Koo is the 30 m vertical with two pools.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **270. When a source says "come in the morning", ask what SHAPE the place is.**
+> **Four passes treated Koo's light as settled because two outlets said morning
+> and one said midday — and nobody asked whether the light enters through a side
+> mouth or a hole in the roof.** ⭐ **The geometry decides the hour; the adjectives
+> only report it.** **A vertical shaft wants the sun overhead, a side entrance
+> wants it low and in front. Establish which, then read the advice.**
+
+> **271. Being handed the decision is a reason to do more research, not less.**
+> **"It's on you now" was the moment to go and find the missing fact — and the
+> missing fact reversed four passes of reasoning.** ⭐ **The temptation is to
+> weigh what is already on the table and sound decisive. Weighing a bad input
+> carefully still gives a bad answer.**
+
+> **272. Put the cost where the place can absorb it.** **Bidadari loses its shaft
+> and is still a swim in clear water 8 km from the hotel, repeatable at noon any
+> other day. Koo without light is nothing and is 46 km away, one chance.** ⭐ **A
+> loss is not a loss if the thing underneath it survives.**

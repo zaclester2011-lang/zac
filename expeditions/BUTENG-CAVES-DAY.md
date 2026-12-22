@@ -28,40 +28,65 @@ long thing rather than four short ones.
 
 ---
 
-# 🔴 WHAT IT COSTS — and it is a worse trade than the one before
+# ⭐⭐ KOO: I HAD IT BACKWARDS. KEEP IT — AND YOUR ORDER RESCUED IT
 
-**Both light-sensitive caves now sit in their wrong hour:**
+**You asked me to decide. I went back for the one fact I had never checked —
+WHERE KOO'S LIGHT COMES FROM — and it reverses what I told you twice.**
 
-| | Wants | Gets | |
-|---|---|---|---|
-| `Gua Bidadari` | **midday** *(a shaft through the open roof)* | **06:50** | ⚠️ no shaft |
-| `Gua Koo` | 🔴 **morning** *(*"siang hari air gua ini terlihat gelap"*)* | 🔴 **14:30** | 🔴 **dark water** |
+> ⭐⭐ ***"Gua ini masuk dalam kategori GUA VERTIKAL karena dari atas ketinggian
+> mulut gua berbentuk LUBANG BESAR."*** **A visitor: *"terbuka mengangga
+> lebar"* — gaping wide open.**
+>
+> ⭐⭐ ***"Posisi matahari TEPAT BERADA DI ATAS lubang-lubang gua, memungkinkan
+> sinar matahari masuk secara VERTIKAL."***
 
-🔴🔴 **And losing Koo's light is worse than losing Bidadari's, for a reason the
-gate already told us:**
+🔴 **`Gua Koo` is a VERTICAL cave. The mouth is a hole in the ground and the
+light falls straight down it.** ⭐⭐ **For a vertical shaft, the colour happens
+when the sun is HIGH — not early.**
 
-> ⭐⭐ **You cannot swim in Koo. Looking at blue water is the ONLY thing it
-> offers.** **Bidadari without its shaft is still a swim. Koo without its colour
-> is a slippery descent to a dark pool.**
+### 🔴 So the two conflicting sources were never in conflict
 
-⭐ **So your order is good and the thing it breaks is the one stop that cannot
-survive being broken.**
+| | What it says | What it is describing |
+|---|---|---|
+| **"Morning"** | *"Siang hari sinar matahari akan MEMBELAKANGI MULUT GUA sehingga tampak gelap"* | 🔴 **A cave with a SIDE entrance — the sun going round behind it.** **That is not Koo's shape** |
+| ⭐⭐ **"Overhead"** | *"Warnanya berubah saat matahari tepat berada di atas gua"* | ⭐ **A vertical shaft. Which is what Koo is** |
 
-## ⭐⭐ THE FIX, AND IT MAKES THE DAY BETTER
+⭐⭐ **At 07:40 the sun is 25–30° up and CANNOT reach the bottom of a vertical
+shaft. At 14:30 it is around 45°.** 🔴 **Your order gives Koo four times the light
+mine did.** **I told you your order killed it. It saved it.**
 
-🔴 **Drop `Gua Koo` and you are home at 15:25 instead of 16:25.**
+### ⭐⭐ THE VERDICT: KEEP IT
 
-**What you give up:** **two pools side by side, *"mirip paru-paru manusia"* —
-like a pair of lungs from above — stalactites, a wartime hiding place, and the
-story that President Habibie opened it.** ⭐ **All real. None of it swimmable, and
-at 14:30 none of it blue.**
+**Three reasons, and the third is the one that decides it:**
 
-**What you get:** **an hour back, no 45-minute slippery descent to a dark pool,
-and a 15:25 finish with Kotaeono 1.6 km from the tent for the evening.**
+1. ⭐ **The light works at 14:30 and would not have at 07:40**
+2. ⭐ **It is the only vertical cave in the day** — **two blue pools *"mirip paru-paru manusia"* at the bottom of a 30 m shaft, under a ceiling of sharp stalactites, with a mouth that gapes open to the sky.** ⭐ **Nothing else in these five is remotely like it**
+3. ⭐⭐ **It is 45 minutes. You are back at 16:25 either way with an hour and a half of daylight left.** **The cost of keeping it is an hour; the cost of cutting it is never seeing the one thing in Buton Tengah shaped like that**
 
-⚠️ **Keep Koo only if the lungs shape is worth a dark-water look to you — which
-is a real reason, just not a water one.** ⭐ **The schedule below keeps it, as you
-asked. Cutting it is one line.**
+⚠️ **Honest caveats, since you are trusting the call:** **14:30 is past optimum —
+true peak is about 12:00, and Inoli has that hour because the hike is the point.**
+**And you still cannot swim: *"larangan mandi, mencuci"*, drinking water for four
+communities.** ⭐ **You are going to look down a hole at two blue pools. That is
+worth forty-five minutes.**
+
+⭐ **And the depth conflict resolves itself:** **3–8 m is the WATER; 30 m is the
+SHAFT.** **Both sources were right about different things.**
+
+### ⚠️ One caution carried over
+
+**The roof-hole light shaft is more often written about for `Gua Bidadari`, and
+Indonesian sources visibly mix the two caves up.** ⭐ **Bidadari's pool is "no
+deeper than two metres" and has the famous shaft; Koo is the 30 m vertical with
+two pools.** 🔴 **If a driver or guide seems to be describing the wrong one,
+that is why.**
+
+## 🔴 And Bidadari keeps the cost instead
+
+**Bidadari's own shaft wants 11:00–13:00 and your order gives it 06:50.**
+⭐ **That is the right place for the loss: Bidadari without its shaft is still a
+swim in clear water, and it is 8 km from your tent — so do it again at noon on
+your arrival or departure day for about ninety minutes.** 🔴 **Koo without its
+light is nothing, and Koo is 46 km away. You only get one go at it.**
 
 ---
 
@@ -111,15 +136,16 @@ asked. Cutting it is one line.**
 | | 🔴 **ASK ABOUT CROCODILES — this is Danau Fotu's own subdistrict** |
 | **14:15 – 14:30** | **DRIVE → Desa Lantongau** |
 
-## ⑤ Koo — the one to think about
+## ⭐⭐ ⑤ Koo — the vertical one
 
 | | |
 |---|---|
-| 🔴 **14:30 – 15:15** | **`GUA KOO` — 45 min.** **Stairway 5–10 min, then 15 min of steep descent** — ***"awkward and slippery… we each fell at least once."*** |
+| ⭐⭐ **14:30 – 15:15** | **`GUA KOO` — 45 min. KEEPING IT — see the verdict above.** **Stairway 5–10 min, then 15 min of steep descent** — ***"awkward and slippery… we each fell at least once."*** |
 | | ⭐ **Two blue pools *"mirip paru-paru manusia"*, stalactites, a wartime hiding place, reportedly opened by President Habibie** |
-| | 🔴 **NO SWIMMING** — ***"larangan mandi, mencuci"***, drinking water for four communities. 🔴 **AND AT 14:30 THE WATER READS DARK.** ⭐ **This is the block to cut if you want the hour back** |
+| | ⭐⭐ **A VERTICAL CAVE — the mouth is a LUBANG BESAR, a big hole in the ground, and the light falls straight down it.** **Two blue pools *"mirip paru-paru manusia"* at the bottom of a 30 m shaft, under sharp stalactites.** ⭐ **14:30 is when a vertical shaft works** |
+| | 🔴 **NO SWIMMING** — ***"larangan mandi, mencuci"***, drinking water for four communities. ⭐ **You are looking down a hole at two blue pools, and it is the only thing of that shape in the regency** |
 | **15:15 – 16:25** | **DRIVE → Kadena** *(~46 km)* |
-| ⭐ **16:25** | **KADENA.** ⭐ ***Without Koo: home 15:25.*** |
+| ⭐ **16:25** | **KADENA.** **An hour and a half before sunset** |
 
 ---
 
@@ -132,7 +158,7 @@ asked. Cutting it is one line.**
 | **Driving** | **3 h 10** |
 | **Lunch** | **40 min** |
 | ⭐ **Total** | ⭐ **10 h 25 · 06:00 → 16:25 · 14 blocks, no gaps** |
-| ⭐ *Without Koo* | ⭐ *9 h 25 · 06:00 → **15:25*** |
+
 
 ## 🔴 Before the day
 
