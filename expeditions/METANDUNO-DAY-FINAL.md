@@ -61,10 +61,10 @@ backtracking and buys a cool climb and an open-ended afternoon.**
 
 | | |
 |---|---|
-| ⭐⭐ **14:15 – 16:00** | 🔴 **ASK THE CUSTODIAN FOR MORE.** ⭐ **The complex holds SIXTY-SIX caves** — *"pada awal penelusuran hanya sembilan gua yang teridentifikasi. Kini jumlahnya mencapai 66 gua dan masih berpotensi bertambah"* — **and official inventories list 38–48 with prehistoric painting.** ⭐ **Metanduno and Kabori are the two on the tourist route. He knows the others** |
-| | ⭐ **AND THIS IS WHY IT GOES LAST.** **It is the one open-ended block in the day, and caves do not need daylight** — **so it can overrun to 16:30 or 17:00 and cost nothing** |
-| **16:00 – 16:30** | **Drive Liangkabori → Raha** *(~25 min)* |
-| ⭐ **16:30** | **Hotel.** **An hour and twenty before sunset** |
+| ⭐⭐ **14:15 – 17:05** | 🔴 **ASK THE CUSTODIAN FOR MORE — NEARLY THREE HOURS, on Zac's *"i could be back by half 5."*** ⭐ **Liangkabori is only 25 min from Raha, so the whole extra hour lands here rather than in the drive.** **This stops being "see two caves" and becomes an afternoon in the complex** ⭐ **The complex holds SIXTY-SIX caves** — *"pada awal penelusuran hanya sembilan gua yang teridentifikasi. Kini jumlahnya mencapai 66 gua dan masih berpotensi bertambah"* — **and official inventories list 38–48 with prehistoric painting.** ⭐ **Metanduno and Kabori are the two on the tourist route. He knows the others** |
+| | ⭐ **AND THIS IS WHY IT GOES LAST.** **It is the one open-ended block in the day, and caves do not need daylight.** ⚠️ **ASK WHETHER THE CUSTODIAN WILL STAY THAT LATE when you arrange the visit — nothing published gives the site opening hours** |
+| **17:05 – 17:30** | **Drive Liangkabori → Raha** *(~25 min, main road)* |
+| ⭐ **17:30** | **Hotel.** **20 minutes before sunset — and the only thing after the caves is a 25-minute drive on a made road** |
 
 ---
 
@@ -79,6 +79,13 @@ and his order is better in three ways:**
 | ⭐⭐ **The open-ended block goes LAST** | 🔴 **I had the "ask for more caves" block in the MIDDLE, where it could not overrun without pushing the bridge into the dark.** ⭐ **At the end it can run to 17:00 and cost nothing — because caves do not need daylight** |
 | ⭐ **Light-independence is an asset, not a reason to go early** | 🔴 **My argument was "the caves do not need light, so do them first."** ⭐ **The right conclusion from the same fact is the opposite: put the thing that needs light where the light is good, and let the torch-lit part absorb whatever is left** |
 | ⚠️ **The cost** | **About 20 minutes of backtracking** — Masalili is the far stop, Liangkabori sits between it and Raha. ⭐ **Twenty minutes against a cool climb and a block that can overrun** |
+
+## ⭐ Why the extra hour goes to the caves and not to a lie-in
+
+🔴 **It is one or the other.** **Start at 09:00 instead and everything shifts: the
+bridge climb moves to 10:10–11:45 — warmer — and the cave block comes back to
+1 h 50.** ⭐ **Keep the 08:00 start and the climb stays in the cool AND the
+custodian gets nearly three hours.** **An hour in bed against sixty-four caves.**
 
 ## 🔴 To settle before the day
 

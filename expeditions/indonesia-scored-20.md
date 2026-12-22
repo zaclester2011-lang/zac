@@ -21548,3 +21548,46 @@ KABORI`** · **13:45 lunch** · ⭐⭐ **14:15–16:00 THE OTHER SIXTY-FOUR, ope
 block can run to 17:00 without touching anything.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 281 — ⭐ BACK AT 17:30, AND THE WHOLE HOUR GOES TO THE CUSTODIAN
+
+Zac: *"it is near the hotel so i could back by half 5."*
+
+⭐ **He is right, and it is the proximity that creates the hour.** **Liangkabori is
+~25 minutes from Raha on a made road** — **so a 17:05 departure from the caves is
+home at 17:30, 20 minutes before sunset, with nothing after it but a drive.**
+
+### ⭐⭐ The hour lands on the one block that can use it
+
+| | |
+|---|---|
+| **was** | `14:15 – 16:00` · **1 h 45** |
+| ⭐⭐ **now** | **`14:15 – 17:05` · NEARLY THREE HOURS** |
+
+⭐ **That stops being *"see two caves"* and becomes an afternoon in the complex** —
+**sixty-six caves, thirty-eight to forty-eight of them carrying prehistoric
+painting, and the man who counted them standing next to you.**
+
+### 🔴 And it is one or the other — a lie-in or the caves
+
+**Start at 09:00 instead and everything shifts: the bridge climb moves to
+10:10–11:45, warmer, and the cave block falls back to 1 h 50.** ⭐ **Keep 08:00 and
+the climb stays in the cool AND the custodian gets 2 h 50.** 🔴 **An hour in bed
+against sixty-four caves.**
+
+> **213. An extra hour is worth asking "which block can use it", not "where shall
+> I sleep".** ⭐ **This day had exactly one open-ended thing in it, and the hour
+> was free only because the site is 25 minutes from the hotel.**
+
+### ⚠️ One thing that could take it away
+
+🔴 **Nothing published gives the site's opening hours.** ⭐ **Ask whether the juru
+pelihara will stay until 17:00 when the visit is arranged** — **a 2 h 50 block
+with a custodian who leaves at 15:00 is a 45-minute block.**
+
+**Verified: clock runs forward 08:00 → 17:30, 20 minutes of daylight spare, cave
+block 170 minutes.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
