@@ -20990,3 +20990,71 @@ Ghaghe and the bridge", it is "the best three hours of the Lohia day."**
 **Stated once, his call.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 271 — ✅ YES, THE DAY IS GOOD NOW. 🔴 BUT THE NEW ORDER PUTS LABENGKI ON THE NEAP.
+
+Zac has restructured the whole trip: **Muna north first · south a few days later ·
+Wamengkoli → Baubau · fly to Luwuk · Luwuk OR Banggai, and Peleng · then down to
+Labengki and Sombori · home via Kendari.**
+
+### ✅ The Lohia day: yes
+
+🔴 **The 14:30 problem is gone**, because Lohia is no longer the last Muna day.
+⭐ **It runs 07:15 → 16:15 exactly as he wrote it, with the two-hour sunset
+margin intact.** **Outstanding: the one-line headland fix** *(boat through the
+tunnel at ~09:10)* **and the 3 PM landing question — and the second one now
+matters much less, because nothing downstream depends on catching a boat.**
+
+### ⭐ AND THE NEW ORDER HELPS THE DAY HE JUST PLANNED
+
+**Muna on 23–28 Sep is approaching the 30 Sep new moon, so the tidal range is
+BUILDING.** ⭐ **A bigger range gives a cleaner low window for the tunnel.**
+**The restructure improves Napabale.**
+
+### 🔴 AND IT WRECKS THE ONE THE TRIP WAS DATED FOR
+
+**From the 30 Sep new moon:**
+
+| | |
+|---|---|
+| **NEW MOON — spring** | **Thu 30 Sep** |
+| 🔴 **first quarter — NEAP** | **~Thu 7 Oct** |
+| **FULL MOON — spring** | **~Thu 14 Oct** *(two days after the trip ends)* |
+
+🔴 **Under the new order Labengki lands roughly 6–9 October — dead on the neap.**
+⭐ **And `Laguna Tobelo 17.5` is *"you wade in through a cave, only possible at low
+water, and the good week may come once a month"* — the place CLAUDE.md records as
+*"why the trip is dated the way it is."***
+
+> ⭐ **THE FIX, and it is cheap: put Labengki as LATE as the trip allows — 10, 11,
+> 12 October.** **The range is building toward the 14 Oct full moon by then.**
+> **Not the peak the old order had, but the opposite end of the island from the
+> neap.**
+
+> **201. Reordering a trip moves every tide in it.** ⭐ **The new order improves
+> Napabale and ruins Tobelo, from the same single astronomical fact.** 🔴 **When a
+> block moves, re-check every tide-locked place in the trip, not just the block
+> that moved.**
+
+### ⚠️ And there is no direct Baubau → Luwuk flight
+
+🔴 **`Bandara Betoambari` has ONE non-stop destination: Makassar** — FlightConnections
+says one, and the airport's own site lists **Wings Air and Super Air Jet to
+UPG** and nothing else. ⚠️ **Rome2Rio's "4 h 32" is a connection, not a direct.**
+
+⭐ **So it is Baubau → Makassar → Luwuk, and Makassar–Luwuk is 1× daily — which
+probably means a night in Makassar.** **Budget a day, not a hop.**
+
+### ⚠️ On *"either luwuk or banggai"*
+
+| | |
+|---|---|
+| **Banggai Laut** | **`Pantai Oyama` 17 + `Pantai Tanjung Gundul` 17** — ⭐ **two 17s, the best pair outside Labengki**, and it has its own airport now *(Maulana Prins Mandapar, Susi Air since Mar 2025)* |
+| **Luwuk** | **`Mokokawa` 16 + `Pulo Dua` 15.5 + `Laumarang` 15** *(+ Kamumu and Piala below the bar)* — **more places, lower ceiling** ⚠️ **and three of the five are waterfalls at the dry end of the dry season** |
+
+⭐ **On scores, Banggai. On count, Luwuk. And the drought finding cuts against
+Luwuk specifically.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
