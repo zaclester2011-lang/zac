@@ -44,7 +44,7 @@ your call, not a correction.**
 
 ---
 
-## Midday: three hours at the lake
+## Midday: 2 h 15 at the lake
 
 | | |
 |---|---|
