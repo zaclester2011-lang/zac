@@ -20747,3 +20747,79 @@ slack. ③ Rp 400,000 in small notes. ④ Ask for *pasir putih*.**
 **Everything else stands.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 267 — 🔴 THE DAY ASSUMES THE SEA IS REACHABLE WITHOUT THE TUNNEL. IT IS NOT.
+
+Zac: *"ok but is it planned correctly we can add notes and i will add costs at
+the end."* **Costs dropped; this is the sequence.**
+📁 **`expeditions/LOHIA-DAY-PLAN-NOTES.md`.**
+
+### 🔴 The one structural error, and everything else follows from it
+
+**His 08:30 reads *"motor around the headland to the outer white-sand bay."***
+🔴 **There is no headland route. `Danau Napabale` is a salt lake at the foot of
+the karst and THE TUNNEL IS ITS ONLY CONNECTION TO THE SEA** — *"danau air asin
+yang terhubung dengan laut lewat terowongan"*, *"air lautnya masuk melalui
+terowongan alami dari Selat Buton."* ⭐ **It is the whole reason the place is
+famous.**
+
+**Counted against that, his plan needs FIVE tunnel transits** — out to the white
+sand, the boat back, the SUP run in, out to the jellyfish landing, and back at
+15:15 — **in a tunnel passable in one tidal state only.**
+
+### ⭐ The fix is the first-hand route: ONE LOOP, not three out-and-backs
+
+**Inner lagoon → the tunnel → the second lake → open sea → the white sand → on to
+the jellyfish landing → hike → swim → boat back.** ⭐ **TWO transits instead of
+five, same places, same order, same hours** — **and the boat stays with you, which
+also fixes the hour he had scheduled at the white sand with no boat.**
+
+**Revised sequence verified: times run forward and finish at 16:10 against a
+17:50 sunset.**
+
+### 🔴 AND A CORRECTION TO MY OWN RULING — the tide state is contested
+
+**Pass 266 told him *"low, not mid."* That was over-confident.**
+
+| | |
+|---|---|
+| **LOW** | *"Perahu hanya bisa melewati terowongan saat air laut sedang **surut**"* + the first-hand account |
+| **HIGH** | *"Saat air laut **pasang**, wisatawan dapat menyusuri terowongan ini menggunakan perahu kecil"* |
+| **Geology** | *"Air laut masuk saat pasang, keluar saat surut"* — **both ways** |
+| 🔴 **MID** | **Nobody says it, and nobody rules it out** |
+
+⭐ **And the physics is on HIS side:** **high water = less headroom** *(the
+first-hand account nearly had to lie down and he was there at LOW tide)*, **very
+low water = possibly too shallow to float a loaded boat.** ⭐ **Mid-tide is the
+only state giving both depth and clearance, which is presumably why he picked
+it.**
+
+> **197. A contested fact is not a corrected fact.** 🔴 **I ruled against him off
+> one source and the next search produced another saying the opposite.** ⭐ **The
+> honest output was *"the sources disagree, here is the physics, go and ask"* —
+> not a ruling.** **Told him so in the same breath.**
+
+### 🔴 The question to ask at Napabale before setting out
+
+> **If the tide has risen by 15:00 and the tunnel has shut, WHERE DOES THE BOAT
+> LAND YOU?**
+
+⭐ **The lake has road access so nobody is stranded** — **but you would be on the
+sea side with the car on the lake side.** **Ask the captain for the fallback
+landing at 08:15, not at 15:00.**
+
+### ⚠️ Three smaller notes
+
+**The steps are climbed twice for nothing** *(bring the hiking shoes down in a dry
+bag at 08:15 — saves 20 min)* · **spend 45 min of the two-hour sunset margin as
+slack** · ⚠️ **ask for *pasir putih* / Selat Buton, not "Wandala."**
+
+### ⭐ The verdict
+
+**Planned correctly in every respect but one.** ⭐ **The SUP idea survives, and the
+no-sunscreen rule, the midday swim, the closed-toe shoes, the packed lunch, the
+45-minute hike allowance and the drive times are all right.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
