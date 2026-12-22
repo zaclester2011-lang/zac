@@ -23699,3 +23699,62 @@ menjelang magrib."***
 > inherited detail, and he spotted that without seeing my working.** ⭐ **Treat a
 > verification request as a prediction that something is wrong, and go looking
 > for it rather than re-reading what is already written down.**
+
+---
+
+## PASS 319 — ⭐ THE DAY CHECKED, AND BIDADARI WAS OVERSIZED TOO
+
+Zac: *"check this is all correct and please make it finish at 5 20."*
+
+**06:40 → 17:20, 22 blocks, no gaps. All three scores verified against the live
+CSV.**
+
+### ⭐⭐ `GUA BIDADARI` IS IN GU — the one thing that could have broken the order
+
+**Desa WADIABERO, Kecamatan GU**, from **three sources** *(Teramedia, Pink
+Travelogue, Celebes ID)*. ⚠️ **One outlet puts Wadiabero in Mawasangka — minority
+and weaker.** ⭐ **Local name `Lia Molomba`; ~40 min from Mawasangka town, which
+is consistent.** 🔴 **It stays first and the westward sweep survives.**
+
+### 🔴 And it was twenty minutes too long — the same error he caught at Inoli
+
+> ***"Kolam berada di ujung gua, yang merupakan GUA BUNTU, dengan kedalaman
+> sekitar 2 meter."*** **IDN Times: *"ukuran tidak terlalu luas."***
+
+**A dead-end cave with a small 2 m pool at the back, given an hour because I had
+never looked up its size.** ⭐ **Forty minutes.** 🔴 **Two consecutive passes have
+now found an oversized block, both by the same mechanism, and he found the first
+one.**
+
+⭐ **The light is CONFIRMED noon:** ***"cahaya matahari masuk lewat lubang di atas
+gua SEKITAR JAM 12 SIANG"*** · ***"lubang vertikal di atas gua mengarahkan sinar
+ke kolam."*** ⭐ **Which strengthens the separate-day noon visit from the tent.**
+⭐ **And: *"biru jernih dan terasa DINGIN karena tidak terkena sinar matahari."***
+
+### ⭐ Reaching 17:20
+
+**Bidadari 70 → 50 freed 20; with the 30 float that is 50.** ⭐ **Thirty into a
+later start (06:10 → 06:40), twenty into `GUA MAOBU` for `Maobu Besar`.**
+
+🔴 **Stated plainly in the document: a 17:20 finish SPENDS the float.** **Margin
+is 30 minutes of daylight and nothing else.** ⭐ **Overrun order written in: take
+it from the Maobu Besar twenty first, then the Inoli pool, never the walk back.**
+
+### ⚠️ Left unverified, and said so
+
+**`Bidadari → Wantopi` 50 min** *(his 45-for-46-km implies faster)* · **Inoli's
+2 km and descent, both untimed** · **Laumehe's opening hours, unpublished.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **288. The same error twice in a row is a method fault, not a slip.**
+> **Metanduno, the Moko lakes, the Inoli pool, now Bidadari — four blocks sized
+> without looking up how big the place is.** ⭐ **Rule 217 exists and keeps being
+> broken because the size question is only asked when something ELSE prompts
+> it.** **Ask it of every stop at the moment it is first written down.**
+
+> **289. "Check this is all correct" means go back to the sources, not re-read
+> your own document.** **Re-reading would have confirmed Bidadari's hour and its
+> village, because both were already written down.** ⭐ **One search changed the
+> block length and settled a location that three passes had carried as an open
+> question.**
