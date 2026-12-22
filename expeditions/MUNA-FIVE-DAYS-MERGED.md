@@ -13,15 +13,14 @@ same island — no ferry between any of them.**
 
 # ✅ DAY 1 — LOHIA: ZAC HAS IT ON PAPER
 
-⭐⭐ **ZAC WROTE THE LOHIA DAY HIMSELF AND HAS IT WRITTEN DOWN. Muna is done.**
+⭐⭐ **ZAC WROTE THE LOHIA DAY HIMSELF AND HAS IT WRITTEN DOWN.**
+**It is missing from THIS file, not from the trip.**
 
-**It is missing from THIS file, not from the trip.** **`LOHIA-DAY-PLAN-NOTES.md`
-is the AUDIT of his plan — my proposed fix, then his version 2, then the
-no-guide decision — and the generator refuses to merge it, correctly, because a
-file holding more than one schedule cannot be merged safely.**
-
-⭐ **If he ever wants it in here, he reads his version out and it gets typed up
-as a single schedule like the other four.**
+**`LOHIA-DAY-PLAN-NOTES.md` is the AUDIT of his plan — my proposed fix,
+then his version 2, then the no-guide decision — and the generator
+refuses to merge it, correctly, because a file holding more than one
+schedule cannot be merged safely.** ⭐ **If he wants it in here, he reads
+his version out and it gets typed up as a single schedule.**
 
 ### ⭐ What IS settled about the Lohia day
 

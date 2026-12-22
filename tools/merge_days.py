@@ -91,13 +91,16 @@ def main():
         "",
         "---",
         "",
-        "# 🔴 DAY 1 — LOHIA IS STILL NOT WRITTEN",
+        "# ✅ DAY 1 — LOHIA: ZAC HAS IT ON PAPER",
         "",
-        "**`LOHIA-DAY-PLAN-NOTES.md` is an AUDIT, not a day: my proposed fix,",
-        "then version 2, then the no-guide decision, with no single",
-        "authoritative schedule.** 🔴 **The generator REFUSES to merge it — a",
-        "file whose clock runs backwards holds two plans, and merging it would",
-        "ship a superseded draft as final.**",
+        "⭐⭐ **ZAC WROTE THE LOHIA DAY HIMSELF AND HAS IT WRITTEN DOWN.**",
+        "**It is missing from THIS file, not from the trip.**",
+        "",
+        "**`LOHIA-DAY-PLAN-NOTES.md` is the AUDIT of his plan — my proposed fix,",
+        "then his version 2, then the no-guide decision — and the generator",
+        "refuses to merge it, correctly, because a file holding more than one",
+        "schedule cannot be merged safely.** ⭐ **If he wants it in here, he reads",
+        "his version out and it gets typed up as a single schedule.**",
         "",
         "### ⭐ What IS settled about the Lohia day",
         "",
@@ -156,7 +159,7 @@ file.**
     for tag, title, fname, *_ in DAYS:
         r = rows_of(HERE / fname)
         print(f'  {tag}: {len(r):>2} rows  {r[0][0]} -> {r[-1][0]}  ({fname})')
-    print('  DAY 1 Lohia: refused — the file holds more than one schedule')
+    print('  DAY 1 Lohia: not merged — Zac has it on paper; this file holds two schedules')
     return 0
 
 
