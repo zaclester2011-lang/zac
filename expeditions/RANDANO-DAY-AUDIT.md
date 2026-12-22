@@ -166,3 +166,70 @@ and turquoise"* lake needs.**
 the packed lunch, the 2 litres, the sunset figure — all correct.**
 ⚠️ **Only the "coral formations and marine fish" line is invented; the water is
 salty and tunnel-connected and that is all anybody knows.**
+
+---
+
+# ⭐ HIS FIGURES: 1 h drive + 1 h 45 hike each way — pass 275
+
+## ⭐⭐ And they RECONCILE the three sources, which is why they are probably right
+
+| | |
+|---|---|
+| **Formuna** | **40 min forest track BY MOTORBIKE + 30 min on foot = 70 min** |
+| **Detiksultra** | **~4 km through *hutan belantara*** |
+| **Wisato** | **~1 h on foot** |
+
+⭐ **Walk the motorbike leg instead of riding it and 70 minutes becomes about
+105.** ⭐ **His figure is not a fourth guess — it is the other three read as one
+journey done on foot.** **Adopted.**
+
+## 🔴 Which makes the 11:00 start worse, not better
+
+**5 h 30 of travel in a day. Run it:**
+
+| | **his 11:00** | **07:30** |
+|---|---|---|
+| **Trailhead** | 12:30 | **09:00** |
+| ⭐ **At the lake** | 14:15 | **10:45** |
+| **Hiking OUT** | 🔴 **15:45 – 17:30** | **12:15 – 14:00** |
+| **Back in Raha** | 🔴 **18:45** | **15:15** |
+| **Against sunset 17:50** | 🔴 **55 MINUTES AFTER DARK** | ⭐ **2 h 35 of margin** |
+
+🔴 **Under the 11:00 plan the last 1 h 45 of sharp karst finishes AT dusk and the
+drive home is entirely in the dark.** ⭐ **At 07:30 the hike in is 09:00–10:45
+while it is still cool, the swim falls at midday — which is where you want to be
+at noon anyway — and the hike out finishes at 14:00.**
+
+**Even with a two-hour swim instead of one, 07:30 gets back to Raha by 16:15 with
+an hour and a half in hand.**
+
+## 🔴 AND HIS OWN FIGURES BREAK HIS WATER LINE
+
+**3 h 30 of hiking on karst in tropical heat.** ⭐ **The rule of thumb is about a
+litre an hour.**
+
+| | |
+|---|---|
+| **His plan** | **2 litres per person** |
+| 🔴 **Needed** | **3.5–4 L pp for the hiking alone — call it 4–5 L with the rest of the day** |
+
+🔴 **He has budgeted half.** ⭐ **And the minimart stop is the only chance to fix
+it — there is nothing at the trailhead and nothing at the lake.**
+
+## ⚠️ And it is no longer a sleep-in day
+
+**5 h 30 travelling, 1 h swimming, 3 h 30 of it on foot.** ⭐ **The late start was
+premised on a 30-minute walk. On his own numbers this is the hardest day on
+Muna** — **harder than Gua Inoli's descent, and the only one with three and a half
+hours of load-bearing in it.**
+
+⚠️ **Which also makes the OJEK worth reconsidering**: riding the 40-minute forest
+leg instead of walking it **takes an hour out of each direction.** ⭐ **His call —
+the walk is the earned arrival, and the file's own DNA says so. But it should be
+a choice, not an accident.**
+
+## ✅ The answer
+
+**NO at 11:00 — 55 minutes after dark with the last stretch on karst at dusk.**
+**YES at 07:30 — 2 h 35 of margin, the swim at midday, the walking in the cool.**
+**And double the water.**

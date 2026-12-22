@@ -21233,3 +21233,66 @@ shoes, the salt rinse, the lunch, the sunset figure.** ⚠️ **Only *"coral
 formations and marine fish"* is invented.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 275 — ⭐ HIS TRAVEL FIGURES RECONCILE THE SOURCES. AND THEY BREAK HIS OWN WATER LINE.
+
+Zac: *"its a 1hr drive and 1hr 45 hike each way."*
+
+### ⭐⭐ Adopted — because they are the three sources read as one journey
+
+| | |
+|---|---|
+| **Formuna** | **40 min forest track BY MOTORBIKE + 30 min on foot = 70 min** |
+| **Detiksultra** | **~4 km through *hutan belantara*** |
+| **Wisato** | **~1 h on foot** |
+
+⭐ **Walk the motorbike leg instead of riding it and 70 minutes becomes ~105.**
+⭐ **His 1 h 45 is not a fourth guess — it is the other three made consistent.**
+
+> **206. When his number sits between conflicting sources, check whether it
+> explains them.** ⭐ **Three figures that contradicted each other turn out to
+> describe the same walk done two different ways, and his is the on-foot
+> version.** 🔴 **I had been treating 30 min, 1 h and 4 km as a range to pick
+> from.**
+
+### 🔴 Which makes the 11:00 start WORSE, not better — 5 h 30 of travel
+
+| | **his 11:00** | **07:30** |
+|---|---|---|
+| **At the lake** | 14:15 | ⭐ **10:45** |
+| **Hiking OUT** | 🔴 **15:45–17:30** | **12:15–14:00** |
+| **Back in Raha** | 🔴 **18:45** | **15:15** |
+| **vs sunset 17:50** | 🔴 **55 MIN AFTER DARK** | ⭐ **2 h 35 of margin** |
+
+🔴 **At 11:00 the last 1 h 45 on sharp karst finishes at dusk and the drive home
+is entirely dark.** ⭐ **At 07:30 the hike in is in the cool, the swim is at
+midday — where you want to be at noon — and even a two-hour swim gets back by
+16:15.**
+
+### 🔴 AND HIS FIGURES BREAK HIS OWN WATER LINE
+
+**3 h 30 of hiking on karst in the tropics, at roughly a litre an hour.**
+🔴 **His plan says 2 L per person. That is HALF.** ⭐ **Call it 4–5 L, and the
+minimart is the only chance to fix it — nothing at the trailhead, nothing at the
+lake.**
+
+> **207. A changed travel figure can invalidate a line somewhere else in the same
+> plan.** ⭐ **The water was right for a 30-minute walk and wrong for a 3½-hour
+> one, and nothing in the document connected them.**
+
+### ⚠️ And it is no longer a sleep-in day
+
+**5 h 30 travelling, 3 h 30 of it on foot.** ⭐ **On his own numbers this is the
+hardest day on Muna — harder than `Gua Inoli`'s descent**, and the late start was
+premised on a 30-minute walk. ⚠️ **Which makes the OJEK worth reconsidering —
+riding the 40-minute forest leg takes an hour out of each direction.** ⭐ **His
+call: the walk is the earned arrival and the DNA says so. But a choice, not an
+accident.**
+
+### ✅ The answer
+
+🔴 **NO at 11:00.** ✅ **YES at 07:30 — and double the water.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
