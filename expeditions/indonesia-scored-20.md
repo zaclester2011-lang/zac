@@ -21058,3 +21058,44 @@ probably means a night in Makassar.** **Budget a day, not a hop.**
 Luwuk specifically.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 272 — ✅ DAY 1 OF MUNA IS CLOSED
+
+Zac: *"ok thats good we are done with planning the first muna day."*
+
+⭐ **The Lohia day is final.** **His design, audited over four passes, running
+07:15 → 16:15 with a two-hour sunset margin.**
+
+### What it is
+
+**Raha pickup → minimart → Napabale → inner lagoon by SUP → the 30 m tunnel at
+the tide anchor → the white sand on the Selat Buton side → open-sea boat to the
+jellyfish landing → lunch aboard → the karst hike → ⭐ ninety minutes with the
+stingless jellyfish → back the way it came.**
+
+🔴 **No guide** *(his call, with six substitutes recorded)* · ⭐ **the day floats
+on the tide, not the clock** · ⭐ **shoes and lunch go down on the boat** ·
+⭐ **zero sunscreen with a rash guard** · ⭐ **the captain points out the
+trailhead, waits, and is told the return time.**
+
+### 🔴 The two things carried on the day itself, not resolved from a desk
+
+| | |
+|---|---|
+| 🔴 **The headland line** | **Send the boat THROUGH the tunnel at ~09:10, ahead of the SUPs.** **There is no other water route to the sea** |
+| 🔴 **Ask the captain at 08:15** | ***"If the tunnel is shut at 3 PM, where do you land us?"*** |
+
+**Plus: ask which tidal state the operators run the tunnel in** *(the sources
+conflict and the physics favours mid)*, **and ask at Napabale who has walked the
+jellyfish trail lately.**
+
+### ⚠️ Open elsewhere, for whenever he comes back
+
+**① `Labengki` lands on the 7 Oct NEAP under the new order — push it to 10–12 Oct**
+· **② Luwuk or Banggai Laut** *(two 17s vs three mid-15s, and the drought cuts
+against Luwuk)* · **③ Baubau → Luwuk is Baubau → Makassar → Luwuk, 1× daily — a
+day, not a hop** · **④ the drought risk across six waterfalls, still unexamined.**
+
+**181 at 15+ · Sulawesi 52 · 189 rows. Nothing changed.**
