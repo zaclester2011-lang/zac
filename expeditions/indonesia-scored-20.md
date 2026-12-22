@@ -20438,3 +20438,79 @@ five day-trippable from Baubau.
 > against 7 is the kind of gap a paragraph can hide and a table cannot.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 262 — ⭐ HIS FOURTEEN, DESIGNED. AND THE ANSWER IS "GO IN AT BAUBAU."
+
+Zac listed fourteen places and asked for **time-kept days where each one is
+fully enjoyed, with everything fun to do at each place.**
+📁 **`expeditions/MUNA-YOUR-LIST.md`.**
+
+### ⭐⭐ THE STRUCTURAL ANSWER: DO NOT BASE IN RAHA AT ALL
+
+🔴 **Six of his fourteen are Buton Tengah, at the SOUTHERN END of the island** —
+**3–4 h each way from Raha.** ⭐ **Enter from the south and drive north through
+the island instead.**
+
+⭐ **And the operator's own timetable makes it work** — **`PT Dharma Indah`,
+`dharmaindah.com/schedule`, which is the single best transport source in this
+file and supersedes four passes of inference:**
+
+| | |
+|---|---|
+| ⭐ **KENDARI → RAHA → BAUBAU** | **daily 07:30 and 13:00 WITA** · ~4 h to Raha, **~6 h to Baubau** |
+| **BAUBAU → RAHA → KENDARI** | **07:00 and 12:30** |
+| **RAHA → KENDARI** | **09:00 and 14:30** |
+| **Fares** | Kendari–Raha **Rp 172k / 267k VIP** · Kendari–Baubau **Rp 247k / 327k VIP** |
+| **Fleet** | `KM Express Cantika` · `KM Bahari 6E` · `KM Priscilia 88` |
+
+🔴 **ONE BOAT does Kendari → Baubau**, then **Baubau → Wamengkoli is 30 minutes**
+with vehicles. ⭐ **And `Tongkuno` sits BETWEEN Buton Tengah and Raha, so the
+three Mokos are ON THE ROAD NORTH rather than a four-hour round trip.**
+**That one change saves two days.**
+
+> **191. When most of a list is at one end of an island, the base is wrong, not
+> the list.** ⭐ **Five passes planned Muna as day trips out of Raha and three of
+> them foundered on the same 3–4 hour drive.** 🔴 **Ask where the places are
+> before asking which days they go on** — and **check whether a through-route
+> exists before accepting out-and-back.**
+
+### The eight days
+
+| | |
+|---|---|
+| **1 · Thu 23** | Langara → Kendari *(the 11:00 trap)*. ⭐ **Three calls that evening: the BMKG tide, the Kabori custodian, a Buteng driver** |
+| **2 · Fri 24** | **Kendari 07:30 → Baubau ~13:30 → Wamengkoli 30 min.** ⭐ **The only travel day; everything after it is water.** 🏨 Kadena — ⭐ **and the unnamed cave behind the resort** |
+| **3 · Sat 25** | ⭐ **GU + MAWASANGKA TIMUR — the gentlest day.** `Kotaeono 15` *(swim the cleft, boat Rp 20,000, snorkel the submerged mouth)* · `Bidadari 15` *(2 m deep, open roof, **midday for the light shaft** — the one the youngest will like best)* · `Laumehe` *(Rp 25,000, helmets, 86 m in)* |
+| **4 · Sun 26** | ⭐⭐ **MAWASANGKA TENGAH — the best day in the south.** `Gua Koo` **morning only** *(dark at midday; 15 min of slippery descent)* · ⭐ **`Gua Inoli 16.5` — the descent of the trip, 2½ hours** · `Danau Maobu 16` *(8 m deep — **jump it**; and ask about **Gua Maobu Besar**, the 25 m rope descent nobody has written up)* |
+| **5 · Mon 27** | ⭐ **NORTH THROUGH THE ISLAND.** `Moko 2` first *(least-evidenced colour)*, ⭐ **`Moko 3` at 11:15 for the peak light — 2½ hours**, `Moko 1` last with the turtle *(the crowd does not matter when you are leaving)*. **2 h on to Raha** |
+| **6 · Tue 28** | 🔴 **LOHIA — THE TIDE DAY.** Napabale 07:00 → ⭐ **the 40 m tunnel at 07:45** → `Liwu Wandala` 09:00 *(**swim it and settle the row**)* → ⭐ **the jellyfish lake, TWO HOURS** → **the afternoon deliberately empty** |
+| **7 · 🔴 no date** | ⭐⭐ **`Randano Ghaghe 16.5`** — motorbike through forest. ⚠️ **No source gives either leg's length** |
+| **8 · 🔴 no date** | ⭐ **The bridge at 07:15 in early light, `Metanduno` at 09:30, then the 14:30 boat out** |
+
+⭐ **Days 7 and 8 carry NO DATE on purpose** — **Wed 29 is the Labengki departure
+and Thu 30 is the new moon.** **Dating them would have made a gap look like a
+plan.**
+
+### 🔴 The gap, and the only thing that closes it
+
+**Eight days needed. Six exist** *(Thu 23 – Tue 28)*, because **Labengki sails
+Wed 29 and the tide day is Thu 30 — immovable.**
+
+**Six days delivers eleven of the fourteen.** 🔴 **Out: `Randano Ghaghe 16.5`,
+`Liang Metanduno`, and the bridge he asked for by name.**
+
+| where the two days could come from | |
+|---|---|
+| 🔴 **Not October** | Peleng's 2 days and Luwuk's Wed 6 deliver **nothing over the bar** — and they are **after** Labengki, on another island group. **September days cannot be taken from October** |
+| ⚠️ **Not Wawonii** | **3 days, 2 places, a 4-hour ferry each way. Cannot compress** |
+| 🔴 ⭐ **KOLAKA — the only September flex** | **2 days for ONE place.** ⭐ **Flying CGK → Kendari instead of CGK → UPG → KXB frees exactly two days** |
+
+> ⭐ **The trade in one sentence: `Danau Biru Kolaka` 15.5 and two days of driving,
+> for `Danau Randano Ghaghe` 16.5, the oldest human art on Earth, and the
+> bridge.**
+
+**Verified: all 15 of his named asks present · every score matching the live CSV
+· clock times forward within all eight days · all six real dates matching the
+2027 calendar.** **181 at 15+ · Sulawesi 52. No row changed.**
