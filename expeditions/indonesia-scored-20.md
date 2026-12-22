@@ -21909,3 +21909,65 @@ would put the bridge at 10:45–11:15 and four runs at 11:15–12:15 — solar n
 > repeat, not the activity.**
 
 **181 at 15+ · Sulawesi 52. No row changed — no water in this day.**
+
+---
+
+## PASS 290 — ⏰ THE MASALILI DAY SHIFTED +90 MINUTES
+
+Zac: *"push everything 1 hr and a half later i want to get back for 17:15."*
+
+**15:45 + 1 h 30 = 17:15. Every block moved; nothing inside the day changed
+length. Sixteen timed blocks, no gaps, no overlaps, 10:45 → 17:15 exact.**
+
+| | Pass 289 | ⭐ **Pass 290** |
+|---|---|---|
+| Pickup | 09:15 | ⭐ **10:45** |
+| Bridge + summits | 10:15 – 10:45 | **11:45 – 12:15** |
+| Flying fox ×4 | 10:45 – 11:45 | **12:15 – 13:15** |
+| Metanduno | 13:15 | **14:45** |
+| Kabori | 14:25 | **15:55** |
+| Home | 15:45 | ⭐ **17:15** |
+
+### 🔴 Pass 289 argued against this exact start and he has now chosen it
+
+**The argument was the heat: summits and both zip lines now sit 11:45 – 13:15,
+either side of solar noon, on bare karst with no shade.** ⭐ **He has heard it and
+decided, so the document carries mitigation instead of a second argument** — do
+the bridge first as ordered, cold water, hats and cream before leaving, and the
+13:15 spare designated as the heat valve to be binned in favour of the caves,
+which are the shade.
+
+### ⭐ The consequence nobody asked about, and it is not the sun
+
+🔴 **THE CUSTODIAN'S HOURS.** **At 09:15 you were with La Ode Samada 13:00–15:15.
+At 10:45 you are with him 14:30–16:45 and he walks out with you.** ⚠️ **No source
+gives opening hours for the complex because it does not have opening hours — it
+has a man.** ⭐ **Added as item ② of the pre-trip list: agree the late finish when
+the visit is arranged, not on the day.**
+
+**Checked and fine: sunset ~17:50, so the homeward drive has 35 minutes of
+daylight on it.**
+
+### ⭐ And one thing the shift may buy
+
+**The caves move to 14:45 and 15:55.** **Metanduno is a single 21 m dome entrance
+and Kabori a wide 2–5 m mouth — low afternoon sun reaches further into a
+wide-mouthed shelter than midday sun does.** ⚠️ **Recorded as a possibility, not a
+promise: the aspect of neither entrance is known.** **Torches are in the kit
+regardless.**
+
+> **221. A time shift moves the day past things that keep hours.** **Moving +90
+> was arithmetic on the water, the tides and the light — all of which checked
+> out — and the thing it actually ran into was a person.** ⭐ **When a site's
+> access is a custodian, a guide or a village rather than a gate, the opening
+> hours are HIS availability, and a shift has to be re-agreed with him.**
+> **Napabale, Randano Ghaghe's ojek and every Buton Tengah cave have the same
+> shape.**
+
+> **222. When he has reaffirmed, replace the argument with the mitigation.**
+> **Pass 289 made the heat case and he overrode it; restating it would be
+> arguing, and dropping it silently would be hiding a known cost.** ⭐ **The third
+> option is the right one — keep the fact, lose the recommendation, and spend
+> the paragraph on how to take the hit instead.**
+
+**181 at 15+ · Sulawesi 52. No row changed — no water in this day.**
