@@ -47,7 +47,21 @@ and you get home at 17:00 with sunset at 17:50.** ⚠️ **Inoli is the block mo
 likely to overrun — no made road, possibly no rope, 2 km each way — and in this
 version a 45-minute overrun has you driving at dusk.**
 
-## ⭐⭐ MY ANSWER
+## 🔴 MY ANSWER, ASKED FOR IN ONE WORD: **NO**
+
+**You cannot get in it, and `Bidadari` and `Maobu` both give you the same idea
+with water you can swim.** **It is fifteen minutes of fall risk for a view, with
+a four-year spread between the boys — and it spends the buffer on `Gua Inoli`,
+which is the best thing in the day and the likeliest to overrun.**
+
+⭐⭐ **Spend the 75 minutes on `GUA MAOBU BESAR` instead — 50 m from where you are
+already standing, a reported 25 m vertical rope descent nobody has written up.**
+**That is everything Koo is not: earned, undiscovered, and you go INTO it.**
+
+⚠️ **It stays in the schedule below as a day-of call, because the one fact that
+could change this is whether the morning ran to time.**
+
+## ⭐ The earlier framing, kept
 
 **Take the noon version, and treat Koo as the thing you drop ON THE DAY.**
 ⭐ **At 10:55 you will know whether Bidadari, Laumehe and Maobu ran to time. If

@@ -23440,3 +23440,36 @@ in the day on a cave he cannot swim in.**
 > settles Koo is not in any source — it is whether the morning ran to time.**
 > ⭐ **When a stop is genuinely marginal, put it where he can judge it on the day
 > and tell him exactly what to judge it on.**
+
+---
+
+## PASS 313 — 🔴 ASKED FOR ONE WORD: **NO**
+
+Zac: *"bidadari laumehe maobu and/or koo and then inoli last. but is koo worth
+it yes or no one word answer."*
+
+⭐ **His order is the one already built** *(pass 312)*: Bidadari → Laumehe →
+Maobu → Koo → Inoli, 06:00 → 17:00, 15 blocks; without Koo, 15:45.
+
+### 🔴 The verdict: NO
+
+**You cannot get in it, and `Bidadari` and `Maobu` both give the same idea with
+water you can swim** · **fifteen minutes of "awkward and slippery — we each fell
+at least once" is a fall risk, not an arrival, with a four-year spread between
+the boys** · **and it spends the buffer on `Gua Inoli`, the best thing in the day
+and the likeliest to overrun.**
+
+⭐⭐ **Better use of the same 75 minutes: `GUA MAOBU BESAR` — 50 m from where they
+are already standing, a reported 25 m vertical rope descent nobody has written
+up.** **Earned, undiscovered, and you go INTO it.**
+
+⚠️ **Kept in the schedule as a day-of call at 10:55, because the only fact that
+could change this is whether the morning ran to time.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **278. When he asks for one word, give one word.** **Pass 312 answered "is Koo
+> good" with a scoring table, a third option and a conditional — correct, and
+> three turns of it.** ⭐ **He then asked for a verdict in one word, which is a
+> message about format as much as content. Lead with the word; the reasoning is
+> a line or two underneath, not a case.**
