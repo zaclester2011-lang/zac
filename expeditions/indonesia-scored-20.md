@@ -20939,3 +20939,54 @@ time is not a backup, it is the only one.**
 hull)*.
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 270 — 🔴 THE DAY IS SORTED. THE WEEK IS NOT. IT DOES NOT FIT ITS OWN SLOT.
+
+Zac: *"is the day sorted."*
+
+### ✅ The day itself — yes, bar one line and one question
+
+| | |
+|---|---|
+| ✅ **Settled** | **The tide anchor** *(shift the pickup so the tunnel window lands ~09:15)* · **shoes and lunch onto the boat at 08:25** · **no guide**, with six substitutes · **the sequence, durations, drive times and sunset margin** · **SUPs, zero sunscreen, midday swim, closed-toe shoes, packed lunch** · **the captain pointing out the trailhead** · **costs, which he is doing** |
+| 🔴 **One line not yet changed** | ***"Round the headland"* — the boat must go THROUGH the tunnel at ~09:10, ahead of the SUPs** |
+| 🔴 **One question for the morning itself** | ***"If the tunnel is shut at 3 PM, where do you land us?"*** |
+| ⚠️ **One wording** | ***"Strictly no katinting"*** **may mean no boat at all** |
+
+### 🔴 BUT IT DOES NOT FIT THE SLOT IT HAS, AND I SHOULD HAVE SAID SO THREE PASSES AGO
+
+**Lohia can only be Day 6 of the six** — ⭐ **it is the only day you are based at
+Raha, and you do not reach Raha until Monday evening.** 🔴 **And Day 6 must catch
+the 14:30 Raha → Kendari sailing, because Labengki meets at Bandara Haluoleo at
+07:00 on Wednesday 29.**
+
+**Worked through:**
+
+| | |
+|---|---|
+| **His boat returns to Napabale** | **15:15** |
+| **It must be back by** | **12:50** *(13:45 at Pelabuhan Raha, minus 25 min steps and payment and 30 min drive)* |
+| 🔴 **Shortfall** | **145 minutes** |
+| **Everything cuttable** | inner-lagoon paddle 40 · outer lagoon 50 · the swim trimmed to an hour 30 = **120** |
+| 🔴 **Still short by** | **25 minutes — after gutting the three best parts of the day** |
+
+> **200. A day can be perfectly planned and still not fit the week.** ⭐ **Three
+> passes audited the inside of this day — tides, boats, shoes, guides — and none
+> asked whether its own slot was long enough.** 🔴 **He called it "Day 1" from the
+> start and I kept auditing it as a free-standing day. Check the slot before
+> auditing the contents.**
+
+### ⭐ So the real question is no longer about the day
+
+🔴 **Either the Lohia day loses the tunnel SUP run, the white sand AND half the
+jellyfish swim — or Muna needs a seventh day.**
+
+⭐ **And a seventh day is exactly what the Kolaka trade would have bought.** ⚠️
+**Not reopening it** — *he decided, and rule 137 says offer once and stop* — **but
+the thing that decision was priced against has changed: it is no longer "Randano
+Ghaghe and the bridge", it is "the best three hours of the Lohia day."**
+**Stated once, his call.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
