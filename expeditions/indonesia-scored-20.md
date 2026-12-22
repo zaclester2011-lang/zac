@@ -21348,3 +21348,49 @@ sentence — *"a crazy color of green and turquoise."*** ⭐ **Two hours in it a
 midday will settle the row.**
 
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 277 — ⭐ NO. YOU NEED 2 H 15 OF WINDOW, NOT 2 H 45 OF ACTIVITY.
+
+Zac: *"do we need 2 and a half hours there."*
+
+### 🔴 First: cutting it buys a lie-in and nothing else
+
+**The finish is fixed at 17:00–17:15 and the legs are his own figures, so every
+minute cut at the lake moves the pickup later and changes nothing else:**
+
+| at the lake | pickup | lie-in gained |
+|---|---|---|
+| 2 h 45 | 07:45 | — |
+| ⭐ **2 h 15** | ⭐ **08:30** | **45 min** |
+| 1 h 45 | 09:00 | 75 min |
+| 1 h 15 | 09:30 | 105 min |
+
+### 🔴 And what it costs, if the walk runs 45 minutes over
+
+| booked | actually at the lake | |
+|---|---:|---|
+| 2 h 45 | **120 min** | fine |
+| ⭐ **2 h 15** | **90 min** | ⭐ **fine — this is the floor** |
+| 1 h 45 | 60 min | ⚠️ thin |
+| 1 h 15 | 🔴 **30 min** | 🔴 **thirty minutes at a lake you walked 3 h 30 for** |
+
+⭐ **Travel-to-time-there ratio: 2.4 : 1 at 2 h 15, and 4.4 : 1 at 1 h 15.**
+
+> **209. Separate the time you need from the activity you need.** ⭐ **Ninety
+> minutes in the water is plenty — nobody needs two hours in a salt lake.** 🔴 **But
+> the BLOCK has to be bigger than the activity, because it is the only thing in
+> the day that can absorb the one figure nobody has measured.** **He asked about
+> the activity; the answer is about the window.**
+
+### ✅ Trimmed, and the day is rebuilt
+
+**08:30 pickup · 08:45 minimart · 09:00–10:00 drive · 10:15–12:00 hike in ·
+⭐ 12:15–13:45 NINETY MINUTES IN THE WATER · 13:45–14:15 eat ·**
+🔴 **leave 14:15 whatever happens · 14:15–16:00 hike out · 17:15 hotel.**
+
+**Verified: 23 clock entries forward, 35 minutes of daylight spare, legs still
+exactly his 1 h drive and 1 h 45 hike.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
