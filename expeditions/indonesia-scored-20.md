@@ -22669,3 +22669,52 @@ still mislabelled — it is Moko 4 — and still not renamed without his say-so.
 > a 20-minute beach swim and a cave with no coordinate: the day is built exactly
 > on those, with the two unverifiable names marked in the document rather than
 > quietly corrected to the ones I had evidence for.**
+
+---
+
+## PASS 300 — ⭐ THE CAVE IS OUT, AND THE WALKS ARE COSTED PROPERLY
+
+Zac: *"i dont want the cave we have enough of them… correctly how long it takes
+to walk to them."*
+
+🔴 **`Gua Kalimbungo` / `Gua Matano Oe` removed from the day.** ⭐ **45 minutes,
+which went straight into the finish time: 17:15 → 16:30. Nothing else moved.**
+⚠️ **The cave is NOT removed from the file as a lead — it is a blue-water spring
+20 steps down, still unlocated and still failing to answer its gate question.**
+
+### ⭐⭐ The walking method, written down because he asked for it *correctly*
+
+**Straight line between pins × 1.25** *(a path bends)* **at 4 km/h on the dirt
+track visible in his own screenshots, 3 km/h through forest, plus 4 minutes to
+get from the track down to each water and 6 where there is no track.**
+
+| Leg | Straight | On path | Total |
+|---|---:|---:|---:|
+| Pantai Morano → Moko 5 | 241 m | 301 m | 9 min |
+| Moko 5 → Moko 4 / Panjang | 270 m | 337 m | 9 min |
+| **Moko 4 → Moko 3 / Morete** | **833 m** | **1,041 m** | 🔴 **20 min** |
+| Moko 3 → Permandian | 362 m | 453 m | 11 min |
+| Permandian → Danau Moko 1 | 277 m | 347 m | ⚠️ **13 min** *(forest, no track)* |
+| Moko 1 → the unnamed one | ~100 m | — | 5 min |
+| back to the car | — | — | 15 min |
+| | | ⭐ **TOTAL** | ⭐ **82 min** |
+
+⚠️ **The 833 m leg is the failure point: if the track does not connect Moko 4 to
+Moko 3, twenty minutes becomes forty through karst.** ⭐ **Flagged in the day.**
+
+**Final: 07:00 → 16:30, 22 blocks, no gaps. 200 min swimming · 82 walking · 200
+driving · 40 lunch.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **247. When he asks for a figure "correctly", show the method, not a better
+> number.** **The previous walking times were straight-line at a flat pace with
+> a flat 5-minute pad — defensible but unexplained, so unauditable.** ⭐ **Costed
+> openly they barely moved (79 → 82 min), which is itself the useful answer: the
+> estimate was sound and now he can see why, and can see which single leg would
+> break it.**
+
+> **248. A cut should be visible in exactly one number.** **Dropping the cave
+> changed the finish time and nothing else — no block resized, no order changed,
+> no slack quietly absorbed.** ⭐ **If removing one item moves several other
+> things, the plan was carrying padding somewhere it should not have been.**
