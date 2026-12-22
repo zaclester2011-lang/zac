@@ -75,7 +75,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Batu Dinding  —  *Kampar, Riau*
 - Danau Balbullol  —  *Misool, Raja Ampat*
 - Danau Haji Buang  —  *Maratua*  ⚠️ **flagged — see the pass that scored it**
-- Danau Randano Ghaghe  —  *Muna*  ⚠️ **flagged — see the pass that scored it**
+- Danau Randano Ghaghe  —  *Desa Kotano, Tongkuno, Muna*  ⚠️ **flagged — see the pass that scored it**
 - Gua Inoli  —  *Desa Lalibo, Mawasangka Tengah, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Gua Keramat Tomolol  —  *Misool*
 - Guraici  —  *Halmahera Selatan, N Maluku*

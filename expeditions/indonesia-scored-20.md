@@ -7362,7 +7362,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 16.5 — 42
 
-**Air Kiri** *(Sombori, Menui, Morowali)* ⚠️ · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Danau Randano Ghaghe** *(Muna)* ⚠️ · **Gua Inoli** *(Desa Lalibo, Mawasangka Tengah, Buton Tengah)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Pasir Panjang** *(Labengki Besar, Konawe Utara)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* ⚠️ · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
+**Air Kiri** *(Sombori, Menui, Morowali)* ⚠️ · **Atauro** *(Atauro, Timor-Leste)* · **Batu Dinding** *(Kampar, Riau)* · **Danau Balbullol** *(Misool, Raja Ampat)* · **Danau Haji Buang** *(Maratua)* ⚠️ · **Danau Randano Ghaghe** *(Desa Kotano, Tongkuno, Muna)* ⚠️ · **Gua Inoli** *(Desa Lalibo, Mawasangka Tengah, Buton Tengah)* ⚠️ · **Gua Keramat Tomolol** *(Misool)* · **Guraici** *(Halmahera Selatan, N Maluku)* · **Hatta** *(Banda)* · **Kepulauan Karimata** *(Kayong Utara, W Kalimantan)* · **Lubuk Kula** *(Kuantan Singingi, Riau)* · **Palambak** *(Pulau Banyak)* · **Pantai Ena Bhala** *(Keo Tengah, Nagekeo)* · **Pantai Harlem** *(Jayapura, Papua)* · **Pantai Komang** *(Enggano, Bengkulu)* · **Pantai Metro / Madwaer** *(Pulau Kisar)* · **Pantai Oirata** *(Pulau Kisar)* · **Pantai Pasir Panjang** *(Labengki Besar, Konawe Utara)* · **Pantai Sembunyi** *(Tanjung Boina, Saumlaki, Tanimbar)* · **Pantai Tutu** *(Babar, by Pantai Nama)* · **Pulau Aiwai** *(Poom, Kepulauan Yapen)* · **Pulau Bandang Besar** *(Banggai Laut)* · **Pulau Dolangan / Panjang** *(Tolitoli Utara)* · **Pulau Durai** *(Tolitoli Utara)* · **Pulau Gala Kecil** *(Maginti, Muna Barat)* · **Pulau Harapan** *(Jeneponto, S Sulawesi)* ⚠️ · **Pulau Kinde** *(Tendakinde, Wolowae, Nagekeo)* · **Pulau Kokoya** *(Morotai)* · **Pulau Laga** *(Boltim, N Sulawesi)* · **Pulau Nisa Pudu** *(Dompu, NTB)* ⚠️ · **Pulau Pisang** *(Enggano, Bengkulu)* · **Pulau Run** *(Banda, Maluku)* · **Pulau Sabolo** *(Komodo NP, off Labuan Bajo)* · **Pulau Samber Gelap** *(Kotabaru, South Kalimantan)* · **Riam Bedawan** *(Landak, Kalbar)* · **Suwehan** *(Tanglad, Nusa Penida)* ⚠️ · **Tailana** *(Pulau Banyak)* · **Telaga Samares** *(Biak)* · **Teluk Mioka** *(Yapen)* · **Teluk Sebakor** *(Fakfak)* · **Urbinasi** *(Supiori)*
 
 ### 16 — 34
 
@@ -21099,3 +21099,83 @@ against Luwuk)* · **③ Baubau → Luwuk is Baubau → Makassar → Luwuk, 1× 
 day, not a hop** · **④ the drought risk across six waterfalls, still unexamined.**
 
 **181 at 15+ · Sulawesi 52 · 189 rows. Nothing changed.**
+
+---
+
+## PASS 273 — ⭐⭐ RANDANO GHAGHE IS IN TONGKUNO, WITH THE MOKOS. TWO OF MY RULINGS WERE BUILT ON A WRONG REGION.
+
+Zac planned the Randano Ghaghe day and asked if it is good.
+📁 **`expeditions/RANDANO-DAY-AUDIT.md`.** **One search overturned twenty passes.**
+
+### ⭐⭐ `Desa Kotano, Kecamatan TONGKUNO` — Kemenpar's own Sisparnas register
+
+🔴 **This file has called it "North Muna" since pass 249, off a travel blog, and
+built two rulings on it:**
+
+| | |
+|---|---|
+| 🔴 **Pass 264** | *"The only item on your list that cannot share a day with anything"* — ⭐ **and it was CUT from the six-day plan on exactly that basis** |
+| 🔴 **Pass 271** | *"2 h out and 2 h back in the opposite direction from everything else"* |
+
+⭐⭐ **Both wrong. It is in the same kecamatan as `Danau Moko 1, 2 and 3` — same
+road, same direction — so it can share a drive with them.** **The row's region is
+corrected in the index in this same edit.**
+
+> **203. A region label is not a location, and this is the third time.** ⭐ **Rule
+> 67: pin the place before trusting the score. Rule 173: a regency is not the
+> island it is named after.** 🔴 **Now: "North Muna" came from a blog and nobody
+> checked it against a register — and it cost Randano Ghaghe its place in the
+> plan.** ⭐ **Check every row whose region is a compass direction.**
+
+### 🔴 The access, sourced — and his 55 minutes is half of it
+
+| | | |
+|---|---:|---|
+| **Raha → Kec. Tongkuno, ~53 km, by car** | **60 min** | Wisato, Formuna |
+| 🔴 **Trunk road → motorbike parking THROUGH FOREST** | **40 min** | **Formuna: *"bisa dengan kendaraan roda dua"*** |
+| **Parking → the lake, on foot** | **30 min** | Formuna *(Wisato ~1 h · Detiksultra ~4 km)* |
+| | **130 min** | |
+
+🔴 **His plan allows 85 — he is 45 minutes short EACH WAY, 90 on the day.**
+🔴 **And the 40-minute leg is a TWO-WHEELER leg, so his car and driver wait at a
+trailhead that does not exist.** ⭐ **Wisato: there are OJEK from the Tongkuno
+community to the motorbike parking — the missing link, already organised
+locally.**
+
+**Run with real figures his 11:00 start finishes at Raha 17:20, half an hour
+before sunset, on the most optimistic of three walking times.** ⭐ **Recommended:
+pickup 07:30 — lake by 10:10, the swim in the best light for a *"green and
+turquoise"* water, out by 15:00, Raha 16:40.**
+
+### 🔴 And the crocodile question is missing entirely
+
+**The row is flagged because the lake is SALTY WITH A TUNNEL TO THE SEA.**
+⭐ **The file's own doctrine: the habitat is river mouths and sea connections ·
+rule 81 asks it of the ISLAND · `Danau Fotu` is on this island · and `Danau
+Moko`, in this same kecamatan, carries the identical brackish-and-tidal flag.**
+🔴 **His plan has three people snorkelling there with nobody else around and no
+line about asking anyone.** ⭐ **Ask the Tongkuno ojek drivers — they are the
+people who go.**
+
+### ⚠️ Two inventions
+
+🔴 ***"Underwater coral formations and marine fish"*** — **in no source.** **Salty
+and tunnel-connected is the whole of what is known.** · ⚠️ ***"Calm, crystal-
+clear"*** — **the only reading in existence is *"a crazy color of green and
+turquoise"*, one blog.** ⭐ **This is the entry the file calls its purest DNA place
+BECAUSE almost nothing is known about it.**
+
+### ⭐ What he got right
+
+⭐⭐ **Hiking boots or strapped sandals — the sources say exactly that**
+*("medannya berbatu karst")*, **and he inferred it himself** · ⭐ **rocky ledge
+entry, no sandy beach, dry bag above the waterline, water shoes, rinse the salt
+off** · ⭐ **the 30-minute walk matches Formuna** · ⭐ **sunset, water and lunch all
+right.**
+
+**Verdict: kit right, shape right, access wrong by 90 minutes, the car cannot do
+the last leg, and the gate question is absent.** ⭐ **Three fixes: 07:30 pickup ·
+arrange ojek at Tongkuno · ask about crocodiles before anyone gets in.**
+⭐⭐ **And one opportunity: pair it with the Mokos.**
+
+**181 at 15+ · Sulawesi 52. No score moved; one region corrected.**
