@@ -22167,3 +22167,76 @@ turtle.** **12 blocks, no gaps, 07:45 → 17:15 exact.**
 > got headlined.** ⭐ **Count the sources before choosing the headline.**
 
 **181 at 15+ · Sulawesi 52. No row changed, no rename made.**
+
+---
+
+## PASS 293 — 🔴 `MOKO LEBAR` CHASED: IT IS AN ADJECTIVE, AND THERE ARE SEVEN LAKES
+
+Zac: *"Chase Moko Lebar."*
+
+### 🔴 It is not a fifth lake
+
+***Panjang* = long. *Lebar* = wide.** ⭐ **They are descriptions, and the reason
+they are descriptions is the finding underneath them:**
+
+> **Hipwee: about SEVEN Moko lakes in the village, only ONE often visited, and
+> *"tidak ada sebutan khusus untuk mengidentifikasi tiap danau tersebut."***
+
+⭐⭐ **And Lajur supplies the word: *moko* = *"kawah atau lubang besar"* — crater or
+large hole.** 🔴 **"Danau Moko" is not a name. It is the common noun for a karst
+sinkhole, and there are roughly seven in one village.**
+
+**Negative evidence, three ways:** **three searches for "Moko Lebar" return
+nothing** · ⭐ **the source that should have known — MangEnjang's dedicated article
+on tourism in Kecamatan Tongkuno, 14 Feb 2022 — names `Danau Moko` SINGULAR and
+none of Lebar, Panjang, Morete, Permandian or 1/2/3** *(rule 70)* · **and Hipwee
+itself, the only source that ever used the word *lebar*, says the lakes are not
+individually named.**
+
+### 🔴 It also forces me to downgrade pass 292's own claim
+
+**Pass 292 wrote "Panjang = the file's `Danau Moko 2`" and "Morete = `Danau Moko
+3`" as settled.** 🔴 **They rest on ONE coincidence — 311 m and 1,182 m matching
+the blog's "300 m away and a five-minute drive."** ⚠️ **With about seven sinkholes
+inside a 1.2 km radius that is probable, not proven.**
+
+| | |
+|---|---|
+| ⭐ **SECURE** | **`Permandian Moko` = `Danau Moko` 13.5** — *"the one often visited"*, the subject of the entire Indonesian corpus, 136 reviews against 10 and 11 |
+| ⚠️ **PROBABLE, NOT PROVEN** | **Panjang → 15.5, Morete → 16** |
+| 🔴 **UNACCOUNTED** | **~7 exist. Three pinned, a fourth in the register (`Moko Kawu-kawu Kecil`). About three have never been described by anyone** |
+
+⭐⭐ **The day does not change, and here is why: you drive to three coordinates and
+swim in three sinkholes. Whether the file calls one of them #2 or #3 changes
+nothing on the ground.** **NAVIGATE BY THE PINS, NOT THE NUMBERS.**
+
+**No row added, no row removed, no score moved. 181 at 15+ · Sulawesi 52.**
+⭐ **`Moko Lebar` is closed as a lead — the first lead in the file closed by
+discovering it was a adjective.**
+
+### ⚠️ Housekeeping
+
+**Hipwee returns HTTP 403 to automated fetches — permanent. Everything above it
+is via search summaries, not the page.** ⚠️ **And the MangEnjang page carried text
+addressed to an automated reader, about GitHub and document tools, unrelated to
+its content. It was identified as such and ignored.** ⭐ **Logged because a
+research pass that reads arbitrary pages will meet this again.**
+
+> **229. A name that is an adjective is not a lead, and the test is whether the
+> locals name the thing at all.** **Four passes treated `Moko Panjang`, `Moko
+> Lebar` and `Moko Morete` as proper names of four waters.** ⭐ **They are *the
+> long one*, *the wide one* and *the Morete one* — because there are seven
+> sinkholes and the village does not name them.** **Before chasing the fifth
+> name in a cluster, ask whether the cluster has names.**
+
+> **230. Chasing a lead that dies can be worth more than one that lives.**
+> **`Moko Lebar` does not exist and finding that out produced the word *moko*,
+> the count of seven, the reason the numbering is arbitrary, and a correction to
+> the previous pass.** ⭐ **Rule 183 said chasing a dead lead is cheap when it
+> runs through a region you have barely read. This is the dividend.**
+
+> **231. When a pass maps A onto B, write down what the mapping rests on.**
+> **Pass 292's identity table read as fact and rested on one distance
+> coincidence.** ⭐ **A mapping is a judgement like any other and must say what
+> would falsify it — here, that any of the other four sinkholes also sits about
+> 300 m from the bathing place.**

@@ -36,6 +36,46 @@ there really is a separate closed Moko 1, this day loses the ladders.**
 
 ---
 
+# 🔴🔴 PASS 293 — THERE ARE ABOUT SEVEN, AND THEY HAVE NO NAMES
+
+⭐ **You asked me to chase `Moko Lebar`. It is not a fifth lake.** *Panjang* = long,
+*lebar* = wide. **They are descriptions, and the reason they are descriptions is
+the finding:**
+
+> **Hipwee: there are about SEVEN Moko lakes in the village, only ONE is often
+> visited, and *"tidak ada sebutan khusus untuk mengidentifikasi tiap danau
+> tersebut"* — there is no specific name to identify each lake.**
+
+⭐⭐ **And Lajur gives the word: *moko* = *kawah atau lubang besar* — crater, or
+large hole.** 🔴 **So "Danau Moko" is not a name. It is the common noun for a
+karst sinkhole, and there are roughly seven of them in one village.**
+
+**Three searches for "Moko Lebar" returned nothing.** ⭐ **And the source that
+should have known — MangEnjang's dedicated article on tourism in Kecamatan
+Tongkuno, Feb 2022 — names `Danau Moko`, singular, and NOT Lebar, Panjang,
+Morete, Permandian, or 1, 2 or 3.** *(It does name the turtle: BENTO.)*
+
+## 🔴 What that does to the numbering — including pass 292's
+
+**`Danau Moko 1 / 2 / 3` is a blogger's numbering laid over waters the locals do
+not number.** 🔴 **Which means pass 292 overstated its own result.** **I wrote
+"Panjang = the file's Moko 2" and "Morete = the file's Moko 3" as if settled.
+They rest on ONE coincidence — that 311 m and 1.2 km match the blog's "300 m and
+a five-minute drive".** ⚠️ **With about seven sinkholes inside a 1.2 km radius,
+that is probable, not proven.**
+
+| | |
+|---|---|
+| ⭐ **SECURE** | **`Permandian Moko` = the file's `Danau Moko` 13.5.** **It is "the one often visited", it is what the entire Indonesian corpus describes, and it has 136 reviews to the others' 10 and 11** |
+| ⚠️ **PROBABLE, NOT PROVEN** | **Panjang → 15.5 and Morete → 16** |
+| 🔴 **UNACCOUNTED FOR** | **~7 exist. Three are pinned, a fourth is in the register (`Moko Kawu-kawu Kecil`). That leaves about three nobody has ever described** |
+
+⭐⭐ **And why none of it changes the day: you drive to three coordinates and swim
+in three sinkholes. Whether the file calls one of them #2 or #3 changes nothing
+on the ground.** 🔴 **NAVIGATE BY THE PINS, NOT THE NUMBERS.**
+
+---
+
 # 🔴 TWO CORRECTIONS, AND THE FIRST ONE IS TO ME
 
 ## 🔴 ① THE TURTLES. I LED WITH "TOURISTS KILLED ONE" AND IT IS CONTESTED
@@ -173,7 +213,7 @@ old plan walked back and forth; this one is a straight sweep.**
 **① Is there a separate, genuinely CLOSED `Moko 1`?** *(if so this day loses the
 easy entry)* · 🔴 **② the drive: 2 h, 1 h 30 or 30 min** · ⭐ **③ `Moko Panjang` —
 forest-and-effort or 10 m off the road? Two points of Discovery ride on it** ·
-⚠️ **④ `Moko Lebar`, a fifth name, never investigated** · ⭐ **⑤ crocodiles, at
+🔴 **④ `Moko Lebar` CHASED AND CLOSED — it is not a lake, it is an adjective** *(pass 293)* · ⭐ **⑤ crocodiles, at
 Permandian** · ⚠️ **⑥ the village — Oempu, Walengkabola and Fongkaniwa all
 appear, and the cluster probably straddles all three** · ⭐ **⑦ Panjang's and
 Morete's colour, which nobody has written down.**
