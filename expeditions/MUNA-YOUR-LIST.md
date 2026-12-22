@@ -1,4 +1,4 @@
-# Muna — your fourteen in SIX days, and why five is not a thing
+# Muna — FOURTEEN of your FIFTEEN in six days
 
 **Your list:** Inoli · Maobu · Koo · Kotaeono · Bidadari · Laumehe · Napabale ·
 Liwu Wandala · the jellyfish lake · Metanduno · all three Mokos · Randano Ghaghe
@@ -9,9 +9,20 @@ day you would free is Tue 28 — and `Labengki` sails Wed 29 whatever you do.**
 ⭐ **There is no prize for finishing early, so the question is only how much fits
 in six.**
 
-✅ **SIX DAYS NOW DELIVERS THIRTEEN OF THE FOURTEEN** — up from eleven, because
-two things changed: ⭐ **`Gua Kotaeono` moves to Friday's arrival afternoon**, and
-⭐ **the bridge AND Metanduno both ride on Monday's drive north.**
+🔴 **AND I HAD THE COUNT WRONG TWICE.** **Your list is FIFTEEN items, not
+fourteen** *(the twelve waters, the bridge, Metanduno, and Randano Ghaghe)* —
+⭐ **and the six days hold FOURTEEN of them, not thirteen.** **You counted it
+right and I did not.**
+
+| | |
+|---|---:|
+| ⭐ **The twelve waters — ALL IN** | **12** |
+| ⭐ **The bridge** | **13** |
+| ⭐ **`Liang Metanduno`** | **14** |
+| 🔴 **`Danau Randano Ghaghe`** | **the only one out** |
+
+**Checked item by item against the six days: 14 of 15 placed, each on a named
+day.**
 
 🔴 **The one casualty is `Danau Randano Ghaghe` 16.5** — **2 h out and 2 h back in
 the opposite direction from everything else, with forest legs nobody has
@@ -203,23 +214,29 @@ This cannot.**
 | | |
 |---|---|
 | ⭐ **Days** | **SIX** — Thu 23 to Tue 28. 🔴 **Five buys nothing: the day you free is Tue 28 and Labengki sails Wed 29 regardless** |
-| ⭐ **Of your fourteen** | **THIRTEEN are in** |
+| ⭐ **Of your fifteen** | ⭐ **FOURTEEN are in — all twelve waters, the bridge and Metanduno** |
 | 🔴 **Out** | **`Danau Randano Ghaghe` 16.5** — the only one that cannot share a day |
 | ✅ **Danau Biru stays** | **Kolaka is untouched.** ⭐ **The bridge is back in without paying for it** |
 
-## ⭐ How it got from eleven to thirteen
+## ⭐ How it got from eleven to fourteen
 
 | | |
 |---|---|
 | **`Gua Kotaeono` → Friday's arrival** | *"Reachable via the Wamengkoli port"*, so it is the cave on the road in. ⭐ **Frees Saturday** |
 | **The bridge + Metanduno → Monday's drive** | **Tongkuno is on the Buteng→Raha road and Kontunaga is on its last stretch.** ⭐ **Three lakes, a bridge and the oldest art on Earth on one drive** |
 
+⚠️ **Two of the twelve waters may not let you in, and that is on them, not on the
+plan:** 🔴 **`Gua Koo` — swimming is banned, the pools supply four settlements**
+*(one aggregator contradicts it; ask on arrival)* · ⚠️ **`Gua Laumehe` — sources
+split on whether there is water in it at all.** ⭐ **Both are on the itinerary
+because you asked for them, and both are worth the walk regardless.**
+
 ## 🔴 The three things to confirm before this is booked
 
 | | |
 |---|---|
 | 🔴 **The Napabale tide, Tue 28 — BMKG** | **Day 6 is locked at BOTH ends now: low water at the front, the 14:30 sailing at the back.** ⭐ **If the low is in the afternoon, Day 6 cannot run and Lohia must swap with Day 5** |
-| 🔴 **That Masalili and Liangkabori are on the Tongkuno → Raha approach** | ⭐ **The whole thirteen rests on it.** **If not, the bridge and Metanduno come off and you are back to twelve** |
+| 🔴 **That Masalili and Liangkabori are on the Tongkuno → Raha approach** | ⭐ **Two of the fourteen rest on it.** **If not, the bridge and Metanduno come off and you are back to twelve** |
 | ⚠️ **Buton Tengah → Tongkuno** | **In no source. 3 h allowed.** **Ask the driver on Friday** |
 
 > **193. Condensing only pays if the freed day has somewhere to go.** ⭐ **Asked to

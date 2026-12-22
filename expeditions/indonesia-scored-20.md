@@ -20638,3 +20638,50 @@ Tongkuno, which is in no source.**
 **Verified: all 15 named asks present · scores matching the live CSV · clocks
 forward in all six days · weekdays matching the 2027 calendar.**
 **181 at 15+ · Sulawesi 52. No row changed.**
+
+---
+
+## PASS 265 — 🔴 HE COUNTED IT RIGHT AND I DID NOT. IT IS FOURTEEN OF FIFTEEN.
+
+Zac: *"can we do all 12 and the bridge is 13 in 6 days then."*
+
+### ⭐ Yes — and it is better than he is asking
+
+🔴 **I called his list "fourteen" for four passes. It is FIFTEEN.** **Twelve
+waters · the bridge · `Liang Metanduno` · `Danau Randano Ghaghe`.**
+🔴 **And I then said the six days held "thirteen". They hold FOURTEEN.**
+
+**Checked item by item against the six days:**
+
+| | |
+|---|---:|
+| **Kotaeono · Bidadari · Laumehe · Koo · Inoli · Maobu · Moko 2 · Moko 3 · Moko 1 · Napabale · Liwu Wandala · the jellyfish lake** | ⭐ **12 waters, ALL IN** |
+| **the Masalili bridge** | **13** |
+| **`Liang Metanduno`** | **14** |
+| 🔴 **`Danau Randano Ghaghe` 16.5** | **the only one out** |
+
+⭐ **His own framing was exact: all 12 plus the bridge is 13, and Metanduno makes
+14.**
+
+> **195. When the user restates your number, check the number before answering
+> the question.** 🔴 **Two separate miscounts, four passes apart, both in my own
+> favour's opposite direction** — I undersold the plan by one and misread the
+> list by one. ⭐ **He was reconciling two totals I had given him, and the
+> reconciliation is what exposed both.**
+
+**What caused it:** 🔴 **"jellyfish uber uber" was read as two items in the list
+and one item in the plan.** ⭐ **It is one lake with two names** — *ubur-ubur* is
+simply the Indonesian for jellyfish, which this file had already recorded. **The
+same ambiguity, counted two different ways in two documents.**
+
+### ⚠️ And an honesty note that belongs next to the twelve
+
+**Two of the twelve may not let you in:** 🔴 **`Gua Koo` — swimming is banned
+because the pools supply one kelurahan and three villages** *(one aggregator
+contradicts it; ask on arrival)* · ⚠️ **`Gua Laumehe` — sources split on whether
+there is water in it at all.** ⭐ **Both are in because he asked for them and both
+are worth the walk, but "twelve waters" is twelve places, not twelve swims.**
+**Now stated in the document beside the count.**
+
+**`MUNA-YOUR-LIST.md` corrected throughout. 181 at 15+ · Sulawesi 52. No row
+changed.**
