@@ -1,6 +1,6 @@
 # Puncak Kars Masalili, Liang Metanduno and Liang Kabori
 
-**Bridge · zip lines · Metanduno · Kabori. 09:15 out, 16:15 back — exact.**
+**Bridge · flying fox · Metanduno · Kabori. 09:15 out, 16:15 back — exact.**
 ⭐ **CAVES CUT TO 50 + 40 AT PASS 287, because they are SHELTERS, not systems:**
 **Metanduno is 23 m deep behind a single 21 m dome entrance; Kabori is ~50 m deep
 with a 2–5 m ceiling.** 🔴 **There is nothing to explore — the time is looking at
@@ -34,15 +34,15 @@ the access is controlled.
 | **09:15 – 09:30** | **Hotel pickup in Raha.** 🔴 **No swim kit.** ⭐ **A TORCH EACH — the paintings are in the dark.** **2 L of water per person** |
 | **09:30 – 10:00** | **Drive hotel → `Puncak Kars Masalili`** *(30 min, your figure)* — ⭐ **grab the packed lunch on the way out of Raha** |
 
-## ⭐⭐ Morning: the bridge and both zip lines — 2 h 30
+## ⭐⭐ Morning: the bridge and the zip lines — split out
 
 | | |
 |---|---|
-| ⭐⭐ **10:00 – 12:30** | **`PUNCAK KARS MASALILI`** · ⭐ **open 24 h** |
-| | ⭐ **① THE SUSPENSION BRIDGE** — a wooden bridge joining two hills, **given as 36 m HIGH** *(other sources say the peaks are "setinggi hampir 40 meter" — it is high either way)*. **Cross it, and stand on BOTH summits** |
-| | ⭐⭐ **② THE FLYING FOX — BOTH LINES, 80 M AND 100 M.** 🔴 **Your find — the file did not have it.** ⭐ **Do both** |
-| | ⭐⭐ **This is the only thing on Muna that is an ACTIVITY rather than a water body or a wall** — ***"something to do when you get there rather than something to look at"*** **is the DNA's own test, and nothing else on the island passes it without being a swim** |
-| | ⚠️ **Fees charged separately, and the sources are 4–7 years old:** **entry ~Rp 5,000 pp · bridge Rp 10,000–25,000 pp · flying fox Rp 15,000–20,000 pp.** ⭐ **Ask on arrival — and ask whether the flying fox is still running** |
+| **10:00 – 10:15** | **Arrive `PUNCAK KARS MASALILI`, park, pay.** ⭐ **Open 24 h.** ⚠️ **Three separate fees, and the sources are 4–7 years old: entry ~Rp 5,000 pp · the bridge Rp 10,000–25,000 pp · the flying fox Rp 15,000–20,000 pp.** ⭐ **Ask on arrival whether the flying fox is still running — if it is not, the whole 2 h 30 collapses to about an hour** |
+| ⭐⭐ **10:15 – 11:30** | **① THE SUSPENSION BRIDGE AND BOTH SUMMITS — 75 min.** **A wooden bridge joining two hills, given as 36 m HIGH** *(other sources put the peaks at "setinggi hampir 40 meter" — it is high either way)*. ⭐ **Cross it, and spend time on BOTH tops, not just the crossing** |
+| ⭐⭐ **11:30 – 12:15** | **② THE FLYING FOX — BOTH LINES, 45 min.** 🔴 **Your find; the file did not have it.** ⭐ **TWO ROUTES: an 80-metre line and a 100-metre line. Do both.** **45 minutes covers harnessing, two runs, and walking back up between them — and absorbs a queue if there is one** |
+| | ⚠️ **I do not know where the lines launch from.** ⭐ **If they start from a summit, do the bridge first and zip DOWN — which is how this is ordered. If they launch from the bottom, swap these two blocks** |
+| ⭐ **12:15 – 12:30** | **Spare — 15 min.** ⭐ **A second run on whichever line was better, or photographs, or nothing.** **It is the only slack in the morning** |
 
 ## Midday: across to the caves
 
@@ -78,7 +78,9 @@ the access is controlled.
 | | |
 |---|---|
 | **Driving, all day** | ⭐ **75 min on your figures** — 30 + 15 + 30 *(mine were 40 + 20 + 25 = 85)* |
-| ⭐ **Bridge and zip lines** | **2 h 30** |
+| ⭐ **The bridge and both summits** | **75 min** |
+| ⭐ **The flying fox, both lines** | **45 min** |
+| **Tickets + spare** | **30 min** |
 | ⭐ **The caves, with their walks** | **2 h 05** *(was 3 h 20)* |
 | **Lunch** | **45 min** |
 | ⭐ **Finish** | ⭐ **16:15 — built forwards from 09:15 and it lands exactly, with no gaps** |

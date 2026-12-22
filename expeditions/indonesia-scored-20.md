@@ -21820,3 +21820,36 @@ still running** *(the sources are 4–7 years old)* · ⭐ **④ a torch each** 
 Kabori.**
 
 **181 at 15+ · Sulawesi 52. No row changed — no water in this day.**
+
+---
+
+## PASS 288 — ✅ BRIDGE AND FLYING FOX SPLIT INTO SEPARATE BLOCKS
+
+Zac: *"do the times of the bridge and zipline separate."*
+
+### ⭐ The morning, broken out of the single 2 h 30
+
+| | |
+|---|---|
+| **10:00 – 10:15** | **Arrive, park, pay.** ⚠️ **THREE separate fees: entry ~Rp 5,000 pp · bridge Rp 10,000–25,000 pp · flying fox Rp 15,000–20,000 pp** |
+| ⭐⭐ **10:15 – 11:30** | **① THE BRIDGE AND BOTH SUMMITS — 75 min.** ⭐ **Time on both tops, not just the crossing** |
+| ⭐⭐ **11:30 – 12:15** | **② THE FLYING FOX, BOTH LINES — 45 min.** **80 m and 100 m.** ⭐ **Covers harnessing, two runs and the walk back up between them, and absorbs a queue** |
+| ⭐ **12:15 – 12:30** | **Spare — the only slack in the morning** |
+
+**Verified: 16 timed blocks now, no gaps or overlaps, still landing exactly on
+16:15.**
+
+### ⚠️ Two things the split exposed
+
+| | |
+|---|---|
+| ⚠️ **I do not know where the zip lines launch from** | ⭐ **Ordered on the assumption they start from a summit — bridge first, then zip DOWN.** 🔴 **If they launch from the bottom, swap the two blocks** |
+| 🔴 **The whole morning depends on the flying fox existing** | **The sources are 4–7 years old.** ⭐ **If it has stopped running, 2 h 30 collapses to about an hour** — **so ask on arrival, and know the day has that much give in it** |
+
+> **218. Splitting a block into its parts shows you which part it rests on.**
+> ⭐ **"Bridge and zip lines, 2 h 30" hid the fact that 45 of the 150 minutes
+> depend on an attraction last reported in 2019–2022, and that the ORDER depends
+> on where the lines start.** 🔴 **Neither question is visible while it is one
+> block.**
+
+**181 at 15+ · Sulawesi 52. No row changed.**
