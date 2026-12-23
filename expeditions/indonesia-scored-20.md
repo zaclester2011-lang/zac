@@ -24156,3 +24156,57 @@ through-checking. Ask when booking.**
 > Batik being Lion Air Group is what makes this connection safe, and it had not
 > been noticed in two passes of building the leg.** ⭐ **When a journey changes
 > carrier, check the parent company first.**
+
+---
+
+## PASS 327 — ⭐⭐ HIS TRANSIT PLAN BEATS BOTH OF MINE
+
+Zac: *"go from inoli to via later ferry bau bau. stay night in bau bau. drive to
+airport. easy as pie."*
+
+🔴 **He is right and it is not close.** **Come off the Inoli hike and drive
+straight to the evening ferry instead of back to Kadena. There is no transit
+day at all.**
+
+| | |
+|---|---|
+| **16:35** | **Inoli hike-out ends at Desa Lalibo** |
+| **16:35 – 17:50** | **DRIVE Lalibo → Wamengkoli, ~70 km, ~75 min** ⭐ **it runs back east past Gu, so it passes his own hotel** |
+| **18:00 – 18:30** | ⛴ **Ferry → Baubau** *(evening sailings 17:30 · 18:00 · 20:00)* |
+| **~19:00** | 🏨 **Baubau** |
+| **06:30 – 07:40** | ✈ **`IW1305` → Makassar** · **10:15 → LUWUK 11:30** |
+
+### ⭐⭐ It wins on all three axes at once
+
+| | |
+|---|---|
+| **Two-day version** | 🔴 **loses a whole day getting to Baubau** |
+| **Charter version** | ⚠️ **bets £7 and the weather on a 2023 council minute, to catch the 08:40** |
+| ⭐⭐ **HIS** | **no extra day · no bet · and `IW1305` at 06:30, the flight that was impossible from Buton Tengah and is trivial from Baubau** |
+
+⭐ **And 06:30 is the better flight regardless: it makes the 10:15 Batik with
+2 h 35, where 08:40 only reaches a later one.**
+
+### 🔴 Three things flagged
+
+**① The cave day has NO contingency and now ends at a ferry.** ⭐ **The 20:00
+sailing is the backstop — a two-hour Inoli overrun still reaches Baubau by
+20:30.** ⭐ **Cheap mitigation offered: cut the Inoli pool 90 → 60 on this one day
+and the 17:30 is in hand too.**
+**② Lalibo → Wamengkoli finishes at dusk** *(sunset ~17:50)* **and the crossing
+is in the dark.**
+**③ The ferry schedule is 2022–23** — 🔴 **if the evening sailings have thinned
+this plan has no floor. Confirm on Ferizy before committing.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **304. A transit problem can sometimes be solved by not returning to base.**
+> **Three passes planned Buton Tengah → Luwuk as a journey that STARTS at the
+> hotel, because the cave day was written to end there.** ⭐ **The last stop of
+> the previous day was already 70 km in the right direction. Ask where the day
+> ENDS before planning the journey that follows it.**
+
+> **305. Compare a new plan against the ones it replaces on every axis, not the
+> one that prompted it.** **His idea was offered as a way to make the ferry
+> work; it also deletes a day AND removes the charter bet AND upgrades the
+> flight.** ⭐ **Say all of that — he only claimed the first.**
