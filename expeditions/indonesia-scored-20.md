@@ -24056,3 +24056,55 @@ ferry (07:00, 12:30) plus Kendari → UPG → Luwuk costs a day.**
 > **Both versions reach Luwuk at 11:30; the difference is an evening in a town
 > with a fortress against an evening at an airport.** ⭐ **An overnight is not
 > dead time unless you put it somewhere dead.**
+
+---
+
+## PASS 326 — ⭐⭐ THE SPEEDBOAT CAN BE CHARTERED, AND IT MAKES THE TRANSIT ONE DAY
+
+Zac: *"i found an 8:40 flight. 20 mins from ferry port to airport."*
+
+### 🔴 First, his 20 minutes makes the SCHEDULED ferry worse
+
+**07:30 ferry → Baubau 08:00 → Betoambari 08:20 → `IW1309` at 08:40 = TWENTY
+MINUTES.** 🔴 **Indonesian domestic check-in closes 30–45 min out. It is already
+shut.** ⭐ **My figure was 15 min and I had the gap at 25; his is the better
+number and it makes the gap SMALLER.** **The scheduled ferry cannot make that
+flight.**
+
+### ⭐⭐ But the charter does
+
+> ***"Carter siang hari Rp150 ribu, malam hari Rp200 ribu"*** — **Buton Tengah
+> DPRD and local government tariff, February 2023.**
+
+⭐⭐ **About £7, and a charter means the DEPARTURE TIME IS YOURS — which was the
+entire problem, since the first scheduled sailing is 07:30.**
+
+**~06:15 leave Kadena · ~06:45 Wamengkoli · ~07:05 Baubau · ~07:25 Betoambari ·
+`IW1309` 08:40 → Makassar 09:45** ⭐ **1 h 15 spare** 🔴 **NOT the 10:15 Batik —
+a 30-minute connection is not a bag transfer** ⭐ **take the next of Batik's five
+daily → LUWUK early-to-mid afternoon, SAME DAY.**
+
+### 🔴 What it bets on
+
+**That the charter can be booked a day ahead** *(the tariff is a council
+decision, not a timetable — ask Kadena, they are a dive resort)* · ⚠️ **the
+weather** *("dermaga dapat terhenti saat musim badai karena ombak")* ·
+⚠️ **the speedboat crossing time, which no source gives** · ⚠️ **`IW1309`
+itself.**
+
+⭐⭐ **And the downside is soft: if any of it slips he is in Baubau by
+mid-morning, which is the two-day plan one day later — not a lost day, the same
+plan.** **Both versions kept in the file.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **302. A correction can make his own case worse and still be the right
+> number.** **His 20 minutes shrank the gap I had already called too tight.**
+> ⭐ **Take the better figure, say what it does, and then go looking for what
+> rescues the idea — the idea was good, the vehicle was wrong.**
+
+> **303. When a schedule blocks a plan, ask whether the vehicle can be
+> chartered.** **Every pass treated the 07:30 first sailing as a wall, because
+> published timetables look like physics.** ⭐ **A £7 charter moves the
+> departure time to wherever you want it, and that was in a 2023 council minute
+> the whole time.**

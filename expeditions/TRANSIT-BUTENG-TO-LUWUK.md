@@ -1,26 +1,71 @@
 # TRANSIT — Buton Tengah → Luwuk
 
-🔴 **IT DOES NOT FIT IN ONE DAY, AND IT IS THE FERRY THAT BREAKS IT.**
-⭐⭐ **Two days: an easy afternoon in Baubau, then an early flight. You reach
-Luwuk at 11:30 with the afternoon free.**
+⭐⭐ **IT CAN BE DONE IN ONE DAY — but ONLY by chartering a speedboat.**
+🔴 **On the scheduled ferry it cannot, and your 20-minute transfer makes that
+version worse, not better.**
 
 ---
 
-## 🔴 WHY ONE DAY FAILS
+# 🔴 FIRST, THE CORRECTION
+
+**You found `IW1309` at 08:40 and gave me 20 minutes from the port. Here is what
+20 minutes does to the SCHEDULED ferry:**
 
 | | |
 |---|---|
-| **First ferry out of Wamengkoli** | **07:30** → **Baubau ~08:00** → **airport ~08:15** |
-| 🔴 **IW1309 departs 08:40** | **25 minutes to check in. Not viable** |
-| ✅ **IW1307 12:50 → Makassar 14:00** | **Comfortable…** |
-| 🔴 **…but the LAST Makassar → Luwuk is ~13:05** | **Gone. You would sleep in Makassar** |
+| **07:30** | First scheduled ferry leaves Wamengkoli |
+| **08:00** | Baubau port *(~30 min crossing)* |
+| **08:20** | Betoambari *(+ your 20 min)* |
+| 🔴 **08:40** | **`IW1309` departs — TWENTY MINUTES.** **Indonesian domestic check-in closes 30–45 min before departure. It is already shut when you walk in** |
 
-⭐⭐ **So the choice is not "one day or two". It is: sleep in MAKASSAR, or sleep
-in BAUBAU.** 🔴 **Both reach Luwuk at the same time next morning — and Baubau is
-a town with the largest fortress in the world in it, rather than an airport
-hotel.**
+⭐ **My earlier figure was 15 minutes and I had it at 25. Yours is the better
+number and it makes the gap smaller.** 🔴 **The scheduled ferry cannot make that
+flight.**
 
 ---
+
+# ⭐⭐ BUT THE SPEEDBOAT CAN BE CHARTERED — AND THAT CHANGES EVERYTHING
+
+> ***"Carter siang hari Rp150 ribu, malam hari Rp200 ribu."***
+> — **Buton Tengah DPRD and local government tariff, February 2023**
+
+⭐⭐ **Rp 150,000 is about £7. A charter means YOU set the departure time, and
+the whole problem was that the first scheduled sailing is 07:30.**
+
+| | |
+|---|---|
+| **~06:15** | **Leave Kadena** |
+| **~06:45** | **Wamengkoli — chartered speedboat waiting** |
+| **~07:05** | **Baubau port.** ⭐ **A speedboat is faster than the 30-minute ferry** |
+| **~07:25** | **Betoambari** *(+ your 20 min)* |
+| ⭐ **08:40 – 09:45** | ✈ **`IW1309` BAUBAU → MAKASSAR.** ⭐ **1 h 15 spare at the airport. Comfortable** |
+| ⚠️ **NOT the 10:15 Batik** | 🔴 **Only a 30-minute connection — not enough for a bag transfer** |
+| ⭐ **~11:00–13:05** | ✈ **BATIK MAKASSAR → LUWUK.** **Five daily; take the first one after 10:45** |
+| ⭐ **Early–mid afternoon** | **LUWUK. Same day** |
+
+🔴 **The regular speedboat is Rp 15,000 and capped at 13 passengers — but it has
+NO PUBLISHED SCHEDULE.** ⭐ **Charter is what buys the time, not the fare.**
+
+---
+
+## 🔴 WHAT THIS BETS ON
+
+| | |
+|---|---|
+| 🔴 **The charter exists and can be booked a day ahead** | **The tariff is a 2023 council decision, not a timetable.** ⭐ **Ask at Kadena reception — they are a dive resort 25 km from the port** |
+| ⚠️ **Weather** | ***"Dermaga dapat terhenti saat musim badai karena ombak"* — the speedboat dock stops in rough weather.** ⭐ **The ferry is the fallback, and it means the two-day version** |
+| ⚠️ **The speedboat crossing time** | **No source gives it. 20 min is an estimate from "faster than the 30-minute ferry"** |
+| ⚠️ **`IW1309` itself** | **Aggregator data. Wings Air postponed `IW1306` in Oct 2026 for maintenance** |
+
+⭐⭐ **IF ANY OF IT SLIPS you are in Baubau by mid-morning with the whole day
+gone — so the two-day plan below is not a fallback you lose, it is the same
+plan one day later.**
+
+---
+
+# ⭐ THE SAFE VERSION — TWO DAYS
+
+⭐ **Unchanged, and still the right call if the charter cannot be arranged, the weather is up, or you would rather not run a trip on a 2023 council minute.**
 
 # ⭐⭐ DAY A — BUTON TENGAH → BAUBAU
 
