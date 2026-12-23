@@ -24290,3 +24290,64 @@ in the day."*
 > were right; the three figures that every edit touched were all wrong.** ⭐
 > **When auditing a stale summary, check the rows the recent passes moved —
 > not the ones that look suspicious.**
+
+---
+
+## PASS 330 — 🔴🔴 THE MORNING PLAN MISSED THE FLIGHT BY FIVE MINUTES
+
+Zac: *"how early for baubau airport the next day."*
+
+🔴🔴 **He asked a scheduling question and the answer is that the schedule was
+broken.** `TRANSIT-BUTENG-TO-LUWUK.md` said **hotel at ~05:45** with his
+20-minute transfer, which is **06:05 at the desk.** ⭐ **Lion Air Group shuts the
+domestic check-in counter 30 minutes before departure — 06:00 for the
+06:30 — so the plan arrived five minutes after the counter closed.**
+
+| | | |
+|---|---|---|
+| **Counter closes** | ⭐ **06:00** | **Lion Air / Wings Air press release; Kompas rules guide, May 2022 — 30 min domestic, 45 international** |
+| **Gate closes** | **06:20** | **10 min before departure, Lion Air's own statement** |
+| ⚠️ **Terminal opens** | **05:30** | 🔴 **Third-party listing only. Facebook says "always open"; the official site says nothing** |
+
+🔴 **The two official sources contradict each other.** **Both the airline and
+the airport's own site say arrive two hours early — 04:30 — and the terminal is
+reportedly shut until 05:30.** ⭐ **The real window is 05:30 → 06:00. Thirty
+minutes, and it is the entire margin.**
+
+⭐⭐ **Answer: leave the hotel at 05:00, be there by 05:20.** **First in a queue
+that cannot form before you arrive, 40 minutes against the counter.** ⭐ **One
+phone call settles it: `0402-2823675`, Betoambari via Kemenhub — what time does
+the terminal open, and what time does the Wings counter open.** 🔴 **If the
+answer is later than 05:45, the night before needs a hotel beside the airport.**
+
+### ⭐ Two by-products, both upgrades
+
+**① `IW1305` 06:30 is now corroborated by NEWS.** **RRI: *"Wings Air berangkat
+pukul 06.30 WITA dari Baubau menuju Makassar."*** ⭐ **The flight the entire
+plan rests on was the thinnest evidence in the file and is now among the
+best-sourced.**
+
+**② There may be a second carrier in the slot.** ⚠️ **Baubau Post, 24 Sept
+2026: Super Air Jet returns to Makassar–Baubau from 1 Oct 2026, departing
+Baubau 06:30, fares targeted under Rp 1 juta.** 🔴 **Aggregators put Super Air
+Jet at 10:05 instead.** ⭐ **Left unresolved on purpose — it is upside, not a
+dependency.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **310. A question about a margin is a reason to check the cutoff.** **He asked
+> how early to leave; nobody had ever looked up when the counter shuts.** ⭐
+> **"How much buffer" cannot be answered without the hard deadline, and the
+> plan had been written against the DEPARTURE time, which is not a deadline
+> anyone enforces.**
+
+> **311. Two official sources that cannot both be obeyed are the finding.**
+> **"Arrive two hours early" and "opens at 05:30" are incompatible for a 06:30
+> departure.** ⭐ **Do not average them or pick the kinder one — say they
+> conflict, work out the window they leave, and name the phone call that
+> settles it.**
+
+> **312. Chasing one figure re-sourced another.** **Looking up the check-in rule
+> turned up RRI confirming the 06:30 flight — the weakest load-bearing fact in
+> the transit plan, corroborated by accident.** ⭐ **Rule 230's shape: the
+> search you ran for one thing is the cheapest audit of its neighbours.**
