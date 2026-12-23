@@ -23995,3 +23995,64 @@ names the count.**
 > Lohia file and did not fire on the Lohia file.** ⭐ **Rule 82 said a check that
 > validates a value does not notice its absence; this adds the blunter version —
 > **run the new assertion against the known-bad input before committing it.**
+
+---
+
+## PASS 325 — 🔴 BUTON TENGAH → LUWUK DOES NOT FIT IN ONE DAY
+
+Zac: *"im ready for transit day."*
+
+📁 **`expeditions/TRANSIT-BUTENG-TO-LUWUK.md`**
+
+### 🔴 The ferry breaks it
+
+| | |
+|---|---|
+| **First sailing Wamengkoli → Baubau** | **07:30** → Baubau ~08:00 → airport ~08:15 |
+| 🔴 **`IW1309` departs 08:40** | **25 minutes to check in. Not viable** |
+| ✅ **`IW1307` 12:50 → Makassar 14:00** | comfortable… |
+| 🔴 **…last Makassar → Luwuk is ~13:05** | **gone** |
+
+⭐⭐ **So the question is not one day or two. It is: sleep in MAKASSAR or sleep in
+BAUBAU — both reach Luwuk at 11:30 the next morning.** ⭐ **Baubau wins: a town
+with `Benteng Keraton Wolio` in it against an airport hotel, and the airport is
+15 minutes from the centre so the 06:30 flight is easy from there.**
+
+### ⭐ The schedules found
+
+**FERRY Waara/Wamengkoli → Baubau: 07:30, 09:30, 11:30, 13:30, 14:30, 15:30,
+16:30, 17:30, 18:00, 20:00** *(~30 min, 20 km, Rp 9,000–11,000 pedestrian)*.
+**Return from Baubau: 06:30, 08:30, 10:30, 12:30, 14:30 … 19:00.** ⭐ **A
+SPEEDBOAT also runs it at Rp 15,000.** ⚠️ **All 2022–23 — confirm on Ferizy.**
+
+**FLY `IW1305` 06:30–07:40 · `IW1309` 08:40–09:45 · `IW1307` 12:50–14:00**
+*(one source says a last at 16:40)*. **Makassar → Luwuk: AirAsia 09:30–10:45
+since 7 Mar 2026; Batik "five times daily", earliest 10:15–11:30, last
+~13:05–14:25.**
+
+🔴 **Betoambari has ONE non-stop destination: MAKASSAR.** **Nothing reaches
+Luwuk without routing through UPG.**
+
+### ⭐ The plan
+
+**DAY A** — **morning free at Kadena** *(`Gua Kotaeono` is 1.6 km on foot, or
+`Gua Bidadari` at NOON for the light shaft missed at 07:45)* · **11:30 ferry** ·
+**afternoon at `Benteng Keraton Wolio`** · 🏨 **Baubau.**
+**DAY B** — **`IW1305` 06:30 → UPG 07:40 · Batik 10:15 → LUWUK 11:30**, afternoon
+free.
+
+⭐ **Three fallbacks written in: a later ferry costs nothing · `IW1309` loses the
+morning not the day · and if Betoambari is weathered in, the Baubau–Kendari fast
+ferry (07:00, 12:30) plus Kendari → UPG → Luwuk costs a day.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **300. Test the chain at its earliest link, not its longest.** **The flights
+> connect comfortably and the drive is half an hour — and the whole day fails on
+> a 07:30 ferry.** ⭐ **A transit day is decided by the FIRST departure of the
+> day, because everything after it is a connection to something already moving.**
+
+> **301. When a journey will not fit, the real question is WHERE YOU SLEEP.**
+> **Both versions reach Luwuk at 11:30; the difference is an evening in a town
+> with a fortress against an evening at an airport.** ⭐ **An overnight is not
+> dead time unless you put it somewhere dead.**
