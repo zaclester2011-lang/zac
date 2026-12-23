@@ -24351,3 +24351,69 @@ dependency.**
 > turned up RRI confirming the 06:30 flight — the weakest load-bearing fact in
 > the transit plan, corroborated by accident.** ⭐ **Rule 230's shape: the
 > search you ran for one thing is the cheapest audit of its neighbours.**
+
+---
+
+## PASS 331 — 🔴 THE 08:40 BUYS A LIE-IN AND SELLS THE AFTERNOON
+
+Zac: *"8:40 departure."*
+
+⭐ **Costed it properly instead of just rescheduling the morning, and the
+connection is the story.**
+
+| | ⭐ **A — `IW1305` 06:30** | **B — `IW1309` 08:40** |
+|---|---|---|
+| Makassar | **07:40** | **09:45** |
+| Connection to Batik 10:15 | ⭐ **2 h 35** | 🔴 **30 min — below the 45-min UPG domestic minimum** |
+| Realistic onward | **Batik 10:15** | **Batik 13:10** |
+| ⭐ **LUWUK** | ⭐⭐ **11:30** | 🔴 **14:25** |
+| Hotel | **05:00** | ⭐ **06:45** |
+| Betoambari margin | 🔴 **30 min** | ⭐⭐ **2 h 40** |
+| Flight evidence | ⭐ **RRI, news** | ⚠️ **Aggregator only** |
+
+🔴 **1 h 45 of sleep for 2 h 55 of Luwuk, and 3 h 25 of it sat in Hasanuddin.**
+⭐ **The Makassar → Luwuk board is a four-hour window — first 10:15, last 13:10
+— so landing at 09:45 lands on the wrong side of the useful end of it.**
+
+### ⭐ The instinct is still defensible, and the file had not noticed why
+
+🔴 **The 06:30 has a THIRTY-MINUTE total window at Betoambari** *(terminal
+reportedly opens 05:30, counter shuts 06:00)* — ⭐ **the tightest point in the
+whole trip, tighter than any ferry and tighter than the Inoli hike.** **The
+08:40 has 2 h 40, and it is already the file's named fallback if `IW1305` is
+cancelled.** ⭐ **So B is not "the lazy option" — it is the robust one, and A is
+the fast one.**
+
+### ⭐⭐ One search decides it
+
+**Wings Air and Batik Air Indonesia are both LION AIR GROUP.** ⭐ **If the group
+sells `IW1309` + Batik 10:15 as a single booking, the 30 minutes is legal by
+their own rules, bags go through, and a late inbound is their problem — and then
+B beats A outright: Luwuk 11:30 AND the lie-in.** 🔴 **If it is not bookable as
+one ticket, the 08:40 means 14:25.**
+
+⭐ **Held the 06:30 as the plan, wrote the 08:40 morning in full, and made the
+Betoambari phone call the decider: if the terminal opens later than 05:45, the
+06:30 is not flyable and the choice disappears.**
+
+⚠️ **AirAsia's arrival corrected to "inferred":** the source gives *departures*
+from each end *(UPG 09:30, LUW 11:15)*, so 10:45 is a ~1 h 15 sector plus a
+30-minute turn, not a published figure.
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **313. A changed departure is a changed arrival somewhere else.** **He named a
+> flight; the thing that moved was Luwuk.** ⭐ **Before rescheduling a morning
+> around a new departure, re-run every connection downstream of it — the cost of
+> a later flight is almost never paid in the morning.**
+
+> **314. When two options differ on robustness and speed, say which is which.**
+> **The 06:30 is the fast one and the 08:40 is the safe one, and the file had
+> been treating the 06:30 as simply better because it arrives earlier.** ⭐ **A
+> 30-minute window at a regional terminal is a real cost and it belongs in the
+> comparison, not in a footnote.**
+
+> **315. Two legs of the same airline group may be one ticket.** **Wings and
+> Batik are both Lion Air Group, so a connection that looks illegal on a clock
+> may be legal on a booking.** ⭐ **Check whether the carrier sells it before
+> ruling it out — the airline's own minimum beats a third-party MCT figure.**

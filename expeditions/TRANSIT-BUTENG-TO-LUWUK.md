@@ -62,6 +62,73 @@ margin.**
 that cannot form before you arrive, and it leaves 40 minutes against a counter
 that shuts at 06:00.**
 
+## 🔴🔴 THE 08:40 — WHAT IT ACTUALLY COSTS
+
+**`IW1309` 08:40 → Makassar 09:45.** ⭐ **The morning becomes civilised. The
+connection does not survive it.**
+
+### The Makassar → Luwuk board, as found
+
+| | | |
+|---|---|---|
+| **AirAsia** | **09:30 → 10:45** | ⚠️ *arrival inferred — the source gives departure times from each end, 09:30 out of UPG and 11:15 out of LUW* |
+| ⭐ **Batik** | **10:15 → 11:30** | |
+| **Batik** | **13:10 → 14:25** | 🔴 **The next one. There is nothing between** |
+
+🔴 **Flightconnections: first departure 10:15, last 13:10. The whole Luwuk board
+is a four-hour window in the middle of the day, and the 08:40 lands you on the
+wrong side of the useful end of it.**
+
+### The two options, side by side
+
+| | ⭐ **A — `IW1305` 06:30** | **B — `IW1309` 08:40** |
+|---|---|---|
+| Makassar | **07:40** | **09:45** |
+| Connection | ⭐ **2 h 35** to the 10:15 | 🔴 **30 min to the 10:15 — below the 45-min UPG domestic minimum** |
+| Realistic onward | **Batik 10:15** | **Batik 13:10** |
+| ⭐ **LUWUK** | ⭐⭐ **11:30 — whole afternoon** | 🔴 **14:25 — afternoon gone** |
+| Leave the hotel | **05:00** | ⭐ **06:45** |
+| ⭐ **Margin at Betoambari** | 🔴 **30 min** *(opens 05:30, counter shuts 06:00)* | ⭐⭐ **2 h 40** *(counter shuts 08:10)* |
+| Evidence on the flight | ⭐ **RRI — news** | ⚠️ **Aggregator only** |
+
+🔴 **The trade, stated bluntly: 1 h 45 of sleep for 2 h 55 of Luwuk — and
+3 h 25 of it is spent sitting in Hasanuddin, not in bed.** ⭐ **You do not get
+that time back anywhere.**
+
+### ⭐ But the instinct is not wrong, and here is why
+
+🔴 **The 06:30 has a THIRTY-MINUTE total window at Betoambari.** **If the
+terminal really opens at 05:30 and the counter really shuts at 06:00, that is
+the single tightest point in the entire trip** — tighter than any ferry, tighter
+than the Inoli hike. ⭐ **The 08:40 has 2 h 40. It is the robust flight, and it
+is the fallback the file already named if `IW1305` is cancelled.**
+
+### ⭐⭐ THE ONE THING THAT DECIDES IT
+
+🔴 **Wings Air and Batik Air Indonesia are BOTH Lion Air Group.** ⭐ **So search
+`BUW → LUW` as a single booking on the Lion Air Group engine and see what it
+offers:**
+
+| | |
+|---|---|
+| ⭐⭐ **If it sells `IW1309` 08:40 + Batik 10:15 as ONE ticket** | **The 30 minutes is legal by the airline's own rules, bags go through, and a late inbound is their problem.** ⭐ **Then B is strictly better than A — Luwuk 11:30 AND the lie-in** |
+| 🔴 **If it does not** | **The connection is not bookable, and the 08:40 means Luwuk at 14:25** |
+
+⭐ **Recommendation: hold the 06:30, make the phone call, and keep the 08:40 as
+the named fallback.** 🔴 **If Betoambari says the terminal opens later than
+05:45, the 06:30 is not flyable at all and the 08:40 stops being a choice.**
+
+### ⭐ The 08:40 morning, if it is taken
+
+| | |
+|---|---|
+| **06:15** | **Up** |
+| ⭐ **06:45** | **Leave the hotel** |
+| **~07:05** | **Betoambari** |
+| **08:10** | **Counter closes** |
+| **08:30** | **Gate closes** |
+| ⭐ **08:40 – 09:45** | ✈ **`IW1309` BAUBAU → MAKASSAR** |
+
 ### ⭐ The one phone call worth making
 
 **`0402-2823675`** — Betoambari, via Kemenhub. **Ask two things: what time the
