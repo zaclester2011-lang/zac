@@ -24210,3 +24210,40 @@ this plan has no floor. Confirm on Ferizy before committing.**
 > one that prompted it.** **His idea was offered as a way to make the ferry
 > work; it also deletes a day AND removes the charter bet AND upgrades the
 > flight.** ⭐ **Say all of that — he only claimed the first.**
+
+---
+
+## PASS 328 — ⭐ THE CAVE DAY IS THE TRANSIT DAY. POOL CUT TO 60, 18:00 FERRY.
+
+Zac: *"yes six o clock ferry."*
+
+⭐⭐ **The Inoli pool goes 90 → 60, and the thirty becomes BUFFER AT THE PORT
+rather than an earlier sailing.** ⭐ **That is the right use of it: it protects
+the 18:00 instead of chasing the 17:30.**
+
+| | |
+|---|---|
+| **14:05 – 15:05** | `GUA INOLI` — **60 min at the pool** |
+| **15:25 – 16:05** | hike out |
+| 🔴 **16:05 – 17:20** | **DRIVE Lalibo → WAMENGKOLI** *(~70 km, ~75 min)* |
+| ⭐⭐ **17:20** | **WAMENGKOLI — 40 minutes before the ferry, and the 17:30 in hand if the day ran clean** |
+| **18:00 – 18:30** | ⛴ **FERRY → BAUBAU** ⚠️ *(sunset ~17:50 — the crossing is after dark)* |
+| **19:00** | 🏨 **BAUBAU** |
+
+🔴 **`BUTENG-CAVES-DAY.md` rewritten: it no longer returns to Kadena.** **Check
+out in the morning, bags in the car all day.** **25 rows, no gaps** *(the
+17:20 → 18:00 wait is the deliberate buffer)*.
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **306. Spend slack on protecting a fixed departure, not on reaching an earlier
+> one.** **Thirty minutes could have bought the 17:30 sailing; as buffer on the
+> 18:00 it covers a late hike, a slow road and a dusk drive.** ⭐ **An earlier
+> connection you only just make is not slack, it is the same risk half an hour
+> sooner.**
+
+> **307. A day that ends somewhere new is a different document.** **The cave day
+> said "KADENA 17:20" for five passes while the plan around it had already
+> changed to ending in Baubau.** ⭐ **When the route changes where a day FINISHES,
+> rewrite the day — do not leave the old ending in and describe the new one
+> elsewhere.**

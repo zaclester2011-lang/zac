@@ -1,6 +1,6 @@
 # Buton Tengah from Kadena — checked
 
-**06:45 out, 17:20 back — exact.** 🔴 **Start moved ten minutes earlier: Bidadari's walk is 10 min each way, not 5.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
+**06:45 out — and it does NOT come back to Kadena.** 🔴 **THIS IS ALSO THE TRANSIT DAY: it ends on the 18:00 ferry to Baubau.** ⭐ **See `TRANSIT-BUTENG-TO-LUWUK.md`.** ⭐ **Bidadari → Laumehe → Maobu → Inoli.**
 
 🏨 **`Kadena Glamping Dive Resort`, Jalan Poros Lombe, Desa Kamama / Wakea Kea,
 KECAMATAN GU.** ⭐ **`Gua Kotaeono` is 1.6 km away — walk to it before breakfast.**
@@ -89,7 +89,7 @@ MAOBU`, for `Maobu Besar`.**
 | **`BIDADARI`** | 🔴 **10** *(**100–250 m of rocky descending track**, no steps)* | ⭐ **40** *(small 2 m pool, back of a dead-end cave)* | 🔴 **10** | **60** |
 | **`LAUMEHE`** | **10** *(70 m of climb; 83 steps up, 73 down)* | ⭐ **70** — ⭐⭐ **costed: 5 brief + 15 in + 15 rock art + 15 pool + 15 out = 65** | **10** | **90** |
 | ⭐ **`MAOBU`** | **3** *(roadside)* | ⭐ **50** *(**30** for the pool + **20 for `Maobu Besar`**)* | **2** | **55** |
-| ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐⭐ **130** — **20 down · 90 AT THE POOL · 20 up** | 🔴 **40** | ⭐ **210** |
+| ⭐⭐ **`INOLI`** | 🔴 **40** *(2 km rainforest)* | ⭐ **100** — **20 down · 60 AT THE POOL · 20 up** | 🔴 **40** | **180** |
 
 ---
 
@@ -97,7 +97,7 @@ MAOBU`, for `Maobu Besar`.**
 
 | | |
 |---|---|
-| **06:45 – 07:00** | **Pickup at Kadena.** ⭐ **A TORCH EACH.** **Swim kit, towels, 3 L each, gloves for Inoli** |
+| **06:45 – 07:00** | 🔴 **CHECK OUT OF KADENA — bags in the car all day.** ⭐ **A TORCH EACH.** **Swim kit, towels, 3 L each, gloves for Inoli** |
 | **07:00 – 07:15** | **Minimart in Lombe or Labungkari** *(4 km)*. **Packed lunches — no food out west** |
 | **07:15 – 07:35** | **DRIVE → `Gua Bidadari`, Desa Wadiabero** *(20 min)* |
 
@@ -147,13 +147,16 @@ MAOBU`, for `Maobu Besar`.**
 |---|---|
 | 🔴 **13:05 – 13:45** | 🚶 **HIKE IN — 40 min. ~2 km of rainforest** |
 | **13:45 – 14:05** | 🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope** |
-| ⭐⭐ **14:05 – 15:35** | **`GUA INOLI` 16.5 — 90 MIN AT THE POOL.** ***"Gua terluas"* — the widest cave. *"An extremely blue pool"*, *"pristine and mostly untouched"*, *"even more blue"* than Koo** |
+| ⭐⭐ **14:05 – 15:05** | **`GUA INOLI` 16.5 — SIXTY MIN AT THE POOL.** 🔴 **CUT FROM 90 BECAUSE THE DAY NOW ENDS AT A FERRY.** ⭐ **The thirty becomes BUFFER at Wamengkoli, not an earlier sailing** ***"Gua terluas"* — the widest cave. *"An extremely blue pool"*, *"pristine and mostly untouched"*, *"even more blue"* than Koo** |
 | | 🔴 **ASK ABOUT CROCODILES BEFORE ANYONE GETS IN — Danau Fotu's own subdistrict** |
-| **15:35 – 15:55** | 🚶 **BACK UP — 20 min** |
-| **15:55 – 16:35** | 🚶 **HIKE OUT — 40 min** |
+| **15:05 – 15:25** | 🚶 **BACK UP — 20 min** |
+| **15:25 – 16:05** | 🚶 **HIKE OUT — 40 min** |
 | | ⚠️ **ASK IN LALIBO BEFORE SETTING OFF: is it open, and is there a rope?** **The village was still petitioning for road access in 2022** |
-| **16:35 – 17:20** | **DRIVE Lalibo → Kadena** *(**45 min, your figure**)* |
-| ⭐ **17:20** | **KADENA.** **30 minutes before sunset.** 🔴 **A 17:20 finish spends the 15 again — no float left** |
+| 🔴 **16:05 – 17:20** | **DRIVE Lalibo → WAMENGKOLI** *(~70 km, ~75 min — it runs back east past Gu, so you pass Kadena on the way)* |
+| ⭐ **17:20** | **WAMENGKOLI.** ⭐⭐ **40 minutes before the 18:00 ferry — and the 17:30 in hand if everything ran clean** |
+| ⭐ **18:00 – 18:30** | ⛴ **FERRY → BAUBAU.** ⚠️ **Sunset ~17:50, so the crossing is after dark** |
+| **18:30 – 19:00** | **Baubau port → hotel** |
+| ⭐ **19:00** | 🏨 **BAUBAU.** **Dinner in town. Betoambari is 20 min away for the 06:30 flight** |
 
 ---
 
@@ -161,12 +164,12 @@ MAOBU`, for `Maobu Besar`.**
 
 | | |
 |---|---:|
-| ⭐ **At the water / in the caves** | ⭐ **3 h 50** |
+| ⭐ **At the water / in the caves** | ⭐ **3 h 20** |
 | **Walking to and from them** | **2 h 05** |
 | **Driving** | **2 h 25** |
 | **Lunch** | **45 min** |
 | **Pickup and minimart** | **30 min** |
-| ⭐ **Total** | ⭐ **10 h 35 · 06:45 → 17:20 · 22 blocks, no gaps** · ⭐ **+15 float** |
+| ⭐ **Total** | ⭐ **06:45 → Wamengkoli 17:20 → BAUBAU 18:30 · 25 rows, no gaps** |
 
 ## 🔴 The margin, honestly
 
