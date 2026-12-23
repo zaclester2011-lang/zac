@@ -24108,3 +24108,51 @@ plan.** **Both versions kept in the file.**
 > published timetables look like physics.** ⭐ **A £7 charter moves the
 > departure time to wherever you want it, and that was in a 2023 council minute
 > the whole time.**
+
+---
+
+## PASS 327 — ⭐ "HOW EARLY AT MAKASSAR" — THE TICKET MATTERS MORE THAN THE NUMBER
+
+Zac: *"how early do we need to be at makassar airort."*
+
+### ⭐ Hasanuddin, the hard numbers
+
+**Counter check-in CLOSES 30 min before departure · desks OPEN 2 h before · the
+airport advises arriving 2 h before · Batik online check-in closes 45 min out.**
+
+### ⭐⭐ But his is a CONNECTION, and the answer is the ticket
+
+🔴 **Wings Air and Batik Air are BOTH LION AIR GROUP.** ⭐ **Lion's own baggage
+policy covers *"connecting flights or transits"* across Lion, Batik and Wings,
+taking the largest allowance across sectors — so group ticketing exists.**
+
+| | ONE Lion Group ticket | 🔴 TWO bookings |
+|---|---|---|
+| Bags | ⭐ check through BUW → LUW | 🔴 collect, exit, re-check |
+| You stay | ⭐ airside | 🔴 landside and back through security |
+| Minimum needed | ⭐ ~60 min | 🔴 **90 min** *(counter shuts at 30)* |
+| If `IW1309` is late | ⭐⭐ **their problem — rebooked** | 🔴🔴 **his problem — new ticket** |
+
+⭐⭐ **Book it as ONE TICKET. Worth more than any buffer.**
+
+🔴 **Either way, not the 10:15 Batik — `IW1309` lands 09:45 and thirty minutes
+leaves nothing, with the next Luwuk flight hours out.** ⚠️ **A forum report has a
+25-minute Wings → Lion transfer at Ambon, so the group does run them tight, but
+that is not a plan.** ⭐ **The next of Batik's five daily still lands Luwuk the
+same afternoon.**
+
+⚠️ **No official Lion Group MCT for Makassar found; nothing confirms automatic
+through-checking. Ask when booking.**
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **304. "How much buffer" is usually the wrong question — "whose problem is the
+> delay" is the right one.** **Sixty minutes on one ticket beats three hours on
+> two, because on one ticket a missed connection is rebooked and on two it is
+> repurchased.** ⭐ **Check whether the legs can be sold as one itinerary before
+> optimising the gap between them.**
+
+> **305. Two airlines in one group is a routing fact, not trivia.** **Wings and
+> Batik being Lion Air Group is what makes this connection safe, and it had not
+> been noticed in two passes of building the leg.** ⭐ **When a journey changes
+> carrier, check the parent company first.**

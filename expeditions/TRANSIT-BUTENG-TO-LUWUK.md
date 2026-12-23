@@ -48,6 +48,52 @@ NO PUBLISHED SCHEDULE.** ⭐ **Charter is what buys the time, not the fare.**
 
 ---
 
+## ⭐⭐ HOW EARLY AT MAKASSAR — AND THE ANSWER IS "BOOK IT AS ONE TICKET"
+
+### ⭐ The hard numbers for Hasanuddin (UPG)
+
+| | |
+|---|---|
+| 🔴 **Counter check-in CLOSES** | **30 minutes before departure** |
+| **Check-in desks OPEN** | **2 hours before departure** |
+| **The airport's own advice** | **arrive 2 hours before** |
+| **Batik online check-in closes** | **45 minutes before** |
+
+### ⭐⭐ But for YOUR connection the number is not the point — the TICKET is
+
+🔴 **Wings Air and Batik Air are BOTH LION AIR GROUP.** ⭐ **Lion's own baggage
+policy explicitly covers *"connecting flights or transits"* across Lion, Batik
+and Wings, taking the largest allowance across the sectors — so the group
+ticketing exists.**
+
+| | **ONE Lion Group ticket** | 🔴 **TWO separate bookings** |
+|---|---|---|
+| **Bags** | ⭐ **should check through BUW → LUW** | 🔴 **collect, exit, re-check** |
+| **You stay** | ⭐ **airside** | 🔴 **landside and back through security** |
+| **Minimum you need** | ⭐ **~60 min is workable** | 🔴 **90 min MINIMUM** *(the counter shuts 30 min out)* |
+| **If `IW1309` is late** | ⭐⭐ **THEIR problem — they rebook you** | 🔴🔴 **YOUR problem — you buy a new ticket** |
+
+⭐⭐ **BOOK IT AS ONE TICKET. That is worth more than any amount of buffer.**
+
+### 🔴 Either way, do NOT take the 10:15 Batik
+
+**`IW1309` lands 09:45. The 10:15 is a THIRTY-MINUTE connection.** ⚠️ **Lion
+Group does run connections that tight — a forum report has a 25-minute Wings →
+Lion transfer at Ambon — but it leaves you nothing, and the next Luwuk flight is
+hours away.** ⭐ **Take the next of Batik's five daily. You still land in Luwuk
+the same afternoon.**
+
+⚠️ **No official Lion Group minimum connecting time for Makassar was found, and
+nothing confirms bags check through automatically.** 🔴 **Ask when you book.**
+
+### ⭐ And if you are ever STARTING at Makassar
+
+**Two hours, per the airport.** ⭐ **Ninety minutes is genuinely fine for a
+domestic flight with bags.** 🔴 **Never less than 45 — the counter is shut at 30
+and online check-in closed at 45.**
+
+---
+
 ## 🔴 WHAT THIS BETS ON
 
 | | |
