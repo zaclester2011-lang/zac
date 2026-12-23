@@ -40,7 +40,7 @@ his version out and it gets typed up as a single schedule.**
 | **DAY 2** | **MASALILI + METANDUNO** | **10:45** | **17:15** | 🏨 Raha |
 | **DAY 3** | **RANDANO GHAGHE** | **08:30** | **17:15** | 🏨 Raha |
 | **DAY 4** | **THE SIX MOKOS + PANTAI MORANO** | **07:45** | **17:20** | 🏨 Raha |
-| **DAY 5** | **BUTON TENGAH** | **06:45** | **17:20** | 🏨 Kadena Glamping, Kecamatan Gu |
+| **DAY 5** | **BUTON TENGAH** | **06:45** | **19:00** | 🏨 Kadena Glamping, Kecamatan Gu |
 
 ---
 
@@ -135,12 +135,12 @@ his version out and it gets typed up as a single schedule.**
 
 **Bidadari, Laumehe, Maobu, Inoli**
 
-**Gu, Mawasangka Timur & Tengah** · **06:45 → 17:20** · 🏨 Kadena Glamping, Kecamatan Gu
+**Gu, Mawasangka Timur & Tengah** · **06:45 → 19:00** · 🏨 Kadena Glamping, Kecamatan Gu
 *Full detail, sources and warnings: `BUTENG-CAVES-DAY.md`*
 
 | | |
 |---|---|
-| **06:45 – 07:00** |**Pickup at Kadena.** ⭐ **A TORCH EACH.** **Swim kit, towels, 3 L each, gloves for Inoli**|
+| **06:45 – 07:00** |🔴 **CHECK OUT OF KADENA — bags in the car all day.** ⭐ **A TORCH EACH.** **Swim kit, towels, 3 L each, gloves for Inoli**|
 | **07:00 – 07:15** |**Minimart in Lombe or Labungkari** *(4 km)*. **Packed lunches — no food out west**|
 | **07:15 – 07:35** |**DRIVE → `Gua Bidadari`, Desa Wadiabero** *(20 min)*|
 | **07:35 – 07:45** |🚶 **Walk in — 10 min, NOT 5.** ⭐ **You park on a *JALAN TANI* — a farm track — and walk 100–250 m** *(sources give both)* **down a rocky descending path.** 🔴 **NO STEPS: *"jalan berbatu menurun dan jalur miring menuju dalam gua"***|
@@ -157,11 +157,14 @@ his version out and it gets typed up as a single schedule.**
 | **12:20 – 13:05** |**LUNCH at Lalibo — 45 min.** ⭐ **Eat properly. The next block is three and a half hours**|
 | **13:05 – 13:45** |🚶 **HIKE IN — 40 min. ~2 km of rainforest**|
 | **13:45 – 14:05** |🚶 **THE DESCENT — 20 min.** ⚠️ ***"Extremely steep."* Expect no fixed rope**|
-| **14:05 – 15:35** |**`GUA INOLI` 16.5 — 90 MIN AT THE POOL.** ***"Gua terluas"* — the widest cave. *"An extremely blue pool"*, *"pristine and mostly untouched"*, *"even more blue"* than Koo**|
-| **15:35 – 15:55** |🚶 **BACK UP — 20 min**|
-| **15:55 – 16:35** |🚶 **HIKE OUT — 40 min**|
-| **16:35 – 17:20** |**DRIVE Lalibo → Kadena** *(**45 min, your figure**)*|
-| **17:20** |**KADENA.** **30 minutes before sunset.** 🔴 **A 17:20 finish spends the 15 again — no float left**|
+| **14:05 – 15:05** |**`GUA INOLI` 16.5 — SIXTY MIN AT THE POOL.** 🔴 **CUT FROM 90 BECAUSE THE DAY NOW ENDS AT A FERRY.** ⭐ **The thirty becomes BUFFER at Wamengkoli, not an earlier sailing** ***"Gua terluas"* — the widest cave. *"An extremely blue pool"*, *"pristine and mostly untouched"*, *"even more blue"* than Koo**|
+| **15:05 – 15:25** |🚶 **BACK UP — 20 min**|
+| **15:25 – 16:05** |🚶 **HIKE OUT — 40 min**|
+| **16:05 – 17:20** |**DRIVE Lalibo → WAMENGKOLI** *(~70 km, ~75 min — it runs back east past Gu, so you pass Kadena on the way)*|
+| **17:20** |**WAMENGKOLI.** ⭐⭐ **40 minutes before the 18:00 ferry — and the 17:30 in hand if everything ran clean**|
+| **18:00 – 18:30** |⛴ **FERRY → BAUBAU.** ⚠️ **Sunset ~17:50, so the crossing is after dark**|
+| **18:30 – 19:00** |**Baubau port → hotel**|
+| **19:00** |🏨 **BAUBAU.** **Dinner in town. Betoambari is 20 min away for the 06:30 flight**|
 ---
 
 ## 🔴 TO SETTLE BEFORE EACH DAY

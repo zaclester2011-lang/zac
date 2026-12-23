@@ -16,11 +16,13 @@ at once.**
 
 | | |
 |---|---|
-| **06:45 – 16:35** | ⭐ **THE CAVE DAY, EXACTLY AS WRITTEN** — Bidadari, Laumehe, Maobu, Inoli *(`BUTENG-CAVES-DAY.md`)* |
-| ⭐ **16:35** | **Inoli hike-out ends at the trailhead, Desa Lalibo** |
-| 🔴 **16:35 – 17:50** | **DRIVE Lalibo → WAMENGKOLI.** ⭐ **~70 km, ~75 min — it runs back east past Gu, so you pass your own hotel on the way** |
+| **06:45 – 16:05** | ⭐ **THE CAVE DAY, AS WRITTEN** — Bidadari, Laumehe, Maobu, Inoli *(`BUTENG-CAVES-DAY.md`)* |
+| ⭐ **16:05** | **Inoli hike-out ends at the trailhead, Desa Lalibo** |
+| 🔴 **16:05 – 17:20** | **DRIVE Lalibo → WAMENGKOLI.** ⭐ **~70 km, ~75 min — it runs back east past Gu, so you pass your own hotel on the way** |
+| ⭐⭐ **17:20 – 18:00** | **WAMENGKOLI. 40 minutes of buffer** — ⭐ **and if the day ran clean the 17:30 is there too** |
 | ⭐ **18:00 – 18:30** | ⛴ **FERRY Wamengkoli → Baubau.** **Evening sailings: 17:30 · 18:00 · 20:00** |
-| **~19:00** | 🏨 **BAUBAU.** **Dinner in town** |
+| **18:30 – 19:00** | **Port → hotel** |
+| **19:00** | 🏨 **BAUBAU.** **Dinner in town** |
 
 ## Next morning — the easy one
 
@@ -51,14 +53,18 @@ with 2 h 35, where the 08:40 only reaches a later one.**
 
 | | |
 |---|---|
-| 🔴 **The cave day has NO contingency, and now it has a ferry at the end of it** | **Inoli is the block that can overrun and every figure in it is estimated.** ⭐ **The 20:00 sailing is the backstop — even a two-hour overrun still gets you to Baubau by 20:30** |
+| ⭐ **The cave day now HAS contingency — 40 min at the port** | **Inoli is still the block that can overrun and every figure in it is estimated.** ⭐ **Two floors under you: 40 minutes of slack before the 18:00, then the 20:00 as a backstop — even a two-hour overrun still reaches Baubau by 20:30** |
 | ⚠️ **You will drive the last stretch in the dark** | **Sunset ~17:50, so Lalibo → Wamengkoli finishes at dusk and the crossing is in the dark.** ⭐ **Karst roads — worth saying out loud, and worth a driver who knows them** |
 | ⚠️ **The ferry schedule is 2022–23 data** | 🔴 **If the evening sailings have thinned, this plan has no floor.** ⭐ **CONFIRM 17:30 / 18:00 / 20:00 on Ferizy or `asdp.id` before committing. It is the one fact everything rests on** |
 
-⭐ **A mitigation that costs almost nothing: cut the Inoli pool from 90 min to
-60 on this one day and you reach Wamengkoli at 17:20 with the 17:30 sailing in
-hand as well.** **You would still have had an hour in the best water of the
-trip.**
+⭐⭐ **TAKEN — the Inoli pool is 60 minutes on this one day, not 90, and the
+thirty is spent as BUFFER AT THE PORT rather than on catching the 17:30.**
+**You still get an hour in the best water of the trip, and the day arrives at
+Wamengkoli at 17:20 with the whole margin in front of the sailing instead of
+behind it.**
+
+> ⭐ **An earlier connection you only just make is not slack — it is the same
+> risk half an hour sooner.**
 
 ---
 

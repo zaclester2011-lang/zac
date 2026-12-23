@@ -24247,3 +24247,46 @@ out in the morning, bags in the car all day.** **25 rows, no gaps** *(the
 > changed to ending in Baubau.** ⭐ **When the route changes where a day FINISHES,
 > rewrite the day — do not leave the old ending in and describe the new one
 > elsewhere.**
+
+---
+
+## PASS 329 — 🔴 THE CAVE DAY'S OWN ARITHMETIC TABLE WAS THREE-FIFTHS WRONG
+
+**Housekeeping pass after 328, and it found something.** The summary table at
+the foot of `BUTENG-CAVES-DAY.md` had **three of five lines stale**:
+
+| | said | is |
+|---|---|---|
+| At the water / in the caves | 3 h 20 | ⭐ **3 h 40** |
+| Walking to and from them | 2 h 05 | 🔴 **2 h 45** |
+| Driving | 2 h 25 | 🔴 **2 h 55** |
+| Lunch | 45 min | 45 min ✅ |
+| Pickup and minimart | 30 min | 30 min ✅ |
+
+⭐ **Recomputed by parsing the day's own rows: 220 + 165 + 175 + 45 + 30, plus
+40 at the port, 30 on the ferry and 30 to the hotel = 735 min = 06:45 → 19:00.
+It reconciles exactly.** 🔴 **The two fixed blocks were right and the three
+variable ones had all drifted** — they predated the Maobu cut, the Bidadari
+cut, the Inoli pool cut and the corrected drive times, **and every one of those
+edits was verified against gaps and overlaps, which the summary is not.**
+
+⭐ **`TRANSIT-BUTENG-TO-LUWUK.md` brought onto 328's times** *(16:05 hike-out,
+17:20 port, buffer row, 18:30–19:00 port → hotel)*, and its *"a mitigation that
+costs almost nothing"* paragraph rewritten as **TAKEN.** **The margin section
+now says the day HAS contingency**, where it said *"there is no contingency left
+in the day."*
+
+**No row added, removed or moved. 181 at 15+ · Sulawesi 52.**
+
+> **308. A gap check verifies the sequence, not the summary.** **Every edit to
+> this day was verified end-to-end and the totals table drifted through all of
+> them**, because nothing recomputes a figure that is written as prose beside a
+> table. ⭐ **Derive a summary from the rows or do not write one** — a total kept
+> by hand is a second copy of the schedule, and the second copy is the one that
+> goes stale. *(Rule 82's shape: a check that validates one thing does not
+> notice the other.)*
+
+> **309. The lines that drift are the variable ones.** **Lunch and the pickup
+> were right; the three figures that every edit touched were all wrong.** ⭐
+> **When auditing a stale summary, check the rows the recent passes moved —
+> not the ones that look suspicious.**

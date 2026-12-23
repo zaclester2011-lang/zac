@@ -164,22 +164,34 @@ MAOBU`, for `Maobu Besar`.**
 
 | | |
 |---|---:|
-| ⭐ **At the water / in the caves** | ⭐ **3 h 20** |
-| **Walking to and from them** | **2 h 05** |
-| **Driving** | **2 h 25** |
+| ⭐ **At the water / in the caves** | ⭐ **3 h 40** |
+| **Walking to and from them** | **2 h 45** |
+| **Driving** | **2 h 55** |
 | **Lunch** | **45 min** |
 | **Pickup and minimart** | **30 min** |
-| ⭐ **Total** | ⭐ **06:45 → Wamengkoli 17:20 → BAUBAU 18:30 · 25 rows, no gaps** |
+| ⭐ **Buffer at Wamengkoli** | ⭐ **40 min** |
+| **Ferry, and port → hotel** | **1 h 00** |
+| ⭐ **Total** | ⭐ **06:45 → Wamengkoli 17:20 → BAUBAU 19:00 · 25 rows, no gaps** |
 
-## 🔴 The margin, honestly
+🔴 **Three of those five lines were stale and are now recomputed off the table
+itself** — *at the water was 3 h 20, walking 2 h 05, driving 2 h 25.* ⭐ **They
+predated the Inoli pool cut and the corrected drive times, and nothing in the
+file was checking them.**
 
-**Home 17:20, sunset 17:50 — thirty minutes.** 🔴 **Asking for a 17:20 finish
-spends the float, so there is no contingency left in the day.**
+## ⭐ The margin — it now has one
+
+**17:20 at the port, sunset 17:50, ferry 18:00.** ⭐⭐ **The 40 minutes at
+Wamengkoli IS the contingency, and that is what the Inoli pool cut bought.**
+
+| | |
+|---|---|
+| ⭐ **First floor** | **40 min of slack before the 18:00 sailing** |
+| ⭐ **Second floor** | **The 20:00 sailing — even a two-hour overrun still reaches Baubau by 20:30** |
 
 ⭐ **Two places to take an overrun from, in order:** **① the twenty minutes at
-`Maobu Besar`, if it turns out not to exist · ② the ninety at the Inoli pool.**
-🔴 **Never from the walk back. You do not want to be coming up that descent in
-the dark.**
+`Maobu Besar`, if it turns out not to exist · ② the hour at the Inoli pool,
+though it has already given up thirty.** 🔴 **Never from the walk back. You do
+not want to be coming up that descent in the dark.**
 
 ## ⭐ THE LAST DRIVE, CHECKED — IT HOLDS
 
