@@ -24504,3 +24504,98 @@ motorboat from Banggai or Desa Lipulalongo.**
 > places 400 km apart share the name Labobo, and the index had the right one.**
 > ⭐ **A name that appears in two regencies is a reason to search, not a reason
 > to file a correction.**
+
+---
+
+## PASS 333 — ⭐ TWO DAYS AT LUK PANENTENG. ONE VILLAGE, THREE WATERS, AND THE PORT DECIDES HALF A DAY.
+
+Zac: *"lemelu is rubbish. i want two days there 1 day paisu pok and the other
+day batango and kawalu bay."*
+
+⭐ **`Danau Lemelu` UNROUTED, not removed** *(rule 126)*. **The dry-season
+evidence from pass 332 backs him.**
+
+### ⭐⭐ THE FINDING: all three are in ONE DESA
+
+**`Danau Paisu Pok`, `Mata Air Paisu Batango` and `Teluk Kawalu` are all at
+Desa Luk Panenteng, Bulagi Utara** — **the lake a 5–15 min walk from the
+village, Kawalu a 30 min walk or short drive from the lake.** ⭐ **Two days
+there is two days based in a village with everything inside half an hour, not
+two days of driving — and guides recommend sleeping in it precisely to get the
+lake in the morning.**
+
+### 🔴🔴 THE PORT: LEME-LEME 23 KM vs SALAKAN 3.5 HOURS
+
+| | ⭐ **Leme-Leme** | 🔴 **Salakan** |
+|---|---|---|
+| From Luwuk | **Wooden passenger boat** *(not ASDP)* | **ASDP ferry 3.5–4 h, ~Rp 75,000** |
+| To Luk Panenteng | ⭐⭐ **23 km** | 🔴 **3.5 h** *(Wikipedia id, for Batango)* |
+
+🔴 **The ferry every source writes about lands at the wrong end of the island.**
+⚠️ **The wooden boat is not ASDP and will not be on `asdp.id` — its schedule is
+an open question.**
+
+> **318. The port is a planning variable, not a detail of the crossing.** ⭐
+> **Two ports on one island put the same village 23 km away or 3.5 hours away,
+> and every source names the ferry rather than the road after it.** **Ask where
+> a boat LANDS relative to the destination, not how long the boat takes.**
+
+### ⭐⭐ `TELUK KAWALU` IS UNDER-SCORED — flagged, not re-rated
+
+🔴 **Its 14 reads as though it were a panorama** — *"cocok untuk menikmati
+panorama pesisir"*. ⭐ **It is not:**
+
+| | |
+|---|---|
+| ⭐ **A blogger who PADDLEBOARDED it** | ***"an incredible turquoise"*** |
+| ⭐ **A Kompasiana DIVE report** | **"Nemo Big House", anemones and clownfish, 6–9 m** |
+| ⭐ **Operators** | **Coral and ornamental fish; a SUP stop on island-hopping routes** |
+| ⚠️ **Against** | 🔴 **"Kawalu Private Beach" is a named facility — a Build signal** |
+
+⭐ **First-hand turquoise with an activity attached is the DNA exactly. Colour
+looks nearer 8 than whatever the 14 was built on. Not moved — re-score it
+properly first.**
+
+> **319. A place written off as "a view" may just be under-researched.** **One
+> operator sentence about coastal panorama was carrying Kawalu's whole score,
+> and one search found a paddleboarder, a dive report and a reef.** ⭐ **Rule
+> 257's shape: sort on the VERB. When the sources only offer nouns, search
+> again for verbs.**
+
+### 🔴 THE GATE QUESTION — ASKED, NOT ANSWERED
+
+**CLAUDE.md requires it of any mangrove-edged bay or river mouth, and states the
+mechanism: *the habitat is river mouths.*** 🔴 **Batango is literally where
+fresh, brackish and sea water meet; Kawalu is mangrove-edged. Both are that
+shape.** ⭐ **Searched `buaya Banggai Kepulauan Pulau Peleng diterkam muara
+mangrove BKSDA` — nothing for Peleng or Bangkep, only Bangka Belitung and NTT.**
+
+⚠️ **Rule 61 applies: that is a gap, not a finding.** 🔴 **And `Danau Kabau`,
+Kepulauan Sula — the twelve-year-old killed in December 2026 — is the next
+island group east.** ⭐ **Two searches still owed: `BKSDA Sulawesi Tengah buaya`,
+and local Banggai/Luwuk outlets by village name. And ask in Luk Panenteng.**
+
+### 🔴 WHAT IT COSTS, SAID PLAINLY
+
+**13 · 14 · 14 — all three below the bar, against Banggai Laut's 17 · 17 · 16.5.**
+🔴 **On the numbers these are the weakest two days in the Sulawesi file.** ⭐ **On
+the shape of a day — base in a village, walk to the water, swim and paddle all
+morning — among the best. The scale does not measure that, and CLAUDE.md says so
+in writing about Elafonissi.**
+
+### ⚠️ New lead, not scored
+
+**`Pantai Poganda`, Luk Panenteng** — **named beside Paisu Pok and Batango as
+the village's third place and absent from the catalogue entirely.** ⭐ **It is in
+Day 1's afternoon as a lead, flagged as unscored.**
+
+📁 **`expeditions/PELENG-TWO-DAYS.md` written** — both days hour by hour, the
+tide rule, the port finding, and seven things to confirm.
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52.**
+
+> **320. When he routes three places that are all below the bar, build the days
+> and say the number out loud.** ⭐ **Rule 79 — a list from Zac is a decision
+> about where to go, not a claim about scores.** **The job is to make the weak
+> rows into the best days they can be AND to state what was traded, not to argue
+> the choice again.**
