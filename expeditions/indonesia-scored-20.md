@@ -24417,3 +24417,90 @@ from each end *(UPG 09:30, LUW 11:15)*, so 10:45 is a ~1 h 15 sector plus a
 > Batik are both Lion Air Group, so a connection that looks illegal on a clock
 > may be legal on a booking.** ⭐ **Check whether the carrier sells it before
 > ruling it out — the airline's own minimum beats a third-party MCT figure.**
+
+---
+
+## PASS 332 — ⭐ HE IS RIGHT ABOUT THE TRAVEL AND THE FILE WAS WRONG. 🔴 BUT HE IS KEEPING THE WRONG HALF.
+
+Zac: *"i think i should remove banggai laut just peleng."*
+
+### ⭐ FIRST: he is right, and pass 191 was wrong
+
+**Pass 191 costed Banggai Laut at *"~1 day — the night ferry is already being
+taken"* and Peleng at *"~0–1 day."*** 🔴 **That claim does not survive a
+search.** **They are two separate services out of Luwuk, on different days:**
+
+| | ⭐ **Peleng (Salakan)** | 🔴 **Banggai Laut (Banggai)** |
+|---|---|---|
+| **Crossing** | ⭐ **3.5–4 h, afternoon ~16:00** | 🔴 **8–9 h, OVERNIGHT** |
+| **Frequency** | ⭐ **Daily** *(one older source says 4 days)* | 🔴 **THREE DAYS A WEEK** *(Mon/Wed/Fri or Tue/Thu/Sun — sources disagree)* |
+| **Fare** | **Rp 75,000** | **Rp 130,000 + Rp 200,000 cabin** |
+
+⭐⭐ **Banggai Laut is not a day's extension of a boat he is already on. It is an
+8–9 hour overnight each way, tied to a three-day-a-week schedule at BOTH ends.**
+**His instinct about the cost was better than the file's figure.**
+
+> **316. A cost written as "already being taken" must name the thing being
+> taken.** **Pass 191 priced two island groups off one assumed ferry and nobody
+> checked that it was one ferry.** ⭐ **"Marginal cost ≈ 0" is the single
+> easiest figure in a plan to get wrong, because it is the one nobody researches
+> — it is derived from a leg that was itself never verified.**
+
+### 🔴 SECOND: Peleng's only entry above the bar is dry in the season he is going
+
+| | At 15+ | |
+|---|---|---|
+| 🔴 **Banggai Laut** *(he would remove)* | ⭐ **THREE** | `Pantai Oyama` **17** · `Pantai Tanjung Gundul` **17** ⚠️ · `Pulau Bandang Besar` **16.5** |
+| ⭐ **Peleng** *(he would keep)* | 🔴 **ONE** | `Danau Lemelu` **16** ⚠️ |
+| | *below the bar* | `Teluk Kawalu` 14 · `Mata Air Paisu Batango` 14 · `Danau Paisu Pok` 13 |
+
+🔴🔴 **AND LEMELU'S DIRECTION IS NOW SETTLED, EVEN THOUGH THE MONTHS ARE NOT.**
+**Turisian: *"pada musim kemarau akan terlihat seperti lembah dan ngarai yang
+terdapat beberapa aliran sungai yang melintasinya."*** **Another source: *"ketika
+musim hujan tiba, air memenuhi cekungan lembah hingga membentuk danau yang
+luas."*** ⭐ **It fills in the RAINY season and is a valley with a few streams in
+the DRY season — and the trip is in the dry season.** ⚠️ **Banggai Kepulauan's
+own government page reports drought hitting 2,951 people across ten villages in
+Bulagi and Bulagi Selatan — Lemelu's own two kecamatan.**
+
+⭐ **So the proposal removes two 17s and a 16.5 that are there every day of the
+year, and keeps one 16 that may be a grass field on the dates being planned.**
+🔴 **If Lemelu is dry, PELENG HAS NOTHING AT 15+, and the 4-hour ferry each way
+is being taken for a 13 and two 14s.**
+
+### 🔴 THIRD: it re-breaks the problem pass 188 found
+
+**Pass 188 warned the trip would end on its weakest group, and Banggai Laut
+finishing the Luwuk arm was the fix.** ⭐ **Cut it and the arm ends on
+`Air Terjun Piala 12.5`, the lowest-scoring place left in the file.**
+
+### ⭐ WHAT THE MAINLAND HOLDS, WHICH NEEDS NO FERRY AT ALL
+
+**`Air Terjun Mokokawa` 16** *(D7.5 · C8.5 — columns stored, one of only
+thirteen rows whose arithmetic is verifiable)* **and `Pulo Dua` 15.5.** ⭐ **Both
+by road from Luwuk.**
+
+### ⭐⭐ THE RECOMMENDATION
+
+🔴 **Cut Banggai Laut — he is right on the travel.** ⭐ **But do not promote
+Peleng on the strength of it. Make Peleng conditional on ONE answer: does Lemelu
+hold water in October?** **If no, cut Peleng too and run Luwuk as a road arm —
+Mokokawa 16 and Pulo Dua 15.5 — giving the days back west.**
+
+⚠️ **NOTHING REMOVED FROM THE INDEX THIS PASS.** **He said *"i think i should"*,
+which is a proposal, and the Lemelu finding changes what he is choosing between.
+181 at 15+ · Sulawesi 52.**
+
+### ✅ And one suspicion that was WRONG, recorded because it was tested
+
+**`Pantai Labobo 15.5` is filed under region "Buton Tengah" and there is a Pulau
+Labobo in BANGGAI LAUT, so this looked like a misfiling.** ⭐ **It is not.**
+**Traveloka, RRI and Ufuknews all place Pantai Labobo at Desa Balobone,
+Kecamatan Mawasangka, Buton Tengah. The index is correct.** ⚠️ **New lead, not
+added: Pulau Labobo's own beach is `Pantai Binotik`, reached by chartered
+motorboat from Banggai or Desa Lipulalongo.**
+
+> **317. Check the coincidence before reporting the error.** **Two unrelated
+> places 400 km apart share the name Labobo, and the index had the right one.**
+> ⭐ **A name that appears in two regencies is a reason to search, not a reason
+> to file a correction.**
