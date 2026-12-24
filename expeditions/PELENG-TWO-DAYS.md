@@ -65,35 +65,78 @@ island.** ⚠️ **The wooden boat is not ASDP and will not be on `asdp.id`.**
 
 ---
 
-# ⭐ THE ONE-DAY VERSION
+# ⭐⭐ DECIDED: TWO DAYS. DAY 1 IS A REST DAY.
+
+**Zac: *"first day a relaxing paisu pok after a hardcore muna trip… i want 4
+hours at paisu pok."*** ⭐ **Both parts taken, and the reason is the right one:
+Muna ends with a twelve-hour cave day, a ferry after dark, a 05:00 or 06:45
+airport start and two flights. Peleng's first day should ask nothing.**
+
+⭐ **4 hours at the lake is not padding. The activities cost 2 h 30 — the extra
+90 minutes is the rest, and that is what it is for.**
+
+## 🔴 The one thing it costs, and where it is recovered
+
+🔴 **A lie-in loses the MIRROR HOUR.** **The reflection needs dead-calm water,
+which means dawn, before the wind gets up.** ⭐⭐ **So it moves to DAY 2's dawn —
+the lake is 15 minutes from the homestay, so it costs 30 minutes of an already
+early morning and nothing on the rest day.**
+
+---
+
+# ⭐⭐ DAY 1 — PAISU POK. THE REST DAY.
+
+**Base: homestay, Desa Luk Panenteng.** ⚠️ **Assumes you crossed from Luwuk the
+day before — see the port note. The wooden boat's schedule is the open
+question.**
 
 | | |
 |---|---|
-| **06:45** | **Up at the homestay** |
-| **07:00 – 07:15** | 🚶 **Walk down** |
-| ⭐⭐ **07:15 – 08:15** | **`PAISU POK` — THE MIRROR HOUR.** **Still water before the wind. Rp 10,000** ⚠️ *(one source; gate 07:00–18:00)* |
-| **08:15 – 09:30** | 🏊 **Swim and snorkel.** ***"Airnya sebening kaca"*** |
-| **09:30 – 10:15** | 🛶 **Canoe or SUP** |
-| **10:15 – 10:30** | 🚶 **Walk out** |
-| **10:30 – 12:05** | **`PAISU BATANGO`** ⚠️ **ONLY IF THE TIDE IS HIGH** — **free, dermaga and gazebo** |
-| **12:05 – 13:00** | **Lunch** |
-| **13:00 – 13:30** | 🚶 **To `TELUK KAWALU`** |
-| ⭐⭐ **13:30 – 16:30** | ⭐ **`KAWALU` — snorkel the reef, SUP the bay, swim.** **Midday sun on the turquoise** |
-| **16:30 – 17:00** | 🚶 **Back to the village** |
+| ⭐⭐ **08:00** | **WAKE. NO ALARM.** **This is the whole point of the day** |
+| **08:00 – 09:00** | **Breakfast at the homestay.** ⭐ **Pack lunch to take down — you are not walking back for it** |
+| **09:00 – 09:15** | 🚶 **Walk down to the lake — 15 min, flat.** ⭐ **The only walking today** |
+| ⭐ **09:15** | **`DANAU PAISU POK` 13.** **Rp 10,000** ⚠️ *(one source; gate 07:00–18:00)* |
+| ⭐ **09:15 – 10:15** | 🏊 **In the water. First hour, no plan.** ***"Airnya sebening kaca"*** |
+| **10:15 – 11:15** | 🛶 **Canoe or SUP — a slow circuit** *(wooden boat, canoe and SUP are all offered on site)* |
+| **11:15 – 12:15** | 🤿 **Snorkel the submerged trees** |
+| ⭐ **12:15 – 13:00** | 🍱 **Lunch by the water at the camping ground** |
+| **13:00 – 13:15** | **Last swim** |
+| ⭐⭐ **13:15** | ⭐ **FOUR HOURS AT THE LAKE — exactly as asked** |
+| **13:15 – 13:30** | 🚶 **Walk back** |
+| ⭐⭐ **13:30 onward** | ⭐⭐ **NOTHING. The afternoon IS the rest.** **Do not fill it** |
+| **~17:00** | ⚠️ **OPTIONAL and only if you feel like it — back down for the late light. 15 minutes away** |
 
-# ⭐ THE TWO-DAY VERSION — what the extra day actually buys
-
-**DAY 1** — **Paisu Pok at dawn** *(mirror hour, then swim, snorkel, SUP — 3 h)*,
-afternoon ⚠️ **`PANTAI POGANDA`, an UNSCORED lead in the same village**, back to
-the lake for the late light.
-**DAY 2** — **`Batango` on the high tide** *(1 h 35)* **then `Kawalu` for the
-rest of the day** *(4 h)*.
-
-🔴 **Day 1 is thin and the file should say so. If `Pantai Poganda` scores
-nothing, the second day is buying calm water and a tide window, not a
-destination.**
+⭐ **Why this shape is the restful one:** **one 15-minute flat walk, four hours in
+water you can see the bottom of, food brought to you, and an afternoon with
+nothing in it.** 🔴 **`Pantai Poganda` is deliberately NOT in this day any more
+— it was in yesterday's version to pad it, and padding a rest day is the
+opposite of the instruction.**
 
 ---
+
+# ⭐ DAY 2 — THE MIRROR, BATANGO AND KAWALU
+
+🔴🔴 **THE TIDE SETS THE ORDER.** **Batango is a *laguna pasang surut*. This day
+is written for a MORNING high tide. If high water is in the afternoon, run
+Kawalu first and Batango late.**
+
+| | |
+|---|---|
+| **06:15** | **Up** |
+| **06:30 – 06:45** | 🚶 **Walk down** |
+| ⭐⭐ **06:45 – 07:15** | ⭐ **THE MIRROR HOUR — recovered from Day 1.** **Still water before the wind. 30 minutes is all it needs** |
+| **07:15 – 07:30** | 🚶 **Back up** |
+| **07:30 – 08:15** | **Breakfast** |
+| **08:15 – 08:25** | **To `MATA AIR PAISU BATANGO`** |
+| **08:25 – 09:40** | **`PAISU BATANGO` 14 — free, dermaga and gazebo.** ⚠️ **HIGH TIDE ONLY — at low water it is a mudflat** |
+| **09:40 – 09:50** | **Back** |
+| **09:50 – 10:20** | 🚶 **To `TELUK KAWALU`** *(30 min walk, or a short drive)* |
+| ⭐⭐ **10:20 – 13:20** | ⭐ **`TELUK KAWALU` 14 — snorkel the reef, SUP the bay, swim.** **Midday sun on the turquoise, which is when it reads** |
+| **13:20 – 14:00** | 🍱 **Lunch at the bay** |
+| **14:00 – 14:30** | 🚶 **Back to the village** |
+
+⭐ **4 h 45 at the water across three places, after a rest day. That is the right
+way round.**
 
 # ⭐⭐ KAWALU IS UNDER-SCORED — flagged, not re-rated
 

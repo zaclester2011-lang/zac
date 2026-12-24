@@ -24704,3 +24704,74 @@ Re-applied against the index row's unique neighbour, `· **Taman Laut Olele**`.*
 > instead.** 🔴 **Rule 81 says ask it of the island group; this adds — ask it of
 > the BASE as well. The place you sleep and the coast you drive are not covered
 > by a question asked about the destination.**
+
+---
+
+## PASS 335 — ⭐⭐ TWO DAYS CONFIRMED. DAY 1 IS A REST DAY AND THE MIRROR HOUR MOVES.
+
+Zac: *"i want two days first day a relaxing paisu pok after a hardcore muna
+trip… and i want 4 hours at paisu pok."*
+
+⭐⭐ **Both parts taken, and the reason settles the question pass 334 left open.**
+**Pass 334 said the three places are 8 h 35 — one day — and asked what the second
+day buys.** 🔴 **It buys REST, and the file had not considered that at all. It
+had only asked whether there was more to do.**
+
+⭐ **What Muna ends with: a twelve-hour cave day, a ferry after dark, a 05:00 or
+06:45 airport start and two flights.** **Peleng's first day should ask nothing.**
+
+### ⭐ 4 hours at a lake whose activities cost 2 h 30
+
+🔴 **That is not padding and it is not the rule-219 error again.** ⭐ **The
+activities are 2 h 30 and he asked for 4 h: the surplus 90 minutes IS the
+instruction. On a rest day, unoccupied time at the water is the product, not
+slack to be filled.**
+
+> **325. When he names a duration longer than the activities cost, the surplus
+> is the purpose.** ⭐ **Pass 334 was right to refuse a block invented to fill a
+> day. This is the opposite case — a block sized on purpose, with the purpose
+> stated.** 🔴 **The test is whether the extra time has a NAME. "Rest" is a
+> name. "Because the day was two days long" is not.**
+
+### 🔴 THE LIE-IN COSTS THE MIRROR HOUR — recovered on Day 2
+
+**The reflection needs dead-calm water, so it needs dawn.** 🔴 **An 08:00 wake
+loses it.** ⭐⭐ **So it moves to DAY 2's dawn: the lake is 15 minutes from the
+homestay, so it costs 30 minutes of an already-early morning and nothing on the
+rest day.**
+
+> **326. Move a time-critical item to the day that can carry it, rather than
+> dropping it or breaking the day that cannot.** ⭐ **The mirror hour and the
+> rest day wanted the same morning and only one of them was movable.** **Two days
+> in one village means a dawn item can live on either of them — the constraint
+> was never the lake, it was which morning.**
+
+### ⭐ DAY 1, and why this shape is the restful one
+
+| | |
+|---|---|
+| **08:00** | ⭐⭐ **Wake. No alarm** |
+| **09:00 – 09:15** | **One 15-minute flat walk — the only walking all day** |
+| ⭐⭐ **09:15 – 13:15** | ⭐ **FOUR HOURS: 60 in the water · 60 canoe/SUP · 60 snorkelling the submerged trees · 45 lunch at the camping ground · 15 last swim** |
+| ⭐⭐ **13:30 onward** | ⭐⭐ **NOTHING. The afternoon IS the rest** |
+
+🔴 **`Pantai Poganda` REMOVED from Day 1.** **It was in pass 333's version to pad
+it, and padding a rest day is the opposite of the instruction.** ⭐ **It stays an
+unscored lead, now with no slot.**
+
+### ⭐ DAY 2 — 4 h 45 at the water across three places
+
+**Mirror 30 · Batango 1 h 15 · Kawalu 3 h.** 🔴 **Written for a MORNING high
+tide; if high water is in the afternoon, Kawalu first and Batango late.** ⭐
+**Kawalu sits 10:20–13:20 because midday sun is when the turquoise reads.**
+
+⭐ **Both days verified: Day 1's lake block is exactly 09:15 → 13:15, and Day 2
+runs contiguous 06:15 → 14:30.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+> **327. Ask what the day AFTER a hard day is for before costing it.** 🔴 **Three
+> passes costed Peleng against the scale and the clock and none asked what
+> condition he would arrive in.** ⭐ **The Muna week's last day is twelve hours
+> and ends on a night ferry; that fact belonged in Peleng's plan and was sitting
+> in a different file.**
