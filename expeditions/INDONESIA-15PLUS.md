@@ -187,7 +187,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Pangabatang  —  *Teluk Maumere, Sikka*
 - Pulau Peucang  —  *Ujung Kulon, Banten*
 - Pulau Tabailenge  —  *Morotai*
-- Pulo Dua  —  *Banggai*
+- Pulo Dua  —  *Balantak, Banggai*  ⚠️ **flagged — see the pass that scored it**
 - Taman Laut Olele  —  *Bone Bolango, Gorontalo*
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*

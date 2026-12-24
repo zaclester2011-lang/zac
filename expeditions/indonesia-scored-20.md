@@ -7370,7 +7370,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 15.5 — 39
 
-**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Moko 2** *(Tongkuno, Muna)* ⚠️ · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* ⚠️ · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Pasir Merah** *(Labengki, Konawe Utara)* ⚠️ · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Banggai)* · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
+**Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Moko 2** *(Tongkuno, Muna)* ⚠️ · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* ⚠️ · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Pasir Merah** *(Labengki, Konawe Utara)* ⚠️ · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Balantak, Banggai)* ⚠️ · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
 ### 15 — 32
 
@@ -24599,3 +24599,108 @@ tide rule, the port finding, and seven things to confirm.
 > about where to go, not a claim about scores.** **The job is to make the weak
 > rows into the best days they can be AND to state what was traded, not to argue
 > the choice again.**
+
+---
+
+## PASS 334 — 🔴🔴 PELENG CLEAN AFTER THREE SEARCHES. THE LUWUK MAINLAND IS NOT. AND THE THREE PLACES ARE ONE DAY, NOT TWO.
+
+Zac: *"Run croc searches"* then *"how long does each one take to do completely
+and enjoy."*
+
+### ⭐⭐ THE SECOND QUESTION DEMOLISHED PASS 333'S OWN PLAN
+
+**Costed in named parts instead of sized to fill the days asked for:**
+
+| | walk in | at the water | out | **TOTAL** |
+|---|---:|---:|---:|---:|
+| `Danau Paisu Pok` | 15 | ⭐ **2 h 30** | 15 | ⭐ **3 h 00** |
+| `Mata Air Paisu Batango` | 10 | **1 h 15** | 10 | **1 h 35** |
+| ⭐ `Teluk Kawalu` | 30 | ⭐⭐ **3 h 00** | 30 | ⭐⭐ **4 h 00** |
+| | | | 🔴 **ALL THREE** | 🔴 **8 h 35** |
+
+🔴 **8 h 35 is ONE long day.** **Pass 333 padded Paisu Pok with a second
+afternoon session at the same lake and an unscored beach to make two days of
+it.** ⭐ **That is sizing a block to fill the day rather than costing what is in
+it — the error he has now caught SIX times, and the fifth was four days ago.**
+
+⭐ **Three reasons two days may still be right, none of them "more to do":**
+**① Paisu Pok wants DAWN and dead calm, Kawalu wants MIDDAY sun — one day gives
+up one of them. ② Batango is tide-gated and high water may fall outside the
+other two's hours. ③ Day 1 is half a travel day.**
+
+> **321. When he asks how long something takes, cost it — and then check whether
+> the answer still fits the plan you wrote.** 🔴 **The costing said 8 h 35 and
+> the plan said two days, and the plan was written first.** ⭐ **Rule 219's sixth
+> instance: a block sized before its contents are costed will have its contents
+> invented to fit.**
+
+> **322. The reason for a second day can be a CONDITION rather than a
+> destination.** ⭐ **Dawn calm and a tide window are legitimate reasons to split
+> a day. "There is more to see" was not one, and saying which it is keeps the
+> decision honest.**
+
+### ⭐ THE GATE QUESTION — PELENG CLEAN, THREE SEARCHES
+
+🔴 **Nothing for Peleng, Bulagi, Salakan or Banggai Kepulauan.** ⚠️ **Rule 61: a
+gap, not a clearance.** ⭐ **But a better gap than yesterday's — the same local
+outlets that report this regency's crocodile incidents in detail say nothing
+about the islands** *(rule 70)*. **Still owed: `bangkeppos.com`, which is
+Bangkep's own outlet, and asking in the village.**
+
+### 🔴🔴 KABUPATEN BANGGAI — THE MAINLAND — HAS A POPULATION
+
+| | | |
+|---|---|---|
+| 🔴🔴 **17 Nov 2026** | **FATAL** | **Muhlis Abd. Latif, 30, Desa Minangandala, Kec. MASAMA — spearfishing off Desa Eteng, found 16:45 by fishermen who SAW A CROCODILE leaving the body, wounds consistent with an attack.** ⭐ **`banggaikece.id` and `banggairaya.id`, independently** |
+| 🔴 **18 Apr 2026** | **Attack** | **Harjo, 45, Sungai Lopon, Desa Dongin, Kec. TOILI BARAT — in front of his wife** |
+| ⚠️ **24 Jun 2025** | **Sighting** | **Filmed at `Pantai Kilo Lima`, Kec. LUWUK SELATAN — *"destinasi wisata favorit untuk berenang"*. Caught that day** |
+
+⭐ **Three incidents, three subdistricts, eighteen months, one fatality ON OPEN
+COAST and a crocodile at a tourist swimming beach.** 🔴 **Against CLAUDE.md's
+calibration that clears the bar for a FLAG, not a removal — and the SPREAD
+across subdistricts is what makes it a condition of the coast rather than one
+animal.** ⚠️ **BKSDA Sulteng context: ~36 crocodiles confirmed in Sungai Palu by
+camera survey, warning boards at Sungai Palu and Pantai Talise, habitat damage
+named as the driver.**
+
+🔴🔴 **AND IT LANDS ON THE RECOMMENDATION PASS 332 MADE TWO DAYS AGO.** **That
+pass proposed running Luwuk as a road arm — `Mokokawa 16` and `Pulo Dua 15.5` —
+as the safe alternative to the islands.** ⭐ **The islands came back clean and
+the mainland did not.**
+
+### 🔴 `Pulo Dua 15.5` FLAGGED — the SIXTH prose-only flag
+
+**Pass 211 wrote *"⚠️ `Pulo Dua` 15.5 (Balantak, Banggai) — on the Luwuk arm, ask
+the question locally before swimming"* and the row never got the mark.** ⭐ **The
+⚠️ is on it now and `Balantak` is added as the pin, in the same edit as this
+narrative** *(the standing instruction, and it has now failed six times)*.
+
+⭐ **NOT flagged: `Mokokawa 16`, `Kamumu 13.5`, `Piala 12.5` — inland waterfalls,
+upstream freshwater, and CLAUDE.md names river MOUTHS as the habitat.** ⚠️ **But
+Toili Barat's attack was in a river, so the question gets asked locally at all
+three.**
+
+**181 at 15+ · Sulawesi 52 · flagged 30 → 31, of which Sulawesi 20.**
+
+⚠️ **Read off the CSV, not off CLAUDE.md's table, which still says 29 and 18**
+*(rule 103 — the table is a snapshot, the CSV is the count)*.
+
+### 🔴 The flag edit failed on its first attempt, and the guard is the point
+
+**`**Pulo Dua** *(Banggai)*` occurs THREE times — the columns table at line 155,
+a pass-table at 5988 and the master index at 7373.** ⭐ **The assert fired and
+changed nothing, so a blind replace never touched the two historical narratives.
+Re-applied against the index row's unique neighbour, `· **Taman Laut Olele**`.**
+
+> **324. A name that recurs across passes cannot be edited by name alone.**
+> ⭐ **The master index and the pass narratives share their wording, so an index
+> edit must be anchored on something only the index has.** **Assert the
+> occurrence count before replacing — the edit that silently rewrites history is
+> the one that matched three times and took the first.**
+
+> **323. Asking the gate question of the right place can clear it and condemn
+> its neighbour.** ⭐ **Three searches aimed at Peleng found nothing there and a
+> fatality five weeks old on the mainland the file had just recommended
+> instead.** 🔴 **Rule 81 says ask it of the island group; this adds — ask it of
+> the BASE as well. The place you sleep and the coast you drive are not covered
+> by a question asked about the destination.**

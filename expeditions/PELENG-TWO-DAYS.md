@@ -1,18 +1,46 @@
-# PELENG — TWO DAYS AT LUK PANENTENG
+# PELENG — LUK PANENTENG
 
 ⭐⭐ **`Danau Lemelu` is OFF.** **Zac: *"lemelu is rubbish."*** **The evidence
 agrees for these dates — it fills in the rainy season and reads as a valley with
-a few streams in the dry one, and the trip is in the dry season.**
-
-🔴 **The row stays in the index at 16. It is unrouted, not removed** *(rule 126 —
-"remove it" is one instruction and not one operation)*. **Say the word and it
-comes out.**
+a few streams in the dry one.** 🔴 **The row stays in the index at 16. Unrouted,
+not removed** *(rule 126)*. **Say the word and it comes out.**
 
 ---
 
-# ⭐⭐ THE FINDING THAT MAKES TWO DAYS WORK
+# ⭐⭐ HOW LONG EACH ONE TAKES — the honest answer
 
-**All three places are in ONE VILLAGE — Desa Luk Panenteng, Bulagi Utara.**
+**Costed in named parts, not sized to fill a day.**
+
+| | walk in | at the water | walk out | ⭐ **TOTAL** |
+|---|---:|---:|---:|---:|
+| ⭐ **`Danau Paisu Pok`** | **15** | ⭐ **2 h 30** — *30 first look · 75 swim + snorkel · 45 canoe/SUP* | **15** | ⭐ **3 h 00** |
+| **`Mata Air Paisu Batango`** | **10** | **1 h 15** — *a tidal bathing lagoon, not a cave system* | **10** | **1 h 35** |
+| ⭐⭐ **`Teluk Kawalu`** | **30** | ⭐⭐ **3 h 00** — *90 snorkel the reef · 60 SUP the bay · 30 swim* | **30** | ⭐⭐ **4 h 00** |
+| | | | 🔴 **ALL THREE** | 🔴 **8 h 35** |
+
+## 🔴🔴 SO THIS IS ONE DAY, NOT TWO
+
+**8 h 35 of actual doing is a single long day — 07:00 to about 16:30 with lunch
+in it.** 🔴 **The two-day version written yesterday padded Paisu Pok with a
+second afternoon session at the same lake and an unscored beach, which is
+sizing a block to fill the day rather than costing what is in it.** ⭐ **That is
+the error Zac has caught five times and he has just caught it a sixth.**
+
+### ⭐ Three reasons two days may STILL be right — none of them is "there is
+more to do"
+
+| | |
+|---|---|
+| ⭐⭐ **Opposite hours** | **Paisu Pok wants DAWN and dead calm for the mirror. Kawalu wants midday sun for the turquoise.** **One day forces you to give up one of them** |
+| 🔴 **Batango is tide-gated** | **A *laguna pasang surut*. If high water falls at 06:00 or 18:00 you physically cannot have Batango and the other two on the same day** |
+| **Day 1 is half a travel day** | **The boat from Luwuk plus 23 km of road lands you in the village with an afternoon, not a morning** |
+
+⭐ **So: two days buys the mirror hour, the tide window and no rush. It does not
+buy more to do. Decide on that basis.**
+
+---
+
+# ⭐⭐ THE FINDING THAT MAKES IT WORK AT ALL — one village
 
 | | |
 |---|---|
@@ -20,130 +48,124 @@ comes out.**
 | `Teluk Kawalu` | ⭐ **30 min walk, or a short drive, from Paisu Pok** |
 | `Mata Air Paisu Batango` | **Same desa** |
 
-⭐ **So two days on Peleng is not two days of driving. It is two days based in one
-village with everything inside half an hour, and there are homestays in it.**
-**Guides specifically recommend sleeping there so you get the lake in the
+⭐ **Everything is inside half an hour of Desa Luk Panenteng, and there are
+homestays in it. Guides recommend sleeping there to get the lake in the
 morning.**
-
----
 
 # 🔴🔴 THE PORT DECIDES HALF A DAY. GO IN VIA LEME-LEME.
 
 | | ⭐ **LEME-LEME** | 🔴 **SALAKAN** |
 |---|---|---|
-| **Boat from Luwuk** | **Wooden passenger boat** | **ASDP ferry, 3.5–4 h, ~Rp 75,000, afternoon** |
+| **From Luwuk** | **Wooden passenger boat** *(not ASDP)* | **ASDP ferry, 3.5–4 h, ~Rp 75,000, afternoon** |
 | **Then to Luk Panenteng** | ⭐⭐ **23 km** *(~45–60 min, estimated)* | 🔴 **3.5 HOURS** |
 
-🔴 **Wikipedia Indonesia gives Paisu Batango as "sekitar 3,5 jam dari ibu kota
-Salakan."** ⭐ **The ASDP ferry everyone writes about lands at the wrong end of
-the island.** **Leme-Leme is the port for Luk Panenteng.** ⚠️ **Confirm the
-wooden boat's days and times — it is not ASDP and will not be on `asdp.id`.**
+🔴 **Wikipedia Indonesia gives Batango as *"sekitar 3,5 jam dari ibu kota
+Salakan."* The ferry every source writes about lands at the wrong end of the
+island.** ⚠️ **The wooden boat is not ASDP and will not be on `asdp.id`.**
 
 ---
 
-# ⭐ DAY 1 — PAISU POK
-
-**Base: homestay, Desa Luk Panenteng.**
+# ⭐ THE ONE-DAY VERSION
 
 | | |
 |---|---|
-| **06:45** | **Up** |
-| **07:00 – 07:15** | 🚶 **Walk to the lake** *(5–15 min easy trek)* |
-| ⭐ **07:15** | **`DANAU PAISU POK` 13** — **Rp 10,000** ⚠️ *(one source; gate 07:00–18:00)* |
-| ⭐⭐ **07:15 – 08:15** | **THE MIRROR HOUR.** **Still water before the wind gets up — this is the reason you slept in the village** |
-| **08:15 – 10:15** | 🏊 **Swim and snorkel.** **"Airnya sebening kaca" — you can see the bottom** |
-| **10:15 – 11:30** | 🛶 **Wooden boat, canoe or SUP** *(all three are offered on site)* |
-| **11:30 – 11:45** | 🚶 **Walk back** |
-| **11:45 – 13:15** | **Lunch at the homestay** |
-| ⭐ **13:15 – 15:45** | ⚠️ **`PANTAI POGANDA` — UNSCORED LEAD, same village.** **Listed beside Paisu Pok and Batango as Luk Panenteng's third place and it is nowhere in the catalogue** |
-| **16:00 – 17:30** | ⭐ **Back to the lake for the late light** — **a different water at a different hour, and you are 15 minutes away** |
-| **17:45** | **Homestay** |
+| **06:45** | **Up at the homestay** |
+| **07:00 – 07:15** | 🚶 **Walk down** |
+| ⭐⭐ **07:15 – 08:15** | **`PAISU POK` — THE MIRROR HOUR.** **Still water before the wind. Rp 10,000** ⚠️ *(one source; gate 07:00–18:00)* |
+| **08:15 – 09:30** | 🏊 **Swim and snorkel.** ***"Airnya sebening kaca"*** |
+| **09:30 – 10:15** | 🛶 **Canoe or SUP** |
+| **10:15 – 10:30** | 🚶 **Walk out** |
+| **10:30 – 12:05** | **`PAISU BATANGO`** ⚠️ **ONLY IF THE TIDE IS HIGH** — **free, dermaga and gazebo** |
+| **12:05 – 13:00** | **Lunch** |
+| **13:00 – 13:30** | 🚶 **To `TELUK KAWALU`** |
+| ⭐⭐ **13:30 – 16:30** | ⭐ **`KAWALU` — snorkel the reef, SUP the bay, swim.** **Midday sun on the turquoise** |
+| **16:30 – 17:00** | 🚶 **Back to the village** |
 
-⭐ **Why a 13 gets a whole day: it is the only place in the file offering swim +
-snorkel + canoe + SUP on one body of water.** 🔴 **The score is low on Discovery
-— it is ticketed, gazebo'd and on every Banggai listicle — and that does not
-make the day worse. Zac has had it on his sheet from the start and pass 144
-already confirmed the number is 13, not 15.**
+# ⭐ THE TWO-DAY VERSION — what the extra day actually buys
+
+**DAY 1** — **Paisu Pok at dawn** *(mirror hour, then swim, snorkel, SUP — 3 h)*,
+afternoon ⚠️ **`PANTAI POGANDA`, an UNSCORED lead in the same village**, back to
+the lake for the late light.
+**DAY 2** — **`Batango` on the high tide** *(1 h 35)* **then `Kawalu` for the
+rest of the day** *(4 h)*.
+
+🔴 **Day 1 is thin and the file should say so. If `Pantai Poganda` scores
+nothing, the second day is buying calm water and a tide window, not a
+destination.**
 
 ---
 
-# ⭐ DAY 2 — BATANGO AND KAWALU
-
-🔴🔴 **THE TIDE SETS THE ORDER, NOT ME.** **Batango is a *laguna pasang surut* —
-a tidal lagoon where fresh, brackish and sea water meet.** ⭐ **Go at HIGH water.
-At low water it is a mudflat.** **Check the tide table for Peleng and put
-Batango on the high and Kawalu on the other half of the day.**
-
-| | |
-|---|---|
-| **07:00** | **Up** |
-| **07:30 – 08:00** | **To `MATA AIR PAISU BATANGO`** ⭐ **FREE — no ticket** |
-| ⭐ **08:00 – 10:30** | **`PAISU BATANGO` 14.** **Dermaga, gazebo and a jalan setapak — where fresh, brackish and sea water meet** ⚠️ **HIGH TIDE** |
-| **10:30 – 11:15** | **Back, then on toward Kawalu** |
-| ⭐ **11:15 – 16:30** | ⭐⭐ **`TELUK KAWALU` 14 — and it is better than its number.** **Turquoise, mangroves, green hills. SUP, snorkel and dive** |
-| **16:30 – 17:15** | **Back to the village** |
-
-### ⭐⭐ KAWALU IS UNDER-SCORED — flagged, not re-rated
+# ⭐⭐ KAWALU IS UNDER-SCORED — flagged, not re-rated
 
 | | |
 |---|---|
 | ⭐ **A blogger who PADDLEBOARDED it** | ***"an incredible turquoise"*** — **first-hand, with an activity** |
-| ⭐ **A Kompasiana DIVE report** | **"Nemo Big House", anemones and clownfish, dive to 6–9 m** |
-| ⭐ **Operators** | **Reefs with coral and ornamental fish; a SUP stop on island-hopping itineraries** |
-| ⚠️ **Against it** | 🔴 **"Kawalu Private Beach" is a named facility. That is a Build signal and it is why this is a flag, not a promotion** |
+| ⭐ **A Kompasiana DIVE report** | **"Nemo Big House", anemones and clownfish, 6–9 m** |
+| ⭐ **Operators** | **Coral and ornamental fish; a SUP stop on island-hopping routes** |
+| ⚠️ **Against it** | 🔴 **"Kawalu Private Beach" is a named facility — a Build signal** |
 
-🔴 **The 14 reads as if Kawalu were a panorama — *"cocok untuk menikmati
-panorama pesisir"*. It is not. It is turquoise water you can SUP, snorkel and
-dive, which is the DNA exactly.** ⭐ **Worth re-scoring properly before the trip
-— on this evidence Colour is nearer 8 than whatever the 14 was built on.**
-
----
-
-# 🔴 THE GATE QUESTION, ASKED AND NOT ANSWERED
-
-**CLAUDE.md requires it of *"any mangrove-edged bay or river mouth"* and states
-the mechanism outright: *the habitat is river mouths.*** ⭐ **Both of Day 2's
-places are that shape:** **Batango is literally where fresh, brackish and sea
-water meet, and Kawalu is mangrove-edged.**
-
-| | |
-|---|---|
-| ⭐ **Searched** | **`buaya Banggai Kepulauan Pulau Peleng diterkam muara mangrove BKSDA`** |
-| **Returned** | 🔴 **Nothing for Peleng or Banggai Kepulauan.** **Only Bangka Belitung and NTT** |
-
-⚠️ **Rule 61: a search that returns nothing has not proved nothing exists.**
-🔴 **And the proximity is uncomfortable — `Danau Kabau`, Kepulauan Sula, is where
-a twelve-year-old was killed bathing in December 2026, and CLAUDE.md already
-names Sula as a region not to add from, Basarnas having called its habitat
-*"very extensive."* Sula is the next island group east of Banggai.**
-
-⭐ **Not a finding. A gap.** **Two more searches before this day is committed:**
-**① `BKSDA Sulawesi Tengah buaya` · ② local Banggai and Luwuk outlets by village
-name.** **And ask in Luk Panenteng.**
+🔴 **The 14 reads as if Kawalu were a panorama. It is not — it is turquoise
+water you can snorkel, SUP and dive, which is the DNA exactly.** ⭐ **It is also
+the LONGEST of the three at 4 h, and the only one with a reef. Re-score it.**
 
 ---
 
-# ⭐ WHAT THIS DAY PAIR COSTS AND WHAT IT BUYS
+# 🔴🔴 THE GATE QUESTION — PELENG CLEAN AFTER THREE SEARCHES, THE MAINLAND IS NOT
 
-| | |
-|---|---|
-| **Scores** | 🔴 **13 · 14 · 14 — all three below the bar** |
-| ⭐ **Against** | **Banggai Laut's 17 · 17 · 16.5, on an 8–9 h overnight ferry running three days a week** |
-| ⭐⭐ **What makes it defensible** | **One village, nothing driven, homestays, and the clearest lake in the region with four things to do in it** |
+## ⭐ Peleng / Banggai Kepulauan — nothing found
 
-🔴 **Said plainly: on the numbers this is the weakest two days in the Sulawesi
-file.** ⭐ **On the shape of a day — base in a village, walk to the water, swim
-and paddle all morning — it is one of the best. The scale does not measure
-that, and CLAUDE.md says so in writing about Elafonissi.**
+**Three searches, including by kecamatan name.** 🔴 **Nothing for Peleng,
+Bulagi, Salakan or Banggai Kepulauan.** ⚠️ **Rule 61 — that is a gap, not a
+clearance.** ⭐ **But it is now a BETTER gap: the same outlets that cover this
+regency's crocodile incidents in detail say nothing about Peleng** *(rule 70 —
+the negative that matters is the source that should have known)*.
+
+**Still owed: `bangkeppos.com` specifically — Bangkep has its own outlet and the
+mainland papers may simply not cover the islands. And ask in Luk Panenteng.**
+
+## 🔴🔴 KABUPATEN BANGGAI — THE MAINLAND — HAS A POPULATION
+
+🔴 **This is the Luwuk arm, not Peleng. Three incidents in eighteen months
+across THREE different kecamatan:**
+
+| | | |
+|---|---|---|
+| 🔴🔴 **17 Nov 2026** | **FATAL** | **Muhlis Abd. Latif, 30, Desa Minangandala, Kec. MASAMA — spearfishing off Desa Eteng. Found 16:45 by fishermen who SAW A CROCODILE move away from the body. Wounds consistent with an attack** ⭐ **Two independent outlets: `banggaikece.id` and `banggairaya.id`** |
+| 🔴 **18 Apr 2026** | **Attack** | **Harjo, 45, taken in Sungai Lopon, Desa Dongin, Kec. TOILI BARAT — in front of his wife and relatives** |
+| ⚠️ **24 Jun 2025** | **Sighting** | **A crocodile filmed swimming at `Pantai Kilo Lima`, Kec. LUWUK SELATAN — *"destinasi wisata favorit untuk berenang"*. Caught the same day with two speedboats** |
+
+⭐ **Against CLAUDE.md's calibration — *remove on a population, never on an odd
+sighting* — this clears the bar for a FLAG and not for a removal: three
+incidents, three subdistricts, one fatality ON OPEN COAST, and a crocodile at a
+tourist swimming beach.** 🔴 **The spread across subdistricts is what makes it a
+condition of the coast rather than one animal.**
+
+**Context from BKSDA Sulawesi Tengah:** **~36 crocodiles confirmed in Sungai
+Palu by camera survey; warning boards installed at Sungai Palu and Pantai
+Talise; habitat damage named as the driver.** ⚠️ **Palu is the far west and does
+not route — it establishes that the province has an active conflict programme.**
+
+### 🔴 `Pulo Dua 15.5` is FLAGGED — and it should have been already
+
+**Pass 211 wrote *"⚠️ `Pulo Dua` 15.5 (Balantak, Banggai) — on the Luwuk arm, ask
+the question locally before swimming"* and THE ROW NEVER GOT THE MARK.** ⭐ **The
+sixth case of a flag living in prose only. The ⚠️ is on the row now, with
+Balantak added as the pin.**
+
+⭐ **Not flagged: `Mokokawa 16`, `Kamumu 13.5`, `Piala 12.5` — inland waterfalls,
+upstream freshwater. CLAUDE.md names river MOUTHS as the habitat and flagging
+every row in the regency is the purge it warns against.** ⚠️ **But Toili Barat's
+attack was in a river, so ask locally at any of them.**
 
 ---
 
 # ⚠️ BEFORE IT IS COMMITTED
 
 **① The wooden boat Luwuk → Leme-Leme — days, times, operator** *(not ASDP)*
-**② The tide table for Peleng, for Batango**
-**③ The two crocodile searches above, and ask in the village**
+**② The tide table for Peleng — it decides one day or two**
+**③ `bangkeppos.com` for Peleng crocodiles, and ask in Luk Panenteng**
 **④ A homestay in Luk Panenteng — name and booking**
-**⑤ `Pantai Poganda` — score it or drop it from Day 1**
+**⑤ `Pantai Poganda` — score it, or the second day has no destination**
 **⑥ Paisu Pok's Rp 10,000 and 07:00–18:00 — one source only**
 **⑦ Re-score `Teluk Kawalu`, which looks low**
+**⑧ 🔴 Ask locally before swimming anywhere on the Luwuk mainland coast**
