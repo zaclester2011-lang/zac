@@ -25098,3 +25098,50 @@ right grounds)*.
 back in Tobing ~15:00.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 341 — 🔴 THE DRIVE IS 3 HOURS. HE CORRECTED HIMSELF, AND PASS 340 WAS WRONG.
+
+Zac: *"It's acc 3hrs."*
+
+🔴🔴 **Pass 340 dropped Wikipedia Indonesia's *"Paisu Batango sekitar 3,5 jam
+dari ibu kota Salakan"* on the strength of a 1 h 15 that he has now withdrawn.**
+⭐ **The wiki and my own ~4 h estimate were both about right. The 1 h 15 was the
+outlier and it lost.**
+
+🔴 **Worse: pass 340 wrote, in the itinerary file itself, *"both cannot be true
+unless Tobing is reached by a different and much better road than Salakan."*** ⭐
+**It identified the implausibility and overrode it anyway, then wrote a rule
+justifying the override.**
+
+> **337. Rule 336 is wrong as written and is corrected here.** **It said a user's
+> map reading beats one undated source.** ⭐ **It does — but only once it has
+> survived. A figure he withdraws was never a field reading, it was a first
+> guess, and a corroborated source must not be dropped for a single
+> uncorroborated correction.** 🔴 **The tell was present and ignored: when
+> accepting a new figure forces an implausible consequence, say the consequence
+> OUT LOUD and hold the old figure until the new one is confirmed.**
+
+> **338. His corrections are not all the same kind.** ⭐ **Six block-length
+> catches this trip were him reading a plan and being right. The Randano hour was
+> him reading a map and being right.** 🔴 **This was a number offered fast and
+> revised — and nothing in pass 340 distinguished the two. Weight a correction by
+> whether it comes with a reason, not by who gives it.**
+
+### 🔴 What it does to Day 2, and the cheap fix
+
+| | |
+|---|---|
+| **Leave Kawalu 14:00, lunch at the bay** | 🔴 **Tobing 17:30, sunset ~17:45–17:50 — arriving on the edge of dark** |
+| ⭐⭐ **Lunch in the car, leave the bay 13:20** | ⭐ **Tobing 16:50 — an hour of light in hand** |
+
+⭐⭐ **Lunch goes in the car.** **It buys 40 minutes of daylight at the end of a
+three-hour island road after a full day in the water — the block most likely to
+overrun and the one with the least margin.** ⭐ **`Teluk Kawalu` keeps all 3
+hours: it is the best water of the three and the sit-down lunch is the cheapest
+thing in the day to give up.**
+
+⭐ **Days 1 and 3 unchanged.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
