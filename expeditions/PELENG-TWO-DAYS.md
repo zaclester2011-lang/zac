@@ -65,6 +65,61 @@ island.** ⚠️ **The wooden boat is not ASDP and will not be on `asdp.id`.**
 
 ---
 
+# 🔴🔴 THE CROSSING — NOTHING SCHEDULED LEAVES LUWUK AT 12:00
+
+**Zac: *"i want to leave at 12 o clock."*** 🔴 **No scheduled boat does.** ⭐
+**But a charter does, and it is the right answer anyway.**
+
+| | depart | crossing | lands | **then to Luk Panenteng** |
+|---|---|---|---|---|
+| ⭐⭐ **CHARTER SPEEDBOAT** | ⭐ **WHENEVER YOU WANT** | **~1 h** | **Leme-Leme** | ⭐ **23 km, ~45–60 min** |
+| ⭐ **Wooden boat → Leme-Leme** | **14:00 DAILY** | **~2 h** | **~16:00** | ⭐ **23 km** → **~17:00** |
+| **Fast boat → Salakan** *(Sadewa / Marina Express)* | **13:00–13:30**, **Mon/Thu/Sat** | — | **Salakan** | 🔴 **3.5 H** |
+| **ASDP ferry → Salakan** | **~16:00** ⚠️ *(wikiroutes says 10:00 Tue/Thu/Sun, 13:00 Fri — sources conflict)* | **3.5–4 h** | **~19:30** | 🔴 **3.5 h → ~23:00** |
+
+⭐ **Charter: ~IDR 1.5–4 million return (~£75–200).** 🔴 **It buys a whole day and
+a daylight arrival. Cost never enters a score but it does decide a leg, and this
+one is worth it.**
+
+⚠️ **Specify that the charter lands at LEME-LEME or nearer. A charter can put you
+anywhere, and Salakan is 3.5 hours from the village.**
+
+## 🔴🔴 AND IT SETTLES THE BAUBAU FLIGHT
+
+| | |
+|---|---|
+| ⭐⭐ **`IW1305` 06:30 → LUWUK 11:30** | ⭐ **Bags and 20 min to the port = at the quay ~12:10.** **Charter at 12:30, Peleng 13:30, village ~14:30 — SAME DAY.** **The 14:00 wooden boat is also makeable** |
+| 🔴 **`IW1309` 08:40 → LUWUK 14:25** | 🔴🔴 **MISSES THE 14:00 BOAT AND EVERY OTHER SAILING. Forces a night in Luwuk and crosses the next day** |
+
+🔴 **Pass 331 costed the 08:40 at "2 h 55 of Luwuk afternoon." It is worse than
+that — it costs A WHOLE DAY OF THE PELENG LEG.** ⭐⭐ **Take the 06:30.**
+
+⚠️ **12:00 exactly is not quite reachable off the 06:30 flight** — **11:30
+landing + bags + the transfer is ~12:10 at best.** ⭐ **12:30 is the honest
+number, and it costs thirty minutes against a whole day saved.** **If you want
+12:00 sharp, it means sleeping in Luwuk the night before.**
+
+---
+
+# ⭐ THE CROSSING DAY
+
+| | |
+|---|---|
+| ⭐ **06:30 – 07:40** | ✈ **`IW1305` BAUBAU → MAKASSAR** |
+| **07:40 – 10:15** | **Connect — 2 h 35** |
+| ⭐ **10:15 – 11:30** | ✈ **BATIK MAKASSAR → LUWUK** |
+| **11:30 – 12:00** | **Bags, out of the terminal** |
+| **12:00 – 12:20** | **Airport → Pelabuhan Rakyat Luwuk** *(~10 km, estimated)* |
+| ⭐⭐ **12:30 – 13:30** | 🚤 **CHARTER SPEEDBOAT → LEME-LEME** |
+| **13:30 – 14:30** | **Drive to Desa Luk Panenteng** *(23 km)* |
+| ⭐ **14:30** | 🏨 **LUK PANENTENG. Homestay** |
+| ⭐ **15:30 – 17:30** | ⚠️ **OPTIONAL first look at Paisu Pok — 15 minutes away, and it does not touch tomorrow's four hours** |
+
+⭐ **Weather: sailings are cancelled mainly December–February. October is outside
+that window.**
+
+---
+
 # ⭐⭐ DECIDED: TWO DAYS. DAY 1 IS A REST DAY.
 
 **Zac: *"first day a relaxing paisu pok after a hardcore muna trip… i want 4

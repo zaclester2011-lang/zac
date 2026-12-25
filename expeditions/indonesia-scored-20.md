@@ -24775,3 +24775,54 @@ runs contiguous 06:15 → 14:30.**
 > condition he would arrive in.** ⭐ **The Muna week's last day is twelve hours
 > and ends on a night ferry; that fact belonged in Peleng's plan and was sitting
 > in a different file.**
+
+---
+
+## PASS 336 — 🔴🔴 NOTHING LEAVES LUWUK AT 12:00, AND ASKING SETTLED THE FLIGHT
+
+Zac: *"i want to leave at 12 o clock."*
+
+### 🔴 The scheduled board, and 12:00 is not on it
+
+| | depart | crossing | then to Luk Panenteng |
+|---|---|---|---|
+| ⭐⭐ **Charter speedboat** | ⭐ **any time** | **~1 h** | ⭐ **23 km** |
+| ⭐ **Wooden boat → Leme-Leme** | **14:00 DAILY** | **~2 h** | ⭐ **23 km** |
+| **Fast boat → Salakan** | **13:00–13:30, Mon/Thu/Sat** | — | 🔴 **3.5 h** |
+| **ASDP → Salakan** | **~16:00** ⚠️ *(wikiroutes: 10:00 Tue/Thu/Sun, 13:00 Fri)* | **3.5–4 h** | 🔴 **3.5 h → ~23:00** |
+
+⭐ **Charter ~IDR 1.5–4 m return (~£75–200). It is the only thing that leaves at
+noon, and it is the right call regardless: a daylight arrival and a day saved.**
+⚠️ **Specify Leme-Leme as the landing — Salakan is 3.5 h from the village.**
+
+### 🔴🔴 IT SETTLES THE BAUBAU FLIGHT, AND PASS 331 UNDER-PRICED THE 08:40
+
+| | |
+|---|---|
+| ⭐⭐ **`IW1305` 06:30 → Luwuk 11:30** | **At the quay ~12:10. Charter 12:30, village ~14:30 — SAME DAY.** **The 14:00 wooden boat is also makeable** |
+| 🔴 **`IW1309` 08:40 → Luwuk 14:25** | 🔴🔴 **Misses the 14:00 and every other sailing. A night in Luwuk, crosses next day** |
+
+🔴 **Pass 331 priced the 08:40 at "2 h 55 of Luwuk afternoon."** ⭐ **It costs a
+whole day of the Peleng leg.** **Take the 06:30.**
+
+⚠️ **12:00 exactly is not reachable off that flight — 11:30 landing plus bags
+plus the transfer is ~12:10 at the quay.** ⭐ **12:30 is the honest number: thirty
+minutes against a day saved. 12:00 sharp means a Luwuk overnight first.**
+
+⭐ **Weather note in his favour: sailings are cancelled mainly December–February.
+October is outside that window.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+> **328. A departure time he names is a question about what departs.** 🔴 **The
+> answer was "nothing", and finding that out produced the charter, the Leme-Leme
+> landing condition and the flight decision.** ⭐ **Three passes had argued the
+> 06:30 against the 08:40 on connection time in Makassar and none had asked what
+> the arrival in Luwuk CONNECTS TO. A flight's real cost is set by the next leg,
+> not by the airport it lands at.**
+
+> **329. When a charter is the only thing that fits, price it against the day it
+> saves, not against the ferry.** **£75–200 beside an 8–9 hour alternative that
+> arrives at 23:00 is not an extravagance.** ⭐ **And name where it lands — a
+> charter's freedom to choose a port is only an advantage if the port is
+> chosen.**
