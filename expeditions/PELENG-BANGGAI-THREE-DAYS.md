@@ -1,4 +1,4 @@
-# PELENG — LUK PANENTENG
+# PELENG + BANGGAI LAUT — THREE ACTIVITY DAYS
 
 ⭐⭐ **`Danau Lemelu` is OFF.** **Zac: *"lemelu is rubbish."*** **The evidence
 agrees for these dates — it fills in the rainy season and reads as a valley with
@@ -185,7 +185,34 @@ runs long enough to come out the other side of both.**
 🔴 **`Pantai Poganda` is NOT in this day.** **It was in an earlier version to pad
 it, and padding a rest day is the opposite of the instruction.**
 
-# ⭐ DAY 2 — THE MIRROR, BATANGO AND KAWALU
+# 🔴🔴 CORRECTION BEFORE DAY 2: DRIVE TO **TOBING**, NOT SALAKAN
+
+**Zac: *"then drive to salakan… day 3 boat to banggai for the day."*** ⭐⭐ **The
+plan is right and the town is wrong.**
+
+| from | to Kota Banggai | |
+|---|---|---|
+| 🔴 **SALAKAN** | 🔴 **2–3 HOURS** by local or fast ferry | **4–6 h of boat on a day trip** |
+| ⭐⭐ **TOBING** | ⭐⭐ **15–30 MINUTES** by shared speedboat, **Rp 70–80k pp** | ⭐ **Makes the day trip trivial** |
+| **Kalumbatan** | **An alternative to Tobing, reportedly dearer** *(Totikum Selatan, south Peleng)* | **Charter direct to Tanjung Gundul is sold from here** |
+
+🔴 **Salakan is the regency capital on the east coast. The crossing point for
+Banggai Laut is the SOUTH of Peleng — Tobing or Kalumbatan.** ⭐ **Driving an
+extra hour on Day 2 saves four to five hours of boat on Day 3.**
+
+⚠️ **TWO THINGS TO CONFIRM:** 🔴 **① one comment claims Pelabuhan Tobing is
+permanently closed — weak source, but it would move the day to Kalumbatan.**
+**② the last SHARED speedboat leaves Tobing about 17:00; later means
+chartering.**
+
+🔴 **THE UNKNOWN THAT COULD BREAK DAY 2: Luk Panenteng → Tobing.** **Salakan →
+Luk Panenteng is 3.5 h and Tobing is further south, so budget ~4 h and confirm
+it.** ⭐ **Day 2 finishes at the village at 14:30, which puts you in Tobing
+around 18:30 — after dark, but it is a drive, not a hike.**
+
+---
+
+# ⭐ DAY 2 — THE MIRROR, BATANGO AND KAWALU, THEN SOUTH
 
 🔴🔴 **THE TIDE SETS THE ORDER.** **Batango is a *laguna pasang surut*. This day
 is written for a MORNING high tide. If high water is in the afternoon, run
@@ -206,8 +233,60 @@ Kawalu first and Batango late.**
 | **13:20 – 14:00** | 🍱 **Lunch at the bay** |
 | **14:00 – 14:30** | 🚶 **Back to the village** |
 
-⭐ **4 h 45 at the water across three places, after a rest day. That is the right
-way round.**
+| **14:30 – ~18:30** | 🔴 **DRIVE Luk Panenteng → TOBING** ⚠️ **~4 h, ESTIMATED — this is the figure to check first** |
+| **~18:30** | 🏨 **TOBING.** **Sleep by the crossing** |
+
+⭐ **4 h 45 at the water across three places, then the transfer south. After a
+rest day that is the right way round.**
+
+---
+
+# ⭐⭐ DAY 3 — BANGGAI LAUT BY CHARTERED BOAT
+
+🔴🔴 **This is not a ferry-and-taxi day. It is a chartered speedboat day, and
+that is how these places are actually visited** — *"sewa speed boat dari Desa
+Kalumbatan langsung ke tempat tujuan."* ⭐ **The four spots are scattered across
+three kecamatan and only a boat you control links them.**
+
+| | |
+|---|---|
+| **06:00** | **Up, Tobing** |
+| **06:30 – 07:00** | 🚤 **Charter Tobing → Pulau Banggai** *(15–30 min)* |
+| **07:00 – 08:00** | 🚤 **On to `Tanjung Gundul`** ⚠️ *(leg estimated — reached via Desa Pasir Putih + ~15 min small boat)* |
+| ⭐ **08:00 – 09:15** | **`PANTAI TANJUNG GUNDUL` 17 — PIT STOP, 75 min.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
+| **09:15 – 10:00** | 🚤 **→ `Pulau Bandang`** |
+| ⭐ **10:00 – 11:15** | **`PULAU BANDANG` 16.5 — PIT STOP, 75 min.** ⭐⭐ **THIS IS PROBABLY YOUR "TWIN BEACH"** — **`Pulau Bukakan` is right beside it and sources say you do the two together.** **Very shallow bottom, good snorkelling, minimal facilities, "belum banyak terjamah"** |
+| **11:15 – 12:15** | 🚤 **→ Lokotoy** |
+| ⭐⭐ **12:15 – 15:45** | ⭐ **`PANTAI OYAMA` 17 — THE MAIN EVENT, 3 h 30.** **Desa Lokotoy, Kec. Banggai Utara. Rp 20,000. White sand, calm water, mangrove all round** |
+| **15:45 – 16:45** | 🚤 **Back to Tobing** |
+| **~17:00** | 🏨 **TOBING** |
+
+## 🔴 What is unresolved on this day — read before booking the boat
+
+| | |
+|---|---|
+| 🔴 **"Odai" is UNIDENTIFIED** | **Searched three ways; nothing.** ⚠️ **The engine suggested it means Oyama, but you listed both, so it is something else.** ⭐ **Four names this trip looked like typos and were real, so it is NOT dismissed.** **Nearest candidate: `Pantai Pasir Panjang`, Rp 30,000, in Oyama's own village** |
+| ⭐ **"Twin Beach" = Bandang + Bukakan?** | **Best hypothesis, not confirmed. No source says "pantai kembar"** |
+| 🔴 **The ORDER and the boat legs** | ⚠️ **Every transit above is estimated. Oyama is Banggai Utara, Bandang is Banggai Tengah, Tanjung Gundul is elsewhere again — the boatman sets the order, not this table** |
+| 🔴 **Four places may be one too many** | ⭐ **Oyama alone is 30–45 min by road plus 15 min by boat from Banggai town, or 1.5 h from the port. If the legs come back longer than above, drop Tanjung Gundul and keep Bandang** |
+
+## ⚠️ Two things about Oyama itself
+
+🔴 **`Desa Wisata Oyama` is in the ADWI 2024 top 500 and on Kemenpar's Jadesta
+register.** ⭐ **That is the Labengki reading: a national award is a crowd signal,
+not an endorsement. The 17 is not moved, but it has a direction.**
+
+🔴 **Oyama is surrounded by MANGROVE, and `Tanjung Gundul` and `Bandang` are
+reef.** ⚠️ **The gate question again: Banggai Laut is a different regency and
+island group from the mainland population found in pass 334, and nothing has
+been found against it — but mangrove is the named habitat and this has not been
+searched. Do it before the boat is booked.**
+
+⭐ **One fact in your favour: sources give MAY–OCTOBER as the calmest sea and
+clearest water in Banggai Laut. October is the end of that window.**
+
+⭐ **Pokdarwis Lokotoy: 082290035032 — the people to ring about Oyama, the fee
+and the boat.**
 
 # ⭐⭐ KAWALU IS UNDER-SCORED — flagged, not re-rated
 

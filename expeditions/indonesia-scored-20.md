@@ -24885,3 +24885,93 @@ comfortably.** ⭐⭐ **Take the 06:30.**
 > flight decision three passes had failed to settle.** 🔴 **Correct the reading,
 > keep the findings, and re-test every conclusion that leaned on the misreading.
 > Here exactly one did.**
+
+---
+
+## PASS 338 — ⭐⭐ BANGGAI LAUT IS BACK, AS A DAY TRIP. 🔴 AND THE TOWN WAS WRONG.
+
+Zac: *"ok 3 activity days. day 1 paisu pok day 2. botango and kawalu then drive
+to salakan. day 3 boat to banggai for the day and do tanjung gundal odai twin
+beach as pit stops and oyama as the main event."*
+
+### ⭐⭐ THE STRUCTURAL MOVE IS RIGHT AND IT DISSOLVES PASS 332's PROBLEM
+
+🔴 **Pass 332 killed Banggai Laut on an 8–9 hour overnight ferry from Luwuk,
+three days a week.** ⭐⭐ **He has routed round it: reach Banggai from the SOUTH
+OF PELENG instead, as a day trip, having already crossed to Peleng for Paisu
+Pok.** **Two 17s and a 16.5 come back for the price of one extra day.**
+
+### 🔴🔴 BUT SALAKAN IS THE WRONG TOWN — TOBING IS 15–30 MINUTES
+
+| from | to Kota Banggai |
+|---|---|
+| 🔴 **SALAKAN** | 🔴 **2–3 HOURS** by local or fast ferry |
+| ⭐⭐ **TOBING** | ⭐⭐ **15–30 MIN** shared speedboat, **Rp 70–80k pp** |
+| **Kalumbatan** | **Alternative, reportedly dearer. Totikum Selatan, south Peleng — charter direct to Tanjung Gundul is sold from here** |
+
+🔴 **Salakan is the capital on the EAST coast; the crossing point for Banggai
+Laut is the SOUTH.** ⭐ **An extra hour of driving on Day 2 saves four to five
+hours of boat on Day 3.** ⚠️ **One comment claims Pelabuhan Tobing is permanently
+closed — weak, but it would move the day to Kalumbatan. Last SHARED boat ~17:00.**
+
+> **332. When he names the town he will drive to, check what it connects to, not
+> whether it exists.** ⭐ **Salakan is the obvious choice — capital, the ferry
+> everyone writes about, the only Peleng port in the file — and it is two to
+> three hours from Banggai where Tobing is twenty minutes.** 🔴 **Rule 318's
+> second instance in three passes: the port, not the crossing, is the planning
+> variable.**
+
+### ⭐ DAY 3 IS A CHARTERED BOAT DAY, NOT A FERRY DAY
+
+**The four spots sit in three different kecamatan — Oyama in Banggai Utara,
+Bandang in Banggai Tengah, Tanjung Gundul elsewhere again.** ⭐ **Only a boat you
+control links them, and that is how the sources say these places are visited.**
+
+### ⭐ WHAT WAS PINNED
+
+| | |
+|---|---|
+| ⭐⭐ **`Pantai Oyama` 17** | **Desa Lokotoy, Kec. Banggai Utara. Rp 20,000 (Jadesta). 30–45 min road from Banggai town to Pelabuhan Lokotoy + ~15 min wooden boat, or ~1.5 h from the port. White sand, calm water, MANGROVE all round. Pokdarwis 082290035032** |
+| ⭐ **`Pantai Tanjung Gundul` 17** | **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling, fishing. Via Desa Pasir Putih + ~15 min small boat, or chartered direct from Kalumbatan** |
+| ⭐ **`Pulau Bandang` 16.5** | **Kec. Banggai Tengah, ~30 min from Kota Banggai. Very shallow bottom, good snorkelling, *"belum banyak terjamah"*, minimal facilities** |
+
+### 🔴 TWO OF HIS FOUR NAMES ARE NOT IDENTIFIED
+
+🔴 **"Odai" — searched three ways, nothing.** ⚠️ **The engine suggested it means
+Oyama, but he listed both, so it is something else.** ⭐ **Not dismissed — four
+names this trip looked like typos and were real** *(Paila→Piala, Kabalutan→Karina,
+Air Kri→Air Kiri, goa→danau Maobu)*. **Nearest candidate: `Pantai Pasir Panjang`,
+Rp 30,000, in Oyama's own village.**
+
+⭐ **"Twin Beach" is probably `Pulau Bandang` + `Pulau Bukakan`** — **Bukakan is
+right beside Bandang and sources say you do the two together.** ⚠️ **Hypothesis.
+No source says *pantai kembar*.**
+
+### ⚠️ Flags raised, nothing re-scored
+
+🔴 **`Desa Wisata Oyama` is ADWI 2024 top 500 and on Kemenpar's Jadesta
+register** — ⭐ **the Labengki reading: a national award is a crowd signal, not an
+endorsement. The 17 holds and now has a direction.** ⚠️ **Metro Sulteng reported
+the beach being damaged, ~3 years old.**
+
+🔴 **THE GATE QUESTION IS UNASKED FOR BANGGAI LAUT.** **Oyama is surrounded by
+mangrove — the named habitat.** ⚠️ **Different regency and island group from pass
+334's mainland population, and nothing found against it, but nothing searched
+either. Do it before the boat is booked.**
+
+⭐ **One fact in his favour: sources give MAY–OCTOBER as the calmest sea and
+clearest water in Banggai Laut. October is the end of that window.**
+
+🔴 **THE FIGURE TO CHECK FIRST: Luk Panenteng → Tobing.** **Salakan → Luk
+Panenteng is 3.5 h and Tobing is further south, so ~4 h is a guess. Day 2 ends at
+the village 14:30 and reaches Tobing about 18:30 — after dark, but it is a drive.**
+
+📁 **`PELENG-TWO-DAYS.md` renamed `PELENG-BANGGAI-THREE-DAYS.md`.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+> **333. A place cut for its access can come back when the base moves.** 🔴
+> **Banggai Laut was removed on an 8–9 hour ferry FROM LUWUK and nobody asked
+> what it costs from somewhere else.** ⭐ **Before dropping a region on travel,
+> list every base the trip already touches and measure from each — Peleng was
+> already on the route and Banggai is twenty minutes off its southern tip.**
