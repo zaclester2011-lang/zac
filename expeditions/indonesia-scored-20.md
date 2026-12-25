@@ -24975,3 +24975,84 @@ the village 14:30 and reaches Tobing about 18:30 — after dark, but it is a dri
 > what it costs from somewhere else.** ⭐ **Before dropping a region on travel,
 > list every base the trip already touches and measure from each — Peleng was
 > already on the route and Banggai is twenty minutes off its southern tip.**
+
+---
+
+## PASS 339 — ⭐ `ODAI TWIN BEACH` IS ONE PLACE AND HE PINNED IT. MY HYPOTHESIS WITHDRAWN.
+
+Zac: *"odai twin beach is just south of tanjung gundal please add it. i want 1
+hour at each pit stop and 2hr 15 at oyamas."*
+
+### ⭐⭐ The name parses now, and it was never two things
+
+**Pass 338 read *"tanjung gundal odai twin beach"* as THREE pit stops and could
+not find two of them.** ⭐ **It is TWO: `Tanjung Gundul`, and `Odai Twin Beach`
+just south of it.**
+
+🔴 **WITHDRAWN: my "Twin Beach = `Pulau Bandang` + `Pulau Bukakan`" hypothesis.**
+**It was built on rule 234 — *Besar* implies a *Kecil* — and it was a guess
+dressed as a lead.** ⭐ **`Pulau Bandang 16.5` is OUT of the day; it was never in
+his plan, only in mine.**
+
+> **334. A name you cannot parse may be one item, not several.** 🔴 **Four
+> searches hunted for an "Odai" and a "twin beach" separately because the list
+> had no commas.** ⭐ **Before searching an unfamiliar string, ask how many places
+> it names — and when a hypothesis fills the gap, mark it as a guess so it can be
+> withdrawn cleanly when he answers.**
+
+### ⭐ A fifth search still finds nothing, and it goes in anyway
+
+**Four searches, three phrasings, Indonesian and English.** ⭐ **In on his pin —
+rule 241, a person reading a map is a field source — and four names this trip
+looked like typos and were real.** ⚠️ **Recorded as: no score, no colour
+evidence, no confirmed access.**
+
+⭐ **It costs almost nothing: a 15-minute hop from a stop already being made. A
+free look, and if it disappoints the hour is lost at the cheapest point in the
+day.**
+
+### ⭐ The day, to his figures
+
+| | |
+|---|---|
+| **06:30 – 07:30** | 🚤 **Charter Tobing → Tanjung Gundul, DIRECT** ⚠️ *est* |
+| ⭐ **07:30 – 08:30** | **`TANJUNG GUNDUL` 17 — 1 h** |
+| **08:30 – 08:45** | 🚤 **15-min hop south** |
+| ⭐ **08:45 – 09:45** | **`ODAI TWIN BEACH` — 1 h** ⚠️ |
+| **09:45 – 11:15** | 🚤 **→ Lokotoy** ⚠️ *est* |
+| ⭐⭐ **11:15 – 13:30** | ⭐ **`PANTAI OYAMA` 17 — 2 h 15, main event, lunch there** |
+| **13:30 – 15:00** | 🚤 **Back to Tobing** |
+
+### 🔴 THE NUMBER THAT SHOULD WORRY HIM
+
+| | |
+|---|---|
+| ⭐ **At the three places** | ⭐ **4 h 15** |
+| 🔴 **In the boat** | 🔴 **4 h 15** |
+
+🔴🔴 **The boat time EQUALS the time at the places, and every leg but the
+15-minute hop is an estimate.** ⭐ **Which is why the day lands at 15:00 and not
+17:00 — the two hours of slack exist for the legs being wrong. The 17:00
+shared-boat cutoff does not bind a charter, so that margin is for daylight.**
+
+⭐ **Stated in the file: if the legs run long, protect Oyama by cutting a pit
+stop, never by trimming the main event.**
+
+> **335. When transit equals time-on-site, the schedule is a transit plan
+> wearing an itinerary's clothes.** ⭐ **4 h 15 in boats against 4 h 15 in the
+> water is the signal to confirm the legs before booking — and to decide IN
+> ADVANCE which block absorbs an overrun.** 🔴 **Pass 316's lesson at sea: the
+> block that gets squeezed is the last one, and here the last one is the thing
+> he called the main event.**
+
+### ⚠️ A geography warning on Tanjung Gundul
+
+🔴 **One aggregator puts it *"about 30 km from Luwuk city"* and names `Teluk
+Lalong` as a nearby lagoon — Teluk Lalong is Luwuk's own waterfront bay, on the
+MAINLAND.** ⚠️ **The Labobo shape: two places sharing a name.** ⭐ **Three
+consistent sources put the one he wants at Desa Pasir Putih, Banggai Laut, with
+the limestone arch. The instruction to the boatman is "Pasir Putih."**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+⚠️ **`Odai Twin Beach` is NOT added to the index — it has no score and no
+evidence. It is in the itinerary only, on his pin.**

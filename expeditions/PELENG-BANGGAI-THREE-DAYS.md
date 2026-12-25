@@ -243,122 +243,82 @@ rest day that is the right way round.**
 
 # ⭐⭐ DAY 3 — BANGGAI LAUT BY CHARTERED BOAT
 
-🔴🔴 **This is not a ferry-and-taxi day. It is a chartered speedboat day, and
-that is how these places are actually visited** — *"sewa speed boat dari Desa
-Kalumbatan langsung ke tempat tujuan."* ⭐ **The four spots are scattered across
-three kecamatan and only a boat you control links them.**
+🔴🔴 **Not a ferry-and-taxi day — a chartered speedboat day, which is how these
+places are actually visited** *(*"sewa speed boat dari Desa Kalumbatan langsung ke
+tempat tujuan"*)*. ⭐ **The charter goes DIRECT and never calls at Kota Banggai.**
+
+⭐⭐ **`ODAI TWIN BEACH` is in, on Zac's own pin: *"just south of tanjung
+gundal."*** **Two pit stops, not three — `Pulau Bandang` was my guess at "twin
+beach" and it is OUT.**
 
 | | |
 |---|---|
 | **06:00** | **Up, Tobing** |
-| **06:30 – 07:00** | 🚤 **Charter Tobing → Pulau Banggai** *(15–30 min)* |
-| **07:00 – 08:00** | 🚤 **On to `Tanjung Gundul`** ⚠️ *(leg estimated — reached via Desa Pasir Putih + ~15 min small boat)* |
-| ⭐ **08:00 – 09:15** | **`PANTAI TANJUNG GUNDUL` 17 — PIT STOP, 75 min.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
-| **09:15 – 10:00** | 🚤 **→ `Pulau Bandang`** |
-| ⭐ **10:00 – 11:15** | **`PULAU BANDANG` 16.5 — PIT STOP, 75 min.** ⭐⭐ **THIS IS PROBABLY YOUR "TWIN BEACH"** — **`Pulau Bukakan` is right beside it and sources say you do the two together.** **Very shallow bottom, good snorkelling, minimal facilities, "belum banyak terjamah"** |
-| **11:15 – 12:15** | 🚤 **→ Lokotoy** |
-| ⭐⭐ **12:15 – 15:45** | ⭐ **`PANTAI OYAMA` 17 — THE MAIN EVENT, 3 h 30.** **Desa Lokotoy, Kec. Banggai Utara. Rp 20,000. White sand, calm water, mangrove all round** |
-| **15:45 – 16:45** | 🚤 **Back to Tobing** |
-| **~17:00** | 🏨 **TOBING** |
+| **06:30 – 07:30** | 🚤 **Charter Tobing → `Tanjung Gundul`, direct** ⚠️ *(~1 h, ESTIMATED)* |
+| ⭐ **07:30 – 08:30** | **`PANTAI TANJUNG GUNDUL` 17 — ⭐ ONE HOUR.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
+| **08:30 – 08:45** | 🚤 **→ `Odai Twin Beach` — just south, so a 15-minute hop** |
+| ⭐ **08:45 – 09:45** | **`ODAI TWIN BEACH` — ⭐ ONE HOUR** ⚠️ **his pin, see the note below** |
+| **09:45 – 11:15** | 🚤 **→ Lokotoy** ⚠️ *(~1 h 30, ESTIMATED)* |
+| ⭐⭐ **11:15 – 13:30** | ⭐ **`PANTAI OYAMA` 17 — ⭐⭐ TWO HOURS FIFTEEN. THE MAIN EVENT.** **Desa Lokotoy, Kec. Banggai Utara. Rp 20,000. White sand, calm water, mangrove all round.** **Lunch here** |
+| **13:30 – 15:00** | 🚤 **Back to Tobing** |
+| ⭐ **~15:00** | 🏨 **TOBING** |
 
-## 🔴 What is unresolved on this day — read before booking the boat
+## ⭐ The arithmetic, and the one number that should worry you
 
 | | |
 |---|---|
-| 🔴 **"Odai" is UNIDENTIFIED** | **Searched three ways; nothing.** ⚠️ **The engine suggested it means Oyama, but you listed both, so it is something else.** ⭐ **Four names this trip looked like typos and were real, so it is NOT dismissed.** **Nearest candidate: `Pantai Pasir Panjang`, Rp 30,000, in Oyama's own village** |
-| ⭐ **"Twin Beach" = Bandang + Bukakan?** | **Best hypothesis, not confirmed. No source says "pantai kembar"** |
-| 🔴 **The ORDER and the boat legs** | ⚠️ **Every transit above is estimated. Oyama is Banggai Utara, Bandang is Banggai Tengah, Tanjung Gundul is elsewhere again — the boatman sets the order, not this table** |
-| 🔴 **Four places may be one too many** | ⭐ **Oyama alone is 30–45 min by road plus 15 min by boat from Banggai town, or 1.5 h from the port. If the legs come back longer than above, drop Tanjung Gundul and keep Bandang** |
+| ⭐ **At the three places** | ⭐ **4 h 15** *(1 + 1 + 2¼, exactly as asked)* |
+| 🔴 **In the boat** | 🔴 **4 h 15** *(60 + 15 + 90 + 90)* |
+| **Day** | **06:30 → 15:00 = 8 h 30** |
+
+🔴🔴 **The boat time EQUALS the time at the places, and every leg but the
+15-minute hop is an estimate.** ⭐ **That is why the day finishes at 15:00 and not
+17:00: the two hours of slack are there for the legs being wrong.** **The 17:00
+shared-boat cutoff does not bind you — you are on a charter — so the margin is
+for daylight, not for the boat.**
+
+🔴 **If the legs come back longer, `Oyama` is the block that gets squeezed, and
+it is the one you called the main event.** ⭐ **Protect it by cutting a pit stop,
+never by trimming Oyama.**
+
+## ⚠️ `ODAI TWIN BEACH` — in on his pin, and the sources do not know it
+
+**Four searches, three phrasings, Indonesian and English: nothing.** ⭐ **It is in
+anyway — he has it on a map, and a person reading a map is a field source.**
+🔴 **Four names this trip looked like typos and were real** *(Paila→Piala,
+Kabalutan→Karina, Air Kri→Air Kiri, goa→danau Maobu)*.
+
+🔴 **Withdrawn: my "Twin Beach = `Pulau Bandang` + `Pulau Bukakan`" hypothesis.**
+**It was a guess built on *Besar* implying a *Kecil*, and his pin dissolves it.
+Bandang is not in the day.**
+
+⚠️ **What it means for the plan: `Odai` has NO score, NO colour evidence and no
+confirmed access — but it costs almost nothing, because it is a 15-minute hop
+from a stop you are already making.** ⭐ **A free look. If it disappoints, you
+have lost an hour at the cheapest point in the day.**
+
+## ⚠️ One geography warning on Tanjung Gundul
+
+🔴 **One aggregator puts it *"about 30 km from Luwuk city"* and names `Teluk
+Lalong` as a nearby lagoon — and Teluk Lalong is Luwuk's own waterfront bay, on
+the MAINLAND.** ⚠️ **That is the Labobo shape: two places sharing a name.** ⭐
+**Three consistent sources put the one you want at Desa Pasir Putih, Banggai
+Laut, with the limestone arch. Tell the boatman Pasir Putih.**
 
 ## ⚠️ Two things about Oyama itself
 
-🔴 **`Desa Wisata Oyama` is in the ADWI 2024 top 500 and on Kemenpar's Jadesta
-register.** ⭐ **That is the Labengki reading: a national award is a crowd signal,
-not an endorsement. The 17 is not moved, but it has a direction.**
+🔴 **`Desa Wisata Oyama` is ADWI 2024 top 500 and on Kemenpar's Jadesta
+register.** ⭐ **The Labengki reading: a national award is a crowd signal, not an
+endorsement. The 17 is not moved, but it has a direction.** ⚠️ **Metro Sulteng
+reported the beach being damaged, ~3 years old.**
 
-🔴 **Oyama is surrounded by MANGROVE, and `Tanjung Gundul` and `Bandang` are
-reef.** ⚠️ **The gate question again: Banggai Laut is a different regency and
-island group from the mainland population found in pass 334, and nothing has
-been found against it — but mangrove is the named habitat and this has not been
-searched. Do it before the boat is booked.**
+🔴 **THE GATE QUESTION IS STILL UNASKED FOR BANGGAI LAUT, and Oyama is ringed
+with mangrove — the named habitat.** ⚠️ **A different regency and island group
+from pass 334's mainland population, and nothing found against it, but nothing
+searched either. Do it before the boat is booked.**
 
-⭐ **One fact in your favour: sources give MAY–OCTOBER as the calmest sea and
-clearest water in Banggai Laut. October is the end of that window.**
+⭐ **In your favour: sources give MAY–OCTOBER as the calmest sea and clearest
+water in Banggai Laut. October is the end of that window.**
 
-⭐ **Pokdarwis Lokotoy: 082290035032 — the people to ring about Oyama, the fee
-and the boat.**
-
-# ⭐⭐ KAWALU IS UNDER-SCORED — flagged, not re-rated
-
-| | |
-|---|---|
-| ⭐ **A blogger who PADDLEBOARDED it** | ***"an incredible turquoise"*** — **first-hand, with an activity** |
-| ⭐ **A Kompasiana DIVE report** | **"Nemo Big House", anemones and clownfish, 6–9 m** |
-| ⭐ **Operators** | **Coral and ornamental fish; a SUP stop on island-hopping routes** |
-| ⚠️ **Against it** | 🔴 **"Kawalu Private Beach" is a named facility — a Build signal** |
-
-🔴 **The 14 reads as if Kawalu were a panorama. It is not — it is turquoise
-water you can snorkel, SUP and dive, which is the DNA exactly.** ⭐ **It is also
-the LONGEST of the three at 4 h, and the only one with a reef. Re-score it.**
-
----
-
-# 🔴🔴 THE GATE QUESTION — PELENG CLEAN AFTER THREE SEARCHES, THE MAINLAND IS NOT
-
-## ⭐ Peleng / Banggai Kepulauan — nothing found
-
-**Three searches, including by kecamatan name.** 🔴 **Nothing for Peleng,
-Bulagi, Salakan or Banggai Kepulauan.** ⚠️ **Rule 61 — that is a gap, not a
-clearance.** ⭐ **But it is now a BETTER gap: the same outlets that cover this
-regency's crocodile incidents in detail say nothing about Peleng** *(rule 70 —
-the negative that matters is the source that should have known)*.
-
-**Still owed: `bangkeppos.com` specifically — Bangkep has its own outlet and the
-mainland papers may simply not cover the islands. And ask in Luk Panenteng.**
-
-## 🔴🔴 KABUPATEN BANGGAI — THE MAINLAND — HAS A POPULATION
-
-🔴 **This is the Luwuk arm, not Peleng. Three incidents in eighteen months
-across THREE different kecamatan:**
-
-| | | |
-|---|---|---|
-| 🔴🔴 **17 Nov 2026** | **FATAL** | **Muhlis Abd. Latif, 30, Desa Minangandala, Kec. MASAMA — spearfishing off Desa Eteng. Found 16:45 by fishermen who SAW A CROCODILE move away from the body. Wounds consistent with an attack** ⭐ **Two independent outlets: `banggaikece.id` and `banggairaya.id`** |
-| 🔴 **18 Apr 2026** | **Attack** | **Harjo, 45, taken in Sungai Lopon, Desa Dongin, Kec. TOILI BARAT — in front of his wife and relatives** |
-| ⚠️ **24 Jun 2025** | **Sighting** | **A crocodile filmed swimming at `Pantai Kilo Lima`, Kec. LUWUK SELATAN — *"destinasi wisata favorit untuk berenang"*. Caught the same day with two speedboats** |
-
-⭐ **Against CLAUDE.md's calibration — *remove on a population, never on an odd
-sighting* — this clears the bar for a FLAG and not for a removal: three
-incidents, three subdistricts, one fatality ON OPEN COAST, and a crocodile at a
-tourist swimming beach.** 🔴 **The spread across subdistricts is what makes it a
-condition of the coast rather than one animal.**
-
-**Context from BKSDA Sulawesi Tengah:** **~36 crocodiles confirmed in Sungai
-Palu by camera survey; warning boards installed at Sungai Palu and Pantai
-Talise; habitat damage named as the driver.** ⚠️ **Palu is the far west and does
-not route — it establishes that the province has an active conflict programme.**
-
-### 🔴 `Pulo Dua 15.5` is FLAGGED — and it should have been already
-
-**Pass 211 wrote *"⚠️ `Pulo Dua` 15.5 (Balantak, Banggai) — on the Luwuk arm, ask
-the question locally before swimming"* and THE ROW NEVER GOT THE MARK.** ⭐ **The
-sixth case of a flag living in prose only. The ⚠️ is on the row now, with
-Balantak added as the pin.**
-
-⭐ **Not flagged: `Mokokawa 16`, `Kamumu 13.5`, `Piala 12.5` — inland waterfalls,
-upstream freshwater. CLAUDE.md names river MOUTHS as the habitat and flagging
-every row in the regency is the purge it warns against.** ⚠️ **But Toili Barat's
-attack was in a river, so ask locally at any of them.**
-
----
-
-# ⚠️ BEFORE IT IS COMMITTED
-
-**① The wooden boat Luwuk → Leme-Leme — days, times, operator** *(not ASDP)*
-**② The tide table for Peleng — it decides one day or two**
-**③ `bangkeppos.com` for Peleng crocodiles, and ask in Luk Panenteng**
-**④ A homestay in Luk Panenteng — name and booking**
-**⑤ `Pantai Poganda` — score it, or the second day has no destination**
-**⑥ Paisu Pok's Rp 10,000 and 07:00–18:00 — one source only**
-**⑦ Re-score `Teluk Kawalu`, which looks low**
-**⑧ 🔴 Ask locally before swimming anywhere on the Luwuk mainland coast**
+⭐ **Pokdarwis Lokotoy: 082290035032 — ring them about Oyama, the fee, the boat,
+and ask them where `Odai` is.**
