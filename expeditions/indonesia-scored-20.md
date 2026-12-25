@@ -24826,3 +24826,62 @@ October is outside that window.**
 > arrives at 23:00 is not an extravagance.** ⭐ **And name where it lands — a
 > charter's freedom to choose a port is only an advantage if the port is
 > chosen.**
+
+---
+
+## PASS 337 — 🔴 "LEAVE AT 12" WAS THE PAISU POK DAY, NOT THE CROSSING. TWO CORRECTIONS.
+
+Zac: *"no on paisu pok day."*
+
+### 🔴 Correction 1 — the day
+
+**Pass 336 read *"i want to leave at 12 o clock"* as the Luwuk → Peleng
+crossing. It was the lake day.** ⭐ **Day 1 rebuilt: leave the homestay at 12:00,
+at the water 12:15, four hours to 16:15, back by 16:30.**
+
+⭐⭐ **And 12:00 turns out to be the BEST time for this lake, which is worth
+stating because it looked like the lazy option.** **Paisu Pok's draw is clarity —
+*"airnya sebening kaca"* — and seeing INTO water needs the sun HIGH.** 🔴 **Dawn
+gives you a mirror; midday gives you the bottom.** ⭐ **The mirror is already on
+Day 2, so this day correctly takes the other one.**
+
+**The trade, named:** 🔴 **midday is when the day-trippers are there, and Paisu
+Pok is ticketed and on every Banggai listicle.** ⭐ **But the block runs to 16:15
+— from about 15:00 they start leaving and the lake empties around you. The
+busiest hour and the best light are the same hour, and four hours is long enough
+to come out the far side of both.**
+
+### 🔴🔴 Correction 2 — the charter was argued from a constraint that never existed
+
+**Pass 336 recommended a 12:30 charter speedboat BECAUSE he wanted to leave at
+12:00.** 🔴 **He did not — not for the crossing.** ⭐⭐ **So the default reverts to
+the 14:00 WOODEN BOAT: daily, ~Rp 55,000, Leme-Leme ~16:00, village ~17:00 —
+fine for a day whose only job is to arrive and sleep.** **The charter stays an
+option worth £75–200 only if the evening first look at the lake matters.**
+
+> **330. When the premise of a recommendation dissolves, withdraw the
+> recommendation and not just the premise.** 🔴 **The charter survived one pass
+> on its own merits — daylight arrival, a day saved — but those merits were
+> found while arguing for a noon departure that was never requested.** ⭐ **Rule
+> 83's shape: a recommendation that survives its own correction was argued on
+> the right grounds. This one was not, so it goes back to being an option.**
+
+### ⭐ WHAT SURVIVES, AND IT IS THE IMPORTANT PART
+
+🔴 **The flight finding stands and is strengthened.** **`IW1309` 08:40 lands
+Luwuk 14:25 and misses the 14:00 wooden boat by 25 minutes** — ⭐ **so it still
+forces a night in Luwuk and still costs a whole day of the Peleng leg, with or
+without a charter.** **`IW1305` 06:30 lands 11:30 and makes the 14:00
+comfortably.** ⭐⭐ **Take the 06:30.**
+
+⭐ **Verified: Day 1's lake block is exactly 12:15 → 16:15 and its parts sum to
+240 minutes — 90 high-sun snorkel · 30 eat · 60 canoe/SUP · 60 last swim.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+> **331. A misread instruction can still produce the right research.** ⭐ **Pass
+> 336 costed the wrong leg and in doing so found the boat board, the Leme-Leme
+> landing condition and the fact that the 08:40 misses every sailing — the
+> flight decision three passes had failed to settle.** 🔴 **Correct the reading,
+> keep the findings, and re-test every conclusion that leaned on the misreading.
+> Here exactly one did.**

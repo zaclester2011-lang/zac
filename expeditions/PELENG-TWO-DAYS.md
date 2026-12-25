@@ -77,9 +77,15 @@ island.** ⚠️ **The wooden boat is not ASDP and will not be on `asdp.id`.**
 | **Fast boat → Salakan** *(Sadewa / Marina Express)* | **13:00–13:30**, **Mon/Thu/Sat** | — | **Salakan** | 🔴 **3.5 H** |
 | **ASDP ferry → Salakan** | **~16:00** ⚠️ *(wikiroutes says 10:00 Tue/Thu/Sun, 13:00 Fri — sources conflict)* | **3.5–4 h** | **~19:30** | 🔴 **3.5 h → ~23:00** |
 
-⭐ **Charter: ~IDR 1.5–4 million return (~£75–200).** 🔴 **It buys a whole day and
-a daylight arrival. Cost never enters a score but it does decide a leg, and this
-one is worth it.**
+🔴🔴 **CORRECTION — the charter was argued from a constraint that does not
+exist.** **"Leave at 12" was about the PAISU POK DAY, not the crossing.** ⭐⭐
+**So the 14:00 WOODEN BOAT is the default: daily, ~Rp 55,000, lands Leme-Leme
+~16:00, village ~17:00.** **That is a perfectly good arrival for a day whose only
+job is to get there and sleep.**
+
+⭐ **The charter (~IDR 1.5–4 m return, ~£75–200) stays as an OPTION, not a
+recommendation** — **it saves 2.5 hours and arrives at 14:30 instead of 17:00.**
+**Worth it only if you want the first look at the lake that evening.**
 
 ⚠️ **Specify that the charter lands at LEME-LEME or nearer. A charter can put you
 anywhere, and Salakan is 3.5 hours from the village.**
@@ -139,35 +145,45 @@ early morning and nothing on the rest day.**
 
 ---
 
-# ⭐⭐ DAY 1 — PAISU POK. THE REST DAY.
+# ⭐⭐ DAY 1 — PAISU POK. LEAVE AT 12:00.
 
-**Base: homestay, Desa Luk Panenteng.** ⚠️ **Assumes you crossed from Luwuk the
-day before — see the port note. The wooden boat's schedule is the open
-question.**
+**Base: homestay, Desa Luk Panenteng.**
+
+⭐⭐ **And 12:00 is the BEST time to go, not just the laziest — which is worth
+saying, because it looked like the lazy option.** **Paisu Pok's whole draw is
+clarity: *"airnya sebening kaca."* Seeing into water needs the sun HIGH.**
+🔴 **A dawn start gives you a mirror; a midday start gives you the bottom.**
+⭐ **The mirror is already on Day 2, so this day should take the other one.**
 
 | | |
 |---|---|
-| ⭐⭐ **08:00** | **WAKE. NO ALARM.** **This is the whole point of the day** |
-| **08:00 – 09:00** | **Breakfast at the homestay.** ⭐ **Pack lunch to take down — you are not walking back for it** |
-| **09:00 – 09:15** | 🚶 **Walk down to the lake — 15 min, flat.** ⭐ **The only walking today** |
-| ⭐ **09:15** | **`DANAU PAISU POK` 13.** **Rp 10,000** ⚠️ *(one source; gate 07:00–18:00)* |
-| ⭐ **09:15 – 10:15** | 🏊 **In the water. First hour, no plan.** ***"Airnya sebening kaca"*** |
-| **10:15 – 11:15** | 🛶 **Canoe or SUP — a slow circuit** *(wooden boat, canoe and SUP are all offered on site)* |
-| **11:15 – 12:15** | 🤿 **Snorkel the submerged trees** |
-| ⭐ **12:15 – 13:00** | 🍱 **Lunch by the water at the camping ground** |
-| **13:00 – 13:15** | **Last swim** |
-| ⭐⭐ **13:15** | ⭐ **FOUR HOURS AT THE LAKE — exactly as asked** |
-| **13:15 – 13:30** | 🚶 **Walk back** |
-| ⭐⭐ **13:30 onward** | ⭐⭐ **NOTHING. The afternoon IS the rest.** **Do not fill it** |
-| **~17:00** | ⚠️ **OPTIONAL and only if you feel like it — back down for the late light. 15 minutes away** |
+| ⭐⭐ **09:00** | **WAKE. NO ALARM** |
+| **09:00 – 10:30** | **Slow breakfast at the homestay** |
+| ⭐ **10:30 – 11:45** | ⭐⭐ **NOTHING. This is the rest, and it is deliberate** |
+| **11:45 – 12:00** | **Pack — snacks, towels, dry bag** |
+| ⭐⭐ **12:00** | ⭐ **LEAVE** |
+| **12:00 – 12:15** | 🚶 **Walk down — 15 min, flat. The only walking today** |
+| ⭐ **12:15** | **`DANAU PAISU POK` 13 — Rp 10,000** ⚠️ *(one source; gate 07:00–18:00)* |
+| ⭐⭐ **12:15 – 13:45** | 🤿 **THE HIGH-SUN HOURS. Swim and snorkel the submerged trees — this is when the clarity reads** |
+| **13:45 – 14:15** | 🍱 **Eat at the camping ground, by the water** |
+| **14:15 – 15:15** | 🛶 **Canoe or SUP — a slow circuit** |
+| ⭐ **15:15 – 16:15** | 🏊 **Last swim. Float. Lie on the bank** |
+| ⭐⭐ **16:15** | ⭐ **FOUR HOURS AT THE LAKE — exactly as asked** |
+| **16:15 – 16:30** | 🚶 **Walk back** |
+| **16:30 onward** | **Evening at the homestay** |
 
-⭐ **Why this shape is the restful one:** **one 15-minute flat walk, four hours in
-water you can see the bottom of, food brought to you, and an afternoon with
-nothing in it.** 🔴 **`Pantai Poganda` is deliberately NOT in this day any more
-— it was in yesterday's version to pad it, and padding a rest day is the
-opposite of the instruction.**
+## ⭐ What 12:00 trades — named, because it is a real trade
 
----
+| | |
+|---|---|
+| ⭐ **You gain** | **High sun through the first 90 minutes, which is exactly when you can see the bottom.** **Plus a morning AND an evening with nothing in them** |
+| 🔴 **You give up** | **The quiet.** **Paisu Pok is ticketed and on every Banggai listicle — midday is when day-trippers are there.** ⭐ **The back half of the block works in your favour: 15:00 onward they start leaving and you get the lake emptying around you** |
+
+⭐ **Net: the busiest hour and the best light are the same hour, and the block
+runs long enough to come out the other side of both.**
+
+🔴 **`Pantai Poganda` is NOT in this day.** **It was in an earlier version to pad
+it, and padding a rest day is the opposite of the instruction.**
 
 # ⭐ DAY 2 — THE MIRROR, BATANGO AND KAWALU
 
