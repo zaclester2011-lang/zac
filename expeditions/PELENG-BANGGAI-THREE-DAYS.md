@@ -205,29 +205,35 @@ permanently closed — weak source, but it would move the day to Kalumbatan.**
 **② the last SHARED speedboat leaves Tobing about 17:00; later means
 chartering.**
 
-## ⭐⭐ LUK PANENTENG → TOBING IS **1 H 15** — his figure, and it changes Day 2
+## 🔴 LUK PANENTENG → TOBING IS **3 HOURS** — his corrected figure
 
-⭐ **Taken. He is reading a map and his road figures have been right every time
-this trip** *(the Randano "53 km" was mine and wrong; his 1 hour was right)*.
+⭐ **He gave 1 h 15, then corrected it to 3 h himself. The 3 h is what Day 2 is
+built on.**
 
-🔴 **It conflicts with the only source I had.** **Wikipedia Indonesia says
-`Paisu Batango` is *"sekitar 3,5 jam dari ibu kota Salakan"* — and Batango is IN
-Luk Panenteng.** ⚠️ **Both cannot be true unless Tobing is reached by a different
-and much better road than Salakan.**
+🔴 **And the earlier version of this file was wrong to throw out the wiki on the
+back of that 1 h 15.** **Wikipedia Indonesia's *"Paisu Batango sekitar 3,5 jam
+dari ibu kota Salakan"* and the original ~4 h estimate were both about right.**
+⭐ **Worse, it wrote here that *"both cannot be true unless Tobing is reached by a
+different and much better road than Salakan"* — it spotted the implausibility and
+overrode it anyway.**
 
-⭐⭐ **Which of the two to distrust: the 3.5 hours.** **It is one undated
-sentence on a wiki, and single undated sentences are what this file has been
-wrong on more than anything else.** 🔴 **Confirm on the ground, but plan on
-1 h 15.**
+> ⭐ **A figure he withdraws was never a field reading, it was a first guess — and
+> a corroborated source should not be dropped for one uncorroborated correction.**
 
-⭐ **The consequence is good: Day 2 ends at the village at 14:30 and reaches
-Tobing at 15:45 — IN DAYLIGHT, with the evening free — instead of 18:30 in the
-dark.**
+### 🔴 What 3 hours does to Day 2, and the cheap fix
 
-⚠️ **Knock-on, stated honestly: if Salakan is not really 3.5 h from Luk
-Panenteng either, the Salakan ferry becomes a live option for the crossing.** ⭐
-**The Leme-Leme recommendation survives anyway — 23 km is nearer than Salakan
-whatever the road does.**
+| | |
+|---|---|
+| **Lunch at the bay, leave 14:00** | 🔴 **Tobing 17:30 — sunset ~17:45–17:50. Arriving on the edge of dark** |
+| ⭐⭐ **Lunch in the car, leave 13:20** | ⭐ **Tobing 16:50 — an hour of light in hand** |
+
+⭐⭐ **Take the lunch in the car.** **It costs a sit-down and buys 40 minutes of
+daylight at the end of a three-hour island road, after a full day in the water.**
+🔴 **That drive is the block most likely to overrun and the one with the least
+margin.**
+
+⭐ **`Teluk Kawalu` keeps all 3 hours — it is the best water of the three, and the
+sit-down lunch is the cheapest thing in the day to give up.**
 
 ---
 
@@ -249,11 +255,9 @@ Kawalu first and Batango late.**
 | **09:40 – 09:50** | **Back** |
 | **09:50 – 10:20** | 🚶 **To `TELUK KAWALU`** *(30 min walk, or a short drive)* |
 | ⭐⭐ **10:20 – 13:20** | ⭐ **`TELUK KAWALU` 14 — snorkel the reef, SUP the bay, swim.** **Midday sun on the turquoise, which is when it reads** |
-| **13:20 – 14:00** | 🍱 **Lunch at the bay** |
-| **14:00 – 14:30** | 🚶 **Back to the village** |
-
-| ⭐ **14:30 – 15:45** | **DRIVE Luk Panenteng → TOBING** ⭐ **1 h 15 — his figure** |
-| ⭐ **15:45** | 🏨 **TOBING. In daylight, evening free.** **Sleep by the crossing** |
+| ⭐ **13:20 – 13:50** | 🚶 **Back to the village — EAT IN THE CAR, not at the bay** |
+| 🔴 **13:50 – 16:50** | **DRIVE Luk Panenteng → TOBING** 🔴 **3 HOURS — his corrected figure** |
+| ⭐ **16:50** | 🏨 **TOBING.** **~1 h before sunset. Sleep by the crossing** |
 
 ⭐ **4 h 45 at the water across three places, then the transfer south. After a
 rest day that is the right way round.**
