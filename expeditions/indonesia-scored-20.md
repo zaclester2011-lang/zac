@@ -25056,3 +25056,45 @@ the limestone arch. The instruction to the boatman is "Pasir Putih."**
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
 ⚠️ **`Odai Twin Beach` is NOT added to the index — it has no score and no
 evidence. It is in the itinerary only, on his pin.**
+
+---
+
+## PASS 340 — ⭐ LUK PANENTENG → TOBING IS 1 H 15, NOT 4 H. HIS FIGURE, AND THE WIKI IS THE ONE TO DOUBT.
+
+Zac: *"It's 1hr 15."*
+
+⭐⭐ **Taken.** **Pass 338 budgeted ~4 h by reasoning off Wikipedia Indonesia's
+*"Paisu Batango sekitar 3,5 jam dari ibu kota Salakan"* and adding distance for
+Tobing being further south.**
+
+🔴 **Both figures cannot stand.** ⭐ **The one to drop is the 3.5 hours: a single
+undated sentence on a wiki, which is the exact class of evidence this file has
+been wrong on more often than any other** *(Elafonissi, Kourtaliotiko, Preveli,
+Bawe)*. **His road figures have been right every time this trip — the Randano
+"~53 km" was mine and wrong, his 1 hour was right.**
+
+> **336. Between a user's map reading and one undated wiki sentence, drop the
+> wiki.** ⭐ **Rule 241 said a person reading a map is a field source; this says
+> what happens when the field source CONTRADICTS the only written one.** 🔴 **The
+> file's entire error log is single undated sentences. A living person looking at
+> the actual road outranks one.**
+
+### ⭐ The consequence is good, and it is on Day 2
+
+| | was | ⭐ **now** |
+|---|---|---|
+| **Leave Luk Panenteng** | **14:30** | **14:30** |
+| ⭐ **Reach Tobing** | 🔴 **~18:30, after dark** | ⭐⭐ **15:45, in daylight, evening free** |
+
+### ⚠️ Knock-on, recorded rather than acted on
+
+🔴 **If Salakan is not really 3.5 h from Luk Panenteng, the Salakan ferry becomes
+a live option for the CROSSING day too.** ⭐ **But the Leme-Leme recommendation
+survives its own correction — 23 km is nearer than Salakan whatever the road
+does** *(rule 83: a recommendation that survives its correction was argued on the
+right grounds)*.
+
+⭐ **Day 3 unchanged: Tanjung Gundul 1 h · Odai Twin Beach 1 h · Oyama 2 h 15 ·
+back in Tobing ~15:00.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

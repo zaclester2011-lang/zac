@@ -205,10 +205,29 @@ permanently closed — weak source, but it would move the day to Kalumbatan.**
 **② the last SHARED speedboat leaves Tobing about 17:00; later means
 chartering.**
 
-🔴 **THE UNKNOWN THAT COULD BREAK DAY 2: Luk Panenteng → Tobing.** **Salakan →
-Luk Panenteng is 3.5 h and Tobing is further south, so budget ~4 h and confirm
-it.** ⭐ **Day 2 finishes at the village at 14:30, which puts you in Tobing
-around 18:30 — after dark, but it is a drive, not a hike.**
+## ⭐⭐ LUK PANENTENG → TOBING IS **1 H 15** — his figure, and it changes Day 2
+
+⭐ **Taken. He is reading a map and his road figures have been right every time
+this trip** *(the Randano "53 km" was mine and wrong; his 1 hour was right)*.
+
+🔴 **It conflicts with the only source I had.** **Wikipedia Indonesia says
+`Paisu Batango` is *"sekitar 3,5 jam dari ibu kota Salakan"* — and Batango is IN
+Luk Panenteng.** ⚠️ **Both cannot be true unless Tobing is reached by a different
+and much better road than Salakan.**
+
+⭐⭐ **Which of the two to distrust: the 3.5 hours.** **It is one undated
+sentence on a wiki, and single undated sentences are what this file has been
+wrong on more than anything else.** 🔴 **Confirm on the ground, but plan on
+1 h 15.**
+
+⭐ **The consequence is good: Day 2 ends at the village at 14:30 and reaches
+Tobing at 15:45 — IN DAYLIGHT, with the evening free — instead of 18:30 in the
+dark.**
+
+⚠️ **Knock-on, stated honestly: if Salakan is not really 3.5 h from Luk
+Panenteng either, the Salakan ferry becomes a live option for the crossing.** ⭐
+**The Leme-Leme recommendation survives anyway — 23 km is nearer than Salakan
+whatever the road does.**
 
 ---
 
@@ -233,8 +252,8 @@ Kawalu first and Batango late.**
 | **13:20 – 14:00** | 🍱 **Lunch at the bay** |
 | **14:00 – 14:30** | 🚶 **Back to the village** |
 
-| **14:30 – ~18:30** | 🔴 **DRIVE Luk Panenteng → TOBING** ⚠️ **~4 h, ESTIMATED — this is the figure to check first** |
-| **~18:30** | 🏨 **TOBING.** **Sleep by the crossing** |
+| ⭐ **14:30 – 15:45** | **DRIVE Luk Panenteng → TOBING** ⭐ **1 h 15 — his figure** |
+| ⭐ **15:45** | 🏨 **TOBING. In daylight, evening free.** **Sleep by the crossing** |
 
 ⭐ **4 h 45 at the water across three places, then the transfer south. After a
 rest day that is the right way round.**
