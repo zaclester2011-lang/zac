@@ -296,71 +296,59 @@ the rest day. Left alone unless you say otherwise.**
 
 ---
 
-# ⭐⭐ THE STOP ON THE WAY TO TOBING: `TELUK CINTA PULAU BANYAK`
+# 🔴 THE STOP ON THE WAY TO TOBING — **LEAVE IT OUT**
 
-## 🔴🔴 I was wrong twice, and the reason is one Indonesian word
+**Zac: *"Do we want it in our day or is it rubbish."*** ⭐⭐ **Verdict: leave it
+out of the schedule. Keep the 09:05 start. Drive past it and stop for 20 minutes
+only if you are running early.**
 
-**Pass 346 said neither name was on Peleng.** 🔴 **Both are, because they are ONE
-name.** ⭐⭐ ***Banyak* means MANY.** **`Teluk Cinta Pulau Banyak` = "Love Bay of
-the Many Islands"** — **a single place, on southern Peleng, pinned on Google
-Maps.** 🔴 **I read "Pulau Banyak" as a proper noun and matched it to the Aceh
-archipelago, and I read "Teluk Cinta" against the index and matched it to
-Labengki. Two false matches from one unparsed name.**
+## ⭐⭐ What decided it: researching the NEIGHBOUR
 
-## ⭐ What his screenshot shows
+🔴 **`Teluk Cinta Pulau Banyak` returned nothing on a sixth search, even as the
+exact string.** ⭐ **So I researched `Pantai Teduang`, 2–3 km away — and what came
+back is the answer.**
+
+| `PANTAI TEDUANG` | |
+|---|---|
+| 🔴🔴 **THE HEART IS MAN-MADE** | ***"Bentuk hati dan bunga dari pantai ini TIDAK ALAMI. Melainkan dari tumpukan batu yang disusun sedemikian rupa oleh PENGELOLA pantai."*** **Stacked stones, arranged by the site's manager — a police officer, in memory of his late wife** |
+| 🔴 **It is on the main road** | ***"Letaknya persis dipinggir jalan trans Banggai Kepulauan"*** |
+| 🔴 **15 minutes from Salakan** | **Desa Ambelang, Kecamatan Tinangkung — on the doorstep of the regency capital** |
+| 🔴 **Built** | **A manager, toilets, rinse rooms, a warung, kayak hire at Rp 10,000, a bungalow** |
+
+⭐ **Against the DNA that is a clean fail on three clauses:** **"nothing built in
+the frame" · "it has to be earned" · "something to DO rather than look at" — and
+the thing to do is snorkel over a stone heart somebody stacked.** 🔴 **Discovery
+~4. Even at Colour 7 that is 11, four below the bar.**
+
+## 🔴 And that is the company `Teluk Cinta` keeps
 
 | | |
 |---|---|
-| ⭐⭐ **A pinned POI with a CALL button** | **It is a registered listing with a phone number — so it can be rung, and ⚠️ somebody is running something there** |
-| ⭐⭐ **It sits ON the route** | **The purple line to Tobing runs past it, near where the road turns east** |
-| ⭐ **`Teduang Beach` is 2–3 km south-west** | **My pass-346 guess was geographically adjacent and a different place** |
-| ⭐⭐ **The route label reads `2 hr 59 min`** | ⭐ **His 3-hour drive, confirmed on the map** |
-| ⭐ **The bay itself** | **Turquoise shallows and several small islands, clearly visible in the satellite layer — which is exactly what the name says** |
-| **Nearby** | **Bonganang east · Apal south · Bangkalan Island north-east · Tobing at the east end of the route** |
+| 🔴 **Six searches, nothing** | **Not even as the exact pin string** |
+| 🔴 **The Call button** | **A registered listing with a phone number — somebody is selling it** *(the pipeline docks Discovery for exactly this)* |
+| 🔴 **Its one documented neighbour** | **A managed roadside spot with a man-made feature** |
+| ⚠️ **"Teluk Cinta"** | **Generic Indonesian tourist-spot branding — there is another at Labengki** |
+| ⭐ **In its favour** | **The satellite layer does show turquoise shallows and real small islands. That part is not invented** |
 
-🔴 **No score, no written source, nothing in the index. It is in on the map and
-the map alone** — ⭐ **the Odai situation again, and the sixth name this trip that
-searches could not find and he could.**
+## ⭐⭐ THE CALL
 
-## ⭐⭐ DAY 2 WITH TELUK CINTA — one hour, paid from the morning
+🔴 **Do not buy it with an hour of the morning.** **You would be trading an hour
+of sleep, before a day that starts at 08:00 on a boat, for a place whose only
+evidence is a pin — sitting next to a beach that fails the DNA outright.**
 
-| | up | Tobing |
-|---|---|---|
-| **Without it** | **09:05** | **17:20** |
-| ⭐⭐ **With it** | ⭐ **08:05** | **17:20** |
+⭐ **Day 2 stays as it was: up 09:05, Tobing 17:20.**
 
-| | |
-|---|---|
-| ⭐ **08:05** | **Up** |
-| **08:20 – 09:35** | **Breakfast** |
-| **09:35 – 09:45** | 🚶 **To `Paisu Batango`** |
-| **09:45 – 11:00** | **`PAISU BATANGO` 14 — 1 h 15** 🔴 **HIGH TIDE — mudflat at low water** |
-| **11:00 – 11:10** | 🚶 **Back to the car** |
-| ⭐ **11:10 – 11:15** | 🚗 **Drive to `Teluk Kawalu` — 5 min** |
-| ⭐⭐ **11:15 – 13:15** | ⭐ **`TELUK KAWALU` — TWO HOURS.** **70 snorkel the reef · 50 SUP the bay. Square across midday** |
-| ⭐ **13:15 – 13:20** | 🚗 **Drive back — EAT IN THE CAR** |
-| **13:20 – 15:35** | **DRIVE south-east** *(~2 h 15)* |
-| ⭐⭐ **15:35 – 16:35** | ⭐ **`TELUK CINTA PULAU BANYAK` — ONE HOUR** |
-| **16:35 – 17:20** | **DRIVE on to TOBING** *(~45 min)* |
-| ⭐ **17:20** | 🏨 **TOBING** |
+⭐⭐ **But it is ON the road, so it costs nothing to look.** **If Kawalu wraps
+early or the drive runs fast, pull in for 20 minutes.** **A free look beats a
+scheduled hour, and you will be able to see from the car whether the bay is what
+the satellite suggests.**
 
-⚠️ **The 2 h 15 / 45 min split is read off his screenshot — Teluk Cinta sits
-roughly three-quarters along the route, where it turns east.** ⭐ **The hour is
-right wherever it actually falls; only the two drive legs move.**
-
-## ⭐ Two things that make this a better stop than Mandel
-
-**① It is ON the route he will actually drive — he can see the line passing it.**
-**② `Teduang Beach` is 2–3 km away**, *"air laut cukup tenang"* and clear enough
-to see the seabed, named for **heart-shaped coral** on the bottom. ⭐ **If Teluk
-Cinta disappoints, Teduang is minutes further and costs nothing to look at.**
-
-⚠️ **`Pantai Mandel` (Desa Kombutokan, Totikum) stays on the record as the
-written-up alternative** — a current guide names it as the stop for people
-heading to Tobing — **but it is not on his pinned route and Teluk Cinta is.**
+⚠️ **`Pantai Mandel` (Kombutokan, Totikum) remains the written-up alternative if
+you want a planned stop instead — but nothing found about it beats what was just
+found against Teduang.**
 
 🔴 **Still avoid `Danau Tendetung` (Totikum Selatan): *"airnya naik turun
-mengikuti musim"* — the Lemelu problem, in the dry season.**
+mengikuti musim."***
 
 ---
 

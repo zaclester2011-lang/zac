@@ -25490,3 +25490,60 @@ and `Teduang Beach` is a free fallback 2–3 km away.** ⚠️ **Mandel stays on
 record as the written-up alternative.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 348 — 🔴 LEAVE IT OUT. RESEARCHING THE NEIGHBOUR ANSWERED THE QUESTION.
+
+Zac: *"Do we want it in our day or is it rubbish."*
+
+⭐⭐ **VERDICT: out of the schedule. Keep the 09:05 start. Drive past it and stop
+for 20 minutes only if the day is running early.**
+
+### ⭐⭐ What decided it — `Pantai Teduang`, 2–3 km away
+
+🔴 **`Teluk Cinta Pulau Banyak` returned nothing on a SIXTH search, even as the
+exact pin string.** ⭐ **So the neighbour got researched instead, and it is
+damning:**
+
+| `PANTAI TEDUANG` | |
+|---|---|
+| 🔴🔴 **THE HEART IS MAN-MADE** | ***"Bentuk hati dan bunga dari pantai ini TIDAK ALAMI. Melainkan dari tumpukan batu yang disusun sedemikian rupa oleh PENGELOLA pantai"*** — **stacked stones, built by the site's manager in memory of his late wife** |
+| 🔴 **On the trunk road** | ***"persis dipinggir jalan trans Banggai Kepulauan"*** |
+| 🔴 **15 min from Salakan** | **Desa Ambelang, Kec. Tinangkung — on the capital's doorstep** |
+| 🔴 **Built** | **Manager, toilets, rinse rooms, warung, kayak hire Rp 10,000, a bungalow** |
+
+🔴 **Three DNA clauses failed outright: *nothing built in the frame* · *it has to
+be earned* · *something to DO rather than look at* — and the thing to do is
+snorkel over a stone heart somebody stacked.** ⭐ **Discovery ~4; at Colour 7 that
+is 11, four below the bar.** **Not added, not scored into the index.**
+
+### 🔴 And that is the company Teluk Cinta keeps
+
+**Six searches finding nothing · a Call button, meaning a registered listing with
+a phone number, which the pipeline docks Discovery for · one documented
+neighbour, and it is a managed roadside spot · "Teluk Cinta" being generic
+Indonesian branding, with another at Labengki.** ⭐ **In its favour and not
+dismissed: the satellite layer genuinely shows turquoise shallows and real small
+islands.**
+
+⭐⭐ **The call: do not buy it with an hour of the morning.** **That is an hour of
+sleep before a day beginning at 08:00 on a boat, spent on a place whose only
+evidence is a pin, beside a beach that fails the DNA outright.** ⭐ **But it is ON
+the road — a free look costs nothing, and from the car you can see whether the
+bay matches the satellite.**
+
+> **348. When a place has no evidence, research what is NEXT to it.** ⭐ **Six
+> searches on `Teluk Cinta Pulau Banyak` produced nothing and one search on a
+> beach 2 km away settled it.** 🔴 **Places cluster by character: a managed
+> roadside spot with a man-made feature and a warung tells you what kind of
+> coast you are on.** **Rule 85's cousin — before arguing a place in, look at
+> what it stands beside.**
+
+> **349. A free look is not a scheduled stop, and the difference is an hour of
+> sleep.** ⭐ **"It is on the road" argues for driving past it, not for budgeting
+> time at it.** 🔴 **An unevidenced place earns a slot only when skipping it
+> would cost a detour.**
+
+**Day 2 unchanged: up 09:05, Tobing 17:20. No row added, removed or re-scored.
+181 at 15+ · Sulawesi 52 · 31 flagged.**
