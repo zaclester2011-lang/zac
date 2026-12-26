@@ -25317,3 +25317,57 @@ too, but he signed that day off and "one flat walk, the only walking today" was
 the shape of the rest day. Left alone.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 345 — 🔴🔴 CONSOLIDATING THE DAYS FOUND A MISSING ONE: RAHA → KADENA
+
+Zac: *"Ok please write out all of the days."*
+
+📁 **`expeditions/TRIP-ALL-DAYS.md`** — **every day, pulled from the live day
+files rather than from memory. Muna 5 · transit and crossing 1 · Peleng and
+Banggai Laut 3.**
+
+### 🔴🔴 THE FINDING
+
+**Day 4 ends at the hotel in RAHA at 17:20. Day 5 opens *"CHECK OUT OF KADENA"*
+at 06:45.** ⭐ **Nothing moves him between them.**
+
+| | |
+|---|---|
+| **Where Kadena is** | **Jalan Poros Lombe, Desa Kamama / Wakea Kea, Kecamatan Gu — SOUTHERN MUNA ISLAND** *(rule 173: Buton Tengah regency is on Pulau Muna)* |
+| **What is missing** | **A road transfer Raha → Gu, never costed in any pass** |
+| 🔴 **Why it cannot be absorbed** | **Day 4 finishes 17:20 and Day 5 starts 06:45. Neither end has room** |
+
+⭐⭐ **Decide: a half-day transfer after the Moko day, or a tenth day.** 🔴 **The
+Raha → Lombe drive time is unmeasured and is the next figure to get.**
+
+> **344. Writing out every day is a different check from verifying each day.**
+> ⭐ **Every one of these days passed its own gap check, and four passes merged
+> them, because the checks all ask about rows INSIDE a day and nothing asks
+> whether the END of one day reaches the START of the next.** 🔴 **Rule 292 said
+> merging is an audit; this says what the audit must compare — where you sleep at
+> the end of each day against where you wake at the start of the next.**
+
+### ⭐ Verified across all nine days
+
+**No table-splitting blank lines · every day contiguous · Day 5's 17:20 → 18:00
+is the deliberate ferry buffer · Day 6's 06:00 → 06:20 was a real gap and is now
+a row.**
+
+| | | |
+|---|---|---|
+| **1** | **Lohia** | **His own, on paper** |
+| **2** | **Masalili + painted caves** | **10:45 → 17:15, Raha** |
+| **3** | **Randano Ghaghe** | **08:30 → 17:15, Raha** |
+| **4** | **Six Mokos + Pantai Morano** | **07:45 → 17:20, Raha** |
+| 🔴 | **MISSING — Raha → Kadena** | — |
+| **5** | **Buton Tengah caves → ferry** | **06:45 → 19:00, ends Baubau** |
+| **6** | **Baubau → Makassar → Luwuk → Peleng** | **04:45 → 17:00** |
+| **7** | **Paisu Pok, the rest day** | **09:00 → 16:30** |
+| **8** | **Batango + Kawalu → Tobing** | **09:05 → 17:20** |
+| **9** | **Banggai Laut by charter** | **08:00 → 17:00** |
+
+⭐ **The file also carries all ten open questions in one list at its foot.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
