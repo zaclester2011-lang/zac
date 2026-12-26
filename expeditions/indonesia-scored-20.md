@@ -25435,3 +25435,58 @@ traded for a beach nobody has rated.**
 
 ⚠️ **Written into the file as the Mandel version, NOT swapped into Day 2 — his
 call. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 347 — 🔴🔴 `TELUK CINTA PULAU BANYAK` IS ONE NAME AND IT MEANS "LOVE BAY OF THE MANY ISLANDS"
+
+Zac sent a Google Maps screenshot. **The pin reads `Teluk Cinta Pulau Banyak`,
+on southern Peleng, with the route to Tobing running past it.**
+
+### 🔴🔴 Pass 346 was wrong twice, from one unparsed name
+
+⭐⭐ ***BANYAK MEANS MANY.*** **It is not the Aceh archipelago — it is a
+description: "Love Bay of the Many Islands."** 🔴 **Pass 346 split the string in
+two, matched "Pulau Banyak" to Aceh Singkil and "Teluk Cinta" to the index's
+Labengki row, and declared neither was on Peleng.** ⭐ **Two false positives
+manufactured out of one real place.**
+
+> **346. Translate the name before you match it.** 🔴 **Every Indonesian word in
+> a place name is a word** — *banyak* many, *besar* big, *panjang* long, *kecil*
+> small, *cinta* love. ⭐ **"Pulau Banyak" as a proper noun is a real archipelago
+> 2,500 km away; as Indonesian it is "many islands" and it is the second half of
+> a descriptive name.** **Rule 334 said ask how many places a string names. This
+> adds: translate it first, because the word count is in the translation.**
+
+> **347. Six times now a name he supplied has been real when the searches were
+> not.** *Paila→Piala · Kabalutan→Karina · Air Kri→Air Kiri · goa→danau Maobu ·
+> Odai Twin Beach · Teluk Cinta Pulau Banyak.* ⭐ **The base rate is no longer in
+> doubt: when he gives a name and the web returns nothing, the default is that
+> the name is right and the search is wrong.** 🔴 **Rule 244 — a screenshot
+> outranks a quotation — and this is the second screenshot this trip to settle
+> something five searches could not.**
+
+### ⭐ What the screenshot establishes
+
+| | |
+|---|---|
+| ⭐⭐ **A pinned POI with a CALL button** | **A registered listing with a phone number — rangeable, and ⚠️ a mild Build signal: somebody runs something there** |
+| ⭐⭐ **ON the route** | **The purple line to Tobing passes it, near where the road turns east** |
+| ⭐⭐ **`2 hr 59 min` on the route label** | ⭐ **His corrected 3-hour drive, confirmed on the map** — *and the final vindication of pass 341 over pass 340* |
+| ⭐ **`Teduang Beach` 2–3 km south-west** | **Pass 346's guess was adjacent and a different place** |
+| ⭐ **The bay** | **Turquoise shallows and several small islands in the satellite layer — exactly what the name says** |
+
+🔴 **No score, no written source, nothing in the index. In on the map alone.**
+
+### ⭐ Day 2 with it — one hour, paid from the morning
+
+**Up 08:05 instead of 09:05, Tobing still 17:20.** ⭐ **Chain verified: Batango
+1 h 15 · Kawalu 2 h, square across midday · Teluk Cinta 1 h · driving 3 h, which
+matches his map label exactly.** ⚠️ **The 2 h 15 / 45 min split is read off the
+screenshot — the hour is right wherever it falls.**
+
+⭐ **Better than `Pantai Mandel` on two counts: it is on the route he can see,
+and `Teduang Beach` is a free fallback 2–3 km away.** ⚠️ **Mandel stays on the
+record as the written-up alternative.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
