@@ -25371,3 +25371,67 @@ a row.**
 ⭐ **The file also carries all ten open questions in one list at its foot.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 346 — 🔴 NEITHER NAME IS ON PELENG. ⭐ BUT A GUIDE NAMES THE RIGHT STOP OUTRIGHT.
+
+Zac: *"Should we include teluk cinta Pulau banyak for a stop on the way down to
+tobing."*
+
+### 🔴 Rule 71 first, and both names fail it
+
+| | |
+|---|---|
+| 🔴 **`Teluk Cinta`** | **The index's `Teluk Cinta 15` ⚠️ is at LABENGKI, Konawe Utara — ~600 km away, near Kendari.** **Nothing of that name on Peleng** |
+| 🔴 **`Pulau Banyak`** | **Aceh Singkil, ACEH** |
+
+⭐ **What he probably means: `PANTAI TEDUANG`** — **a Peleng beach nicknamed
+*"pantai cinta"*, in the bay area of the island, water calm and clear enough to
+see the seabed, named for HEART-SHAPED coral on the bottom.** ⚠️ **Unpinned —
+"the bay area of Pulau Peleng" is all anyone gives, so it cannot be slotted.**
+
+> **345. When a supplied name fails the index check, search for what it
+> DESCRIBES, not only what it says.** ⭐ **"Teluk Cinta" on Peleng returned
+> nothing; "a Peleng beach called pantai cinta" returned `Pantai Teduang` and its
+> heart-shaped coral.** 🔴 **Rule 71 says check the name against the index. This
+> adds: when it fails, the name is still a description of something.**
+
+### ⭐⭐ THE ANSWER THE SEARCH ACTUALLY FOUND
+
+🔴 **`PANTAI MANDEL`, Desa Kombutokan, Kecamatan Totikum — and the guide says it
+outright:** ***"it lies on the road toward the Tobing ferry pier, and travellers
+heading to Tobing to cross to Banggai Laut are advised to stop there first."***
+⭐ **That is his question, answered, by the most recently updated source in the
+batch (~74 days old), which also corrects lists that misfile Mandel in Banggai
+Laut.** **~1 h from Salakan, usually quiet.** 🔴 **UNSCORED — nothing in the
+index, no colour evidence.**
+
+### ⭐ The cost is exactly one hour, out of the morning
+
+| | up | Tobing |
+|---|---|---|
+| **Current** | **09:05** | **17:20** |
+| ⭐⭐ **With Mandel** | ⭐ **08:05** | **17:20** |
+| 🔴 **Mandel, no earlier start** | **09:05** | 🔴 **18:20 — an hour after dark** |
+
+⭐ **The hour of lie-in won in pass 344 by discovering the car buys exactly one
+hour at Mandel.** **Chain verified: Batango 1 h 15, Kawalu 2 h and still square
+across midday, driving still 3 h, finish still 17:20.** ⚠️ **The 2 h / 1 h split
+of the drive is invented — no source gives Kombutokan → Tobing.**
+
+### ⭐ Also on that road, found while looking — none added
+
+| | |
+|---|---|
+| ⭐ **`Pantai Pololoba`** *(Lopito, Totikum)* | **White sand, *lempeng karang*. On Jadesta as `Desa Wisata Bone Pololoba`.** ⚠️ **Sources disagree badly: "1–1.5 h from Salakan" vs "127 km, 3.5 h"** |
+| ⭐ **`Dive Point Tanjung Pamali`** *(Totikum)* | **The area's best-known dive site** |
+| **`Pulau Bakalan`** | **White sand** |
+| 🔴 **`Danau Tendetung`** *(Totikum Selatan)* | 🔴 ***"Airnya naik turun mengikuti musim"* — the Lemelu problem exactly, in the dry season he is travelling in. AVOID** |
+
+⭐⭐ **Recommendation: yes to Mandel, paid for with an 08:05 start — on the road,
+quiet, and named for this exact journey.** 🔴 **Said plainly: an hour of lie-in
+traded for a beach nobody has rated.**
+
+⚠️ **Written into the file as the Mandel version, NOT swapped into Day 2 — his
+call. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

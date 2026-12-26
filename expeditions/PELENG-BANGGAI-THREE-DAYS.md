@@ -296,6 +296,87 @@ the rest day. Left alone unless you say otherwise.**
 
 ---
 
+# ⭐ A STOP ON THE WAY DOWN TO TOBING — THE ANSWER IS YES, BUT NOT THOSE NAMES
+
+## 🔴 Neither name is on Peleng
+
+| | |
+|---|---|
+| 🔴 **`Teluk Cinta`** | **The catalogue's `Teluk Cinta 15` is at LABENGKI, Konawe Utara — ~600 km away, near Kendari.** **Not on Peleng, not on this trip** |
+| 🔴 **`Pulau Banyak`** | **Aceh Singkil, ACEH. Wrong end of Indonesia** |
+
+⭐ **What he probably means: `PANTAI TEDUANG`** — **a Peleng beach nicknamed
+*"pantai cinta"*, in the bay area of Pulau Peleng, *"air laut cukup tenang"* and
+clear enough to see the seabed, named for HEART-SHAPED coral formations on the
+bottom.** ⚠️ **Unpinned — "the bay area of Pulau Peleng" is all any source gives,
+so it cannot be slotted into a drive yet.**
+
+## ⭐⭐ THE RIGHT ANSWER: `PANTAI MANDEL`, and a guide says so outright
+
+**Desa Kombutokan, Kecamatan Totikum.** 🔴 ***"It lies on the road toward the
+Tobing ferry pier, and travellers heading to Tobing to cross to Banggai Laut are
+advised to stop there first."*** ⭐ **That is literally the question, answered, by
+the most recently updated source in the batch (~74 days old).**
+
+| | |
+|---|---|
+| ⭐ **Where** | **Desa Kombutokan, Totikum — ON PULAU PELENG** *(the guide corrects lists that put it in Banggai Laut)* |
+| ⭐ **Character** | **~1 h from Salakan, usually quiet** |
+| 🔴 **Score** | 🔴 **UNSCORED. No colour evidence, nothing in the index** |
+
+## ⭐ WHAT IT COSTS: exactly one hour, paid out of the morning
+
+🔴 **Day 2 already ends at 17:20 with 25 minutes of light. Any stop pushes past
+sunset unless the time comes from the front.**
+
+| | up | Tobing | |
+|---|---|---|---|
+| **Current** | **09:05** | **17:20** | |
+| ⭐⭐ **With Mandel** | ⭐ **08:05** | **17:20** | **One hour of lie-in buys one hour at Mandel** |
+| 🔴 **Mandel, no earlier start** | **09:05** | 🔴 **18:20** | 🔴 **An hour after dark** |
+
+### ⭐ The Mandel version
+
+| | |
+|---|---|
+| ⭐ **08:05** | **Up** |
+| **08:20 – 09:35** | **Breakfast** |
+| **09:35 – 09:45** | 🚶 **To `Paisu Batango`** |
+| **09:45 – 11:00** | **`PAISU BATANGO` 14 — 1 h 15** 🔴 **HIGH TIDE** |
+| **11:00 – 11:10** | 🚶 **Back to the car** |
+| ⭐ **11:10 – 11:15** | 🚗 **Drive to `Teluk Kawalu` — 5 min** |
+| ⭐⭐ **11:15 – 13:15** | ⭐ **`TELUK KAWALU` — TWO HOURS.** **Still square across midday** |
+| ⭐ **13:15 – 13:20** | 🚗 **Drive back — EAT IN THE CAR** |
+| **13:20 – 15:20** | **DRIVE toward Tobing** ⚠️ **split unknown — see below** |
+| ⭐ **15:20 – 16:20** | ⭐ **`PANTAI MANDEL` — ONE HOUR** |
+| **16:20 – 17:20** | **DRIVE on to TOBING** |
+| ⭐ **17:20** | 🏨 **TOBING** |
+
+⚠️ **The 2 h / 1 h split of the drive is INVENTED.** **Mandel is ~1 h from
+Salakan and Salakan is not Tobing, and no source gives Kombutokan → Tobing.**
+⭐ **The hour at Mandel is right wherever it falls; only the two drive legs move.**
+
+## ⭐ Also on that road, found while looking
+
+| | |
+|---|---|
+| ⭐ **`Pantai Pololoba`** *(Desa Lopito, Totikum)* | **White sand and *lempeng karang* — coral slabs.** ⚠️ **Sources disagree badly: "1–1.5 h from Salakan" against "127 km, 3.5 h."** **On Jadesta as `Desa Wisata Bone Pololoba`** |
+| ⭐ **`Dive Point Tanjung Pamali`** *(Totikum)* | **The area's best-known dive site** |
+| **`Pulau Bakalan`** | **White sand** |
+| 🔴 **`Danau Tendetung`** *(Totikum Selatan)* | 🔴 **AVOID — *"airnya naik turun mengikuti musim."* That is the Lemelu problem exactly, and you are going in the dry season** |
+
+## ⭐⭐ THE RECOMMENDATION
+
+⭐ **Yes — put `Pantai Mandel` in, and pay for it with an 08:05 start.** **It is
+on the road, it is quiet, and a current guide names it as the stop for exactly
+this journey.** 🔴 **Be clear-eyed that it is unscored: you are trading an hour of
+lie-in for a beach nobody has rated.**
+
+⚠️ **Not changed in the schedule above the fold — say the word and the Mandel
+version becomes the Day 2.**
+
+---
+
 # ⭐⭐ DAY 3 — BANGGAI LAUT BY CHARTERED BOAT
 
 🔴🔴 **Not a ferry-and-taxi day — a chartered speedboat day, which is how these
