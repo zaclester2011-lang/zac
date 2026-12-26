@@ -25209,3 +25209,54 @@ stop, never the 2 h 15 at Oyama.**
 blanks, Kawalu 3 h, Batango 1 h 15, Tanjung Gundul 1 h, Odai 1 h, Oyama 2 h 15.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 343 — ⭐ DAY 2 BACK BY 17:20, KAWALU CUT TO 2 H — AND BOTH CHANGES LAND IN BED
+
+Zac: *"Day 3 is good but day 2 I want to be back by 17:20 and we only need 2hrs
+at kawalu."*
+
+⭐⭐ **Solved backwards, because 17:20 is now the fixed point** *(rule 280 — a
+fixed finish turns the schedule into a solver)*: **17:20 − 3 h drive = leave the
+village 14:20 · − 30 min walk = leave Kawalu 13:50 · − 2 h = arrive 11:50 ·
+− 30 min = leave Batango 11:20 · Batango 1 h 15 back to 09:55 · breakfast
+08:30–09:45.**
+
+| | up | Kawalu | Tobing | light left |
+|---|---|---|---|---|
+| **Original** | **06:15** | **3 h** | **16:50** | **55 min** |
+| **+45, mirror cut** | **07:00** | **3 h** | **16:35** | **1 h 10** |
+| ⭐⭐ **THIS** | ⭐⭐ **08:15** | **2 h** | **17:20** | ⚠️ **~25 min** |
+
+⭐ **An hour off Kawalu plus 45 minutes at the finish is 1 h 45, and all of it
+went to the start: up at 08:15, not 07:00.**
+
+### ⚠️ What it costs, flagged once and not argued
+
+🔴 **Sunset ~17:45, so 17:20 is about 25 minutes of light, and the three-hour
+island road is still the block most likely to overrun — now with the least
+margin in the trip.** ⭐ **He asked for exactly this on the Buton cave day too —
+17:20 against a 17:50 sunset — so it is a consistent preference, not an
+oversight.**
+
+### ⭐ Two things the cut did NOT cost
+
+**① `Teluk Kawalu` still sits 11:50–13:50 — squarely midday, so the turquoise
+still reads.** **② `Paisu Batango` keeps its 1 h 15 and its high-tide window.**
+
+⚠️ **Recorded, not argued: Kawalu is the one Peleng place whose score looks too
+LOW** *(a first-hand paddleboarder's "incredible turquoise" and a dive report,
+against a 14 built on "panorama pesisir")*. ⭐ **Two hours still covers the reef
+and the bay — 70 min snorkelling, 50 min SUP — but if it turns out to be the best
+water of the three, that hour is the one he will notice.**
+
+> **341. When two cuts arrive together, show where the time WENT, not just what
+> was removed.** ⭐ **"Kawalu down to 2 h" and "back by 17:20" read as a shorter
+> day; they are actually 1 h 45 of lie-in.** **A change table with the start time
+> in it answers the question he did not ask — what do I get for this.**
+
+⭐ **Day 1 and Day 3 untouched. Chain re-verified end to end: 08:30 → 17:20 with
+no gaps, Kawalu exactly 120 min, drive exactly 180 min.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

@@ -237,44 +237,54 @@ sit-down lunch is the cheapest thing in the day to give up.**
 
 ---
 
-# ⭐ DAY 2 — BATANGO AND KAWALU, THEN SOUTH · **+45 MIN**
+# ⭐ DAY 2 — BATANGO AND KAWALU, THEN SOUTH · **BACK BY 17:20**
 
-🔴🔴 **THE MIRROR HOUR IS CUT, AND THAT IS WHAT PAYS FOR THE 45 MINUTES.**
+⭐⭐ **Two changes — Kawalu to 2 h, finish at 17:20 — and BOTH land at the front
+of the day. You are up at 08:15 instead of 07:00.**
 
-⭐⭐ **A straight 45-minute shift puts you in Tobing at 17:35 against a ~17:45
-sunset — ten minutes of light at the end of a three-hour island road.** 🔴 **That
-undoes the whole reason lunch went in the car.**
-
-⭐ **The mirror was costing exactly 45 minutes at the front** *(walk down 15 ·
-mirror 30 · walk up 15, minus the breakfast overlap)* **— and it was never
-something you asked for. It was my idea, moved off Day 1 after you chose midday
-there deliberately.** ⭐⭐ **Cutting it buys the lie-in AND lands you EARLIER than
-before.**
+**Solved backwards from the finish, because 17:20 is now the fixed point:**
+**17:20 − 3 h drive = leave the village 14:20 · − 30 min walk = leave Kawalu
+13:50 · − 2 h = arrive Kawalu 11:50 · − 30 min = leave Batango 11:20.**
 
 | | |
 |---|---|
-| ⭐ **07:00** | **Up — 45 minutes later than before** |
-| **07:00 – 08:00** | **Breakfast, unhurried** |
-| **08:00 – 08:10** | **To `MATA AIR PAISU BATANGO`** |
-| **08:10 – 09:25** | **`PAISU BATANGO` 14 — free, dermaga and gazebo.** ⚠️ **HIGH TIDE ONLY — at low water it is a mudflat** |
-| **09:25 – 09:35** | **Back** |
-| **09:35 – 10:05** | 🚶 **To `TELUK KAWALU`** |
-| ⭐⭐ **10:05 – 13:05** | ⭐ **`TELUK KAWALU` 14 — ALL 3 HOURS.** **Snorkel the reef, SUP the bay, swim. Midday sun on the turquoise** |
-| ⭐ **13:05 – 13:35** | 🚶 **Back to the village — EAT IN THE CAR** |
-| 🔴 **13:35 – 16:35** | **DRIVE Luk Panenteng → TOBING** 🔴 **3 HOURS** |
-| ⭐⭐ **16:35** | 🏨 **TOBING — 1 h 10 of light in hand** |
+| ⭐⭐ **08:15** | **Up — 1 h 15 later than the last version** |
+| **08:30 – 09:45** | **Breakfast, unhurried** |
+| **09:45 – 09:55** | **To `MATA AIR PAISU BATANGO`** |
+| **09:55 – 11:10** | **`PAISU BATANGO` 14 — 1 h 15. Free, dermaga and gazebo** ⚠️ **HIGH TIDE ONLY — at low water it is a mudflat** |
+| **11:10 – 11:20** | **Back** |
+| **11:20 – 11:50** | 🚶 **To `TELUK KAWALU`** |
+| ⭐⭐ **11:50 – 13:50** | ⭐ **`TELUK KAWALU` 14 — TWO HOURS.** **70 min snorkelling the reef · 50 min SUP around the bay** |
+| ⭐ **13:50 – 14:20** | 🚶 **Back to the village — EAT IN THE CAR** |
+| 🔴 **14:20 – 17:20** | **DRIVE Luk Panenteng → TOBING** 🔴 **3 HOURS** |
+| ⭐ **17:20** | 🏨 **TOBING** |
 
-## ⭐ The three versions, so you can overrule me
+## ⭐ What the two changes did
 
-| | up | Tobing | light left |
-|---|---|---|---|
-| **Original** | **06:15** | **16:50** | **55 min** |
-| 🔴 **Straight +45** | **07:00** | 🔴 **17:35** | 🔴 **10 min** |
-| ⭐⭐ **+45, mirror cut** | ⭐ **07:00** | ⭐⭐ **16:35** | ⭐⭐ **1 h 10** |
+| | up | Kawalu | Tobing | light left |
+|---|---|---|---|---|
+| **Original** | **06:15** | **3 h** | **16:50** | **55 min** |
+| **+45, mirror cut** | **07:00** | **3 h** | **16:35** | **1 h 10** |
+| ⭐⭐ **THIS** | ⭐⭐ **08:15** | **2 h** | **17:20** | ⚠️ **~25 min** |
 
-⭐ **If you want the mirror, keep it and accept arriving at dusk — it is a road,
-not a hike.** ⚠️ **But note it weakens anyway: pushed to 07:30 it is 1 h 30 after
-sunrise, and the point of it was dead-calm water before the wind.**
+⚠️ **The one thing to have your eyes open about: sunset is ~17:45, so 17:20 is
+about 25 minutes of light.** ⭐ **It is a road, not a hike, and you asked for
+exactly this on the Buton cave day too — 17:20 against a 17:50 sunset — so this
+is a consistent preference, not an oversight.** 🔴 **The three-hour island road is
+still the block most likely to overrun, and it now has the least margin in the
+trip.**
+
+⭐ **Two things the cut did NOT cost:**
+**① Kawalu still sits 11:50–13:50 — squarely in the midday sun, so the turquoise
+still reads.**
+**② Batango keeps its full 1 h 15 and its high-tide window is unchanged.**
+
+⚠️ **Worth knowing, not worth arguing: `Teluk Kawalu` is the one place on Peleng
+whose score looks too LOW** — a first-hand paddleboarder calling the water *"an
+incredible turquoise"* and a dive report from the bay, against a 14 built on
+*"panorama pesisir."* ⭐ **Two hours still covers the reef and the bay. If it turns
+out to be the best water of the three, the hour you gave up is the one you will
+notice.**
 
 ---
 
