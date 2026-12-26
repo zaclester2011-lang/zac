@@ -25260,3 +25260,60 @@ water of the three, that hour is the one he will notice.**
 no gaps, Kawalu exactly 120 min, drive exactly 180 min.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 344 — 🔴 THE DRIVER DRIVES. KAWALU IS 5 MINUTES, NOT A 30-MINUTE WALK.
+
+Zac: *"Won't our driver drive us so it'll be a 5 min drive instead of half hour
+walk."*
+
+🔴🔴 **He is right and the source said so from the start.** **Pass 333's own
+citation reads *"30 minute walk or SHORT DRIVE away from Paisu Pok"* — both were
+offered and EVERY version of this day costed the walk.** 🔴 **Including the 8 h 35
+total in pass 334 that decided one day versus two, and the rule-281 breakdown
+that was supposed to split every stop into walk-in, time-there, walk-out.**
+
+⭐ **And the car is there regardless: it does the three-hour transfer to Tobing
+that same afternoon. Nobody asked what the vehicle does while they snorkel.**
+
+> **342. When a source offers two ways in, cost BOTH and say which the day uses.**
+> ⭐ **"30 minute walk or short drive" was quoted accurately and then read as a
+> walk nine times.** 🔴 **Rule 281 splits a stop into walk-in and walk-out and the
+> word "walk" in the rule itself is what made the drive invisible.** **Rename the
+> step ACCESS, and ask what the vehicle is doing.**
+
+### ⭐ 50 minutes saved, and it all went to the start — again
+
+| | up | Kawalu | access | Tobing |
+|---|---|---|---|---|
+| **Original** | **06:15** | **3 h** | **walk 30+30** | **16:50** |
+| **+45, mirror cut** | **07:00** | **3 h** | **walk 30+30** | **16:35** |
+| **Kawalu 2 h, finish 17:20** | **08:15** | **2 h** | **walk 30+30** | **17:20** |
+| ⭐⭐ **DRIVEN** | ⭐⭐ **09:05** | **2 h** | ⭐ **drive 5+5** | **17:20** |
+
+⭐⭐ **Four requests in a row, every one paid for out of the morning: a 06:15
+alarm has become 09:05 and nothing he asked to keep has been lost.**
+
+**Solved backwards from 17:20: − 3 h drive = leave village 14:20 · − 5 min =
+leave Kawalu 14:15 · − 2 h = arrive 12:15 · − 5 min = leave Batango 12:10 ·
+Batango 1 h 15 back to 10:45 · breakfast 09:20–10:35.** ⭐ **Chain verified: no
+gaps, Kawalu exactly 120 min, finish exactly 17:20.**
+
+### 🔴 WHAT IT BREAKS: BATANGO'S TIDE WINDOW
+
+🔴 **Batango has moved 09:55–11:10 → 10:45–12:00, which is a different tide.** ⚠️
+**It is a *laguna pasang surut* and at low water it is a mudflat.** ⭐⭐ **The
+Peleng tide table now decides this day: if high water falls early, either walk to
+Kawalu after all or swap Batango and Kawalu.**
+
+> **343. Every time the day slides, re-check the ONE block that is gated by
+> something other than the clock.** ⭐ **Batango's tide has survived four reshuffles
+> unexamined because the gap/overlap check only ever asks about the sequence.**
+
+⚠️ **`Teluk Kawalu` still sits 12:15–14:15 — square across midday, so the
+turquoise still reads.** ⚠️ **Day 1's 15-minute walk to Paisu Pok could be driven
+too, but he signed that day off and "one flat walk, the only walking today" was
+the shape of the rest day. Left alone.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

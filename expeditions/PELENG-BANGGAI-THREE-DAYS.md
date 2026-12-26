@@ -15,7 +15,7 @@ not removed** *(rule 126)*. **Say the word and it comes out.**
 |---|---:|---:|---:|---:|
 | ⭐ **`Danau Paisu Pok`** | **15** | ⭐ **2 h 30** — *30 first look · 75 swim + snorkel · 45 canoe/SUP* | **15** | ⭐ **3 h 00** |
 | **`Mata Air Paisu Batango`** | **10** | **1 h 15** — *a tidal bathing lagoon, not a cave system* | **10** | **1 h 35** |
-| ⭐⭐ **`Teluk Kawalu`** | **30** | ⭐⭐ **3 h 00** — *90 snorkel the reef · 60 SUP the bay · 30 swim* | **30** | ⭐⭐ **4 h 00** |
+| ⭐⭐ **`Teluk Kawalu`** | ⭐ **5** *(DRIVEN — the source says "30 minute walk OR SHORT DRIVE")* | ⭐⭐ **3 h 00** — *90 snorkel the reef · 60 SUP the bay · 30 swim* | ⭐ **5** | ⭐⭐ **3 h 10** |
 | | | | 🔴 **ALL THREE** | 🔴 **8 h 35** |
 
 ## 🔴🔴 SO THIS IS ONE DAY, NOT TWO
@@ -239,52 +239,60 @@ sit-down lunch is the cheapest thing in the day to give up.**
 
 # ⭐ DAY 2 — BATANGO AND KAWALU, THEN SOUTH · **BACK BY 17:20**
 
-⭐⭐ **Two changes — Kawalu to 2 h, finish at 17:20 — and BOTH land at the front
-of the day. You are up at 08:15 instead of 07:00.**
+## ⭐⭐ THE DRIVER DRIVES YOU TO KAWALU — 5 MINUTES, NOT A 30-MINUTE WALK
 
-**Solved backwards from the finish, because 17:20 is now the fixed point:**
-**17:20 − 3 h drive = leave the village 14:20 · − 30 min walk = leave Kawalu
-13:50 · − 2 h = arrive Kawalu 11:50 · − 30 min = leave Batango 11:20.**
+🔴 **My error, and the source said so from the start:** ***"30 minute walk or
+SHORT DRIVE away from Paisu Pok."*** ⭐ **Both were offered and every version of
+this day costed the walk — including the 8 h 35 total that decided one day
+versus two.** 🔴 **And the car is there anyway: it does the three-hour transfer to
+Tobing that same afternoon.**
+
+⭐⭐ **Saves 25 min each way — 50 minutes — and it all goes to the start. Up at
+09:05.**
+
+**Solved backwards from 17:20 again:** **− 3 h drive = leave the village 14:20 ·
+− 5 min = leave Kawalu 14:15 · − 2 h = arrive 12:15 · − 5 min = leave Batango
+12:10.**
 
 | | |
 |---|---|
-| ⭐⭐ **08:15** | **Up — 1 h 15 later than the last version** |
-| **08:30 – 09:45** | **Breakfast, unhurried** |
-| **09:45 – 09:55** | **To `MATA AIR PAISU BATANGO`** |
-| **09:55 – 11:10** | **`PAISU BATANGO` 14 — 1 h 15. Free, dermaga and gazebo** ⚠️ **HIGH TIDE ONLY — at low water it is a mudflat** |
-| **11:10 – 11:20** | **Back** |
-| **11:20 – 11:50** | 🚶 **To `TELUK KAWALU`** |
-| ⭐⭐ **11:50 – 13:50** | ⭐ **`TELUK KAWALU` 14 — TWO HOURS.** **70 min snorkelling the reef · 50 min SUP around the bay** |
-| ⭐ **13:50 – 14:20** | 🚶 **Back to the village — EAT IN THE CAR** |
+| ⭐⭐ **09:05** | **Up — 50 minutes later again** |
+| **09:20 – 10:35** | **Breakfast, unhurried** |
+| **10:35 – 10:45** | 🚶 **To `MATA AIR PAISU BATANGO`** *(the jalan setapak — still a short walk)* |
+| **10:45 – 12:00** | **`PAISU BATANGO` 14 — 1 h 15. Free, dermaga and gazebo** 🔴 **HIGH TIDE — see the warning below** |
+| **12:00 – 12:10** | 🚶 **Back to the car** |
+| ⭐ **12:10 – 12:15** | 🚗 **DRIVE to `TELUK KAWALU` — 5 min** |
+| ⭐⭐ **12:15 – 14:15** | ⭐ **`TELUK KAWALU` 14 — TWO HOURS.** **70 min snorkelling the reef · 50 min SUP around the bay.** ⭐ **Still square across midday, so the turquoise still reads** |
+| ⭐ **14:15 – 14:20** | 🚗 **DRIVE back — EAT IN THE CAR** |
 | 🔴 **14:20 – 17:20** | **DRIVE Luk Panenteng → TOBING** 🔴 **3 HOURS** |
 | ⭐ **17:20** | 🏨 **TOBING** |
 
-## ⭐ What the two changes did
+## ⭐ Where the time has gone, version by version
 
-| | up | Kawalu | Tobing | light left |
+| | up | Kawalu | access | Tobing |
 |---|---|---|---|---|
-| **Original** | **06:15** | **3 h** | **16:50** | **55 min** |
-| **+45, mirror cut** | **07:00** | **3 h** | **16:35** | **1 h 10** |
-| ⭐⭐ **THIS** | ⭐⭐ **08:15** | **2 h** | **17:20** | ⚠️ **~25 min** |
+| **Original** | **06:15** | **3 h** | **walk 30+30** | **16:50** |
+| **+45, mirror cut** | **07:00** | **3 h** | **walk 30+30** | **16:35** |
+| **Kawalu 2 h, finish 17:20** | **08:15** | **2 h** | **walk 30+30** | **17:20** |
+| ⭐⭐ **DRIVEN** | ⭐⭐ **09:05** | **2 h** | ⭐ **drive 5+5** | **17:20** |
 
-⚠️ **The one thing to have your eyes open about: sunset is ~17:45, so 17:20 is
-about 25 minutes of light.** ⭐ **It is a road, not a hike, and you asked for
-exactly this on the Buton cave day too — 17:20 against a 17:50 sunset — so this
-is a consistent preference, not an oversight.** 🔴 **The three-hour island road is
-still the block most likely to overrun, and it now has the least margin in the
-trip.**
+⭐ **Three requests in a row and every one of them has been paid for out of the
+morning. You have gone from a 06:15 alarm to 09:05 without losing a single thing
+you asked to keep.**
 
-⭐ **Two things the cut did NOT cost:**
-**① Kawalu still sits 11:50–13:50 — squarely in the midday sun, so the turquoise
-still reads.**
-**② Batango keeps its full 1 h 15 and its high-tide window is unchanged.**
+## 🔴 THE ONE THING THIS BREAKS: BATANGO'S TIDE
 
-⚠️ **Worth knowing, not worth arguing: `Teluk Kawalu` is the one place on Peleng
-whose score looks too LOW** — a first-hand paddleboarder calling the water *"an
-incredible turquoise"* and a dive report from the bay, against a 14 built on
-*"panorama pesisir."* ⭐ **Two hours still covers the reef and the bay. If it turns
-out to be the best water of the three, the hour you gave up is the one you will
-notice.**
+🔴 **Batango has moved from 09:55–11:10 to 10:45–12:00 — a different tide
+window.** ⚠️ **It is a *laguna pasang surut* and at low water it is a mudflat.**
+⭐⭐ **The tide table for Peleng now decides this day, and if high water falls
+early you either go back to walking or swap Batango and Kawalu.**
+
+⚠️ **Sunset is ~17:45, so 17:20 is about 25 minutes of light — unchanged, and
+your call, as on the Buton cave day.**
+
+⚠️ **Day 1's 15-minute walk down to Paisu Pok could be driven too — but you
+signed that day off, and "one flat walk, the only walking today" was the shape of
+the rest day. Left alone unless you say otherwise.**
 
 ---
 
