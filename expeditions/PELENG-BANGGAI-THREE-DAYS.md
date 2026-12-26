@@ -237,30 +237,44 @@ sit-down lunch is the cheapest thing in the day to give up.**
 
 ---
 
-# ⭐ DAY 2 — THE MIRROR, BATANGO AND KAWALU, THEN SOUTH
+# ⭐ DAY 2 — BATANGO AND KAWALU, THEN SOUTH · **+45 MIN**
 
-🔴🔴 **THE TIDE SETS THE ORDER.** **Batango is a *laguna pasang surut*. This day
-is written for a MORNING high tide. If high water is in the afternoon, run
-Kawalu first and Batango late.**
+🔴🔴 **THE MIRROR HOUR IS CUT, AND THAT IS WHAT PAYS FOR THE 45 MINUTES.**
+
+⭐⭐ **A straight 45-minute shift puts you in Tobing at 17:35 against a ~17:45
+sunset — ten minutes of light at the end of a three-hour island road.** 🔴 **That
+undoes the whole reason lunch went in the car.**
+
+⭐ **The mirror was costing exactly 45 minutes at the front** *(walk down 15 ·
+mirror 30 · walk up 15, minus the breakfast overlap)* **— and it was never
+something you asked for. It was my idea, moved off Day 1 after you chose midday
+there deliberately.** ⭐⭐ **Cutting it buys the lie-in AND lands you EARLIER than
+before.**
 
 | | |
 |---|---|
-| **06:15** | **Up** |
-| **06:30 – 06:45** | 🚶 **Walk down** |
-| ⭐⭐ **06:45 – 07:15** | ⭐ **THE MIRROR HOUR — recovered from Day 1.** **Still water before the wind. 30 minutes is all it needs** |
-| **07:15 – 07:30** | 🚶 **Back up** |
-| **07:30 – 08:15** | **Breakfast** |
-| **08:15 – 08:25** | **To `MATA AIR PAISU BATANGO`** |
-| **08:25 – 09:40** | **`PAISU BATANGO` 14 — free, dermaga and gazebo.** ⚠️ **HIGH TIDE ONLY — at low water it is a mudflat** |
-| **09:40 – 09:50** | **Back** |
-| **09:50 – 10:20** | 🚶 **To `TELUK KAWALU`** *(30 min walk, or a short drive)* |
-| ⭐⭐ **10:20 – 13:20** | ⭐ **`TELUK KAWALU` 14 — snorkel the reef, SUP the bay, swim.** **Midday sun on the turquoise, which is when it reads** |
-| ⭐ **13:20 – 13:50** | 🚶 **Back to the village — EAT IN THE CAR, not at the bay** |
-| 🔴 **13:50 – 16:50** | **DRIVE Luk Panenteng → TOBING** 🔴 **3 HOURS — his corrected figure** |
-| ⭐ **16:50** | 🏨 **TOBING.** **~1 h before sunset. Sleep by the crossing** |
+| ⭐ **07:00** | **Up — 45 minutes later than before** |
+| **07:00 – 08:00** | **Breakfast, unhurried** |
+| **08:00 – 08:10** | **To `MATA AIR PAISU BATANGO`** |
+| **08:10 – 09:25** | **`PAISU BATANGO` 14 — free, dermaga and gazebo.** ⚠️ **HIGH TIDE ONLY — at low water it is a mudflat** |
+| **09:25 – 09:35** | **Back** |
+| **09:35 – 10:05** | 🚶 **To `TELUK KAWALU`** |
+| ⭐⭐ **10:05 – 13:05** | ⭐ **`TELUK KAWALU` 14 — ALL 3 HOURS.** **Snorkel the reef, SUP the bay, swim. Midday sun on the turquoise** |
+| ⭐ **13:05 – 13:35** | 🚶 **Back to the village — EAT IN THE CAR** |
+| 🔴 **13:35 – 16:35** | **DRIVE Luk Panenteng → TOBING** 🔴 **3 HOURS** |
+| ⭐⭐ **16:35** | 🏨 **TOBING — 1 h 10 of light in hand** |
 
-⭐ **4 h 45 at the water across three places, then the transfer south. After a
-rest day that is the right way round.**
+## ⭐ The three versions, so you can overrule me
+
+| | up | Tobing | light left |
+|---|---|---|---|
+| **Original** | **06:15** | **16:50** | **55 min** |
+| 🔴 **Straight +45** | **07:00** | 🔴 **17:35** | 🔴 **10 min** |
+| ⭐⭐ **+45, mirror cut** | ⭐ **07:00** | ⭐⭐ **16:35** | ⭐⭐ **1 h 10** |
+
+⭐ **If you want the mirror, keep it and accept arriving at dusk — it is a road,
+not a hike.** ⚠️ **But note it weakens anyway: pushed to 07:30 it is 1 h 30 after
+sunrise, and the point of it was dead-calm water before the wind.**
 
 ---
 
@@ -274,17 +288,41 @@ tempat tujuan"*)*. ⭐ **The charter goes DIRECT and never calls at Kota Banggai
 gundal."*** **Two pit stops, not three — `Pulau Bandang` was my guess at "twin
 beach" and it is OUT.**
 
+## 🔴🔴 PUSHED 2 HOURS — AND IT SPENDS EVERY MINUTE OF THE SLACK
+
+🔴 **The 15:00 finish was not spare time. It was the margin for four boat legs
+that are all estimates.** ⭐ **At +2 h the day ends at 17:00 with sunset ~17:45 —
+so if any leg runs long you are at sea in the dark.**
+
+⭐ **The 17:00 shared-boat cutoff does NOT bind you, because you are chartering.
+The constraint is daylight, not the timetable.**
+
 | | |
 |---|---|
-| **06:00** | **Up, Tobing** |
-| **06:30 – 07:30** | 🚤 **Charter Tobing → `Tanjung Gundul`, direct** ⚠️ *(~1 h, ESTIMATED)* |
-| ⭐ **07:30 – 08:30** | **`PANTAI TANJUNG GUNDUL` 17 — ⭐ ONE HOUR.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
-| **08:30 – 08:45** | 🚤 **→ `Odai Twin Beach` — just south, so a 15-minute hop** |
-| ⭐ **08:45 – 09:45** | **`ODAI TWIN BEACH` — ⭐ ONE HOUR** ⚠️ **his pin, see the note below** |
-| **09:45 – 11:15** | 🚤 **→ Lokotoy** ⚠️ *(~1 h 30, ESTIMATED)* |
-| ⭐⭐ **11:15 – 13:30** | ⭐ **`PANTAI OYAMA` 17 — ⭐⭐ TWO HOURS FIFTEEN. THE MAIN EVENT.** **Desa Lokotoy, Kec. Banggai Utara. Rp 20,000. White sand, calm water, mangrove all round.** **Lunch here** |
-| **13:30 – 15:00** | 🚤 **Back to Tobing** |
-| ⭐ **~15:00** | 🏨 **TOBING** |
+| ⭐ **08:00** | **Up, Tobing — two hours later** |
+| **08:30 – 09:30** | 🚤 **Charter Tobing → `Tanjung Gundul`, direct** ⚠️ *(~1 h, ESTIMATED)* |
+| ⭐ **09:30 – 10:30** | **`PANTAI TANJUNG GUNDUL` 17 — ⭐ ONE HOUR.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
+| **10:30 – 10:45** | 🚤 **→ `Odai Twin Beach` — just south, a 15-minute hop** |
+| ⭐ **10:45 – 11:45** | **`ODAI TWIN BEACH` — ⭐ ONE HOUR** ⚠️ **his pin, see the note below** |
+| **11:45 – 13:15** | 🚤 **→ Lokotoy** ⚠️ *(~1 h 30, ESTIMATED)* |
+| ⭐⭐ **13:15 – 15:30** | ⭐ **`PANTAI OYAMA` 17 — ⭐⭐ TWO HOURS FIFTEEN. THE MAIN EVENT.** **Desa Lokotoy, Kec. Banggai Utara. Rp 20,000. White sand, calm water, mangrove all round.** **Late lunch here** |
+| 🔴 **15:30 – 17:00** | 🚤 **Back to Tobing** |
+| 🔴 **~17:00** | 🏨 **TOBING — 45 min of light** |
+
+### ⭐⭐ THE CONDITION: ring the boatman BEFORE you commit to the later start
+
+🔴 **This push is free if the legs are shorter than estimated and expensive if
+they are longer, and nobody has measured them.** ⭐ **Pokdarwis Lokotoy
+082290035032 — ask for the real Tobing → Tanjung Gundul and Odai → Lokotoy
+times.**
+
+| | |
+|---|---|
+| ⭐ **If the legs come back SHORTER** | **Take the +2 h. You may even get a third pit stop** |
+| 🔴 **If they come back LONGER** | ⭐ **Push 1 h instead of 2 (back at 16:00), or cut `Tanjung Gundul` and keep Oyama whole** |
+
+🔴 **Decide now which block absorbs an overrun, not in the boat: cut a pit stop,
+never the 2 h 15 at Oyama.**
 
 ## ⭐ The arithmetic, and the one number that should worry you
 

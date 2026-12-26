@@ -25145,3 +25145,67 @@ thing in the day to give up.**
 ⭐ **Days 1 and 3 unchanged.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 342 — ⭐ DAY 2 +45 MIN BY CUTTING THE MIRROR. 🔴 DAY 3 +2 H SPENDS ALL ITS SLACK.
+
+Zac: *"Day 1 is good. Day 2 we can push 45 mins later day 3 we can push 2hr
+later."*
+
+### ⭐⭐ DAY 2 — the 45 minutes are free if the mirror hour goes
+
+🔴 **A straight shift lands Tobing 17:35 against a ~17:45 sunset — ten minutes of
+light at the end of a three-hour island road, which undoes the entire reason
+pass 341 moved lunch into the car.**
+
+⭐ **The mirror hour cost exactly 45 minutes at the front, and HE NEVER ASKED FOR
+IT.** **It was my idea, moved off Day 1 in pass 335 after he chose midday there
+deliberately.** ⭐⭐ **Cutting it buys the lie-in AND lands him earlier than the
+original.**
+
+| | up | Tobing | light left |
+|---|---|---|---|
+| **Original** | **06:15** | **16:50** | **55 min** |
+| 🔴 **Straight +45** | **07:00** | 🔴 **17:35** | 🔴 **10 min** |
+| ⭐⭐ **+45, mirror cut** | ⭐ **07:00** | ⭐⭐ **16:35** | ⭐⭐ **1 h 10** |
+
+⚠️ **And the mirror degrades anyway: pushed to 07:30 it is 1 h 30 after sunrise,
+where the whole point was dead-calm water before the wind.** ⭐ **`Teluk Kawalu`
+keeps all 3 hours; `Paisu Batango` keeps 1 h 15.**
+
+> **339. When a push would cost daylight, look for something at the FRONT of the
+> day that nobody asked for.** ⭐ **The mirror hour was mine, not his — and a
+> block the user never requested is the first place to find time, before anything
+> he named.** 🔴 **Three passes had been trimming lunches and blocks he chose
+> while carrying my own addition untouched.**
+
+### 🔴🔴 DAY 3 — +2 h is exactly the slack, and the slack had a job
+
+🔴 **The 15:00 finish was not spare time. It was the margin for FOUR BOAT LEGS
+THAT ARE ALL ESTIMATES** *(pass 339: 4 h 15 in the boat against 4 h 15 in the
+water)*. ⭐ **At +2 h the day ends 17:00 with sunset ~17:45 — any leg running long
+puts them at sea in the dark.**
+
+⭐ **Built at +2 h as asked, with the condition stated: ring Pokdarwis Lokotoy
+(082290035032) for the real Tobing → Tanjung Gundul and Odai → Lokotoy times
+BEFORE committing to the later start.**
+
+| | |
+|---|---|
+| ⭐ **Legs shorter than estimated** | **Take the +2 h — there may even be room for a third stop** |
+| 🔴 **Legs longer** | ⭐ **+1 h instead (back 16:00), or cut `Tanjung Gundul` and keep Oyama whole** |
+
+🔴 **Recorded in the file: decide now which block absorbs an overrun. Cut a pit
+stop, never the 2 h 15 at Oyama.**
+
+> **340. A finish time that exists to protect estimates is not slack.** ⭐ **Pass
+> 339 set the 15:00 return deliberately because the boat legs are guesses, and
+> two passes later that margin reads as idle time at the end of the day.** 🔴
+> **When a schedule carries deliberate margin, write WHAT IT IS FOR into the row
+> — otherwise the next pass, or the next request, spends it.**
+
+⭐ **Day 1 untouched on his word. Both days re-verified: no table-splitting
+blanks, Kawalu 3 h, Batango 1 h 15, Tanjung Gundul 1 h, Odai 1 h, Oyama 2 h 15.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
