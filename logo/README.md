@@ -16,9 +16,11 @@ tapered chrome rule. The underlined artboard is a little taller so the margins s
 | `jacob-logo-underline.svg` | Underlined version, 1600 × 740. |
 | `jacob-logo-underline.png` | Underlined, 1600 × 740. |
 | `jacob-logo-underline@3x.png` | Underlined, 4800 × 2220. |
+| `jacob-logo-underline.pdf` | Underlined, print-ready PDF. |
 | `font-options.png` | Specimen sheet: the name in 50 lettering options, the disco ball standing in for the O in each. |
 | `build_logo.py` | Builds both SVGs. |
 | `render.js` | Rasterises an SVG to PNG at a given scale. |
+| `topdf.js` | Writes an SVG out as a PDF at its own size. |
 
 ## How it is drawn
 
@@ -29,8 +31,12 @@ tapered chrome rule. The underlined artboard is a little taller so the margins s
 - The shine on the letters is a soft diagonal sweep of light clipped to the letterforms,
   laid over the chrome gradient — so the metal catches the beam rather than just sitting
   in it.
-- The letters are vector paths rather than type set in a font, so the SVG looks identical
-  everywhere and needs no font files installed. The chrome gradient runs across the cap
+- The letters are Raleway Black, converted to outlines and baked into `build_logo.py` as
+  path data. Nothing is set as live text, so the artwork carries no font dependency and
+  looks identical everywhere. The letters keep the typeface's own advance widths and the
+  ball takes the O's own width, so the name spaces exactly as Raleway intends.
+  (Raleway is by Matt McInerney, Pablo Impallari and Rodrigo Fuenzalida, under the SIL
+  Open Font License.) The chrome gradient runs across the cap
   band in page coordinates, so the highlight and shadow bands line up across all four
   letters.
 - The disco ball is a real orthographic sphere. Tiles sit in latitude rows whose count
@@ -51,11 +57,12 @@ python3 build_logo.py                        # writes both SVGs
 for v in "" "-underline"; do
   node render.js "jacob-logo$v.svg" "jacob-logo$v.png" 1
   node render.js "jacob-logo$v.svg" "jacob-logo$v@3x.png" 3
+  node topdf.js "jacob-logo$v.svg" "jacob-logo$v.pdf"
 done
 ```
 
 `render.js` needs Playwright (`npm i playwright`). Worth knowing in `build_logo.py`:
-`LETTERS` holds the letterforms, `BALL` its centre and radius, `LAMP_X` / `LAMP_Y` and
+`LETTERS` holds the outlined letterforms, `BALL` its centre and radius, `LAMP_X` / `LAMP_Y` and
 `SPREAD` the spotlight's position and how wide it opens, `KEY` the light direction on the
 ball, the `bg` / `silver` gradients the background and metal colours, and `UNDERLINE_Y` where
 the rule sits.
