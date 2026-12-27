@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-Builds the JACOB logo: the name in silver letters, with the O as a disco ball.
+Builds the JACOB logo: the name in silver letters, with the O as a disco ball,
+lit by one big spotlight thrown from above and outside the frame.
 
 Everything is vector. The letters are drawn as paths rather than set in a font,
 so the SVG renders identically anywhere with nothing installed, and the ball is
@@ -14,6 +15,11 @@ import random
 W, H = 1600, 700                      # artboard
 TOP, BOT = 220.0, 480.0               # cap band of the letters
 BALL = (1049.0, 350.0, 160.0)         # centre x, centre y, radius
+
+# The spotlight. Its source sits well above the artboard so the beam is already
+# spread by the time it enters the frame: only the light is drawn, never a lamp.
+LAMP_X, LAMP_Y = 800.0, -300.0
+SPREAD = 46.0                         # half-angle of the cone, in degrees
 
 SEED = 11
 
@@ -38,6 +44,13 @@ def clamp(v, lo=0.0, hi=1.0):
 
 def hexcolour(r, g, b):
     return "#%02x%02x%02x" % tuple(int(clamp(c, 0, 255)) for c in (r, g, b))
+
+
+def cone(spread, length):
+    """The spotlight cone as a polygon, from the source down to `length`."""
+    half = length * math.tan(math.radians(spread))
+    return [(LAMP_X - 18, LAMP_Y), (LAMP_X + 18, LAMP_Y),
+            (LAMP_X + half, LAMP_Y + length), (LAMP_X - half, LAMP_Y + length)]
 
 
 # --- the letters ------------------------------------------------------------
@@ -144,6 +157,24 @@ def build():
         f'stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round"/>'
         for d in LETTERS
     )
+    beams = "".join(
+        f'<polygon points="%s" fill="url(#{grad})" filter="url(#{blur})"/>'
+        % " ".join(f"{fmt(x)},{fmt(y)}" for x, y in cone(SPREAD * k, H - LAMP_Y + 40))
+        for k, grad, blur in ((1.0, "beam", "wide"), (0.66, "beam", "wide"),
+                              (0.3, "beamCore", "soft"))
+    )
+
+    haze = []
+    for _ in range(90):
+        y = random.uniform(0, H)
+        half = (y - LAMP_Y) * math.tan(math.radians(SPREAD)) * 0.95
+        x = LAMP_X + random.uniform(-half, half)
+        if 6 < x < W - 6:
+            haze.append(
+                f'<circle cx="{fmt(x)}" cy="{fmt(y)}" r="{fmt(random.uniform(1.3, 3.4))}" '
+                f'fill="#eef4ff" opacity="{random.uniform(0.05, 0.2):.2f}"/>'
+            )
+
     tiles = "".join(
         '<polygon points="%s" fill="%s"/>'
         % (" ".join(f"{fmt(x)},{fmt(y)}" for x, y in quad), colour)
@@ -187,6 +218,39 @@ def build():
       <stop offset="0.85" stop-color="#050914" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#03060e" stop-opacity="0.5"/>
     </radialGradient>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="{LAMP_Y}" x2="0" y2="{H}">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="0.45" stop-color="#e6eeff" stop-opacity="0.22"/>
+      <stop offset="0.8" stop-color="#cfdcff" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#bccfff" stop-opacity="0.04"/>
+    </linearGradient>
+    <linearGradient id="beamCore" gradientUnits="userSpaceOnUse" x1="0" y1="{LAMP_Y}" x2="0" y2="{H}">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.52"/>
+      <stop offset="0.6" stop-color="#f0f5ff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#dfe9ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gleam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e9f1ff" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#c3d4ff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#a8bdf5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="flare" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="0.45" stop-color="#dfeaff" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#b9cdff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="wide" x="-30%" y="-20%" width="160%" height="150%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="sweep" x="-40%" y="-300%" width="180%" height="700%">
+      <feGaussianBlur stdDeviation="17"/>
+    </filter>
     <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
       <feGaussianBlur stdDeviation="7"/>
     </filter>
@@ -194,15 +258,35 @@ def build():
       <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#9fc0ff" flood-opacity="0.3"/>
       <feDropShadow dx="0" dy="9" stdDeviation="15" flood-color="#000000" flood-opacity="0.55"/>
     </filter>
+    <clipPath id="wordClip">
+      {"".join(f'<path d="{d}" clip-rule="evenodd"/>' for d in LETTERS)}
+    </clipPath>
     <clipPath id="ballClip">
       <circle cx="{fmt(cx)}" cy="{fmt(cy)}" r="{fmt(r)}"/>
     </clipPath>
   </defs>
 
   <rect width="{W}" height="{H}" fill="url(#bg)"/>
+
+  <!-- the spotlight: beam, the dust hanging in it, and the pool it throws -->
+  <g>
+    {beams}
+    <ellipse cx="{fmt(LAMP_X)}" cy="{H - 24}" rx="760" ry="120" fill="url(#pool)"/>
+    <ellipse cx="{fmt(LAMP_X)}" cy="0" rx="300" ry="110" fill="url(#flare)"/>
+    {"".join(haze)}
+  </g>
+
   <ellipse cx="{fmt(cx)}" cy="{fmt(cy)}" rx="{fmt(r * 2.1)}" ry="{fmt(r * 2.1)}" fill="url(#halo)"/>
 
   <g filter="url(#lift)">{letters}</g>
+
+  <!-- the gleam the spotlight lays across the metal -->
+  <g clip-path="url(#wordClip)">
+    <g transform="rotate(-16 800 350)">
+      <rect x="-300" y="236" width="2200" height="74" fill="url(#gleam)" opacity="0.42" filter="url(#sweep)"/>
+      <rect x="-300" y="334" width="2200" height="22" fill="url(#gleam)" opacity="0.4" filter="url(#soft)"/>
+    </g>
+  </g>
 
   <g clip-path="url(#ballClip)">
     <circle cx="{fmt(cx)}" cy="{fmt(cy)}" r="{fmt(r)}" fill="#05070f"/>

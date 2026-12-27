@@ -1,6 +1,7 @@
 # Jacob — logo
 
-The name in silver letters, with the **O** drawn as a disco ball.
+The name in silver letters, with the **O** drawn as a disco ball, lit by one big
+spotlight thrown from above and outside the frame — the beam is drawn, the lamp is not.
 
 ## Files
 
@@ -14,6 +15,13 @@ The name in silver letters, with the **O** drawn as a disco ball.
 
 ## How it is drawn
 
+- The spotlight is three nested cones of decreasing spread, so the beam has a hot core
+  and soft edges, with dust hanging in the light, a bloom where it crosses the top of the
+  frame and a pool on the floor. Its source sits well above the artboard, so the light
+  enters already spread.
+- The shine on the letters is a soft diagonal sweep of light clipped to the letterforms,
+  laid over the chrome gradient — so the metal catches the beam rather than just sitting
+  in it.
 - The letters are vector paths rather than type set in a font, so the SVG looks identical
   everywhere and needs no font files installed. The chrome gradient runs across the cap
   band in page coordinates, so the highlight and shadow bands line up across all four
@@ -38,5 +46,6 @@ node render.js jacob-logo.svg jacob-logo@3x.png 3
 ```
 
 `render.js` needs Playwright (`npm i playwright`). Worth knowing in `build_logo.py`:
-`LETTERS` holds the letterforms, `BALL` its centre and radius, `KEY` the light direction,
-and the `bg` / `silver` gradients the background and metal colours.
+`LETTERS` holds the letterforms, `BALL` its centre and radius, `LAMP_X` / `LAMP_Y` and
+`SPREAD` the spotlight's position and how wide it opens, `KEY` the light direction on the
+ball, and the `bg` / `silver` gradients the background and metal colours.
