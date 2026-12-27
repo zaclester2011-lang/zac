@@ -16,7 +16,7 @@ tapered chrome rule. The underlined artboard is a little taller so the margins s
 | `jacob-logo-underline.svg` | Underlined version, 1600 × 740. |
 | `jacob-logo-underline.png` | Underlined, 1600 × 740. |
 | `jacob-logo-underline@3x.png` | Underlined, 4800 × 2220. |
-| `font-options.png` | Specimen sheet: the name in 50 lettering options, the current drawing first. |
+| `font-options.png` | Specimen sheet: the name in 50 lettering options, the disco ball standing in for the O in each. |
 | `build_logo.py` | Builds both SVGs. |
 | `render.js` | Rasterises an SVG to PNG at a given scale. |
 
@@ -64,6 +64,7 @@ the rule sits.
 
 `font-options.png` shows the name in 50 options — the current hand-drawn letterforms as
 01, then 49 open-source families grouped by feel (heavy display, retro, rounded, clean
-sans, elegant serif, script). All are free for this use. Whichever gets picked, the
+sans, elegant serif, script). The disco ball stands in for the O in every sample, so each
+is a real preview of the logo rather than a type specimen. All are free for this use. Whichever gets picked, the
 letters get converted to outlines so the SVG stays self-contained and needs no font
 installed, exactly as the drawn version does now.
