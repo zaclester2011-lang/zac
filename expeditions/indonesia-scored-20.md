@@ -25547,3 +25547,65 @@ bay matches the satellite.**
 
 **Day 2 unchanged: up 09:05, Tobing 17:20. No row added, removed or re-scored.
 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 349 — 🔴 DAY 4's GOOGLE ROUTE HAS A ZERO-MINUTE CONNECTION. ⭐ AND ASDP RUNS DAILY, NOT 3×/WEEK.
+
+Zac sent a Google transit screenshot and said *"Day 4"*: **`Boniton 09:00 →
+Banggai 10:00` · change · `Banggai 10:00 → Luwuk 19:00` · IDR 136,000.**
+
+### 🔴 It does not work as shown
+
+🔴🔴 **Arrive Banggai 10:00, depart Banggai 10:00 — a ZERO-MINUTE connection.**
+⭐ **That is two timetables stitched, not a connection.**
+
+⭐⭐ **And the 10:00 is not ASDP's. Their DECEMBER 2026 release for `KMP Tanjung
+Api`: from BANGGAI 08:00 and 19:00 · from LUWUK 09:00 and 21:00 · DAILY.** ⭐
+**His Rp 136,000 is plausible — ASDP is ~Rp 130,000 Banggai–Luwuk plus the hop.**
+
+### ⭐⭐ BONITON PINNED — and it can be deleted
+
+**`Pelabuhan Ferry Boniton`, Desa Tonuson, Kecamatan TOTIKUM SELATAN, Banggai
+Kepulauan** *(~−1.508, 123.444)*. 🔴 **The SAME kecamatan as Tobing — the other
+ferry port next door to where he already is.** **`KMP Teluk Tolo` runs
+Banggai–Boniton daily both ways.**
+
+### ⭐⭐⭐ THE FIX: DAY 3 ENDS IN KOTA BANGGAI
+
+🔴 **To take the 08:00 from Banggai you must already be in Banggai.** ⭐ **And he
+will be — `Pantai Oyama` is at Desa Lokotoy, Kec. Banggai Utara, ON Banggai
+island.**
+
+| | |
+|---|---|
+| **Day 3 as written** | **Lokotoy → Tobing, ~1 h 30** |
+| ⭐⭐ **Day 3 revised** | ⭐ **Lokotoy → KOTA BANGGAI, ~45–60 min — SHORTER** |
+
+⭐ **The charter is his; tell it to finish at Kota Banggai. The whole Boniton leg
+disappears and Day 3 gets half an hour shorter.** ⚠️ **Costs a hotel in Kota
+Banggai instead of a second Tobing night, and the bags ride along.**
+
+> **350. A transit app's zero-minute change is a timetable join, not a
+> connection.** ⭐ **The giveaway is identical arrive and depart times at the
+> interchange.** 🔴 **Check the operator's own schedule before planning a day
+> around it — here the real departures were 08:00 and 19:00, two hours before and
+> nine hours after the one shown.**
+
+> **351. When a route needs a connection, ask whether the previous day can
+> deliver you to the second leg instead.** ⭐ **Day 3 already lands on Banggai
+> island; the Boniton–Banggai hop existed only because Day 3 was written to
+> return to Tobing.** 🔴 **The cheapest way to fix a bad connection is to delete
+> it.**
+
+### 🔴 A CORRECTION TO PASS 332
+
+🔴 **Pass 332 priced Banggai Laut on *"8–9 h overnight, THREE DAYS A WEEK"* and
+that was a travel-guide figure.** ⭐⭐ **ASDP's own current release has `KMP
+Tanjung Api` running Luwuk–Banggai DAILY, TWICE A DAY.** **The 9 hours holds; the
+three-days-a-week does not.** ⚠️ **It is a December release — confirm October's.**
+
+⭐ **Day 4 built at 08:00 → ~17:00 Luwuk, with the 19:00 → ~04:00 overnight as
+the alternative if he wants another day on Banggai island.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

@@ -82,6 +82,74 @@ confuses it with a mainland place near Luwuk.
 
 ---
 
+# 🔴🔴 DAY 4 — AND IT RESTRUCTURES DAY 3
+
+## 🔴 The Google route does not work as shown
+
+**His screenshot: `Boniton 09:00 → Banggai 10:00` · change · `Banggai 10:00 →
+Luwuk 19:00` · IDR 136,000.**
+
+| | |
+|---|---|
+| 🔴🔴 **A ZERO-MINUTE CONNECTION** | **Arrive Banggai 10:00, depart Banggai 10:00. That is Google stitching two timetables, not a connection anyone can make** |
+| 🔴 **The 10:00 departure is not in ASDP's schedule** | ⭐⭐ **ASDP Luwuk's DECEMBER 2026 release for `KMP Tanjung Api`: from BANGGAI at 08:00 and 19:00 · from LUWUK at 09:00 and 21:00 · DAILY** |
+| ⭐ **The price is plausible** | **Rp 136,000 sits right on ASDP's ~Rp 130,000 for Banggai–Luwuk plus the short hop** |
+
+## ⭐⭐ WHERE BONITON IS, AND WHY IT CAN BE DELETED
+
+**`Pelabuhan Ferry Boniton` — Desa Tonuson, Kecamatan TOTIKUM SELATAN, Banggai
+Kepulauan.** 🔴 **That is the SAME kecamatan as Tobing. It is the other ferry
+port next door to where you already are.** **`KMP Teluk Tolo` runs
+Banggai–Boniton daily, both ways.**
+
+⭐⭐ **But you do not need it — because Day 3 already takes you to Banggai
+island.**
+
+## ⭐⭐⭐ THE FIX: DAY 3 ENDS IN KOTA BANGGAI, NOT TOBING
+
+🔴 **To catch the 08:00 from Banggai you must already BE in Banggai.** ⭐ **And
+you will be: `Pantai Oyama` is at Desa Lokotoy, Kecamatan Banggai Utara — ON
+Banggai island.**
+
+| | |
+|---|---|
+| **Day 3 as written** | **Lokotoy → back to Tobing, ~1 h 30 by boat** |
+| ⭐⭐ **Day 3 revised** | ⭐ **Lokotoy → KOTA BANGGAI, ~45–60 min.** **SHORTER, and it puts you on the right island** |
+
+⭐ **The charter is yours — tell it to finish at Kota Banggai. You sleep there,
+and the Boniton leg disappears entirely.**
+
+⚠️ **Cost: a hotel in Kota Banggai instead of a second night in Tobing, and your
+bags come with you on the charter.**
+
+## ⭐ DAY 4 — BANGGAI → LUWUK
+
+| | |
+|---|---|
+| **06:30** | **Up, Kota Banggai** |
+| **07:00 – 07:30** | **To Pelabuhan Banggai** *(Jl. Pelabuhan Banggai, Lompio)*. **Buy tickets, load bags** |
+| ⭐⭐ **08:00** | ⛴ **`KMP TANJUNG API` BANGGAI → LUWUK** |
+| **08:00 – ~17:00** | **NINE HOURS AT SEA.** **Rp ~130,000; a cabin is ~Rp 200,000 more** |
+| ⭐ **~17:00** | 🏨 **LUWUK** |
+
+### ⭐ The alternative, if you want the day on Banggai instead
+
+| | |
+|---|---|
+| **19:00 – ~04:00** | ⛴ **The evening sailing — you sleep on board and land in Luwuk before dawn** |
+| ⭐ **What it buys** | **A whole extra day on Banggai island** |
+| 🔴 **What it costs** | **A 04:00 arrival, and a cabin if you want to sleep** |
+
+## 🔴 A CORRECTION THIS FORCES ON THE EARLIER WORK
+
+🔴 **Pass 332 argued Banggai Laut was expensive on *"8–9 h overnight, THREE DAYS
+A WEEK."*** ⭐⭐ **ASDP's current release says `KMP Tanjung Api` runs the
+Luwuk–Banggai route DAILY, TWICE A DAY.** **The 9 hours is right; the three days
+a week is not.** ⚠️ **That schedule is a December release, so confirm October's
+with ASDP Luwuk or `asdp.id`.**
+
+---
+
 # ⚠️ WHAT TO CONFIRM BEFORE THESE DAYS RUN
 
 | | |
