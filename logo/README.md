@@ -3,6 +3,9 @@
 The name in silver letters, with the **O** drawn as a disco ball, lit by one big
 spotlight thrown from above and outside the frame — the beam is drawn, the lamp is not.
 
+Two versions, built from the same artwork: plain, and with the name underlined by a
+tapered chrome rule. The underlined artboard is a little taller so the margins stay even.
+
 ## Files
 
 | File | Use |
@@ -10,7 +13,10 @@ spotlight thrown from above and outside the frame — the beam is drawn, the lam
 | `jacob-logo.svg` | Master artwork. Vector — scales to any size, best for print (invitations, signage, banners). |
 | `jacob-logo.png` | 1600 × 700 — screens, social, email. |
 | `jacob-logo@3x.png` | 4800 × 2100 — large print, or anything that needs real resolution. |
-| `build_logo.py` | Builds the SVG. |
+| `jacob-logo-underline.svg` | Underlined version, 1600 × 740. |
+| `jacob-logo-underline.png` | Underlined, 1600 × 740. |
+| `jacob-logo-underline@3x.png` | Underlined, 4800 × 2220. |
+| `build_logo.py` | Builds both SVGs. |
 | `render.js` | Rasterises an SVG to PNG at a given scale. |
 
 ## How it is drawn
@@ -40,12 +46,15 @@ spotlight thrown from above and outside the frame — the beam is drawn, the lam
 
 ```bash
 cd logo
-python3 build_logo.py
-node render.js jacob-logo.svg jacob-logo.png 1
-node render.js jacob-logo.svg jacob-logo@3x.png 3
+python3 build_logo.py                        # writes both SVGs
+for v in "" "-underline"; do
+  node render.js "jacob-logo$v.svg" "jacob-logo$v.png" 1
+  node render.js "jacob-logo$v.svg" "jacob-logo$v@3x.png" 3
+done
 ```
 
 `render.js` needs Playwright (`npm i playwright`). Worth knowing in `build_logo.py`:
 `LETTERS` holds the letterforms, `BALL` its centre and radius, `LAMP_X` / `LAMP_Y` and
 `SPREAD` the spotlight's position and how wide it opens, `KEY` the light direction on the
-ball, and the `bg` / `silver` gradients the background and metal colours.
+ball, the `bg` / `silver` gradients the background and metal colours, and `UNDERLINE_Y` where
+the rule sits.

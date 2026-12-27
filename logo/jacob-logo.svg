@@ -2,7 +2,7 @@
   <title>JACOB</title>
   <defs>
     <radialGradient id="bg" cx="0.5" cy="0.45" r="0.78">
-      <stop offset="0" stop-color="#1b2443"/>
+      <stop offset="0" stop-color="#202a4e"/>
       <stop offset="0.55" stop-color="#0e1529"/>
       <stop offset="1" stop-color="#05070f"/>
     </radialGradient>
@@ -19,8 +19,15 @@
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0.25"/>
     </linearGradient>
+    <linearGradient id="rule" x1="0" y1="555" x2="0" y2="573" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#dde4f0"/>
+      <stop offset="0.55" stop-color="#8a95a9"/>
+      <stop offset="0.75" stop-color="#eef3fa"/>
+      <stop offset="1" stop-color="#6f7a8d"/>
+    </linearGradient>
     <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#cfe0ff" stop-opacity="0.34"/>
+      <stop offset="0" stop-color="#cfe0ff" stop-opacity="0.42"/>
       <stop offset="0.55" stop-color="#8da8e0" stop-opacity="0.11"/>
       <stop offset="1" stop-color="#6a80c0" stop-opacity="0"/>
     </radialGradient>
@@ -36,14 +43,14 @@
       <stop offset="1" stop-color="#03060e" stop-opacity="0.5"/>
     </radialGradient>
     <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="-300.0" x2="0" y2="700">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
-      <stop offset="0.45" stop-color="#e6eeff" stop-opacity="0.22"/>
-      <stop offset="0.8" stop-color="#cfdcff" stop-opacity="0.11"/>
-      <stop offset="1" stop-color="#bccfff" stop-opacity="0.04"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.45" stop-color="#e6eeff" stop-opacity="0.29"/>
+      <stop offset="0.8" stop-color="#cfdcff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#bccfff" stop-opacity="0.07"/>
     </linearGradient>
     <linearGradient id="beamCore" gradientUnits="userSpaceOnUse" x1="0" y1="-300.0" x2="0" y2="700">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.52"/>
-      <stop offset="0.6" stop-color="#f0f5ff" stop-opacity="0.16"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.64"/>
+      <stop offset="0.6" stop-color="#f0f5ff" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#dfe9ff" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="gleam" x1="0" y1="0" x2="1" y2="0">
@@ -53,13 +60,13 @@
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="pool" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#e9f1ff" stop-opacity="0.22"/>
-      <stop offset="0.6" stop-color="#c3d4ff" stop-opacity="0.07"/>
+      <stop offset="0" stop-color="#e9f1ff" stop-opacity="0.29"/>
+      <stop offset="0.6" stop-color="#c3d4ff" stop-opacity="0.1"/>
       <stop offset="1" stop-color="#a8bdf5" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="flare" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.6"/>
-      <stop offset="0.45" stop-color="#dfeaff" stop-opacity="0.2"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.74"/>
+      <stop offset="0.45" stop-color="#dfeaff" stop-opacity="0.27"/>
       <stop offset="1" stop-color="#b9cdff" stop-opacity="0"/>
     </radialGradient>
     <filter id="wide" x="-30%" y="-20%" width="160%" height="150%">
@@ -96,12 +103,13 @@
   <ellipse cx="1049" cy="350" rx="336" ry="336" fill="url(#halo)"/>
 
   <g filter="url(#lift)"><path d="M257,220 H317 V390 A90,90 0 0 1 137,390 H197 A30,30 0 0 0 257,390 Z" fill="url(#silver)" fill-rule="evenodd" stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round"/><path d="M351,480 L436,220 L496,220 L581,480 L521,480 L508,440 L424,440 L411,480 Z M442,385 L490,385 L466,312 Z" fill="url(#silver)" fill-rule="evenodd" stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round"/><path d="M826.9,266.4 A120,130 0 1 0 826.9,433.6 L781,395 A60,70 0 1 1 781,305 Z" fill="url(#silver)" fill-rule="evenodd" stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round"/><path d="M1243,220 H1373 A62,65 0 0 1 1373,350 H1398 A65,65 0 0 1 1398,480 H1243 Z M1305,265 H1357.5 A32.5,32.5 0 0 1 1357.5,330 H1305 Z M1305,370 H1385.5 A32.5,32.5 0 0 1 1385.5,435 H1305 Z" fill="url(#silver)" fill-rule="evenodd" stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round"/></g>
+  
 
   <!-- the gleam the spotlight lays across the metal -->
   <g clip-path="url(#wordClip)">
     <g transform="rotate(-16 800 350)">
-      <rect x="-300" y="236" width="2200" height="74" fill="url(#gleam)" opacity="0.42" filter="url(#sweep)"/>
-      <rect x="-300" y="334" width="2200" height="22" fill="url(#gleam)" opacity="0.4" filter="url(#soft)"/>
+      <rect x="-300" y="236" width="2200" height="74" fill="url(#gleam)" opacity="0.52" filter="url(#sweep)"/>
+      <rect x="-300" y="334" width="2200" height="22" fill="url(#gleam)" opacity="0.46" filter="url(#soft)"/>
     </g>
   </g>
 

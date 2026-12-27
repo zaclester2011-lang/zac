@@ -21,6 +21,10 @@ BALL = (1049.0, 350.0, 160.0)         # centre x, centre y, radius
 LAMP_X, LAMP_Y = 800.0, -300.0
 SPREAD = 46.0                         # half-angle of the cone, in degrees
 
+# A version with the name underlined is a little taller, to keep the margins even.
+UNDERLINE_Y = 564.0                   # centre line of the rule
+UNDERLINE_EXTRA = 40                  # added artboard height when it is drawn
+
 SEED = 11
 
 
@@ -148,9 +152,23 @@ def mirror_tiles():
 
 
 # --- assembly ---------------------------------------------------------------
-def build():
+def rule_path(y, left=190.0, right=1410.0, half=9.0, taper=70.0):
+    """A tapered chrome bar: a long lozenge, blunt in the middle, pointed at the ends."""
+    return (f"M{fmt(left)},{fmt(y)} L{fmt(left + taper)},{fmt(y - half)} "
+            f"L{fmt(right - taper)},{fmt(y - half)} L{fmt(right)},{fmt(y)} "
+            f"L{fmt(right - taper)},{fmt(y + half)} L{fmt(left + taper)},{fmt(y + half)} Z")
+
+
+def build(underline=False):
     random.seed(SEED)
     cx, cy, r = BALL
+    h = H + (UNDERLINE_EXTRA if underline else 0)
+
+    rule = ""
+    if underline:
+        rule = (f'<path d="{rule_path(UNDERLINE_Y)}" fill="url(#rule)" '
+                f'stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5" '
+                f'filter="url(#lift)"/>')
 
     letters = "".join(
         f'<path d="{d}" fill="url(#silver)" fill-rule="evenodd" '
@@ -159,14 +177,14 @@ def build():
     )
     beams = "".join(
         f'<polygon points="%s" fill="url(#{grad})" filter="url(#{blur})"/>'
-        % " ".join(f"{fmt(x)},{fmt(y)}" for x, y in cone(SPREAD * k, H - LAMP_Y + 40))
+        % " ".join(f"{fmt(x)},{fmt(y)}" for x, y in cone(SPREAD * k, h - LAMP_Y + 40))
         for k, grad, blur in ((1.0, "beam", "wide"), (0.66, "beam", "wide"),
                               (0.3, "beamCore", "soft"))
     )
 
     haze = []
     for _ in range(90):
-        y = random.uniform(0, H)
+        y = random.uniform(0, h)
         half = (y - LAMP_Y) * math.tan(math.radians(SPREAD)) * 0.95
         x = LAMP_X + random.uniform(-half, half)
         if 6 < x < W - 6:
@@ -181,11 +199,11 @@ def build():
         for quad, colour in mirror_tiles()
     )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Jacob, in silver letters, with the O drawn as a disco ball">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" width="{W}" height="{h}" role="img" aria-label="Jacob, in silver letters, with the O drawn as a disco ball">
   <title>JACOB</title>
   <defs>
     <radialGradient id="bg" cx="0.5" cy="0.45" r="0.78">
-      <stop offset="0" stop-color="#1b2443"/>
+      <stop offset="0" stop-color="#202a4e"/>
       <stop offset="0.55" stop-color="#0e1529"/>
       <stop offset="1" stop-color="#05070f"/>
     </radialGradient>
@@ -202,8 +220,15 @@ def build():
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
       <stop offset="1" stop-color="#ffffff" stop-opacity="0.25"/>
     </linearGradient>
+    <linearGradient id="rule" x1="0" y1="{fmt(UNDERLINE_Y - 9)}" x2="0" y2="{fmt(UNDERLINE_Y + 9)}" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#dde4f0"/>
+      <stop offset="0.55" stop-color="#8a95a9"/>
+      <stop offset="0.75" stop-color="#eef3fa"/>
+      <stop offset="1" stop-color="#6f7a8d"/>
+    </linearGradient>
     <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#cfe0ff" stop-opacity="0.34"/>
+      <stop offset="0" stop-color="#cfe0ff" stop-opacity="0.42"/>
       <stop offset="0.55" stop-color="#8da8e0" stop-opacity="0.11"/>
       <stop offset="1" stop-color="#6a80c0" stop-opacity="0"/>
     </radialGradient>
@@ -218,15 +243,15 @@ def build():
       <stop offset="0.85" stop-color="#050914" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#03060e" stop-opacity="0.5"/>
     </radialGradient>
-    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="{LAMP_Y}" x2="0" y2="{H}">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
-      <stop offset="0.45" stop-color="#e6eeff" stop-opacity="0.22"/>
-      <stop offset="0.8" stop-color="#cfdcff" stop-opacity="0.11"/>
-      <stop offset="1" stop-color="#bccfff" stop-opacity="0.04"/>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="{LAMP_Y}" x2="0" y2="{h}">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.62"/>
+      <stop offset="0.45" stop-color="#e6eeff" stop-opacity="0.29"/>
+      <stop offset="0.8" stop-color="#cfdcff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#bccfff" stop-opacity="0.07"/>
     </linearGradient>
-    <linearGradient id="beamCore" gradientUnits="userSpaceOnUse" x1="0" y1="{LAMP_Y}" x2="0" y2="{H}">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.52"/>
-      <stop offset="0.6" stop-color="#f0f5ff" stop-opacity="0.16"/>
+    <linearGradient id="beamCore" gradientUnits="userSpaceOnUse" x1="0" y1="{LAMP_Y}" x2="0" y2="{h}">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.64"/>
+      <stop offset="0.6" stop-color="#f0f5ff" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#dfe9ff" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="gleam" x1="0" y1="0" x2="1" y2="0">
@@ -236,13 +261,13 @@ def build():
       <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="pool" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#e9f1ff" stop-opacity="0.22"/>
-      <stop offset="0.6" stop-color="#c3d4ff" stop-opacity="0.07"/>
+      <stop offset="0" stop-color="#e9f1ff" stop-opacity="0.29"/>
+      <stop offset="0.6" stop-color="#c3d4ff" stop-opacity="0.1"/>
       <stop offset="1" stop-color="#a8bdf5" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="flare" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.6"/>
-      <stop offset="0.45" stop-color="#dfeaff" stop-opacity="0.2"/>
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.74"/>
+      <stop offset="0.45" stop-color="#dfeaff" stop-opacity="0.27"/>
       <stop offset="1" stop-color="#b9cdff" stop-opacity="0"/>
     </radialGradient>
     <filter id="wide" x="-30%" y="-20%" width="160%" height="150%">
@@ -266,12 +291,12 @@ def build():
     </clipPath>
   </defs>
 
-  <rect width="{W}" height="{H}" fill="url(#bg)"/>
+  <rect width="{W}" height="{h}" fill="url(#bg)"/>
 
   <!-- the spotlight: beam, the dust hanging in it, and the pool it throws -->
   <g>
     {beams}
-    <ellipse cx="{fmt(LAMP_X)}" cy="{H - 24}" rx="760" ry="120" fill="url(#pool)"/>
+    <ellipse cx="{fmt(LAMP_X)}" cy="{h - 24}" rx="760" ry="120" fill="url(#pool)"/>
     <ellipse cx="{fmt(LAMP_X)}" cy="0" rx="300" ry="110" fill="url(#flare)"/>
     {"".join(haze)}
   </g>
@@ -279,12 +304,13 @@ def build():
   <ellipse cx="{fmt(cx)}" cy="{fmt(cy)}" rx="{fmt(r * 2.1)}" ry="{fmt(r * 2.1)}" fill="url(#halo)"/>
 
   <g filter="url(#lift)">{letters}</g>
+  {rule}
 
   <!-- the gleam the spotlight lays across the metal -->
   <g clip-path="url(#wordClip)">
     <g transform="rotate(-16 800 350)">
-      <rect x="-300" y="236" width="2200" height="74" fill="url(#gleam)" opacity="0.42" filter="url(#sweep)"/>
-      <rect x="-300" y="334" width="2200" height="22" fill="url(#gleam)" opacity="0.4" filter="url(#soft)"/>
+      <rect x="-300" y="236" width="2200" height="74" fill="url(#gleam)" opacity="0.52" filter="url(#sweep)"/>
+      <rect x="-300" y="334" width="2200" height="22" fill="url(#gleam)" opacity="0.46" filter="url(#soft)"/>
     </g>
   </g>
 
@@ -300,5 +326,7 @@ def build():
 
 
 if __name__ == "__main__":
-    open("jacob-logo.svg", "w").write(build())
-    print("wrote jacob-logo.svg")
+    for name, underlined in (("jacob-logo.svg", False),
+                             ("jacob-logo-underline.svg", True)):
+        open(name, "w").write(build(underlined))
+        print("wrote", name)
