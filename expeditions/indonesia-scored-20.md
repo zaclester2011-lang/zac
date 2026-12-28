@@ -26517,3 +26517,55 @@ Tontouan, aggregators say Hanga-Hanga, Luwuk Selatan** *(Plus Code `3P7X+8M8`,
 ~13 and `Kamumu` 13.5 — thin. Day 17 gains `Uwe Sangkolong` and a walk.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 365 — ⭐ HIS SEVEN, BUILT: LUWUK DAYS 17–20
+
+Zac: *"just my seven pls mokokawa piala kamumu pulo dua laumarang uwe molino air
+terjun mini."* **Rule 79 — his list is a decision about where to go.**
+
+🔴 **OUT on his instruction: `Salodik` ~13 · `Air Terjun 801` · `Akar Darah` ·
+`Hanga-Hanga` · `Uwe Sangkolong`.** ⭐ **Nothing removed from the index — only
+from the route.**
+
+### ⭐⭐ They group cleanly, because Luwuk is a hub and everything is a spoke
+
+| | | |
+|---|---|---|
+| ⭐ **17** | **The Tontouan road** | **`Air Terjun Mini` · `Uwe Molino` · ⭐⭐ `Mokokawa` 16 · 08:30 → 15:45** |
+| ⭐ **18** | **Hanga-Hanga** | **⭐ `Laumarang` 15 · `Piala` 12.5 · 09:00 → 14:20** |
+| ⭐⭐ **19** | **The short day** | **`Kamumu` 13.5 · 09:30 → 12:30, afternoon free** |
+| 🔴 **20** | **The island** | **`Pulo Dua` 15.5 · 06:30 → 18:30** |
+
+⭐ **Chains verified: no gaps, Mokokawa 2 h, Laumarang 1 h 30, Piala 1 h 30,
+Kamumu 1 h 40, Pulo Dua 5 h.**
+
+### ⭐ Day 19 is the rest day, and `Kamumu` is the right place for it
+
+⭐⭐ ***"Masih alami dan KURANG DIKENAL… tanpa terlalu ramai pengunjung."*** **A
+09:30 start, home by 12:30, afternoon free.** ⚠️ **Its 13.5 may be too LOW — the
+crowd evidence says quiet and the score was never read against it.**
+
+### 🔴 Day 20 carries both warnings
+
+**① MARCH–SEPTEMBER is `Pulo Dua`'s calm crossing window and OCTOBER IS OUTSIDE
+IT — ask before driving three hours.** **② The crocodile flag: Balantak is the
+same mainland coast as the Masama fatality of 17 Nov 2026.**
+
+### ⭐ Three-day alternative recorded
+
+**Fold `Kamumu` into Day 18 — all three are inside 30 min of Luwuk — and fly home
+on day 20.** 🔴 **But he asked to relax, and four days is the version that does
+it.**
+
+> **380. When he cuts the list, build what is left and record what went — once.**
+> ⭐ **Five places came out, including `Uwe Sangkolong`, which may be the best
+> thing on the arm.** 🔴 **Rule 137: offer a place once with its cost, then stop.
+> It gets ONE line at the foot of the day it attaches to — "if Day 17 feels short
+> when you are standing there, it is a 30–50 minute walk from Mokokawa" — and
+> never comes up again.**
+
+📁 **`expeditions/LUWUK-FOUR-DAYS.md` written.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
