@@ -87,11 +87,66 @@ become much easier to reach. Go before the road opens, not after.**
 
 ---
 
+# ⭐ `UWE MOLINO` — IN, BUT AS A STOP, NOT A DESTINATION
+
+**Also `Uwe Malino` / `Molino Tontouan`. Not in the catalogue — researched from
+scratch.**
+
+## ⭐⭐ THE ROUTING IS THE BEST THING ABOUT IT
+
+🔴🔴 **It is in DESA TONTOUAN — the same village the Mokokawa road is named
+after** *(the Rp 6.9 bn project is literally "Tontouan – Air Terjun
+Mokokawa")*. ⭐⭐ **So it is free to include: a stop on the way to or from
+Mokokawa, 10–15 minutes from central Luwuk.**
+
+⭐ **And it part-settles the Mokokawa village dispute — two independent things
+now point at Tontouan: the road project's own name, and this.**
+
+## ⭐ What it is
+
+| | |
+|---|---|
+| ⭐ **Water gate** | ⭐ **PASSES.** ***"Tidak terlalu dalam sehingga aman untuk digunakan berenang"*** |
+| ⭐ **The place** | **A natural *pemandian* on a river — water winding between rocks into small falls and pools** |
+| ⭐ **From Luwuk** | ⭐⭐ **10–15 MINUTES** |
+| **The approach** | **A sign at the top of the village, then ~300 m DOWN CONSTRUCTED STEPS** |
+| ⭐ **Cost** | ⭐ **FREE. And nothing is sold — bring your own food and water** |
+| **The name** | ***"Air yang jernih"* — clear water** |
+
+## 🔴 WHAT IT SCORES — and you should hear it before you commit
+
+| | | |
+|---|---|---|
+| **Discovery** | 🔴 **~5.5** | **10–15 min from a CITY, signposted, 300 m of built steps, on half a dozen travel listicles. Free and nothing sold at the water, which is what keeps it off the floor** |
+| **Colour** | 🔴 **~6.5** | **Sources CONFLICT: one says *"berwarna kehijauan"* — greenish — the other says *"warna biru MEMBIAS di permukaan"*, i.e. blue REFLECTED on the surface.** **No independent source calls it turquoise** |
+| 🔴 **TOTAL** | 🔴🔴 **~12** | **Three below the bar** |
+
+🔴🔴 **And the reason is a clause in your own DNA:** ***"not clear-but-grey."***
+**Clear cold water over rocks in a forest river is exactly what cut Restonica,
+Krka, Plitvice and the Soča.** ⭐ **Uwe Molino is that family. It is a lovely
+river. It is not turquoise, and nobody who has been says it is.**
+
+⚠️ **For comparison on this same arm: `Air Terjun Piala` sits at 12.5 with
+Discovery 5 — "the worst Discovery in Banggai" — and it is also in Luwuk.
+Uwe Molino is its near-twin.**
+
+## ⭐⭐ THE CALL
+
+⭐ **Put it in — as a 45-minute stop on the Mokokawa day, not as a destination.**
+**It is in Mokokawa's own village, it is free, it is swimmable, and it costs you
+nothing you were using.** 🔴 **Go knowing it is a ~12, and that the thing it
+lacks is the thing the whole scale is built around.**
+
+⚠️ **NOT added to the index — it is below the bar.** ⭐ **Say the word and it is
+carried below the bar like `Paisu Pok 13` and `Kolam Alam Tilanga 13.5`.**
+
+---
+
 # ⭐⭐ THE SHAPE THIS SUGGESTS
 
 | | |
 |---|---|
-| ⭐ **DAY A — the hillside** | **`Mokokawa` 16 + `Laumarang` 15.** **Both on the Luwuk Selatan side, possibly the same kelurahan. 20–30 min and ~50 min from town** |
+| ⭐ **DAY A — the hillside** | **`Mokokawa` 16 + `Laumarang` 15 + ⭐ `Uwe Molino` ~12 as a 45-min stop.** **All on the Luwuk Selatan / Tontouan side — 10–15 min, 20–30 min and ~50 min from town** |
 | ⭐ **DAY B — the island** | **`Pulo Dua` 15.5.** **2.5–3 h each way plus a boat. It cannot share a day with anything** |
 | **Not routed** | **`Kamumu` 13.5 and `Piala` 12.5 — both below the bar, and Piala has the worst Discovery in Banggai** |
 

@@ -26074,3 +26074,59 @@ coast as the Masama fatality of 17 Nov 2026.**
 
 **No row added, removed or re-scored; one region pinned. 181 at 15+ ·
 Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 358 — ⭐ `UWE MOLINO` SCORES ~12 AND GOES IN ANYWAY, BECAUSE IT IS IN MOKOKAWA'S OWN VILLAGE
+
+Zac: *"i also want uwe molino."* **Rule 71 check: not in the index under any
+spelling. Researched from scratch.**
+
+### ⭐⭐ THE ROUTING FINDING IS BIGGER THAN THE PLACE
+
+🔴🔴 **`Uwe Molino` is in DESA TONTOUAN — and the Rp 6.9 bn road project is
+named "Tontouan – Air Terjun Mokokawa."** ⭐⭐ **They are the same village.**
+**So it costs nothing to include, and it part-settles Mokokawa's three-way
+village dispute: two independent facts now point at Tontouan.**
+
+> **366. A place he asks for can resolve a question about a different place.**
+> ⭐ **Pass 357 could not decide whether Mokokawa was in Tontouan, Hanga-Hanga or
+> Nambo. His next request landed in Tontouan and named the same road.** 🔴 **Log
+> every new pin against the OPEN questions, not only against the new place.**
+
+### ⭐ What it is
+
+**A natural *pemandian* on a river, water winding between rocks into small falls
+and pools. 10–15 min from central Luwuk. A sign at the top of the village, then
+~300 m DOWN CONSTRUCTED STEPS. FREE, and nothing sold.** ⭐ **Gate PASSES:
+*"tidak terlalu dalam sehingga aman untuk digunakan berenang."***
+
+### 🔴 PROVISIONAL SCORE ~12 — three below the bar
+
+| | | |
+|---|---|---|
+| **Discovery** | 🔴 **~5.5** | **10–15 min from a CITY, signposted, 300 m of built steps, on half a dozen listicles. Free and nothing sold at the water keeps it off the floor** |
+| **Colour** | 🔴 **~6.5** | 🔴 **Sources conflict — *"berwarna kehijauan"* against *"warna biru MEMBIAS di permukaan"*, blue REFLECTED on the surface. No independent source says turquoise** |
+
+🔴🔴 **The reason is a DNA clause verbatim: *"not clear-but-grey."*** **Clear cold
+water over rocks in a forest river is what cut Restonica, Krka, Plitvice and the
+Soča.** ⭐ **Uwe Molino is that family.** ⚠️ **Its near-twin is already on this
+arm: `Air Terjun Piala 12.5`, Discovery 5, "the worst Discovery in Banggai",
+also in Luwuk.**
+
+> **367. "Blue reflected on the surface" is not a colour reading.** ⭐ ***Membias*
+> means refracted or reflected — the source is describing the SKY, not the
+> water.** 🔴 **Rule: when a colour word arrives with a verb like *membias*,
+> *tampak* or *seperti*, it is describing an appearance under conditions, and it
+> does not count as "independent sources call it turquoise."**
+
+### ⭐⭐ THE CALL — in, as a 45-minute stop
+
+⭐ **It goes on the Mokokawa day as a stop, not a destination. Mokokawa's own
+village, free, swimmable, costs nothing he was using.** 🔴 **Told plainly that it
+is a ~12 and that what it lacks is the thing the scale is built around.**
+
+⚠️ **NOT added to the index — below the bar.** ⭐ **Can be carried below the bar
+like `Paisu Pok 13` and `Kolam Alam Tilanga 13.5` on his word.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
