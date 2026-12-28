@@ -26948,3 +26948,56 @@ swum** *(rule 87 and the no-Adventure-column rule, both held)*.
 confirm.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 373 — 🔴 MALEO → LABENGKI HAS NO DIRECT ROUTE. SOMBORI *IS* THE TRANSIT.
+
+Zac: *"how to get from maleo to labengki."*
+
+🔴 **Nobody publishes a `Molore → Labengki` link, and every Labengki jetty is in
+KONAWE UTARA — a different province from Maleo.**
+
+| | |
+|---|---|
+| ⭐⭐ **Via Sombori** *(the plan)* | **Maleo → Bungku 30–60 min · Bungku → MOLORE 2 h 30 · ⭐ Molore → Sombori 25 min · ⭐⭐ Sombori → Labengki ~1 H** |
+| **Overland to a Konawe jetty** | 🔴 **Across the provincial border by road to `Sawa`/`Tinobu`/`Molawe`/`Toli-Toli`. Unmeasured and long** |
+| ⚠️ **Charter Molore → Labengki** | **Unpublished, but the geometry says ~1 h 15–1 h 30. Nobody sells it** |
+
+⭐⭐ **So the answer is that he does NOT go Maleo → Labengki — the two Sombori
+days ARE the transit. That is precisely why Sombori-first works.**
+
+> **389. When a leg has no route, check whether the itinerary already crosses
+> it.** ⭐ **"Maleo to Labengki" sounds like a missing connection and is actually
+> the whole middle of the trip.** 🔴 **A transit question about two endpoints can
+> be answered by the days already between them.**
+
+### ⭐⭐ TWO FINDINGS THAT IMPROVE THE PLAN
+
+**① FOUR Labengki jetties, and the usual one is the SLOWEST:**
+
+| | |
+|---|---|
+| ⭐⭐ **`Sawa`** | ⭐ **~1 h 30 from the mainland, then 1–1.5 h speedboat** |
+| **`Tinobu`** | **2–2.5 h · `Molawe` is 15 min from Tinobu** |
+| 🔴 **`Toli-Toli`** *(the usual one from Kendari)* | 🔴 **2–4 h, weather-dependent** |
+
+⭐ **Day 6's exit was built on ~2 h — the Toli-Toli figure. `Sawa` or `Molawe`
+may be quicker. Ask which jetty the operator uses.**
+
+**② ⭐⭐ GO IN THE MORNING.** ***"Semakin sore ombak lebih kerap muncul"*** —
+**the sea builds in the afternoon. It is why Day 6 starts at 07:00 and it should
+hold on every boat day here.**
+
+### 🔴 A DISCREPANCY THAT COULD COST DAY 2 AN HOUR
+
+🔴 **`Molore → Sombori` is 25 MINUTES in several sources and 1–2 HOURS in one.**
+⚠️ **Day 2 is built on 25 min; if it is 1–2 h, `Air Kiri` is the stop to drop.**
+⭐ **Alternatives found and rejected: `Pelabuhan Bete-bete`, and `Desa Tanda
+Oleo` by *perahu kantinting* at THREE HOURS. Molore is much the best.**
+
+⚠️ **Molore's kecamatan is still unconfirmed — Kendari → Molore is 4–6 h by
+road, so it sits near the provincial boundary, and Sombori is *"kadang dikira
+masuk wilayah Konawe atau Bombana karena dekat."***
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
