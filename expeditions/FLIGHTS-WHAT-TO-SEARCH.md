@@ -1,3 +1,64 @@
+# ⭐⭐ KENDARI vs MOROWALI — SETTLED
+
+**He can fly to both. The answer is KENDARI, and the reason is not speed.**
+
+## 🔴 FIRST, THE CONSTRAINT THAT SHAPES DAY 6
+
+🔴🔴 **THERE ARE NO MORNING FLIGHTS OUT OF LUWUK.**
+
+| | |
+|---|---|
+| ⭐ **AirAsia** | **LUW 11:15 → UPG 12:25** *(since 7 Mar 2026)* — **the earliest anything leaves** |
+| **Batik** | **12:10** · **15:05** |
+
+⭐ **So Day 6 has a FREE MORNING in Luwuk whichever route you take.**
+
+## ⭐⭐ BOTH ROUTES GO THROUGH MAKASSAR — there is no Luwuk → Morowali direct
+
+| | ⭐⭐ **VIA KENDARI** | **VIA MOROWALI** |
+|---|---|---|
+| **Leg 1** | **LUW 11:15 → UPG 12:25** | **LUW 11:15 → UPG 12:25** |
+| **Leg 2** | ⭐⭐ **UPG → KDI, AirAsia TWICE DAILY** ⭐ **and AirAsia publishes Luwuk→Kendari via Makassar as a connection** | 🔴 **UPG → MOH, Sriwijaya or FlyJaya — about FOUR NONSTOP A WEEK** |
+| **Then** | **40–60 min road to the jetty · ~2 h boat** | **MOH → Bungku 30–60 min · Bungku → MOLORE 2.5 h · ⭐ Molore → Sombori 25 MIN** |
+| **Shape** | **Fly day 6, sleep, boat day 7** | **Fly day 6, sleep at Bungku, boat day 7** |
+| ⭐⭐ **WHAT IT REACHES** | ⭐⭐⭐ **TWELVE PLACES — Labengki 8 + Sombori 4, FIVE AT 17+** | 🔴 **SOMBORI ONLY — four places** |
+
+## ⭐⭐⭐ THE VERDICT
+
+**They take the same time. Both are fly-sleep-boat.** 🔴 **So speed does not
+decide it, and two other things do:**
+
+| | |
+|---|---|
+| ⭐⭐ **FREQUENCY** | **Kendari: AirAsia TWICE DAILY.** 🔴 **Morowali: ~4 nonstop flights a WEEK. There may not be one on your day at all** |
+| ⭐⭐⭐ **WHAT YOU GET** | **Kendari reaches `Laguna Tobelo` 17.5, `Mauwang 7 Wonders` 17.5, `Laguna Mahumalalang` 17, `Pantai Pasir Panjang` 16.5, `Twin Lagoon` 16 AND all four Sombori places including ⭐ `Pulau Kayangan` 18.** 🔴 **Morowali reaches four of those twelve** |
+
+🔴 **Morowali's one advantage is real but small: `MOLORE → SOMBORI IN 25
+MINUTES` against two hours from Kendari's side.** ⭐ **It buys you an hour and a
+half on one leg and costs you eight places.**
+
+## ⭐ DAY 6, BUILT
+
+| | |
+|---|---|
+| ⭐ **Morning** | ⭐⭐ **FREE IN LUWUK — nothing flies before 11:15** |
+| **~09:30** | **Hotel → `LUW`** |
+| ⭐ **11:15 – 12:25** | ✈ **`LUW → UPG`** *(AirAsia)* |
+| **12:25 – ?** | **Connect at Makassar** ⚠️ **confirm the same-day `UPG → KDI`** |
+| ⭐ **afternoon** | ✈ **`UPG → KDI`** *(AirAsia, 2× daily)* |
+| **evening** | 🏨 **KENDARI** |
+| ⭐ **DAY 7** | **40–60 min road to the jetty, ~2 h boat → LABENGKI** |
+
+⭐⭐ **Use the free morning for `Piala` or `Uwe Molino` if you want — but Piala as
+built runs to 11:20 and the flight is 11:15, so it would need an 06:30 start.**
+**`Uwe Molino` is 10–15 min from town and fits easily.**
+
+⚠️ **Also found and worth knowing: Jakarta → Morowali started 15 Oct 2026,
+Tue/Thu/Sat, CGK 02:00 → MOH 07:10.** ⭐ **Irrelevant here, but it is the way in
+if Sombori is ever a trip of its own.**
+
+---
+
 # WHAT TO TYPE INTO SKYSCANNER
 
 ## ⭐ THE CODES

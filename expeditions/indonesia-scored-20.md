@@ -26785,3 +26785,51 @@ is reached by FERRY from Kendari and the trip's shape in that week changes.**
 📁 **`expeditions/FLIGHTS-WHAT-TO-SEARCH.md` written.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 370 — ⭐⭐ KENDARI BEATS MOROWALI, AND NOT ON SPEED
+
+Zac: *"we can fly to both kendari and maleo its whatever is quicker."*
+
+### 🔴 The constraint nobody had found: NO MORNING FLIGHTS OUT OF LUWUK
+
+**Earliest is AirAsia `LUW 11:15 → UPG 12:25` (since 7 Mar 2026), then Batik
+12:10 and 15:05.** ⭐ **So Day 6 has a free morning in Luwuk whichever route he
+takes.**
+
+### ⭐⭐ Both routes go through MAKASSAR — there is no Luwuk → Morowali direct
+
+| | ⭐⭐ **KENDARI** | **MOROWALI** |
+|---|---|---|
+| **Leg 2** | ⭐⭐ **UPG → KDI, AirAsia TWICE DAILY** — **and AirAsia publishes Luwuk→Kendari via Makassar as a connection** | 🔴 **UPG → MOH, Sriwijaya or FlyJaya — ~FOUR NONSTOP A WEEK** |
+| **Then** | **40–60 min road · ~2 h boat** | **Bungku 30–60 min · Molore 2.5 h · ⭐ 25 MIN boat** |
+| **Shape** | **fly, sleep, boat** | **fly, sleep, boat** |
+| ⭐⭐ **Reaches** | ⭐⭐⭐ **TWELVE places, FIVE at 17+** | 🔴 **SOMBORI ONLY — four** |
+
+### ⭐⭐⭐ THE VERDICT: they take the SAME TIME, so speed does not decide it
+
+| | |
+|---|---|
+| ⭐⭐ **Frequency** | **Kendari TWICE DAILY vs Morowali ~4 A WEEK.** 🔴 **There may not be a Morowali flight on his day at all** |
+| ⭐⭐⭐ **What it reaches** | **Kendari gets `Tobelo` 17.5, `Mauwang` 17.5, `Mahumalalang` 17, `Pasir Panjang` 16.5, `Twin Lagoon` 16 AND all four Sombori including ⭐ `Kayangan` 18** |
+
+🔴 **Morowali's real advantage: `MOLORE → SOMBORI IN 25 MINUTES` against two
+hours from the Kendari side.** ⭐ **It buys 90 minutes on one leg and costs eight
+places.**
+
+> **385. When he asks "whichever is quicker" and they are the same, say so and
+> then decide on the next axis.** ⭐ **Both are fly-sleep-boat because Luwuk has
+> no morning departure, so the question he asked has no answer — and the one
+> that does is frequency and reach.** 🔴 **Do not invent a time difference to
+> satisfy the form of the question.**
+
+⚠️ **Also found: Jakarta → Morowali began 15 Oct 2026, Tue/Thu/Sat, CGK 02:00 →
+MOH 07:10. Irrelevant to this trip, but it is the way in if Sombori ever becomes
+a trip of its own.**
+
+⭐ **Day 6 built: free morning, `LUW 11:15 → UPG`, connect, `UPG → KDI`, sleep in
+Kendari. Day 7 is the road and the boat to Labengki.** ⭐ **`Uwe Molino` fits the
+free morning; `Piala` would need an 06:30 start to make the 11:15.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
