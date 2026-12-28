@@ -9,7 +9,7 @@
 |---|---|
 | **Night before Day 1** | **Homestay, Desa Luk Panenteng** |
 | **Night of Day 1** | **Homestay, Desa Luk Panenteng** |
-| **Night of Day 2** | **Tobing** |
+| ⭐ **Night of Day 2** | ⭐ **SALAKAN** |
 | ⭐ **Night of Day 3** | ⭐ **SALAKAN** |
 | **Night of Day 4** | **Luwuk** |
 
@@ -43,16 +43,16 @@ gives the bottom.**
 
 | | |
 |---|---|
-| ⭐⭐ **09:05** | **Up** |
-| **09:20 – 10:35** | **Breakfast, unhurried** |
-| **10:35 – 10:45** | 🚶 **To `MATA AIR PAISU BATANGO`** *(the jalan setapak)* |
-| **10:45 – 12:00** | **`PAISU BATANGO` — 1 h 15. Free. Dermaga, gazebo** 🔴 **HIGH TIDE ONLY — at low water it is a mudflat** |
-| **12:00 – 12:10** | 🚶 **Back to the car** |
-| ⭐ **12:10 – 12:15** | 🚗 **DRIVE to `TELUK KAWALU` — 5 min** |
-| ⭐⭐ **12:15 – 14:15** | ⭐ **`TELUK KAWALU` — TWO HOURS.** **70 min snorkelling the reef · 50 min SUP around the bay.** ⭐ **Square across midday** |
-| ⭐ **14:15 – 14:20** | 🚗 **Drive back — EAT IN THE CAR** |
-| 🔴 **14:20 – 17:20** | **DRIVE Luk Panenteng → TOBING** 🔴 **3 HOURS** |
-| ⭐ **17:20** | 🏨 **TOBING** |
+| ⭐⭐ **08:35** | **Up** |
+| **08:50 – 10:05** | **Breakfast, unhurried** |
+| **10:05 – 10:15** | 🚶 **To `MATA AIR PAISU BATANGO`** *(the jalan setapak)* |
+| **10:15 – 11:30** | **`PAISU BATANGO` — 1 h 15. Free. Dermaga, gazebo** 🔴 **HIGH TIDE ONLY — at low water it is a mudflat** |
+| **11:30 – 11:40** | 🚶 **Back to the car** |
+| ⭐ **11:40 – 11:45** | 🚗 **DRIVE to `TELUK KAWALU` — 5 min** |
+| ⭐⭐ **11:45 – 13:45** | ⭐ **`TELUK KAWALU` — TWO HOURS.** **70 min snorkelling the reef · 50 min SUP around the bay.** ⭐ **Square across midday** |
+| ⭐ **13:45 – 13:50** | 🚗 **Drive back — EAT IN THE CAR** |
+| 🔴 **13:50 – 17:20** | **DRIVE Luk Panenteng → SALAKAN** 🔴 **~3 h 30** ⚠️ **your 3 h was to TOBING; Salakan is further on — confirm it** |
+| ⭐ **17:20** | 🏨 **SALAKAN** |
 
 ⚠️ **Sunset ~17:45 — about 25 minutes of light on arrival.**
 ⭐ **`Teluk Cinta Pulau Banyak` is ON this road. Not scheduled — pull in for 20
@@ -61,28 +61,55 @@ minutes only if you are running early.**
 
 ---
 
-# ⭐⭐ DAY 3 — BANGGAI LAUT BY CHARTERED BOAT
+# ⭐⭐ DAY 3 — BANGGAI LAUT, OUT AND BACK FROM SALAKAN
+
+🔴🔴 **Basing in Salakan adds TWO HOURS of driving — an hour each way to Tobing —
+and it is paid for out of the morning. Up at 06:30, not 08:00.**
+
+⭐ **Why it is still probably right: Salakan is the regency capital and has real
+hotels. Tobing is a ferry village and "somewhere to stay in Tobing" was never
+resolved. Two nights in one room also means the bags stay in it.**
 
 | | |
 |---|---|
-| ⭐ **08:00** | **Up, Tobing** |
+| 🔴 **06:30** | **Up, Salakan** |
+| **06:45 – 07:15** | **Breakfast, or take it with you** |
+| 🔴 **07:15 – 08:15** | 🚗 **DRIVE Salakan → TOBING — 1 hour** |
+| **08:15 – 08:30** | **Find the boat, load, settle up** |
 | **08:30 – 09:30** | 🚤 **Charter Tobing → `Tanjung Gundul`, DIRECT** ⚠️ *(~1 h, estimated)* |
 | ⭐ **09:30 – 10:30** | **`PANTAI TANJUNG GUNDUL` — ONE HOUR.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
 | **10:30 – 10:45** | 🚤 **15-minute hop south** |
 | ⭐ **10:45 – 11:45** | **`ODAI TWIN BEACH` — ONE HOUR** |
 | **11:45 – 13:15** | 🚤 **→ Lokotoy** ⚠️ *(~1 h 30, estimated)* |
-| ⭐⭐ **13:15 – 15:30** | ⭐ **`PANTAI OYAMA` — TWO HOURS FIFTEEN. THE MAIN EVENT.** **Desa Lokotoy, Kec. Banggai Utara · Rp 20,000. White sand, calm water, mangrove all round.** **Late lunch here** |
+| ⭐⭐ **13:15 – 15:30** | ⭐ **`PANTAI OYAMA` — TWO HOURS FIFTEEN. THE MAIN EVENT.** **Desa Lokotoy, Kec. Banggai Utara · Rp 20,000. Late lunch here** |
 | 🔴 **15:30 – 17:00** | 🚤 **Back to Tobing** |
-| **17:00 – 18:00** | 🚗 **DRIVE Tobing → SALAKAN — 1 hour** ⚠️ **after dark** |
+| 🔴 **17:00 – 18:00** | 🚗 **DRIVE Tobing → SALAKAN — 1 hour** ⚠️ **sunset ~17:45, so the last stretch is dark** |
 | ⭐ **18:00** | 🏨 **SALAKAN** |
 
-🔴 **4 h 15 in the boat against 4 h 15 in the water, and every leg but the hop is
-an estimate.** ⭐ **If the legs run long: start at 09:00 instead of 08:00, or cut
-`Tanjung Gundul`.** 🔴 **Never trim Oyama.**
-⭐ **Tell the boatman `Desa Pasir Putih` for Tanjung Gundul** — one aggregator
-confuses it with a mainland place near Luwuk.
+## ⭐ The trade, and the way to buy the morning back
 
----
+| | up | home | |
+|---|---|---|---|
+| **Based in Tobing** | **08:00** | **17:00** | **but nowhere confirmed to sleep** |
+| 🔴 **Based in Salakan, all three stops** | 🔴 **06:30** | **18:00** | **a real hotel, 2 h more driving** |
+| ⭐⭐ **Salakan, `Tanjung Gundul` CUT** | ⭐ **07:45** | ⭐ **16:45** | ⭐ **in daylight, and 1 h 15 back in bed** |
+
+⭐⭐ **If a 06:30 alarm is too much after three days, cut `Tanjung Gundul` — it is
+the stop whose boat leg is most speculative, and losing it also removes the
+15-minute hop.** 🔴 **Never trim Oyama.**
+
+## 🔴 The arithmetic, which is the real argument
+
+| | |
+|---|---|
+| ⭐ **At the three places** | ⭐ **4 h 15** |
+| 🔴 **Moving** | 🔴 **6 h 15** — *1 h drive · 1 h charter · 15 min hop · 1 h 30 to Lokotoy · 1 h 30 back · 1 h drive* |
+| **Door to door** | **11 h 30** *(06:30 → 18:00)* |
+
+🔴🔴 **Six and a quarter hours of transport for four and a quarter in the water,
+and four of those six are estimates.** ⭐ **That ratio is the reason to cut
+`Tanjung Gundul` rather than the reason to abandon the day — Oyama alone is
+worth the crossing.**
 
 # ⭐⭐ DAY 4 — SALAKAN → LUWUK
 

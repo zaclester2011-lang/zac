@@ -25717,3 +25717,57 @@ is where ASDP Luwuk posts routine schedules.**
 ⚠️ **Luwuk end: `Pelabuhan Ferry Luwuk` / ASDP Luwuk, Jl. Tan Malaka, Karaton.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 352 — 🔴 DAY 3 FROM SALAKAN COSTS TWO HOURS OF DRIVING AND THE WHOLE LIE-IN
+
+Zac: *"Show day three and four starting from salakan."*
+
+🔴 **Pass 350 argued against basing Day 2's night in Salakan. He has decided
+otherwise and the reason is better than my objection:** ⭐ **Salakan is the
+regency capital and has real hotels, while "somewhere to stay in Tobing" was
+listed as an open question and never resolved. Two nights in one room also keeps
+the bags out of the charter boat.**
+
+### 🔴 What it costs
+
+| | up | home | |
+|---|---|---|---|
+| **Based in Tobing** | **08:00** | **17:00** | **but nowhere confirmed to sleep** |
+| 🔴 **Salakan, all three stops** | 🔴 **06:30** | **18:00** | **a real hotel, 2 h more driving** |
+| ⭐⭐ **Salakan, `Tanjung Gundul` cut** | ⭐ **07:45** | ⭐ **16:45** | ⭐ **daylight, 1 h 15 back in bed** |
+
+⭐ **Salakan ↔ Tobing is ~1 h each way, two independent sources.** 🔴 **The +2 h
+he won in pass 342 is gone, and it goes on the road.**
+
+### 🔴 The arithmetic, corrected mid-pass
+
+| | |
+|---|---|
+| ⭐ **At the three places** | ⭐ **4 h 15** |
+| 🔴 **Moving** | 🔴 **6 h 15** |
+| **Door to door** | **11 h 30** |
+
+⚠️ **First draft of this pass wrote "13 h 30 door to door" and "4 h of transport
+before you touch a boat." Both wrong — 06:30 → 18:00 is 11 h 30, and the
+pre-beach transport is 2 h.** ⭐ **Caught by running the chain instead of
+estimating it.**
+
+> **355. State the ratio, not the total.** 🔴 **"11 h 30 door to door" sounds
+> like a hard day; "6 h 15 moving against 4 h 15 in the water, and four of the
+> six legs are estimates" is the actual argument.** ⭐ **A total hides which half
+> is the problem.**
+
+> **356. When he overrules a routing objection, look for the reason he has not
+> said.** ⭐ **Pass 350's objection was about alarm clocks; his decision is about
+> whether a bed exists.** 🔴 **An open question in my own "confirm before you go"
+> list — a homestay in Tobing — was the thing answering it, and I did not connect
+> them.**
+
+⭐ **Day 2 now ends at Salakan: Kawalu moves to 11:45–13:45, leave 13:50, arrive
+17:20.** ⚠️ **His 3 h figure was to TOBING; Salakan is further on, so ~3 h 30 is
+budgeted and needs his confirmation.** ⭐ **Day 4 unchanged — it was always from
+Salakan.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
