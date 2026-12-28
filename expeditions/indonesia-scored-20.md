@@ -27686,3 +27686,51 @@ Day 5.**
 
 **All six days verified. No row added, removed or re-scored. 181 at 15+ ·
 Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 389 — ⭐⭐⭐ HIS DAY 1 IS A TRAVERSE, AND IT SETTLES TWO THINGS THE FILE CALLED UNRESOLVED
+
+Zac pasted a complete Day 1 with Plus Codes: **dropped at the `Laumarang`
+trailhead, walked `Laumarang → Akar Darah → 801` over a plantation track and a
+forest link, collected at the Tontouan road end.** ⭐⭐ **Adopted. It is better than
+anything built in nine passes, and it is better because of its SHAPE: a
+point-to-point walk, not three out-and-back drives.**
+
+| what it settled | |
+|---|---|
+| 🔴🔴 **`AKAR DARAH` IS TONTOUAN **AND** HANGA-HANGA** | ⭐⭐ **It sits BETWEEN them, linked by a plantation track and a 15-min forest path. The sources were never in conflict — the place has TWO ENDS. The file logged *"sources disagree"* for five passes and moved the row three times because of it** |
+| 🔴🔴 **`801` IS NOT BLIND** | ⭐⭐ **An *"emerald basin"* you swim in, against the file's *"nothing recorded about a pool, swimming or height."* ⚠️ One source — his — so no score, but the "blind" label is withdrawn** |
+| ⭐⭐ **THREE PLUS CODES** | **`3Q66+5X3` trailhead · `3P7X+8M8` Tontouan end · `3P7W+PC` walk-out. The first hard pins on the Luwuk arm** |
+| ⭐ **`Laumarang` is DOWN** | **Into a canyon, 30 min each way, against the file's *"uphill forest walk, 15 min"*** ⚠️ *possibly both — up to a ridge, then down* |
+| ⭐ **`Laumarang` is TURQUOISE** | **A colour word the file did not have. Supports its stored Colour 8** |
+
+> **415. When two sources give different roads to one place, consider that it has
+> two ENDS.** 🔴 **Five passes read Tontouan-or-Hanga-Hanga as a contradiction to
+> resolve and it was a TRAVERSE to discover.** ⭐⭐ **A disagreement about access
+> can be a fact about geometry.**
+
+> **416. A plan from him can carry evidence, not just preference.** ⭐ **This one
+> withdrew a "blind" label, supplied three Plus Codes and a colour word, and
+> inverted a trail direction.** 🔴 **Read what he sends as a SOURCE before reading
+> it as an instruction.**
+
+### 🔴 THE ONE CONFLICT — WITH HIS OWN PRIORITY
+
+🔴🔴 **The traverse gives `Laumarang` 45 MINUTES** against *"no relaxing in 801
+just laumarang"* two messages earlier. ⭐ **It spends 2 h 45 WALKING and 45 min in
+the one pool he named as the day.** ⭐⭐ **A 10:00 version is offered alongside:
+same walk, same pickup, same 17:00 — `Laumarang` 1 H 45 and 45 min at each of the
+others.**
+
+### ⚠️ THE RISK THIS DAY CARRIES AND NO OTHER DOES
+
+🔴🔴 **Point-to-point means NO VEHICLE BEHIND YOU.** **If the one-hour plantation
+traverse does not go, he is an hour in with the driver an hour away at the far
+end.** ⭐ **Three mitigations written onto the day: a fallback rendezvous back at
+`3Q66+5X3` if he is not at `3P7W+PC` by 17:00; walk the first ten minutes before
+committing; and note that the only real unknown is the ONE-HOUR MIDDLE LEG — the
+forest link and walk-out are short.**
+
+**Both versions verified. No row added, removed or re-scored. 181 at 15+ ·
+Sulawesi 52 · 31 flagged.**

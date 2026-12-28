@@ -36,7 +36,7 @@ instead of 11:20.**
 
 | | | |
 |---|---|---|
-| ⭐⭐ **1** | **`801`** 45 min, ⭐ **`Laumarang` 15** 3 h, **`Akar Darah`** | ⭐ **09:30 → 17:00** |
+| ⭐⭐⭐ **1** | ⭐⭐ **THE TRAVERSE** — `Laumarang` → `Akar Darah` → `801` **ON FOOT** | ⭐ **11:30 → 17:00** |
 | **2** | ⭐ **`Kamumu` 13.5**, ⭐ **`Uwe Molino` on the way back** | **08:30 → 17:00** ⭐ *honest* |
 | **3** | ⭐⭐ **`PULO DUA` 15.5** | **06:00 → 18:15** |
 | **4** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** ⭐⭐ *gained a place* |
@@ -45,28 +45,69 @@ instead of 11:20.**
 
 ---
 
-# ⭐⭐ DAY 1 — `801` QUICK, `LAUMARANG` SLOW, `AKAR DARAH` — 09:30 START
+# ⭐⭐⭐ DAY 1 — THE HANGA-HANGA → TONTOUAN TRAVERSE · 11:30 → 17:00
+
+**Your plan, adopted. ⭐⭐ It is a POINT-TO-POINT WALK, not three drives — dropped
+at one road end, collected at the other.**
 
 | | |
 |---|---|
-| ⭐⭐ **09:30** | **A RESTED MORNING. Out at half nine** |
-| **09:30 – 09:50** | 🚗 **To `AIR TERJUN 801`** ⭐ **ON THE WAY to Laumarang — your road call** |
-| ⚠️ **09:50 – 10:35** | **`801` — 45 MIN. A LOOK, NOT A SWIM** 🔴 **Blind: nothing recorded about a pool, swimming or height. If there is water to get into, you will know in five minutes and can stay longer** |
-| **10:35 – 10:55** | 🚗 **On to `LAUMARANG`** *(Hanga-Hanga, Bukit Mambual)* |
-| 🥾 **10:55 – 11:10** | **Uphill forest walk** ⚠️ **slippery when wet** |
-| ⭐⭐⭐ **11:10 – 14:10** | ⭐ **`AIR TERJUN LAUMARANG` 15 — THREE HOURS. THIS IS THE RELAX** |
-| | ⭐⭐ **40 the cave beside the fall · ⭐⭐⭐ 100 SIT IN THE POOL AND TALK — it is not deep, so you can stand in it the whole time · 40 🍱 lunch under the 30 m fall** |
-| **14:10 – 14:25** | 🥾 **Back down** |
-| **14:25 – 14:55** | 🚗 **To `AKAR DARAH`** |
-| ⭐ **14:55 – 16:15** | **`AKAR DARAH` — 1 H 20** 🔴 **Blind on swimming too** |
-| **16:15 – 17:00** | 🚗 **To Luwuk** |
+| **11:30 – 12:00** | 🚗 **Luwuk → the `LAUMARANG` trailhead** ⭐ **`3Q66+5X3`.** 🔴 **CONFIRM PICKUP at the Tontouan / 801 road end for 16:30** |
+| 🥾 **12:00 – 12:30** | **DOWN into the shaded canyon** |
+| ⭐⭐⭐ **12:30 – 13:15** | ⭐ **`AIR TERJUN LAUMARANG` 15 — 45 MIN.** **The TURQUOISE pool, and the limestone cave BEHIND the falls** |
+| 🥾 **13:15 – 13:45** | **Climb back out to the ridge** |
+| ⭐⭐ **13:45 – 14:45** | 🥾 **THE PLANTATION & RIDGE HIKE — one hour west/northwest toward Tontouan** ⭐ **`3P7X+8M8`** ⚠️ **Not a marked trail — offline GPS in Organic Maps** |
+| ⭐ **14:45 – 15:15** | **`AKAR DARAH` — 30 MIN by the falls** |
+| 🥾 **15:15 – 15:30** | **The 15-min forest/bank path to `801`** |
+| ⭐⭐ **15:30 – 16:00** | ⭐ **`AIR TERJUN 801` — 30 MIN. The EMERALD BASIN** |
+| 🥾 **16:00 – 16:30** | **Out along the Tontouan forest path** ⭐ **`3P7W+PC`** *(15-min buffer inside this)* |
+| **16:30 – 17:00** | 🚗 **Dry clothes from the car, back to Luwuk** |
 
-⭐⭐ **`801` is a stop and `Laumarang` is the day — which is what you asked for, and
-it is the right way round: `Laumarang` is the only one of the three with anything
-written about its water.**
+## ⭐⭐⭐ WHAT THIS PLAN SETTLED THAT FIVE PASSES COULD NOT
 
-🔴 **`Akar Darah` is DRIVEN here, not walked. Three places and a three-hour round
-trip on foot do not both fit.** ⚠️ **It also needs a road — your Tontouan call.**
+| | |
+|---|---|
+| 🔴🔴 **`AKAR DARAH` IS TONTOUAN **AND** HANGA-HANGA** | ⭐⭐ **It sits BETWEEN the two, linked by a plantation track and a 15-min forest path. The sources were not in conflict — the place has two ends. The file called it "sources disagree" for five passes** |
+| 🔴🔴 **`801` IS NOT BLIND ANY MORE** | ⭐⭐ **An *EMERALD BASIN* you swim in. The file has said *"nothing recorded about a pool, swimming or height"* since pass 365** |
+| ⭐⭐ **THREE PLUS CODES** | **The first hard pins on this arm: `3Q66+5X3` · `3P7X+8M8` · `3P7W+PC`** |
+| ⭐ **`Laumarang` is DOWN, not up** | **A hike INTO a canyon, 30 min each way — the file had *"uphill forest walk, 15 min"*** ⚠️ **Possibly both: up to a ridge, then down** |
+| ⭐ **`Laumarang` is TURQUOISE** | **A colour word the file did not have. Supports its stored Colour 8** |
+
+## 🔴 ONE CONFLICT WITH WHAT YOU TOLD ME, AND IT IS YOUR OWN PRIORITY
+
+🔴🔴 **THIS GIVES `LAUMARANG` 45 MINUTES.** **Two messages ago: *"no relaxing in 801
+just laumarang"* and *"enough time to sit in the pool and talk."*** ⭐⭐ **The
+traverse is better than anything I built — but it spends 2 H 45 WALKING and
+45 minutes in the one pool you said was the day.**
+
+### ⭐⭐ THE 10:00 VERSION — same walk, `LAUMARANG` 1 H 45 instead of 45 MIN
+
+| | |
+|---|---|
+| **10:00 – 10:30** | 🚗 **To `3Q66+5X3`** |
+| 🥾 **10:30 – 11:00** | **Down into the canyon** |
+| ⭐⭐⭐ **11:00 – 12:45** | ⭐ **`LAUMARANG` — 1 H 45. SIT IN THE TURQUOISE POOL AND TALK, and the cave behind the falls** |
+| 🥾 **12:45 – 13:15** | **Back out to the ridge** |
+| ⭐⭐ **13:15 – 14:15** | 🥾 **Plantation & ridge hike** |
+| ⭐ **14:15 – 15:00** | **`AKAR DARAH` — 45 min** |
+| 🥾 **15:00 – 15:15** | **Forest link** |
+| ⭐⭐ **15:15 – 16:00** | ⭐ **`801` — 45 min in the emerald basin** |
+| 🥾 **16:00 – 16:30** | **Walk out to `3P7W+PC`** |
+| **16:30 – 17:00** | 🚗 **To Luwuk** |
+
+⭐ **Ninety minutes earlier buys an hour in Laumarang and fifteen minutes at each
+of the other two. Same finish, same traverse, same pickup.**
+
+## ⚠️ THE RISK THIS DAY CARRIES AND THE OTHERS DID NOT
+
+🔴🔴 **POINT-TO-POINT MEANS NO VEHICLE BEHIND YOU.** **If the plantation traverse
+does not go — overgrown, fenced, wrong spur — you are an hour into a track with
+your driver an hour away at the far end and no phone signal assumed.**
+
+⭐ **Three things that make it safe:** **① agree a FALLBACK with the driver — if
+you are not at `3P7W+PC` by 17:00 he returns to `3Q66+5X3` · ② walk the first ten
+minutes of the plantation track before committing · ③ the forest link and the
+walk-out are short, so the only real unknown is the ONE-HOUR middle leg.**
 
 ---
 
