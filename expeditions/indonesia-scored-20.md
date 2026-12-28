@@ -26833,3 +26833,66 @@ Kendari. Day 7 is the road and the boat to Labengki.** ⭐ **`Uwe Molino` fits t
 free morning; `Piala` would need an 06:30 start to make the 11:15.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 371 — 🔴🔴 WRONG TWICE. MOROWALI IS QUICKER, AND SOMBORI GOES FIRST.
+
+Zac supplied two real daily flights, and they overturn pass 370.
+
+| | ⭐⭐ **VIA PALU → MOROWALI** | **VIA MAKASSAR → KENDARI** |
+|---|---|---|
+| | **`IW1147` LUW 12:10 → PLW 13:25** | **`ID6235` LUW 15:05 → UPG 16:15** |
+| **Connection** | 🔴 **20 MIN** | **1 h** |
+| | **`IW1337` PLW 13:45 → MOH 14:45** | **`JT996` UPG 17:15 → KDI 18:15** |
+| ⭐ **Journey** | ⭐⭐ **2 h 35** | **3 h 10** |
+| ⭐⭐ **Lands** | ⭐⭐⭐ **14:45** | 🔴 **18:15** |
+
+🔴🔴 **Pass 370 asserted there was NO Luwuk → Morowali route and NO Palu →
+Morowali route. `IW1337` is both and it runs daily.** ⭐ **The search returned
+"tidak ada rute Makassar–Palu atau Morowali–Palu" and that absence was taken as
+a finding instead of a gap.**
+
+> **386. An absence in search results is not an absence of flights.** 🔴 **Rule
+> 61 exists for exactly this and pass 370 broke it while quoting evidence.** ⭐
+> **A route that no travel article mentions still appears in a booking engine —
+> and he has one open.** **Never conclude a connection does not exist from
+> articles; say it was not found and ask him to type it in.**
+
+### ⭐⭐ The real gap is the ARRIVAL, not the journey
+
+**35 minutes of flying — but THREE AND A HALF HOURS on the ground. 14:45 leaves
+half an afternoon; 18:15 leaves nothing.**
+
+### 🔴 The risk: a 20-MINUTE connection at Palu
+
+⚠️ **Below any published minimum.** ⭐⭐ **Mitigated: BOTH LEGS ARE WINGS AIR, so
+it is one Lion Air Group booking — legal by their own rules, and they rebook on
+a late inbound.** 🔴 **But a 20-minute slip puts him on the next day. Check what
+else flies `PLW → MOH`.**
+
+### ⭐⭐⭐ AND IT SETTLES SOMBORI-FIRST — decisively
+
+| | |
+|---|---|
+| ⭐⭐ **`Sombori` is off MOROWALI** | **Maleo → Bungku 30–60 min → ⭐ Molore 2.5 h → ⭐⭐ 25 MIN boat** |
+| ⭐⭐ **`Labengki` is off KENDARI** | **Kendari → jetty 40–60 min → ~2 h boat** |
+| ⭐⭐⭐ **Adjacent groups** | **Every operator does BOTH on one boat** |
+
+⭐⭐ **So: fly in at MOROWALI, do SOMBORI, boat across to LABENGKI, exit at
+KENDARI.** **No backtracking · the quick entry · and the GOOD EXIT — Kendari is
+AirAsia twice daily where Morowali is ~4 nonstops a week.**
+
+🔴 **Labengki first forces the reverse: the 18:15 arrival AND an exit through
+Morowali's four-a-week. The worst of both.**
+
+> **387. When two gateways serve adjacent destinations, fly in one and out the
+> other.** ⭐ **Pass 370 compared them as alternative hubs for an out-and-back and
+> picked the better one.** 🔴 **They are not alternatives — they are the two ends
+> of a line, and the question was never "which hub" but "which direction."**
+
+🔴 **The figure this now hinges on: `SOMBORI → LABENGKI` by boat, still
+unpublished.** ⭐ **The link is PROVEN — every operator runs both groups on one
+boat — only the duration is unknown.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

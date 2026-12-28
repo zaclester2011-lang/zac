@@ -1,3 +1,65 @@
+# 🔴🔴 CORRECTED — MOROWALI IS QUICKER, AND SOMBORI SHOULD COME FIRST
+
+**His flights, both daily:**
+
+| | ⭐⭐ **VIA PALU → MOROWALI** | **VIA MAKASSAR → KENDARI** |
+|---|---|---|
+| **Leg 1** | **`IW1147` LUW 12:10 → PLW 13:25** | **`ID6235` LUW 15:05 → UPG 16:15** |
+| **Connection** | 🔴 **20 MINUTES** | **1 hour** |
+| **Leg 2** | **`IW1337` PLW 13:45 → MOH 14:45** | **`JT996` UPG 17:15 → KDI 18:15** |
+| ⭐ **Journey** | ⭐⭐ **2 h 35** | **3 h 10** |
+| ⭐⭐ **LANDS** | ⭐⭐⭐ **14:45** | 🔴 **18:15 — after dark, the day is gone** |
+
+🔴🔴 **I was wrong twice in pass 370.** **I said there was no Luwuk → Morowali
+route and no Palu → Morowali route. `IW1337` is both, and it runs daily.**
+
+⭐⭐ **Morowali is quicker by 35 minutes of journey and THREE AND A HALF HOURS of
+arrival. That is the real gap — 14:45 leaves you half an afternoon; 18:15 leaves
+you nothing.**
+
+## 🔴 THE ONE RISK: A 20-MINUTE CONNECTION AT PALU
+
+⚠️ **Twenty minutes is below any published minimum.** ⭐⭐ **What saves it: BOTH
+LEGS ARE WINGS AIR (`IW`), so it is one Lion Air Group booking — the connection
+is legal by their own rules and they rebook you if the inbound is late.**
+🔴 **But if `IW1147` runs 20 minutes behind you are on the next day's flight.
+Check what else flies `PLW → MOH` before you commit.**
+
+---
+
+# ⭐⭐⭐ AND IT ANSWERS YOUR SECOND QUESTION: SOMBORI FIRST
+
+🔴 **Yes — Sombori first flows better, and it is not close.**
+
+| | |
+|---|---|
+| ⭐⭐ **`Sombori` sits off MOROWALI** | **Maleo → Bungku 30–60 min → ⭐ MOLORE 2.5 h → ⭐⭐ 25 MIN BOAT** |
+| ⭐⭐ **`Labengki` sits off KENDARI** | **Kendari → jetty 40–60 min → ~2 h boat** |
+| ⭐⭐⭐ **They are adjacent island groups** | **Every open trip does BOTH on one boat — Labengki one day, Sombori the next** |
+
+## ⭐⭐ SO YOU FLY IN ONE END AND OUT THE OTHER
+
+**`LUW` → `PLW` → `MOH` · Bungku · Molore · ⭐⭐ `SOMBORI` → boat across →
+⭐⭐ `LABENGKI` → Kendari → out.**
+
+| | |
+|---|---|
+| ⭐⭐ **No backtracking** | **One continuous line instead of out-and-back from a single hub** |
+| ⭐⭐ **The quick entry** | **Lands 14:45, not 18:15** |
+| ⭐⭐⭐ **The good exit** | **You END at KENDARI — AirAsia twice daily to Makassar.** 🔴 **Morowali is ~4 nonstops a week, so you do NOT want it as your exit** |
+
+🔴 **Doing Labengki first forces the reverse: the slow entry at 18:15, and an
+exit through Morowali's four-flights-a-week. That is the worst of both.**
+
+## 🔴 THE ONE FIGURE THIS NEEDS
+
+⭐⭐ **`SOMBORI → LABENGKI` by boat.** 🔴 **Still unpublished — pass 361 flagged
+it and it is now load-bearing, because the whole through-route hinges on it.**
+⭐ **The water link is PROVEN — every operator does both groups on one boat —
+only the duration is unknown.** **Ask any Kendari or Morowali operator.**
+
+---
+
 # ⭐⭐ KENDARI vs MOROWALI — SETTLED
 
 **He can fly to both. The answer is KENDARI, and the reason is not speed.**
