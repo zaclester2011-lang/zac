@@ -157,20 +157,29 @@ def rule_path(y, left=190.0, right=1410.0, half=9.0, taper=70.0):
             f"L{fmt(right - taper)},{fmt(y + half)} L{fmt(left + taper)},{fmt(y + half)} Z")
 
 
-def build(underline=False, spotlight=True):
+def build(underline=False, spotlight=True, background=True):
     random.seed(SEED)
     cx, cy, r = BALL
     h = H + (UNDERLINE_EXTRA if underline else 0)
+
+    ground = f'<rect width="{W}" height="{h}" fill="url(#bg)"/>' if background else ""
+    halo = (f'<ellipse cx="{fmt(cx)}" cy="{fmt(cy)}" rx="{fmt(r * 2.1)}" '
+            f'ry="{fmt(r * 2.1)}" fill="url(#halo)"/>') if background else ""
+    lift = "lift" if background else "liftFlat"
+    metal = "silver" if background else "silverSoft"
+    outline = ('stroke="url(#edge)" stroke-width="2.5"' if background
+               else 'stroke="#2c3448" stroke-width="3" stroke-opacity="0.6"')
+
 
     rule = ""
     if underline:
         rule = (f'<path d="{rule_path(UNDERLINE_Y)}" fill="url(#rule)" '
                 f'stroke="#ffffff" stroke-opacity="0.45" stroke-width="1.5" '
-                f'filter="url(#lift)"/>')
+                f'filter="url(#{"lift" if background else "liftFlat"})"/>')
 
     letters = "".join(
-        f'<path d="{d}" fill="url(#silver)" fill-rule="evenodd" '
-        f'stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round"/>'
+        f'<path d="{d}" fill="url(#{metal})" fill-rule="evenodd" '
+        f'{outline} stroke-linejoin="round"/>'
         for d in LETTERS
     )
     beams = "" if not spotlight else "".join(
@@ -221,6 +230,15 @@ def build(underline=False, spotlight=True):
       <stop offset="0.58" stop-color="#f4f7fc"/>
       <stop offset="0.82" stop-color="#c3cddd"/>
       <stop offset="1" stop-color="#7a8598"/>
+    </linearGradient>
+    <linearGradient id="silverSoft" x1="0" y1="{TOP}" x2="0" y2="{BOT}" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f4f7fb"/>
+      <stop offset="0.18" stop-color="#d7e0ee"/>
+      <stop offset="0.42" stop-color="#8c99ae"/>
+      <stop offset="0.5" stop-color="#626d82"/>
+      <stop offset="0.58" stop-color="#e8eef7"/>
+      <stop offset="0.82" stop-color="#b3bfd2"/>
+      <stop offset="1" stop-color="#6f7a8d"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" y1="{TOP}" x2="0" y2="{BOT}" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
@@ -289,6 +307,9 @@ def build(underline=False, spotlight=True):
       <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#9fc0ff" flood-opacity="0.3"/>
       <feDropShadow dx="0" dy="9" stdDeviation="15" flood-color="#000000" flood-opacity="0.55"/>
     </filter>
+    <filter id="liftFlat" x="-20%" y="-35%" width="140%" height="170%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.3"/>
+    </filter>
     <clipPath id="wordClip">
       {"".join(f'<path d="{d}" clip-rule="evenodd"/>' for d in LETTERS)}
     </clipPath>
@@ -297,13 +318,13 @@ def build(underline=False, spotlight=True):
     </clipPath>
   </defs>
 
-  <rect width="{W}" height="{h}" fill="url(#bg)"/>
+  {ground}
 
   {light}
 
-  <ellipse cx="{fmt(cx)}" cy="{fmt(cy)}" rx="{fmt(r * 2.1)}" ry="{fmt(r * 2.1)}" fill="url(#halo)"/>
+  {halo}
 
-  <g filter="url(#lift)">{letters}</g>
+  <g filter="url(#{lift})">{letters}</g>
   {rule}
 
   <!-- the gleam lying across the metal -->
@@ -326,8 +347,10 @@ def build(underline=False, spotlight=True):
 
 
 if __name__ == "__main__":
-    for name, underlined, lit in (("jacob-logo.svg", False, True),
-                                  ("jacob-logo-underline.svg", True, True),
-                                  ("jacob-logo-no-spotlight.svg", False, False)):
-        open(name, "w").write(build(underlined, lit))
+    for name, underlined, lit, ground in (
+            ("jacob-logo.svg", False, True, True),
+            ("jacob-logo-underline.svg", True, True, True),
+            ("jacob-logo-no-spotlight.svg", False, False, True),
+            ("jacob-logo-transparent.svg", False, False, False)):
+        open(name, "w").write(build(underlined, lit, ground))
         print("wrote", name)

@@ -3,10 +3,16 @@
 The name in silver letters, with the **O** drawn as a disco ball, lit by one big
 spotlight thrown from above and outside the frame — the beam is drawn, the lamp is not.
 
-Three versions, built from the same artwork: plain, with the name underlined by a tapered
-chrome rule, and without the spotlight at all. The underlined artboard is a little taller
+Four versions, built from the same artwork: plain, with the name underlined by a tapered
+chrome rule, without the spotlight at all, and with no background at all. The underlined artboard is a little taller
 so the margins stay even. The unlit version keeps the gleam across the letters, pulled
 back a little — the metal still catches light, there is just no beam drawn.
+
+The transparent version is not simply the others with the background deleted. Chrome runs
+to white at the top of each letter, which dissolves into white paper, so that version
+gets a thin dark contour and a chrome ramp that starts a shade below white. It is checked
+against white, cream and near-black. Its drop shadow also loses the blue glow, which only
+makes sense over a dark ground.
 
 ## Files
 
@@ -23,6 +29,10 @@ back a little — the metal still catches light, there is just no beam drawn.
 | `jacob-logo-no-spotlight.png` | No spotlight, 1600 × 700. |
 | `jacob-logo-no-spotlight@3x.png` | No spotlight, 4800 × 2100. |
 | `jacob-logo-no-spotlight.pdf` | No spotlight, print-ready PDF. |
+| `jacob-logo-transparent.svg` | No background at all — drop it onto any colour or photo. |
+| `jacob-logo-transparent.png` | Transparent, 1600 × 700 (RGBA). |
+| `jacob-logo-transparent@3x.png` | Transparent, 4800 × 2100 (RGBA). |
+| `jacob-logo-transparent.pdf` | Transparent, print-ready PDF — no page background is painted. |
 | `font-options.png` | Specimen sheet: the name in 50 lettering options, the disco ball standing in for the O in each. |
 | `build_logo.py` | Builds both SVGs. |
 | `render.js` | Rasterises an SVG to PNG at a given scale. |
@@ -65,6 +75,11 @@ for v in "" "-underline" "-no-spotlight"; do
   node render.js "jacob-logo$v.svg" "jacob-logo$v@3x.png" 3
   node topdf.js "jacob-logo$v.svg" "jacob-logo$v.pdf"
 done
+
+# the transparent one needs the alpha flag, or the PNG comes out on black
+node render.js jacob-logo-transparent.svg jacob-logo-transparent.png 1 alpha
+node render.js jacob-logo-transparent.svg jacob-logo-transparent@3x.png 3 alpha
+node topdf.js jacob-logo-transparent.svg jacob-logo-transparent.pdf
 ```
 
 `render.js` needs Playwright (`npm i playwright`). Worth knowing in `build_logo.py`:
