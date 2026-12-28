@@ -25945,3 +25945,58 @@ call, and it buys the fourth stop · 🔴 the crocodile question for Banggai Lau
 STILL unasked and Oyama is mangrove-ringed.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 356 — 🔴🔴 THE FAST BOAT "HAS STOPPED AND RESTARTED MORE THAN ONCE"
+
+Zac: *"ok day 4 via marina express."*
+
+### 🔴🔴 The warning that changes how Day 4 is treated
+
+⭐ **A 2026 travel guide states outright that this fast-boat service *has stopped
+and restarted more than once, so it cannot be assumed to still be running*, that
+schedules change without notice, and that weather affects departures.**
+
+🔴 **And the frequency sources contradict each other — the SAME site (kataomed)
+says both "setiap hari" and "hanya beroperasi 2–3 kali seminggu."**
+
+⭐⭐ **So Day 4 is not "turn up at 15:00." It is: ASK ABOUT THE BOAT ON DAY 2,
+THE EVENING HE ARRIVES IN SALAKAN** — **two days' notice, because every fallback
+leaves from a different port at a different time.**
+
+> **363. A service that has stopped and restarted is not a schedule, it is a
+> rumour with times on it.** ⭐ **The useful output is not a departure time but
+> the DAY TO ASK, chosen so that a "no" still leaves room to rearrange.** 🔴
+> **Pass 350 built the day on the 16:00 and listed "confirm it" among six other
+> items. That is not enough for the only leg off an island.**
+
+### ⭐ Taking the fast boat sidesteps the two-port problem
+
+🔴 **The weekly Salakan/Saiyong alternation applies to the ASDP RORO ships.** ⭐⭐
+**Private fast boats, wooden boats and Pelni use `Pelabuhan Ferry Salakan`, in
+town — so on the fast boat he never goes near Saiyong.** ⚠️ **Both fallbacks do.**
+
+### ⭐ The cascade, written into the file
+
+| | from | departs | crossing |
+|---|---|---|---|
+| ⭐⭐ **① Fast boat** | **Ferry Salakan, TOWN** | ⭐ **16:00** | ⭐⭐ **2 h 30 → Luwuk 18:30** |
+| ⭐ **② `KMP Dolosi`** | 🔴 **SAIYONG, 9 km S** | **15:00**, Mon–Sat + Sun | **~4 h → Luwuk ~19:00** |
+| **③ ASDP ferry** | **either port** | **19:00** *(Sun/Tue/Thu)* · **21:00** *(Fri)* | **3.5–4 h → Luwuk ~22:30** |
+
+⭐ **② is the one to take if nothing fast runs — nearly daily, and it still lands
+him in Luwuk the same evening.**
+
+⚠️ **Name confusion recorded: `Marina Express` is logged leaving LUWUK at 13:30
+and `Sadewa` at 16:00, so the 16:00 out of Salakan may be either.** ⭐ **Ask for
+*"kapal cepat ke Luwuk"*, not for a boat by name.**
+
+> **364. Ask for the SERVICE, not the operator.** ⭐ **Two fast boats share the
+> route and the sources disagree about which holds which slot.** 🔴 **Naming one
+> at a ticket window can get you "that one isn't running" when the other is.**
+
+⚠️ **Fares: Marina Express ~Rp 100k economy / Rp 150k VIP · Sadewa ~Rp 125k.
+Sources 1–2 years old.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

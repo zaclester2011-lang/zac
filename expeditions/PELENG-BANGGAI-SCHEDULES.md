@@ -133,100 +133,55 @@ thing you have to invent.**
 **④ 🔴 The crocodile question for Banggai Laut is STILL unasked, and Oyama is
 ringed with mangrove.**
 
-# ⭐⭐ DAY 4 — SALAKAN → LUWUK
-
-## 🔴🔴 FIRST: SALAKAN HAS TWO PORTS AND THEY ALTERNATE WEEKLY
+# ⭐⭐ DAY 4 — SALAKAN → LUWUK BY FAST BOAT
 
 | | |
 |---|---|
-| ⭐ **`Pelabuhan Ferry Salakan`** | **IN TOWN.** **Wooden boats, private ships, Pelni — and the fast boats** |
-| 🔴 **`Pelabuhan ASDP Saiyong`** | **Desa Bongganan, Kec. Tinangkung — ~9 KM SOUTH of Salakan town.** **The roro port: big ships and vehicles** |
-
-🔴🔴 **Dishub Bangkep: *"penggunaannya digilir — setiap minggu kedua pelabuhan
-(Salakan dan Saiyong) digunakan secara bergilir."*** **The two ports are used in
-ALTERNATE WEEKS.** ⭐⭐ **So "go to the port" is not an instruction. Ask at the
-hotel the night before which one is running your week — Saiyong is a 9 km drive
-you do not want to discover at 15:30.**
-
-⭐ **At the Luwuk end: `Pelabuhan Ferry Luwuk` / ASDP Luwuk, Jl. Tan Malaka,
-Karaton.**
-
-## ⭐⭐ THE CROSSING — every option found
-
-| | from | departs | crossing | fare |
-|---|---|---|---|---|
-| ⭐⭐ **Marina Express / Sadewa** *(fast boat)* | **Ferry Salakan, in town** | ⭐ **16:00** | ⭐⭐ **2 h 30** | **~Rp 100–150k** |
-| **KMP Dolosi** *(ASDP roro)* | 🔴 **SAIYONG** | **15:00**, Mon–Sat + Sun | **~4 h** | ⚠️ **~Rp 42k** *(3 yrs old)* |
-| **KMP Tanjung Api** *(ASDP roro)* | 🔴 **SAIYONG** | ⚠️ **return time not published** | **4–6 h** | **~Rp 75k** |
-| **ASDP ferry** *(general listing)* | **either** | **19:00** *(Sun/Tue/Thu)* · **21:00** *(Fri)* | **3.5–4 h** | **~Rp 75k** |
-| **KM Terra Sancta · KM Fungka** | **Ferry Salakan** | **~15:00–16:00** | — | — |
-
-🔴🔴 **THERE ARE NO MORNING SAILINGS FROM SALAKAN. Everything leaves between
-15:00 and 21:00** — the sources say so outright.
-
-⚠️ **The crossing time is genuinely disputed: 2 h 30 (fast boat) · 3.5–4 h
-(ferry guides) · and ASDP's own December release implies 4–6 h on the
-Luwuk–Saiyong roro.** ⭐ **The fast boat is the only one anybody describes as
-quick, and it is the one this day is built on.**
-
-## ⭐ Staying in Salakan DELETES the 9-hour ferry
-
-🔴 **The Google route — Boniton → Banggai → Luwuk — was 9 hours at sea on a
-ZERO-MINUTE connection** *(arrive Banggai 10:00, depart 10:00; ASDP's own
-departures are 08:00 and 19:00)*. ⭐⭐ **From Salakan it is 2 h 30 – 4 h direct.**
-
-## ⭐⭐ HOW TO ACTUALLY BOOK IT
-
-**① The night before, at the hotel: which port is running this week — Salakan or
-Saiyong?**
-**② Target the 16:00 Marina Express from the in-town port. Be there by 15:00;
-local advice is 1–2 h early.**
-**③ Backstop: the ASDP roro that evening — but that may be the 9 km run to
-Saiyong.**
-**④ ⭐ `@asdp.luwuk` on Instagram is where ASDP Luwuk posts routine schedules.
-Check it, or ring ASDP Cabang Luwuk.**
-
-⚠️ **Nearly all of this data is 760+ days old except ASDP's December release.
-Treat the 16:00 as the plan and confirm it on the ground.**
-
-## ⭐ THE DAY
-
-| | |
-|---|---|
-| ⭐ **09:00** | **Up, Salakan. No rush — nothing sails before 15:00** |
-| ⭐⭐ **09:30 – 13:30** | ⭐ **FREE MORNING.** **See below** |
+| ⭐ **09:00** | **Up, Salakan. Nothing sails before 15:00** |
+| ⭐⭐ **09:30 – 13:30** | ⭐ **FREE MORNING.** **`Pantai Teduang` is 15 min away and now costs nothing** |
 | **13:30 – 14:30** | 🍱 **Lunch, pack, check out** |
-| **14:30 – 15:30** | **To the port. Sources advise arriving 1–2 h early** |
-| ⭐⭐ **16:00 – 18:30** | 🚤 **MARINA EXPRESS → LUWUK** *(2 h 30)* |
+| **14:30 – 15:00** | **To `Pelabuhan Ferry Salakan` — IN TOWN** *(local advice: 1–2 h early)* |
+| ⭐⭐ **16:00 – 18:30** | 🚤 **FAST BOAT → LUWUK** *(2 h 30 · ~Rp 100k economy, Rp 150k VIP)* |
 | ⭐ **18:30** | 🏨 **LUWUK** |
 
-## ⭐⭐ THE FREE MORNING — and this is where `Pantai Teduang` finally earns a slot
+## ⭐ Taking the fast boat sidesteps the two-port problem
 
-⭐ **`PANTAI TEDUANG` IS 15 MINUTES FROM SALAKAN** *(Desa Ambelang, Kec.
-Tinangkung, right on the trans-Bangkep road)*.
+🔴 **The weekly Salakan/Saiyong alternation applies to the ASDP RORO ships.** ⭐⭐
+**Private fast boats, wooden boats and Pelni all use `Pelabuhan Ferry Salakan`,
+in town.** **So on the fast boat you never go near Saiyong.** ⚠️ **The backstops
+below DO use Saiyong, so the alternation matters only if you fall back.**
 
-🔴 **Pass 348 ruled it out, and that ruling stands on its own terms** — **the
-heart-shaped "reef" is stacked stones built by the site's manager, it is beside
-the trunk road, and it has a warung, toilets and kayak hire. Discovery ~4.**
-⭐⭐ **But that ruling was about spending an HOUR OF SLEEP on it. Here the morning
-is already free and it is 15 minutes away, so the arithmetic is different.**
+## 🔴🔴 DO NOT ASSUME IT IS RUNNING
 
-| | |
-|---|---|
-| ⭐ **What it is** | **A calm, sheltered bay you can swim and snorkel in, with kayaks for hire** |
-| 🔴 **What it is not** | **Anything the scale rewards. Go knowing it is a managed roadside beach** |
-| ⭐ **Why it works HERE** | **It costs nothing you were using. That was always the condition** |
+**A 2026 travel guide warns outright that this fast-boat service *has stopped and
+restarted more than once*, and that schedules change without notice and weather
+affects departures.** 🔴 **And the sources contradict each other on frequency —
+the SAME site says both "daily" and "2–3 times a week."**
 
-⭐ **Other free-morning options: `Teluk Cinta Pulau Banyak` is also on this side
-of the island; or do nothing at all, which after four days is a fair answer.**
+⭐⭐ **So the instruction is not "turn up at 15:00 on Day 4." It is:**
 
-## ⚠️ Confirm before Day 4
+> 🔴 **ASK ABOUT THE BOAT ON DAY 2, THE EVENING YOU ARRIVE IN SALAKAN.**
+> ⭐ **Two days' notice is what you need, because every fallback leaves from a
+> different port at a different time.**
 
-🔴 **The Salakan schedules found are 760+ days old.** ⭐ **The 16:00 Marina
-Express is the one the day is built on — confirm it, and the ASDP 19:00 as the
-backstop, at the Salakan port or with ASDP Luwuk.**
+## ⭐ THE CASCADE, in order
 
----
+| | from | departs | crossing | |
+|---|---|---|---|---|
+| ⭐⭐ **① Fast boat** *(Marina Express / Sadewa)* | **Ferry Salakan, TOWN** | ⭐ **16:00** | ⭐⭐ **2 h 30** | **~Rp 100–150k** |
+| ⭐ **② `KMP Dolosi`** | 🔴 **SAIYONG, 9 km S** | **15:00**, Mon–Sat + Sun | **~4 h** | **Luwuk ~19:00** |
+| **③ ASDP ferry** | **Salakan or Saiyong** | **19:00** *(Sun/Tue/Thu)* · **21:00** *(Fri)* | **3.5–4 h** | **Luwuk ~22:30** |
+
+⚠️ **Name confusion to ignore: `Marina Express` is logged leaving LUWUK at 13:30
+and `Sadewa` at 16:00, so the 16:00 out of Salakan may be either.** ⭐ **Ask for
+*"kapal cepat ke Luwuk"*, not for a boat by name.**
+
+🔴 **If nothing fast is running that week, ② at 15:00 is the one to take — it is
+nearly daily and it still lands you in Luwuk the same evening. ③ puts you in at
+22:30.**
+
+⚠️ **Fare data: Marina Express ~Rp 100,000 economy / Rp 150,000 VIP · Sadewa
+~Rp 125,000. Sources 1–2 years old.**
 
 # ⚠️ WHAT TO CONFIRM BEFORE THESE DAYS RUN
 
