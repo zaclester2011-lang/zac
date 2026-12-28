@@ -27429,3 +27429,44 @@ place.**
 `LUWUK-SIX-DAYS.md`, including `waduk air bersih Luwuk Sangkolong` for the dam.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 384 — ⭐⭐ THE JUNCTION MAKES THE SANGKOLONG CLIMB FREE TO REFUSE
+
+Zac: *"i want it if it means mokokawa doesnt end."* ⭐ **It stays in. But his
+condition exposes the real problem: bail on the climb and Day 4 collapses to a
+half day — Mokokawa 3 h, home by 13:30 — which is exactly what he is trying to
+avoid.**
+
+🔴 **A pre-trip yes/no on a 50–60° scramble is the wrong shape anyway: nobody can
+judge that from a listicle.**
+
+### ⭐⭐⭐ THE GEOGRAPHY ALREADY SOLVES IT
+
+**`MOKOKAWA` IS NORTH AT THE TONTOUAN JUNCTION AND `801` IS SOUTH — both already
+written in the file, four passes apart, and nobody put them together.**
+
+| | |
+|---|---|
+| ⭐ **Climb** | **Sangkolong 2 h, home 17:00** |
+| ⭐⭐ **Don't** | **Out, back to the junction, SOUTH to `801` — 2 h, home ~17:00 anyway** |
+
+⭐⭐⭐ **And the fallback repairs Day 1.** **Day 1 reaches 17:00 only by giving
+`801` and `Akar Darah` three hours between them at two places the file calls
+*"Blind"*. Moving `801` to Day 4's fallback un-pads Day 1 to `Laumarang` 3 h plus
+`Akar Darah`, ideally WALKED in from Hanga-Hanga.**
+
+> **404. A hard optional stop needs a fallback of the same length, or it is not
+> optional.** ⭐ **"You can skip the climb" means nothing if skipping it ends the
+> day at half one.** 🔴 **And look for the fallback in the ROUTE before inventing
+> one: the fork was already on the page.**
+
+> **405. Make the decision at the trailhead, not in the plan.** ⭐ **A 50–60°
+> climb with a twelve-year-old cannot be judged from a source. Build the day so
+> the answer is still open when you are standing at the bottom of it.**
+
+⚠️ **The age question stands and he has taken the call — recorded as his, with
+the day now built so it stays reversible until the morning.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

@@ -148,6 +148,34 @@ of a municipal water supply — except the thing being built would consume the w
 itself. Scheduled 2026, and it is already December 2026, so it may be under way.**
 ⭐ **CONFIRM BEFORE THE TREK — this is a 50–60° climb to find out.**
 
+## ⭐⭐ IF THE CLIMB IS OFF, THE DAY DOES NOT COLLAPSE — IT FORKS SOUTH
+
+🔴 **The risk you named: bail on the climb and Mokokawa ends at lunchtime.**
+**Three hours at the fall, out by 12:00, home by 13:30 — a half day, which is the
+thing you did not want.**
+
+⭐⭐ **But look at the junction. `MOKOKAWA` IS NORTH AT THE TONTOUAN JUNCTION AND
+`801` IS SOUTH. They share it.**
+
+| decision point | |
+|---|---|
+| ⭐⭐ **You decide AT Mokokawa, having SEEN the trail** | **Not before the trip, not from a listicle. Stand at the bottom of it and look** |
+| ⭐ **Climb** | **Sangkolong 2 h, home 17:00 — the day as built** |
+| ⭐⭐ **Don't climb** | **Trek out, drive to the junction, take the SOUTH FORK to `801` — 2 h there, home by ~17:00 anyway** |
+
+⭐⭐⭐ **AND THE FALLBACK FIXES DAY 1.** **Day 1 only reaches 17:00 by giving `801`
+and `Akar Darah` three hours between them, and the file's own word for both is
+*"Blind"*. Move `801` here and Day 1 un-pads itself — `Laumarang` 3 h plus
+`Akar Darah`, ideally WALKED in from Hanga-Hanga.**
+
+🔴 **So the climb is genuinely optional and costs nothing either way. That is the
+only version of this day where saying no to a 50–60° scramble does not cost you
+the afternoon.**
+
+⚠️ **Jacob is the question, not the trail. You have taken the call and it is
+yours — this just means it stays reversible until the morning you are standing
+there.**
+
 ### ⭐⭐ WHAT TO TYPE TO SEE IT
 
 | where | what to type |
