@@ -27001,3 +27001,56 @@ road, so it sits near the provincial boundary, and Sombori is *"kadang dikira
 masuk wilayah Konawe atau Bombana karena dekat."***
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 374 — 🔴 NO TRANSIT EXISTS TO OR FROM LABENGKI. THE RETURN IS THE CHARTER.
+
+Zac: *"is there a transit from labengki port to kendari."*
+
+🔴 **No. There is no scheduled boat in either direction** — the Indonesian
+sources say it outright: ***"tidak ada kapal penyeberangan umum harian"*** to
+Labengki, and at the jetties ***"tidak ada kapal umum reguler yang beroperasi
+setiap hari."***
+
+⭐⭐ **The answer is better than a timetable: *"rata-rata kapal yang mengangkut
+wisatawan adalah milik warga lokal Labengki."* THE OPERATORS ARE THE ISLANDERS.
+The way out is the boat you came in on, and the return is part of the charter.**
+🔴 **Book the round trip or be stranded on an island of 523 people.**
+
+> **390. "Is there a transit" can be answered by who owns the boats.** ⭐ **When
+> the people who live there own the vessels, there is no service to find and no
+> service to miss — the booking is the transport.** 🔴 **An absent timetable was
+> read for passes as a gap in the research; it is the structure of the place.**
+
+### ⭐⭐ THE JETTY WAS WRONG, AND THE RIGHT ONE IS FASTER BY ROAD
+
+| jetty | boat | road to Kendari |
+|---|---|---|
+| ⭐⭐ **`Tanasa`** *(Soropia)* | ⭐ **1 h 30 – 2 h 30** | ⭐⭐ **40 MIN** |
+| **`Sawa`** | **2–3 h** | *(unmeasured)* |
+| **`Lasolo`** · **`Bokori`** | **also used** | — |
+| 🔴 **`Pelabuhan Kendari`** *(no road leg)* | 🔴 **3 h / 4–5 h — sources disagree** | **none** |
+| 🔴 **`Toli-Toli`** | 🔴 **2–4 h, weather-dependent** | — |
+
+⭐⭐ **`Tanasa` is the most-cited departure point in every Indonesian source and
+has the shortest road leg. Day 6 was rebuilt on it: 07:00 → 09:00 boat, 09:00 →
+09:40 road, in Kendari at 09:40.**
+
+🔴 **The direct boat from Pelabuhan Kendari looks simpler and is worse — 3–5 h at
+sea, and *"kebanyakan kapal di pelabuhan ini tidak standby 24 jam dan tidak
+beroperasi setiap hari."*** ⭐ **Shorter on a map, longer in practice, and not
+there when you want it.**
+
+### ⭐ LABENGKI IS NOW PINNED ADMINISTRATIVELY
+
+**`Desa Labengki, Kecamatan LASOLO, Kabupaten Konawe Utara`, ~75 km from
+Kendari.** ⭐ **Pass 154 pinned the coordinates; this pins the kecamatan, which
+is what a ferry or a road query needs.**
+
+⚠️ **Charter prices: Rp 5 m for a 60-seat boat over 2D1N; Rp 1.5 m a day on the
+Lasolo route. Both from blogs, both likely stale.** ⚠️ **And `Labengki Kecil` has
+no fresh water — *"warga setempat harus membawa air dari Pulau Labengki
+Besar"* — which is a fact about the homestays there.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

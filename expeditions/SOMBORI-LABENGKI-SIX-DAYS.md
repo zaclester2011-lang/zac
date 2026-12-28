@@ -158,12 +158,41 @@ whole group.**
 
 | | |
 |---|---|
-| **07:00 – 09:00** | 🚤 **LABENGKI → the jetty** *(~2 h)* |
-| **09:00 – 10:00** | 🚗 **To KENDARI** *(40–60 min)* |
-| ⭐ **10:00** | **KENDARI.** ⭐ **AirAsia twice daily to Makassar — this is why you exit here and not at Morowali** |
+| **07:00 – 09:00** | 🚤 **LABENGKI → ⭐ DERMAGA TANASA, SOROPIA** *(1 h 30 – 2 h 30)* |
+| **09:00 – 09:40** | 🚗 **Tanasa → KENDARI** *(⭐ 40 min — the shortest road leg of any jetty)* |
+| ⭐ **09:40** | **KENDARI.** ⭐ **AirAsia twice daily to Makassar — this is why you exit here and not at Morowali** |
+
+🔴 **THERE IS NO TRANSIT. No scheduled boat serves Labengki in either direction
+— the sources say so outright: *"tidak ada kapal penyeberangan umum harian."***
+⭐⭐ **The way out is the boat you came in on. *"Rata-rata kapal yang mengangkut
+wisatawan adalah milik warga lokal Labengki"* — the operators ARE the islanders,
+so the return is part of the charter, not a ticket you buy on the day.** **Book
+the round trip, or you are stranded on an island of 523 people.**
 
 ⚠️ **Operators advise an EVENING flight out: the Labengki return is tight and
 weather moves it.**
+
+## ⭐⭐ THE JETTY TO USE — `TANASA`, and it is not the one the plan assumed
+
+| jetty | boat to Labengki | road to Kendari |
+|---|---|---|
+| ⭐⭐ **`Tanasa`** *(Soropia)* | ⭐ **1 h 30 – 2 h 30** | ⭐⭐ **40 MIN** |
+| **`Sawa`** | **2–3 h** | *(unmeasured, further north)* |
+| **`Lasolo`** · **`Bokori`** | **also used** | — |
+| 🔴 **`Pelabuhan Kendari`** *(direct, no road leg)* | 🔴 **3 h by one source, 4–5 h by another** | **none** |
+| 🔴 **`Toli-Toli`** | 🔴 **2–4 h, weather-dependent** | — |
+
+⭐⭐ **`Tanasa` is the most-cited departure point in every Indonesian source and
+it has the shortest road leg of any of them. Day 6 now runs on it.**
+🔴 **A direct boat from Pelabuhan Kendari sounds simpler and is worse: 3–5 h at
+sea, and *"kebanyakan kapal di pelabuhan ini tidak standby 24 jam dan tidak
+beroperasi setiap hari."***
+
+⭐ **And Labengki is now pinned administratively: `Desa Labengki, Kecamatan
+LASOLO, Kabupaten Konawe Utara`, ~75 km from Kendari.**
+
+⚠️ **Charter prices found: Rp 5 m for a 60-seat boat over 2D1N; Rp 1.5 m a day
+on the Lasolo route. Both from blogs and both likely stale.**
 
 ---
 
