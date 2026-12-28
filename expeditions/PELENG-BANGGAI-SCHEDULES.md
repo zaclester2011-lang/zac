@@ -97,55 +97,59 @@ hotel — and `Kalumbatan` is the fallback if Tobing is down.**
 
 ---
 
-# ⭐⭐ DAY 3 — BANGGAI LAUT, OUT AND BACK FROM SALAKAN
+# ⭐⭐ DAY 3 — TANJUNG GUNDUL AND OYAMA, FROM SALAKAN
 
-🔴🔴 **Basing in Salakan adds TWO HOURS of driving — an hour each way to Tobing —
-and it is paid for out of the morning. Up at 06:30, not 08:00.**
+🔴 **`ODAI TWIN BEACH` IS CUT, on his call — and it is the right one.**
 
-⭐ **Why it is still probably right: Salakan is the regency capital and has real
-hotels. Tobing is a ferry village and "somewhere to stay in Tobing" was never
-resolved. Two nights in one room also means the bags stay in it.**
+⭐⭐ **I had recommended cutting `Tanjung Gundul` and that was backwards.**
+**Tanjung Gundul is a 17 with three consistent sources and a named feature — a
+limestone arch cut by wind and waves, white pebbles, kept coral. `Odai` has six
+fruitless searches and a map pin.** 🔴 **I argued from "its boat leg is
+speculative" and ignored that Odai's EXISTENCE is more speculative than any boat
+leg.**
+
+**Cutting Odai frees 1 h 15** *(the hour there, plus the 15-minute hop)*, **and
+all of it goes to the start.**
 
 | | |
 |---|---|
-| 🔴 **06:30** | **Up, Salakan** |
-| **06:45 – 07:15** | **Breakfast, or take it with you** |
-| 🔴 **07:15 – 08:15** | 🚗 **DRIVE Salakan → TOBING — 1 hour** |
-| **08:15 – 08:30** | **Find the boat, load, settle up** |
-| **08:30 – 09:30** | 🚤 **Charter Tobing → `Tanjung Gundul`, DIRECT** ⚠️ *(~1 h, estimated)* |
-| ⭐ **09:30 – 10:30** | **`PANTAI TANJUNG GUNDUL` — ONE HOUR.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
-| **10:30 – 10:45** | 🚤 **15-minute hop south** |
-| ⭐ **10:45 – 11:45** | **`ODAI TWIN BEACH` — ONE HOUR** |
+| ⭐⭐ **07:45** | **Up, Salakan — 1 h 15 later** |
+| **08:00 – 08:30** | **Breakfast, or take it with you** |
+| 🔴 **08:30 – 09:30** | 🚗 **DRIVE Salakan → TOBING — 1 hour** |
+| **09:30 – 09:45** | **Find the boat, load, settle up** |
+| **09:45 – 10:45** | 🚤 **Charter Tobing → `Tanjung Gundul`, DIRECT** ⚠️ *(~1 h, estimated)* |
+| ⭐ **10:45 – 11:45** | **`PANTAI TANJUNG GUNDUL` 17 — ONE HOUR.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
 | **11:45 – 13:15** | 🚤 **→ Lokotoy** ⚠️ *(~1 h 30, estimated)* |
-| ⭐⭐ **13:15 – 15:30** | ⭐ **`PANTAI OYAMA` — TWO HOURS FIFTEEN. THE MAIN EVENT.** **Desa Lokotoy, Kec. Banggai Utara · Rp 20,000. Late lunch here** |
+| ⭐⭐ **13:15 – 15:30** | ⭐ **`PANTAI OYAMA` 17 — TWO HOURS FIFTEEN. THE MAIN EVENT.** **Desa Lokotoy, Kec. Banggai Utara · Rp 20,000. Late lunch here** |
 | 🔴 **15:30 – 17:00** | 🚤 **Back to Tobing** |
-| 🔴 **17:00 – 18:00** | 🚗 **DRIVE Tobing → SALAKAN — 1 hour** ⚠️ **sunset ~17:45, so the last stretch is dark** |
+| 🔴 **17:00 – 18:00** | 🚗 **DRIVE Tobing → SALAKAN — 1 hour** ⚠️ **sunset ~17:45** |
 | ⭐ **18:00** | 🏨 **SALAKAN** |
 
-## ⭐ The trade, and the way to buy the morning back
+## ⭐ Or split the 1 h 15 differently
 
 | | up | home | |
 |---|---|---|---|
-| **Based in Tobing** | **08:00** | **17:00** | **but nowhere confirmed to sleep** |
-| 🔴 **Based in Salakan, all three stops** | 🔴 **06:30** | **18:00** | **a real hotel, 2 h more driving** |
-| ⭐⭐ **Salakan, `Tanjung Gundul` CUT** | ⭐ **07:45** | ⭐ **16:45** | ⭐ **in daylight, and 1 h 15 back in bed** |
+| ⭐⭐ **All of it as sleep** | ⭐ **07:45** | **18:00** | ⚠️ **last 15 min of the drive in the dark** |
+| **Split it** | **07:15** | **17:30** | **lands right on dusk** |
+| **All of it as daylight** | **06:30** | ⭐ **16:45** | **home in full light, but the early alarm is back** |
 
-⭐⭐ **If a 06:30 alarm is too much after three days, cut `Tanjung Gundul` — it is
-the stop whose boat leg is most speculative, and losing it also removes the
-15-minute hop.** 🔴 **Never trim Oyama.**
+## 🔴 WHAT CUTTING ODAI COSTS — and you should hear it
 
-## 🔴 The arithmetic, which is the real argument
+| | with Odai | ⭐ **without** |
+|---|---|---|
+| **At the places** | **4 h 15** | 🔴 **3 h 15** |
+| **Moving** | **6 h 15** | 🔴 **6 h 00** |
 
-| | |
-|---|---|
-| ⭐ **At the three places** | ⭐ **4 h 15** |
-| 🔴 **Moving** | 🔴 **6 h 15** — *1 h drive · 1 h charter · 15 min hop · 1 h 30 to Lokotoy · 1 h 30 back · 1 h drive* |
-| **Door to door** | **11 h 30** *(06:30 → 18:00)* |
+🔴🔴 **The ratio gets WORSE, not better: six hours of transport for three and a
+quarter in the water.** ⭐ **Odai was the cheapest hour in the day — a 15-minute
+hop off a stop you were already making — so removing it saves little travel and
+all of the time.**
 
-🔴🔴 **Six and a quarter hours of transport for four and a quarter in the water,
-and four of those six are estimates.** ⭐ **That ratio is the reason to cut
-`Tanjung Gundul` rather than the reason to abandon the day — Oyama alone is
-worth the crossing.**
+⭐⭐ **That is not an argument to put Odai back. It is the argument that this day
+is a long haul for two places, and the honest question is whether two 17s are
+worth six hours of boats and cars.** **They probably are — `Pantai Oyama` and
+`Pantai Tanjung Gundul` are the two highest-scoring places on the whole Peleng
+and Banggai leg, and nothing else on these four days comes near them.**
 
 # ⭐⭐ DAY 4 — SALAKAN → LUWUK
 

@@ -25823,3 +25823,61 @@ MAINTENANCE for the Tobing and Kalumbatan speedboat ports in 2022.** ⭐
 to the trip anyway — Day 4 goes Salakan → Luwuk direct.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 354 — ⭐⭐ HE CUT ODAI, NOT TANJUNG GUNDUL, AND HE IS RIGHT
+
+Zac: *"I don't want Odai just tanjung gundal and a later start."*
+
+### 🔴 I recommended the opposite and it was backwards
+
+**Passes 352–353 offered cutting `Tanjung Gundul` as the way to buy the morning
+back.** 🔴 **Wrong one.**
+
+| | |
+|---|---|
+| ⭐⭐ **`Tanjung Gundul` 17** | **Three consistent sources, a named feature — a limestone ARCH cut by wind and waves — white pebbles, kept coral, snorkelling** |
+| 🔴 **`Odai Twin Beach`** | **SIX fruitless searches and a map pin. No score, no colour evidence, no access description** |
+
+⭐ **My argument was *"its boat leg is the most speculative"* — and I ignored that
+Odai's EXISTENCE is more speculative than any boat leg.**
+
+> **359. Cut on the weakest EVIDENCE, not the weakest logistics.** 🔴 **I ranked
+> two stops by how confident I was in a travel time and proposed dropping a
+> 17 with three sources in favour of a place nothing but a pin knows about.** ⭐
+> **A speculative leg can be checked with one phone call; a place that may not
+> exist cannot.**
+
+### ⭐ Cutting Odai frees 1 h 15 and it goes to the start
+
+**The hour there plus the 15-minute hop.** ⭐ **Up at 07:45 instead of 06:30,
+same 18:00 finish.** **Chain verified: Tanjung Gundul 1 h, Oyama 2 h 15, no
+gaps.** ⭐ **Alternatives offered — 07:15/17:30, or 06:30/16:45 for a daylight
+return.**
+
+### 🔴🔴 BUT THE RATIO GETS WORSE, AND HE SHOULD HEAR IT
+
+| | with Odai | ⭐ **without** |
+|---|---|---|
+| **At the places** | **4 h 15** | 🔴 **3 h 15** |
+| **Moving** | **6 h 15** | 🔴 **6 h 00** |
+
+🔴 **Six hours of transport for three and a quarter in the water.** ⭐ **Odai was
+the CHEAPEST hour in the day — a 15-minute hop off a stop already being made —
+so removing it saves 15 minutes of travel and a full hour of water.**
+
+> **360. Removing the cheapest stop makes a day's ratio worse, not better.** ⭐
+> **A stop whose marginal travel cost is near zero is subsidised by the legs you
+> are flying anyway; cutting it returns almost no transport.** 🔴 **Say so — but
+> it is not a reason to overrule him, because the stop he cut was the one with
+> no evidence.**
+
+⭐⭐ **And the honest conclusion is not "put Odai back": it is that this day is a
+long haul for two places, and the question is whether two 17s justify six hours
+of boats and cars.** **They do — `Pantai Oyama` and `Pantai Tanjung Gundul` are
+the two highest-scoring places on the entire Peleng and Banggai leg, and nothing
+else across these four days is close.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+⚠️ **`Odai Twin Beach` was never in the index — it leaves the itinerary only.**
