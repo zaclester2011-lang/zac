@@ -26267,3 +26267,67 @@ interests him most.**
 UNDER-SCORED, not moved, because one sentence is not evidence enough to change a
 number** *(the Elafonissi rule, in the other direction)*. **181 at 15+ ·
 Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 361 — ⭐⭐ LABENGKI + SOMBORI IS FIVE DAYS. THE 3D2N ON SALE COVERS HALF.
+
+Zac: *"how many days will sombori and labengki take."*
+
+### ⭐⭐ TWELVE PLACES, FIVE AT 17+ — the strongest cluster in the trip
+
+**LABENGKI (8):** `Laguna Tobelo` 17.5 ⚠️ · `Mauwang 7 Wonders` 17.5 ⚠️ ·
+`Laguna Mahumalalang` 17 · `Pantai Pasir Panjang` 16.5 · `Twin Lagoon` 16 ·
+`Pantai Pasir Merah` 15.5 ⚠️ · `Goa Kolam Renang` 15 · `Teluk Cinta` 15 ⚠️
+
+**SOMBORI (4):** ⭐⭐⭐ `Pulau Kayangan` **18** ⚠️ · `Gua Allo` 17 ·
+`Air Kiri` 16.5 ⚠️ · `Goa Berlian` 15.5
+
+⭐ **Nothing else on the trip is close. The Peleng/Banggai leg's best is two 17s;
+this is five at 17+ including the file's joint-highest.**
+
+### 🔴 WHAT THE SOLD PACKAGE ACTUALLY COVERS
+
+**The operator pattern, consistent across six packages — Day 1 Labengki
+(Mahumalalang, Pasir Panjang, snorkelling) · Day 2 Sombori (Gua Allo, Rumah
+Nenek, Goa Berlian, Mbokita, Sombori Hill, sometimes Puncak Kayangan) · Day 3
+Kimaboe Hill, Teluk Cinta, back to Kendari 14:00–17:00.**
+
+🔴🔴 **That is about SIX of the twelve.** **It MISSES `Laguna Tobelo` 17.5,
+`Mauwang 7 Wonders` 17.5, `Twin Lagoon` 16, `Air Kiri` 16.5, `Pasir Merah` 15.5
+and `Goa Kolam Renang` 15 — including TWO OF THE FIVE PLACES AT 17+.**
+
+⚠️ **And a 3D2N yields only ~2 full days on the water: the first morning and the
+last afternoon are both travel.**
+
+> **373. A sold package is a sample of a place, not a survey of it.** ⭐ **Six
+> operators converge on the same six stops because that is what fits three days
+> — not because the other six are lesser.** 🔴 **Two of the omitted stops outscore
+> most of the included ones. Read a tour itinerary as evidence of DURATION, never
+> as evidence of what is there.**
+
+### ⭐⭐ FIVE DAYS / FOUR NIGHTS
+
+**D1 Kendari → Labengki (~3 h), afternoon `Mahumalalang` + `Twin Lagoon` ·
+D2 `Tobelo` + `Goa Kolam Renang` + `Pasir Panjang` + `Pasir Merah` ·
+D3 `Mauwang` + `Teluk Cinta` + Puncak Kimaboe *(a viewpoint — a fact, not an
+entry)* · D4 SOMBORI: `Kayangan` 18 + `Gua Allo` + `Air Kiri` + `Goa Berlian` ·
+D5 back to Kendari.**
+
+🔴 **Sombori may want TWO days — four places including the 18, Kayangan's summit,
+and the boat leg from Labengki. If so this is SIX days.**
+
+### 🔴 THE FIGURE NOBODY HAS
+
+**`Labengki → Sombori` by boat.** ⭐⭐ **It decides whether Sombori is one day or
+two, and no source searched gives it.** ⚠️ **Base on Labengki regardless —
+Sombori has NO accommodation, shop or fee, which is exactly why it scores
+Discovery 9.**
+
+⭐ **Travel in: Kendari → jetty 40–60 min road, then ~2 h boat.** ⚠️ **One source
+says 6–8 h but describes a FERRY, not the open-trip wooden boats.** **Cost
+Rp 1.2–1.8 m pp for 3D2N inclusive; operators advise an EVENING flight out.**
+
+📁 **`expeditions/LABENGKI-SOMBORI-DAYS.md` written.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
