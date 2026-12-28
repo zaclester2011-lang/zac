@@ -7374,7 +7374,7 @@ scores corrected by hand — all six stated below the table.
 
 ### 15 — 32
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Central Sulawesi)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Gua Bidadari** *(Gu, Buton Tengah)* ⚠️ · **Gua Kotaeono** *(Desa Rahia, Gu, Buton Tengah)* ⚠️ · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Hanga-Hanga, Luwuk Selatan, Banggai)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Goa Kolam Renang** *(Swimming Pool Cave, Labengki Kecil)* · **Gua Bidadari** *(Gu, Buton Tengah)* ⚠️ · **Gua Kotaeono** *(Desa Rahia, Gu, Buton Tengah)* ⚠️ · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
 
 ### **TOTAL: 181**
 
@@ -26000,3 +26000,77 @@ and `Sadewa` at 16:00, so the 16:00 out of Salakan may be either.** ⭐ **Ask fo
 Sources 1–2 years old.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 357 — ⭐⭐ LAUMARANG PINNED AFTER "NO CONFIRMED LOCATION AT ALL" — IT IS 20 MIN FROM LUWUK
+
+Zac: *"Luwuk mainland."*
+
+### ⭐⭐ `AIR TERJUN LAUMARANG` — pinned, and the index row updated
+
+🔴 **Pass 185 recorded it as having *"no confirmed location at all."*** ⭐⭐
+**Multiple sources now agree: Kelurahan HANGA-HANGA, Kecamatan LUWUK SELATAN —
+the Bukit Mambual hills DIRECTLY BEHIND LUWUK TOWN, 20–30 MINUTES from the
+centre.** ⚠️ **Local name `Air Terjun Ayus`.**
+
+**~30 m high, ~20 m wide, NATURAL POOL at the bottom, a small cave beside it
+with a mini waterfall. Uphill forest walk at the end; unsealed, slippery wet.**
+⭐ **It passes the gate comfortably.**
+
+🔴 **Flagged, not re-scored: 20–30 minutes from a city centre, and listed on
+`indonesia.travel` — the NATIONAL tourism site — plus Celebes ID and Genpi.
+Every one calls it *"belum terjamah."*** ⭐ **That is marketing, not evidence. The
+15 looks high on Discovery and must be re-read before it is routed.**
+
+**Index region corrected: `Central Sulawesi` → `Hanga-Hanga, Luwuk Selatan,
+Banggai`.**
+
+> **365. "No confirmed location" is a research gap, not a property of the
+> place.** ⭐ **Laumarang carried that line for 170 passes and one search in
+> Indonesian pinned it to a kelurahan twenty minutes from the town he flies
+> into.** 🔴 **A row whose region reads as a whole province has not been looked
+> up — treat it as unresearched, not as remote.**
+
+### 🔴 MOKOKAWA — the old "Nov–Mar" note is CONTRADICTED
+
+⭐⭐ **Sources say the DRY SEASON is the right time: *"jalur menuju lokasi lebih
+aman dilalui pada musim kemarau"*** *(Traveloka; Lemon8 agrees)* — **because the
+approach crosses several small streams.** ⭐ **Good for October.** ⚠️ **No source
+gives dry-season water volume: the path is safer, the fall may be thinner.**
+
+🔴 **The village is disputed three ways: Desa Tontouan (Tribun Palu 2026) ·
+Desa Hanga-Hanga, Luwuk Selatan (Lemon8, Bisniswisata) · Desa Mokokawa, Kec.
+Nambo (Radar Aktual).** ⭐⭐ **If Hanga-Hanga is right, Mokokawa and Laumarang
+are the same hillside and one day does both. That is the most useful thing to
+settle on this arm.**
+
+🔴🔴 **TRAJECTORY: a Rp 6.9 BILLION road reconstruction Tontouan → Mokokawa is
+under way, the GOVERNOR has visited, and he says the trip may drop from ~30 min
+to 10–15.** ⭐ **The Labengki reading — the 16 prices the place as it is now.
+Go before the road opens.**
+
+### ⭐ `PULO DUA` — resolved, and it is a whole day
+
+**White sand, coral reef, snorkelling, diving, swimming, hilltop panorama
+(Dinas Pariwisata Sulteng). No entry ticket — the boat is the cost, Rp 300–500k
+return, shareable. 15 min by boat from Desa Kampanga or 30 min from Balantak
+pier.**
+
+🔴 **Distance disputed badly: ±185 km (provincial office) vs ±85 km vs "2.5–3 h
+drive."** 🔴 **Season: MARCH–SEPTEMBER is the calm crossing window and OCTOBER IS
+JUST OUTSIDE IT.** ⚠️ **The crocodile flag stands — Balantak is the same mainland
+coast as the Masama fatality of 17 Nov 2026.**
+
+### ⭐⭐ THE SHAPE
+
+| | |
+|---|---|
+| ⭐ **Day A — the hillside** | **`Mokokawa` 16 + `Laumarang` 15, both Luwuk Selatan side** |
+| ⭐ **Day B — the island** | **`Pulo Dua` 15.5 — it cannot share a day** |
+| **Not routed** | **`Kamumu` 13.5 · `Piala` 12.5, both below the bar** |
+
+📁 **`expeditions/LUWUK-MAINLAND.md` written, with six things to settle.**
+
+**No row added, removed or re-scored; one region pinned. 181 at 15+ ·
+Sulawesi 52 · 31 flagged.**

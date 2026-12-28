@@ -198,7 +198,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
 - Air Terjun Hoko  —  *Kei Besar, Maluku Tenggara*
 - Air Terjun Kedebodu  —  *Ende*
-- Air Terjun Laumarang  —  *Central Sulawesi*  ⚠️ **flagged — see the pass that scored it**
+- Air Terjun Laumarang  —  *Hanga-Hanga, Luwuk Selatan, Banggai*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Limbong  —  *Samosir, N Sumatra*
 - Air Terjun Lodovavo  —  *Lembata*
 - Air Terjun Mataru  —  *Alor*
