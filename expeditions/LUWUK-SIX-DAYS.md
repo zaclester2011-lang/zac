@@ -7,7 +7,7 @@
 | **3** | ⭐⭐ **`PULO DUA` 15.5** | **06:00 → 18:00** |
 | **4** | ⭐⭐ **`MOKOKAWA` 16** | **08:00 → 13:40** |
 | **5** | ⭐ **`PIALA` 12.5**, early | **07:30 → 11:20** |
-| 🔴 **6** | 🔴 **TRANSIT TO SOMBORI** | **See the foot — it is not a day, it is a problem** |
+| ⭐ **6** | ⭐ **LUWUK → KENDARI** | **13:00 → 18:15** ⭐ *morning free* |
 
 ---
 
@@ -109,39 +109,30 @@ domestic and foreign visitors, and it has drawn celebrities and ministers.**
 
 ---
 
-# 🔴🔴 DAY 6 — "TRANSIT TO SOMBORI SOMEHOW"
-
-## 🔴 Overland is 16–18 HOURS. It is not a day.
-
-| route | |
-|---|---|
-| 🔴 **Via Kolo + ferry** | **Luwuk → Kolo 3 h road · ⭐ Kolo → Kolonodale FERRY, 09:00 → 17:00 = EIGHT HOURS · Kolonodale → Bungku 2 h · Bungku → Desa Tanda Oleo 1.5 h · Tanda Oleo → Sombori 3 h by *perahu kantinting*** |
-| 🔴 **All the way by road** | **Luwuk → Ampana → Tentena → Taripa → Lembontonara → Tomata → Beteleme → Kolonodale = TWELVE HOURS, then the same 6.5 h onward** |
-
-🔴🔴 **Both are two days of transit, and the second is 18 hours.**
-
-## ⭐⭐ WHAT ACTUALLY WORKS — YOU FLY
+# ⭐ DAY 6 — LUWUK → KENDARI
 
 | | |
 |---|---|
-| ⭐⭐ **① Via KENDARI** *(the one I would take)* | **Luwuk → Makassar → Kendari, then the standard route: 40–60 min road to the jetty, ~2 h boat.** ⭐⭐ **And this is how you reach LABENGKI too — the twelve places are one block from Kendari, not two trips** |
-| ⭐ **② Via MOROWALI** | **Luwuk → Palu → Bandara Maleo (~1 h from Palu), then Bungku 30–60 min.** **Then EITHER Bungku → Sombori 2 h by speedboat, OR ⭐⭐ Bungku → MOLORE 2.5 h by car and MOLORE → SOMBORI IN 25 MINUTES** |
+| ⭐⭐ **Morning** | **FREE — nothing flies `LUW` before noon** |
+| **13:00 – 13:20** | 🚗 **Hotel → `LUW`** *(~10 km)* |
+| **13:20 – 15:05** | ⏳ **At `LUW`.** ⚠️ **Lion Air Group shuts the domestic counter 30 MIN before departure — 14:35** |
+| ⭐ **15:05 – 16:15** | ✈ **`ID6235` LUWUK → MAKASSAR** |
+| ⚠️ **16:15 – 17:15** | ⚠️ **ONE HOUR at `UPG`.** ⭐ **`ID` Batik + `JT` Lion = one Lion Air Group ticket** |
+| **17:15 – 18:15** | ✈ **`JT996` MAKASSAR → `KDI` KENDARI** |
+| ⭐ **18:15** | 🏨 **KENDARI.** ⭐ **Speedboat to Labengki Nirwana at 08:30 tomorrow** |
 
-⭐⭐ **`MOLORE` is the find: 25 minutes to Sombori against two hours from
-Bungku.** ⚠️ **It needs a car to Molore and a boat arranged there — confirm with
-a local operator.**
+## ⭐⭐ DAY 5 AND DAY 6 ARE BOTH HALF-DAYS — THEY COULD BE ONE
 
-## 🔴 THE STRATEGIC POINT
+**`Piala` finishes at 11:20. Day 6 does nothing until 13:00.** ⭐⭐ **Put Piala on
+Day 6's morning — 07:30 out, back at the hotel 11:20, airport at 13:00 — and
+DAY 5 BECOMES A WHOLE FREE DAY.**
 
-🔴 **`Sombori` and `Labengki` are ONE BLOCK OF TWELVE PLACES, five of them at
-17+, and both are reached from KENDARI.** ⭐⭐ **Going to Sombori alone from
-Luwuk means either doing the pair twice or splitting the best cluster on the
-trip.** **Day 6 should be a flying day to Kendari, and the Labengki–Sombori
-block follows it.**
+🔴 **The reason I am not just doing it: that spends your entire margin on the day
+you fly.** **If Piala overruns, or the Hanga-Hanga road is worse than expected,
+you are squeezing a flight that carries the only connection of the trip.** ⭐ **A
+spare day in Luwuk is worth having; a missed `ID6235` costs you a Labengki day.**
 
-⚠️ **Flights: Luwuk → Makassar runs daily (Batik ×5, AirAsia). Makassar →
-Kendari is AirAsia twice daily.** **Confirm same-day connections — this is a
-full travel day either way.**
+⭐ **Your call. The safe version is above. The efficient version frees a day.**
 
 ---
 

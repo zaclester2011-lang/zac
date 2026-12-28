@@ -27239,3 +27239,40 @@ out.** **All six verified for gaps, overlaps and split tables.**
 and Bungku research.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 379 — ⭐ LUWUK DAY 6 IS NOW A FLIGHT, AND IT MAKES DAY 5 REDUNDANT
+
+Zac: *"show me all my luwuk days including luwuk to kendari as one day."*
+
+⭐⭐ **Day 6 stops being the problem it was.** **`LUWUK-SIX-DAYS.md` carried it as
+*"it is not a day, it is a problem"* — 16–18 hours overland via the Kolo ferry, or
+twelve hours by road.** ⭐ **It is now: morning free · 13:00 to `LUW` · `ID6235`
+15:05 → Makassar · 1 h · `JT996` → `KDI` 18:15.**
+
+### ⭐⭐ AND IT EXPOSES A SPARE DAY
+
+🔴 **`Piala` finishes at 11:20 on Day 5. Day 6 does nothing until 13:00. Both are
+half-days.** ⭐⭐ **Piala fits in Day 6's morning — 07:30 out, hotel 11:20, airport
+13:00 — which frees DAY 5 ENTIRELY.**
+
+🔴 **Not done, and the reason is rule 306: it spends the whole margin on the day
+he flies.** **If Piala overruns or the Hanga-Hanga road is worse than expected he
+is squeezing the one flight that carries the trip's only connection.** ⭐ **A
+missed `ID6235` costs a Labengki day; a spare Luwuk day costs nothing.**
+**Offered, with the trade stated, and left as his call.**
+
+> **397. A transit day that frees up is a spare day somewhere else, not extra
+> slack on itself.** ⭐ **The question to ask is not "what can this day now hold"
+> but "which OTHER day does this make redundant."** 🔴 **And then whether moving
+> the work onto the departure day is worth the margin it costs.**
+
+### ⭐ THE GAP CHECK EARNED ITS KEEP AGAIN
+
+**Day 6 was written 13:00 – 13:20 to `LUW`, then `ID6235` at 15:05 — a 1 h 45
+hole where the airport wait belongs.** ⭐ **The checker named it; the row is in,
+carrying the Lion Air Group counter close at 14:35** *(the Betoambari finding,
+reused)*. **All six days verified.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
