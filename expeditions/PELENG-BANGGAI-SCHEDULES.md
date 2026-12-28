@@ -86,24 +86,59 @@ confuses it with a mainland place near Luwuk.
 
 # ⭐⭐ DAY 4 — SALAKAN → LUWUK
 
-## ⭐⭐ Staying in Salakan DELETES the 9-hour ferry
+## 🔴🔴 FIRST: SALAKAN HAS TWO PORTS AND THEY ALTERNATE WEEKLY
 
-🔴 **The Google route — Boniton → Banggai → Luwuk — was 9 hours at sea with a
-ZERO-MINUTE connection at Banggai** *(arrive 10:00, depart 10:00; and ASDP's own
-December release has Banggai departures at 08:00 and 19:00, not 10:00)*.
-⭐⭐ **From Salakan you go STRAIGHT to Luwuk in 2.5–4 hours. The whole Banggai
-leg disappears.**
+| | |
+|---|---|
+| ⭐ **`Pelabuhan Ferry Salakan`** | **IN TOWN.** **Wooden boats, private ships, Pelni — and the fast boats** |
+| 🔴 **`Pelabuhan ASDP Saiyong`** | **Desa Bongganan, Kec. Tinangkung — ~9 KM SOUTH of Salakan town.** **The roro port: big ships and vehicles** |
 
-| from Salakan | depart | arrive | |
-|---|---|---|---|
-| ⭐⭐ **Marina Express / Sadewa** *(fast boat)* | ⭐ **16:00** | ⭐⭐ **18:30** | **2 h 30 · ~Rp 100–150k** |
-| **KMP Dolosi** *(from Saiyong, Salakan)* | **15:00**, Sun–Fri | — | |
-| **KM Terra Sancta / KM Fungka** | **~15:00–16:00** | — | |
-| **ASDP ferry** | **19:00** *(Sun/Tue/Thu)* · **21:00** *(Fri)* | **~22:30** | **3.5–4 h · ~Rp 75k** |
+🔴🔴 **Dishub Bangkep: *"penggunaannya digilir — setiap minggu kedua pelabuhan
+(Salakan dan Saiyong) digunakan secara bergilir."*** **The two ports are used in
+ALTERNATE WEEKS.** ⭐⭐ **So "go to the port" is not an instruction. Ask at the
+hotel the night before which one is running your week — Saiyong is a 9 km drive
+you do not want to discover at 15:30.**
+
+⭐ **At the Luwuk end: `Pelabuhan Ferry Luwuk` / ASDP Luwuk, Jl. Tan Malaka,
+Karaton.**
+
+## ⭐⭐ THE CROSSING — every option found
+
+| | from | departs | crossing | fare |
+|---|---|---|---|---|
+| ⭐⭐ **Marina Express / Sadewa** *(fast boat)* | **Ferry Salakan, in town** | ⭐ **16:00** | ⭐⭐ **2 h 30** | **~Rp 100–150k** |
+| **KMP Dolosi** *(ASDP roro)* | 🔴 **SAIYONG** | **15:00**, Mon–Sat + Sun | **~4 h** | ⚠️ **~Rp 42k** *(3 yrs old)* |
+| **KMP Tanjung Api** *(ASDP roro)* | 🔴 **SAIYONG** | ⚠️ **return time not published** | **4–6 h** | **~Rp 75k** |
+| **ASDP ferry** *(general listing)* | **either** | **19:00** *(Sun/Tue/Thu)* · **21:00** *(Fri)* | **3.5–4 h** | **~Rp 75k** |
+| **KM Terra Sancta · KM Fungka** | **Ferry Salakan** | **~15:00–16:00** | — | — |
 
 🔴🔴 **THERE ARE NO MORNING SAILINGS FROM SALAKAN. Everything leaves between
-15:00 and 21:00** — **a point the sources state outright.** ⭐ **So Day 4 is a
-free morning and an afternoon crossing, and that is not a problem to fix.**
+15:00 and 21:00** — the sources say so outright.
+
+⚠️ **The crossing time is genuinely disputed: 2 h 30 (fast boat) · 3.5–4 h
+(ferry guides) · and ASDP's own December release implies 4–6 h on the
+Luwuk–Saiyong roro.** ⭐ **The fast boat is the only one anybody describes as
+quick, and it is the one this day is built on.**
+
+## ⭐ Staying in Salakan DELETES the 9-hour ferry
+
+🔴 **The Google route — Boniton → Banggai → Luwuk — was 9 hours at sea on a
+ZERO-MINUTE connection** *(arrive Banggai 10:00, depart 10:00; ASDP's own
+departures are 08:00 and 19:00)*. ⭐⭐ **From Salakan it is 2 h 30 – 4 h direct.**
+
+## ⭐⭐ HOW TO ACTUALLY BOOK IT
+
+**① The night before, at the hotel: which port is running this week — Salakan or
+Saiyong?**
+**② Target the 16:00 Marina Express from the in-town port. Be there by 15:00;
+local advice is 1–2 h early.**
+**③ Backstop: the ASDP roro that evening — but that may be the 9 km run to
+Saiyong.**
+**④ ⭐ `@asdp.luwuk` on Instagram is where ASDP Luwuk posts routine schedules.
+Check it, or ring ASDP Cabang Luwuk.**
+
+⚠️ **Nearly all of this data is 760+ days old except ASDP's December release.
+Treat the 16:00 as the plan and confirm it on the ground.**
 
 ## ⭐ THE DAY
 

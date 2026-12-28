@@ -25671,3 +25671,49 @@ Salakan schedule data found is 760+ days old — confirm the 16:00, with the ASD
 19:00 as backstop.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 351 — 🔴🔴 SALAKAN HAS TWO PORTS AND THEY ALTERNATE WEEKLY
+
+Zac: *"how to get from salakan to luwuk."*
+
+### 🔴🔴 The finding that would have caught him out
+
+| | |
+|---|---|
+| ⭐ **`Pelabuhan Ferry Salakan`** | **IN TOWN** — wooden boats, private ships, Pelni, the fast boats |
+| 🔴 **`Pelabuhan ASDP Saiyong`** | **Desa Bongganan, Kec. Tinangkung — ~9 KM SOUTH of town.** The roro port |
+
+🔴🔴 **Dishub Bangkep: *"penggunaannya digilir — setiap minggu kedua pelabuhan
+(Salakan dan Saiyong) digunakan secara bergilir."*** **ALTERNATE WEEKS.**
+⭐⭐ **"Go to the port" is not an instruction here — which one depends on the
+week, and Saiyong is a 9 km drive you do not want to discover at 15:30.**
+
+> **354. A town can have two ports that take turns.** ⭐ **Rule 318 said the port
+> is the planning variable; this is the version where the SAME destination
+> alternates between two of them week by week.** 🔴 **Ask which port is running,
+> not where the port is.**
+
+### ⭐ Every option found
+
+| | from | departs | crossing | fare |
+|---|---|---|---|---|
+| ⭐⭐ **Marina Express / Sadewa** | **Ferry Salakan, town** | ⭐ **16:00** | ⭐⭐ **2 h 30** | **~Rp 100–150k** |
+| **KMP Dolosi** | 🔴 **SAIYONG** | **15:00**, Mon–Sat + Sun | **~4 h** | ⚠️ **~Rp 42k**, 3 yrs old |
+| **KMP Tanjung Api** | 🔴 **SAIYONG** | ⚠️ **return not published** | **4–6 h** | **~Rp 75k** |
+| **ASDP ferry** | **either** | **19:00** *(Sun/Tue/Thu)* · **21:00** *(Fri)* | **3.5–4 h** | **~Rp 75k** |
+| **KM Terra Sancta · KM Fungka** | **Ferry Salakan** | **~15:00–16:00** | — | — |
+
+🔴 **No morning sailings from Salakan at all.** ⚠️ **And the crossing time is
+genuinely disputed — 2 h 30 fast boat · 3.5–4 h ferry guides · 4–6 h implied by
+ASDP's own December Luwuk–Saiyong release.** ⭐ **Only the fast boat is described
+as quick anywhere, and Day 4 is built on it.**
+
+⭐ **Practical: ① ask the hotel which port runs this week ② 16:00 Marina Express,
+be there 15:00 ③ ASDP roro that evening as backstop ④ `@asdp.luwuk` on Instagram
+is where ASDP Luwuk posts routine schedules.**
+
+⚠️ **Luwuk end: `Pelabuhan Ferry Luwuk` / ASDP Luwuk, Jl. Tan Malaka, Karaton.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
