@@ -27576,3 +27576,63 @@ the day so he sees it before standing at the trailhead.**
 
 **All six days verified. No row added, removed or re-scored. 181 at 15+ ·
 Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 387 — ⭐⭐ "ENOUGH TIME TO SIT IN THE POOL AND TALK" IS THE SPEC, AND IT CAPS THE HOURS
+
+Zac: *"akar darah [as Day 4's fallback]… i want to relax on mokokawa day piala and
+kamumu but not too much just enough time to sit in the pool of the waterfall and
+talk amongst being in the extreme relaxful natural beauty."*
+
+### 🔴🔴 PASS 386 OVERSHOT IN THE OTHER DIRECTION
+
+**Told to let him relax, the last pass pushed `Kamumu` to FOUR HOURS and
+`Laumarang` to FOUR TWENTY — filling to 17:00 with water time.** ⭐⭐ **"Not too
+much" is the cap he has now set, and it is a different instruction from "relax".**
+
+> **411. "Relax" sets the activity; "not too much" sets the size.** 🔴 **Rule 408
+> fixed pricing-by-score and immediately created pricing-by-available-daylight,
+> which is the same error with a friendlier face.** ⭐ **Both ignore the only real
+> question: how long is it good to be in THIS pool?**
+
+| | was | now |
+|---|---|---|
+| **`Kamumu`** | 🔴 **4 h** | ⭐ **2 h 30** |
+| **`Laumarang`** | 🔴 **4 h 20** | ⭐ **3 h** |
+| **`801`** | **3 h** | **2 h** |
+| ⭐ **`Mokokawa`** | **3 h** | ⭐ **3 h — kept** |
+| ⭐ **`Piala`** | **3 h** | ⭐ **3 h — kept, as he asked** |
+
+### ⭐⭐⭐ THE BIGGER CHANGE IS HOW THE TIME IS WRITTEN
+
+**The breakdowns read like a task list — *"90 work up the tiers · 70 swim the
+bottom pool · 10 dry."*** ⭐⭐ **Rewritten so the block IS the thing he asked
+for:**
+
+- ⭐⭐⭐ **`Mokokawa`: *120 SIT IN THE BOTTOM POOL AND TALK*, 50 up the tiers** *(was
+  90 climbing / 70 swimming — the climb was eating the pool)*
+- ⭐⭐⭐ **`Piala`: *130 SIT IN THE DEEP POOL AND TALK — take a float*** *(the 4 m
+  depth makes a float the enabling item, not a precaution)*
+- ⭐⭐⭐ **`Kamumu`: *90 SIT IN THE SHALLOW TIERS AND TALK* — *"relatif aman,
+  termasuk untuk anak-anak dan lansia"*, so you can just stay in them**
+- ⭐⭐ **`Laumarang`: *100 SIT IN THE POOL AND TALK — it is not deep, so you can
+  stand in it all afternoon***
+
+> **412. Write the minutes as what happens in them.** ⭐ **"Swim 70" and "sit in
+> the pool and talk 120" can be the same budget and are not the same day.** 🔴
+> **Four passes of breakdowns described tasks because the tasks were what the
+> SOURCES listed — and he never asked for a list of things to do.**
+
+### ⭐ DAY 4 GETS ITS FALLBACK BACK
+
+**`Akar Darah`, on his call that it is TONTOUAN — the dispute the file has carried
+unresolved.** ⭐ **Skip the Sangkolong climb, come down, do `Akar Darah`; Day 5
+then runs on `Piala` alone.** 🔴 **If it is Hanga-Hanga after all, Day 4 has no
+fallback and skipping the climb ends it at 13:30.**
+
+⭐ **Honest finish times now: Day 1 14:40 · Day 2 15:30 · Day 3 18:15 · Day 4
+17:00 · Day 5 17:00.** ⭐⭐ **Days 1 and 2 no longer reach 17:00 and should not —
+that was padding, and he has just said so.** **All six verified.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
