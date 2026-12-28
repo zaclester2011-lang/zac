@@ -26331,3 +26331,65 @@ Rp 1.2–1.8 m pp for 3D2N inclusive; operators advise an EVENING flight out.**
 📁 **`expeditions/LABENGKI-SOMBORI-DAYS.md` written.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 362 — ⭐ THE DAY BUDGET: TAKING YOUR TIME IN LUWUK MEANS A 22–23 DAY TRIP
+
+Zac: *"no just so i know if i can take my time in luwuk and relax."*
+
+⭐ **The Labengki answer was a cost, and he asked the right follow-up — what it
+leaves. So everything built was counted.**
+
+| | days |
+|---|---:|
+| **Arrive Kendari** | **1** |
+| ⭐⭐ **Labengki + Sombori** | **5** *(6 if Sombori needs two)* |
+| **Kendari → Muna** | **1** ⚠️ *never costed* |
+| ⭐ **Muna — Lohia, Masalili, Randano, Moko** | **4** |
+| 🔴 **Raha → Kadena** | **1** 🔴 *the missing day* |
+| ⭐ **Buton caves → Baubau** | **1** |
+| ⭐ **Baubau → Luwuk → Peleng** | **1** |
+| ⭐ **Peleng + Banggai Laut** | **3** |
+| ⭐ **Salakan → Luwuk** | **1** |
+| **Fly home** | **1** |
+| **EVERYTHING BUT LUWUK** | ⭐ **19** |
+
+| Luwuk days | **TRIP** |
+|---:|---:|
+| 1 | **20** |
+| 2 | **21** |
+| ⭐ 3 | ⭐ **22** |
+| ⭐⭐ 4 | ⭐⭐ **23** |
+
+🔴🔴 **So a slow Luwuk is a 22–23 day trip.**
+
+### ⭐ Where the slack is, if it has to come down
+
+🔴 **NOT Luwuk — he has said it is the part that interests him most, so it is
+the last thing to cut.**
+
+| | saves | costs |
+|---|---|---|
+| ⭐⭐ **Labengki/Sombori 5 → 4** | **1 day** | **Fold `Mauwang` into the Tobelo day** |
+| 🔴 **5 → 3** *(the sold package)* | **2 days** | 🔴🔴 **Loses `Tobelo` 17.5 AND `Mauwang` 17.5** |
+| ⭐ **Fold Raha → Kadena into the Moko evening** | **1 day** | ⚠️ **Moko ends 17:20 in Raha; a 2–3 h transfer after it is a dark drive** |
+| **Drop one Muna day** | **1 day** | **Randano is 3 h 30 on foot; Moko is six lakes** |
+
+> **374. Answer "how long is X" with "and therefore what is left."** ⭐ **He asked
+> the duration of one leg and what he actually needed was the budget.** 🔴 **A
+> figure for one block is only useful against the total, and nobody had ever
+> totalled this trip.**
+
+> **375. The part he names as most important sets the cut order, not the
+> schedule.** ⭐ **Luwuk has been the end-of-trip afterthought for 200 passes and
+> is now the last thing to lose. The cheapest day to find is Labengki/Sombori
+> 5 → 4; the most expensive is anything at 17+.**
+
+🔴 **Two unknowns could still move it: `Labengki → Sombori` by boat (unpublished;
+if Sombori needs two days the trip is 23–24) and `Raha → Kadena` (never
+measured; counted as a whole day here because nobody has checked).**
+
+📁 **`expeditions/TRIP-DAY-BUDGET.md` written.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
