@@ -119,20 +119,38 @@ Masama fatality, 17 Nov 2026.** ⭐ **No entry ticket; boat Rp 300–500k return
 | 🥾 **07:50 – 08:35** | **TREK IN — 30–45 min. Forest, rocks, small stream crossings** |
 | ⭐⭐ **08:35 – 11:35** | ⭐ **`AIR TERJUN MOKOKAWA` 16 — THREE HOURS** |
 | | **10 arrive · ⭐⭐ 90 WORK UP THE TIERS — a pool on *setiap tingkatannya* · ⭐ 70 SWIM THE BOTTOM POOL, the one sources call safe · 10 dry** |
-| ⭐⭐ **11:35 – 12:15** | 🥾 **WALK ON TO `UWE SANGKOLONG` — 30–50 min on foot from Mokokawa** |
-| ⭐⭐ **12:15 – 14:15** | ⭐ **`UWE SANGKOLONG` — TWO HOURS.** **A spring with NO river outflow, forming a pool in forest** ⚠️ **Colour unproven — nobody has written down what it looks like** |
+| ⭐⭐ **11:35 – 12:15** | 🥾 **CLIMB ON TO `UWE SANGKOLONG` — 30–50 min on foot.** 🔴🔴 **NOT A WALK: the trail is 50–60 DEGREES. Two-wheelers only reach Mokokawa; from there it is legs** |
+| ⭐⭐ **12:15 – 14:15** | ⭐ **`UWE SANGKOLONG` — TWO HOURS.** **A spring with NO river outflow, pooling deep in forest. The name means *"air sepotong"* — a piece of water. Reported discharge 600 LITRES PER SECOND** ⚠️ **Colour still unproven — six sources and not one describes it** |
 | | **⭐ 30 🍱 lunch · 80 swim the spring pool · 10 dry** |
-| 🥾 **14:15 – 14:55** | **WALK BACK to Mokokawa** |
+| 🥾 **14:15 – 14:55** | **BACK DOWN to Mokokawa** ⚠️ **50–60° descending, after a day in the water** |
 | 🥾 **14:55 – 15:40** | **TREK OUT** |
 | **15:40 – 16:30** | 🚗 **Back down the Tontouan road** |
 | **16:30 – 17:00** | 🚗 **To Luwuk** |
 
-⭐⭐⭐ **THIS IS THE BEST FULL DAY ON THE ARM, and it is the only one where the
-extra hours bought a PLACE instead of padding.** **`Uwe Sangkolong` is one of the
-four Luwuk waterfalls Beritabanggai lists that the catalogue never scored — a
-forest spring 30–50 minutes on foot beyond Mokokawa, Discovery ~8.** 🔴 **It is
-NOT in the index and gets no score here: its colour has never been described by
-anyone.**
+⭐⭐⭐ **THIS IS THE BEST FULL DAY ON THE ARM, and the only one where the extra
+hours bought a PLACE instead of padding.**
+
+## 🔴🔴 `UWE SANGKOLONG` — IT EXISTS, AND THEY ARE GOING TO DAM IT
+
+**Six independent local sources, not one listing:**
+
+| | |
+|---|---|
+| ⭐⭐ **Sangalu · PUPR Banggai** | 🔴🔴 **A Rp 46 BILLION CLEAN-WATER RESERVOIR for Luwuk, drawing on THREE SPRINGS — `Uwe Sangkolong`, `Bulakan` and `Lopon`. SCHEDULED FOR 2026** |
+| ⭐⭐ **Banggai Post** | ⭐ **DECEMBER 2025: a NATIONAL GEOGRAPHIC INDONESIA expedition** with DSLNG and Iguana Tompotika traced this spring in the Luwuk mountains |
+| ⭐⭐ **Luwuk Post** | 🔴 **The trail is 50–60 DEGREES** |
+| **Sangalu** | **30–50 min on foot; two-wheelers reach only Mokokawa** |
+| **Beritabanggai** | **No river outflow, deep in forest, forms a pool. *"Air sepotong"* — a piece of water** |
+| **Cakrawala Banggai** | **600 litres/second** ⚠️ *claimed, not a published measurement* |
+
+🔴🔴 **THE DAM IS THE POINT. It is *"a resort permitted but unbuilt"* at the scale
+of a municipal water supply — except the thing being built would consume the water
+itself. Scheduled 2026, and it is already December 2026, so it may be under way.**
+⭐ **CONFIRM BEFORE THE TREK — this is a 50–60° climb to find out.**
+
+⭐ **It is NOT in the index and gets no score: six sources and not one describes
+its colour.** ⭐⭐ **On everything else it reads like the DNA almost exactly — a
+steep climb, forest, no road, a spring pool nobody photographs.**
 
 ⭐ **Dry season is the RIGHT season — the trail crosses streams and is safer
 dry.** ⚠️ **Nobody records dry-season water volume.** ⭐⭐ **Go before the new road

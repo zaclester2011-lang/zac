@@ -27361,3 +27361,43 @@ it is a number being satisfied.**
 **All five touched days re-verified for gaps, overlaps and split tables.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 382 — 🔴 `UWE SANGKOLONG` EXISTS, AND THEY ARE GOING TO DAM IT
+
+Zac: *"it doesnt exist"* — of `Uwe Sangkolong`, added to Day 4 in pass 381.
+
+🔴 **He is wrong, and the standing instruction says to say so with the evidence.
+SIX independent local sources, not the one listing pass 370 had:**
+
+| | |
+|---|---|
+| ⭐⭐ **Sangalu · PUPR Banggai** | 🔴🔴 **A Rp 46 BILLION clean-water RESERVOIR for Luwuk drawing on THREE SPRINGS — `Uwe Sangkolong`, `Bulakan`, `Lopon`. SCHEDULED 2026** |
+| ⭐⭐ **Banggai Post** | ⭐ **Dec 2025: a NATIONAL GEOGRAPHIC INDONESIA expedition** with DSLNG and Iguana Tompotika traced it |
+| ⭐⭐ **Luwuk Post** | 🔴 **The trail is 50–60 DEGREES** |
+| **Sangalu** | **30–50 min on foot; two-wheelers reach only Mokokawa** |
+| **Beritabanggai** | **No river outflow, deep in forest, pools. *"Air sepotong"*** |
+| **Cakrawala Banggai** | **600 l/s** ⚠️ *claimed* |
+
+### ⭐⭐ BUT HE WAS RIGHT TO CHALLENGE IT — PASS 381 HAD IT WRONG TWICE
+
+🔴 **① I wrote *"walk on, 30–50 min"* as if it were a stroll. It is a 50–60°
+CLIMB.** 🔴🔴 **② The spring is scheduled to be DAMMED IN 2026 — and it is already
+December 2026, so it may be under way.** ⭐ **That is the Vumawimbi shape at
+municipal scale, except the thing being built consumes the water itself.**
+**Both are now on the day, with CONFIRM BEFORE THE TREK — it is a 50–60° climb to
+find out.**
+
+> **402. A flat denial from him is a research instruction, not a verdict.** ⭐
+> **"It doesn't exist" was wrong on the fact and right on the confidence: the
+> entry rested on ONE listing, and one search found six sources, a 50–60° trail
+> and a Rp 46 bn dam.** 🔴 **Pass 381 put it in a day plan on evidence that could
+> not carry a day plan. Research the thing he doubts BEFORE defending it.**
+
+⭐ **Still NOT in the index and still unscored: six sources and not one describes
+its colour.** ⭐⭐ **On everything else it reads like the DNA almost exactly — steep
+climb, forest, no road, a spring pool nobody photographs.** **Day 4 re-verified,
+07:00 → 17:00.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
