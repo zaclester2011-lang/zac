@@ -14,6 +14,52 @@ confirming the boat and guide first.**
 
 ---
 
+# ⭐⭐ THE LOOP — CONFIRMED, AND IT NEVER DOUBLES BACK
+
+**`LUWUK` → ✈ `MOROWALI` → 🚗 `Bungku` → 🚗 `Molore` → 🚤 **SOMBORI** → 🚤
+**LABENGKI** → 🚤 `Tanasa` → 🚗 `KENDARI` → ✈ home.**
+
+⭐ **One direction, no leg repeated, and the two boat crossings are the two legs
+nobody else strings together** *(Molore → Sombori 25 min · Sombori → Labengki
+~1 h)*.
+
+## ⭐⭐ WHY THE CHARTER IS CHEAPER THAN IT LOOKS — AND WHO TO ASK
+
+🔴 **Nobody sells this. Every operator sells Labengki+Sombori as a ROUND TRIP
+from Kendari, and you are asking for a one-way that ends 150 km from where it
+started.** ⭐⭐ **But pass 374 found who owns the boats: *"rata-rata kapal yang
+mengangkut wisatawan adalah milik warga LOKAL LABENGKI."***
+
+⭐⭐ **So charter from a LABENGKI operator, not a Kendari one — because the
+direction of your loop is the direction of their commute.**
+
+| | |
+|---|---|
+| **Their dead leg** | ⭐ **Labengki → Molore to meet you: ~1 h 25 empty** |
+| ⭐⭐ **Then every leg after that is them going HOME** | **Molore → Sombori → Labengki → Tanasa** |
+| 🔴 **A Kendari operator's version** | 🔴 **The whole length out AND the whole length back** |
+
+⭐ **Ask Labengki homestays and boat owners directly. A Kendari agency will quote
+you their problem, not yours.**
+
+## 🔴 THE WEAK LINK IS NOT THE BOAT. IT IS A 20-MINUTE CONNECTION IN PALU.
+
+**`IW1147` LUW 12:10 → PLW 13:25 · `IW1337` PLW 13:45 → MOH 14:45.**
+🔴 **Twenty minutes, once a day, with bags.** ⭐ **Both are `IW` — Wings Air, so
+one Lion Air Group ticket and you are protected if it's missed — but "protected"
+means rebooked TOMORROW, because there is one pair a day.**
+
+⭐⭐ **And note what the alternative actually does: `ID6235` LUW 15:05 → UPG
+16:15 · `JT996` UPG 17:15 → KDI 18:15 lands at KENDARI — your EXIT.** 🔴 **Flying
+that one doesn't make the trip quicker, it REVERSES the loop** — Labengki first,
+Sombori second, out through Maleo. **And Maleo's only way out is back through
+Palu, so the reversed loop puts the 20-minute connection on your flight HOME.**
+
+> ⭐ **The Palu route is the one that makes the loop work. Keep it, and build a
+> buffer day into the trip ahead of it — not into this block.**
+
+---
+
 # 🔴 MALEO → LABENGKI: THERE IS NO DIRECT ROUTE. SOMBORI *IS* THE WAY.
 
 **Nobody publishes a Molore → Labengki link, and every Labengki jetty is in

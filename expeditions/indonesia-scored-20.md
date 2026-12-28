@@ -27054,3 +27054,43 @@ no fresh water — *"warga setempat harus membawa air dari Pulau Labengki
 Besar"* — which is a fact about the homestays there.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 375 — ⭐⭐ THE LOOP IS CONFIRMED, AND THE CHARTER RUNS *WITH* THE OPERATORS' COMMUTE
+
+Zac: *"a continuous loop luwuk to morowali airport then to sombori. do the
+somboris then go to labengki. do the labengkis then go to kendari airport."*
+
+⭐⭐ **That is exactly what the six days already are, and it is the right shape:
+one direction, no leg repeated.**
+
+### ⭐⭐ THE CHARTER FINDING — PASS 374's FACT, TURNED AROUND
+
+🔴 **Nobody sells a one-way Morowali-in / Kendari-out boat.** ⭐⭐ **But the boats
+are owned by LABENGKI islanders — so his loop runs in the direction of their
+commute.** **Their only empty running is `Labengki → Molore`, ~1 h 25; after that
+every leg is them going home.** 🔴 **A Kendari operator would run the whole length
+twice.**
+
+> **391. A one-way charter is cheap when it ends where the boat lives.** ⭐ **Ask
+> who OWNS the vessel before pricing a leg nobody sells — a route with no product
+> can still be somebody's journey home.** 🔴 **Pass 374 found the ownership fact
+> and read it only as "there is no timetable." It is also a pricing fact.**
+
+### 🔴 THE WEAK LINK IS A 20-MINUTE CONNECTION, NOT THE BOAT
+
+**`IW1147` LUW 12:10 → PLW 13:25 · `IW1337` PLW 13:45 → MOH 14:45 — twenty
+minutes, once a day, with bags.** ⭐ **Both `IW`, so one Lion Air Group ticket and
+protected — but protected means rebooked TOMORROW.**
+
+⭐⭐ **And the alternative he pasted is not an alternative: `ID6235`/`JT996` lands
+at KENDARI, which is his EXIT.** 🔴 **Flying it reverses the loop — and since
+Maleo's only way out is back through Palu, the reversed version puts the
+20-minute connection on the flight HOME.**
+
+> **392. When two routings land at different airports, "which is quicker" is the
+> wrong question.** ⭐ **They are not two ways to the same place — they are two
+> DIRECTIONS, and the direction decides where the risky connection sits.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
