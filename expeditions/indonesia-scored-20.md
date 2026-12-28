@@ -26569,3 +26569,51 @@ it.**
 📁 **`expeditions/LUWUK-FOUR-DAYS.md` written.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 366 — ⭐⭐ THE ACTIVITY TABLE, AND IT FOUND A MISSING TREK
+
+Zac: *"make a table of how long each place takes on the activity. e.g climbing
+to the top and swimming in mokokawa same for piala and laumarang."*
+
+⭐ **Researched first rather than invented — pass 360's lesson applied without
+being asked.**
+
+| | at the water | the parts |
+|---|---:|---|
+| ⭐⭐ **`Mokokawa` 16** | **2 h 00** | **10 arrive · ⭐ 45 UP THE TIERS · ⭐ 40 swim the bottom pool · 25 lunch** |
+| ⭐ **`Piala` 12.5** | **1 h 30** | **10 · ⭐ 35 the steps · ⭐ 35 SWIM THE 4 M POOL · 10 dry** |
+| ⭐ **`Laumarang` 15** | **1 h 30** | **10 · ⭐⭐ 25 THE CAVE BESIDE THE FALL · 40 swim · 15 under the fall** |
+| ⭐ **`Kamumu` 13.5** | **2 h 20** | 🔴 **20 TREK IN · 10 · ⭐ 50 shallow tiers · 30 deeper pools · 10 · 20 TREK OUT** |
+| **`Uwe Molino`** | **1 h 05** | **10 down the steps · 45 swim · 10 back up** |
+| ⚠️ **`Air Terjun Mini`** | **45 min** | 🔴 **a placeholder — almost nothing is written about it** |
+| ⭐⭐ **`Pulo Dua` 15.5** | **5 h 00** | **⭐ 90 SNORKEL · 60 beach · ⭐⭐ 60 CLIMB THE HILL · 60 lunch · 30 last swim** |
+
+### 🔴 THE CORRECTION IT FOUND
+
+🔴 **`Kamumu` has a 15–20 MINUTE TREK EACH WAY from the car park, ~1 km, and
+pass 365's Day 19 had none.** ⭐ **Day 19 rebuilt: 09:30 → 13:10, not 12:30.
+Still the short day, still an afternoon free.**
+
+> **381. Asking what you DO at a place finds the walk you forgot to get there.**
+> ⭐ **Four passes costed Kamumu as a drive and a waterfall. Breaking the
+> activity into parts surfaced a 40-minute round trip nobody had asked about.**
+
+### ⭐ What the research actually turned up
+
+| | |
+|---|---|
+| ⭐⭐ **`Mokokawa`** | ***"Kolam di SETIAP TINGKATANNYA"* — a pool on every tier; the bottom one *"aman untuk berenang."*** 🔴 **Height disputed 50/30/10 m. *"Belum memenuhi kriteria 3A"* — undeveloped** |
+| ⭐⭐ **`Piala`** | 🔴 ***"Di beberapa titik kedalamannya mencapai 4 METER"*** — **take a float.** **Most visitors play on the steps rather than swim** |
+| ⭐⭐ **`Laumarang`** | ⭐ **A CAVE MOUTH right beside the fall — go in and shoot the waterfall framed by it.** ⚠️ **The pool is NOT deep** |
+| ⭐⭐ **`Kamumu`** | ***"Tiap undakan batu membentuk kolam DANGKAL yang relatif aman, termasuk untuk anak-anak dan lansia."*** **Pine forest. Car park, toilets, warung, Rp 5,000** |
+
+### 🔴 THE CLIMBS — and there is really only one
+
+⭐⭐ **`Pulo Dua`'s hilltop panorama is the ONLY climb any source describes.**
+⚠️ **`Piala` gets *"adventurous visitors can try climbing the cliffs"* with NO
+route given.** 🔴 **`Mokokawa` is tiered so you can move up it, but nobody
+describes going to the top — treat that as unknown until he is standing there.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

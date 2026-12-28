@@ -14,6 +14,113 @@
 
 ---
 
+# ⭐⭐ WHAT YOU ACTUALLY DO, AND HOW LONG IT TAKES
+
+**The activity itself, broken into parts. Drives excluded.**
+
+## ⭐⭐ `AIR TERJUN MOKOKAWA` 16 — **2 h at the water** *(+ 30–45 min trek each way)*
+
+⭐ ***"Airnya mengalir menuruni serangkaian batu alam berundak, membentuk kolam
+di SETIAP TINGKATANNYA"*** — **pools on every tier.**
+
+| | |
+|---|---|
+| **10 min** | **Arrive, bags down, first look** |
+| ⭐⭐ **45 min** | ⭐ **WORK UP THE TIERS, pool to pool.** **Soak, sit, move up** |
+| ⭐⭐ **40 min** | ⭐ **SWIM THE BOTTOM POOL** — ***"kolam di bagian dasar AMAN untuk berenang"*** |
+| **25 min** | 🍱 **Lunch and dry off** |
+
+🔴 **No source describes a route to the TOP.** **The terraces imply you move up
+them; nobody writes down a climb. Treat the top as unknown until you see it.**
+🔴 **Height disputed 50 m / 30 m / 10 m.** ⚠️ ***"Belum memenuhi kriteria 3A"* —
+it does not yet meet accessibility, attraction or amenity standards. Undeveloped.**
+
+## ⭐⭐ `AIR TERJUN PIALA` 12.5 — **1 h 30** *(+ 10 min trek each way)*
+
+⭐ **Stepped — *"menyerupai tangga"* — terraced, spring-fed from the forest.**
+
+| | |
+|---|---|
+| **10 min** | **Arrive, pay Rp 15,000** |
+| ⭐ **35 min** | ⭐ **THE STEPS.** **Most visitors play on the undakan rather than swim** |
+| ⭐⭐ **35 min** | ⭐ **SWIM THE DEEP POOL** 🔴 ***"di beberapa titik kedalamannya mencapai 4 METER"*** — **take a float if anyone is unsure** |
+| **10 min** | **Dry, photos** |
+
+⚠️ ***"Adventurous visitors can try climbing the cliffs around the falls"*** —
+🔴 **no specific route to the upper tiers is described anywhere. Unverified.**
+🔴 **After heavy rain in the hills, do not swim near the fall — the current is
+stronger.**
+
+## ⭐⭐ `AIR TERJUN LAUMARANG` 15 — **1 h 30** *(+ uphill forest walk)*
+
+**~30 m high, ~20 m wide** *(one source says 20 m)*.
+
+| | |
+|---|---|
+| **10 min** | **Arrive** |
+| ⭐⭐ **25 min** | ⭐ **THE CAVE.** **A cave mouth sits RIGHT BESIDE the fall — go in and shoot the waterfall framed by the mouth from inside** |
+| ⭐ **40 min** | **SWIM.** ⚠️ **The pool is NOT very deep** |
+| **15 min** | **Sit under the fall, dry off** |
+
+## ⭐ `AIR TERJUN KAMUMU` 13.5 — **1 h 40** 🔴 *(+ 15–20 min trek EACH WAY — this was missing)*
+
+⭐⭐ **Tiered, and the gentlest water on the arm: *"tiap undakan batu membentuk
+kolam DANGKAL yang relatif aman, termasuk untuk anak-anak dan lansia."***
+
+| | |
+|---|---|
+| ⭐ **20 min** | 🥾 **Trek in from the car park — mostly gentle, ~1 km, slippery when wet** |
+| **10 min** | **Arrive, pay Rp 5,000** *(the village uses it for path upkeep)* |
+| ⭐⭐ **50 min** | ⭐ **THE SHALLOW TIERS — soak and move up.** **Safe for everyone** |
+| ⭐ **30 min** | **Swim the deeper pools** ⚠️ **depths vary and the current can be strong** |
+| **10 min** | **Dry off** |
+| ⭐ **20 min** | 🥾 **Trek out** |
+
+⭐ **Pine forest — *"oase sejuk di hutan pinus."* Car park, public toilets, a
+small warung.**
+
+## ⭐ `UWE MOLINO` ~12 — **1 h** *(+ 300 m of steps down and back)*
+
+| | |
+|---|---|
+| **10 min** | 🥾 **~300 m DOWN the steps from the sign at the top of the village** |
+| ⭐ **45 min** | **Swim the pools between the rocks.** ***"Tidak terlalu dalam sehingga aman"*** |
+| **10 min** | 🥾 **Back up the steps** |
+
+⭐ **Free, and nothing sold — bring food and water.**
+
+## ⚠️ `AIR TERJUN MINI` ~11 — **45 min**
+
+🔴 **Almost nothing is written about it beyond "the closest waterfall to the
+centre of Luwuk" and ~2 km out.** ⭐ **45 minutes is a placeholder: see it, swim
+if it looks right, move on.** ⚠️ **It may be `Uwe Molino` under another name.**
+
+## ⭐⭐ `PULO DUA` 15.5 — **5 h on the island**
+
+| | |
+|---|---|
+| ⭐⭐ **90 min** | ⭐ **SNORKEL THE REEF** — ***"cocok untuk Diving, Snorkling, Memancing"*** |
+| ⭐ **60 min** | **Swim and the white-sand beach** |
+| ⭐⭐ **60 min** | ⭐ **CLIMB THE HILL — *"menikmati panorama alam dari puncak perbukitan."*** **The one real climb in your seven** |
+| **60 min** | 🍱 **Lunch, shade** |
+| **30 min** | **Second swim before the boat** |
+
+⭐ **No entry ticket. Boat Rp 300,000–500,000 return, shareable.**
+
+---
+
+# 🔴 THE TWO REAL CLIMBS, AND NEITHER IS WHERE YOU'D EXPECT
+
+| | |
+|---|---|
+| ⭐⭐ **`Pulo Dua`** | ⭐ **The hilltop panorama — the only climb anybody has written down** |
+| ⚠️ **`Piala`** | **"Climbing the cliffs around the falls" is mentioned, with NO route described** |
+| 🔴 **`Mokokawa`** | 🔴 **Tiered, so you can move up it — but no source describes going to the top** |
+
+⭐ **Everything else is horizontal: steps down, a trek in, and water.**
+
+---
+
 # ⭐ DAY 17 — THE TONTOUAN ROAD
 
 **One road out of town, three stops on it, finishing with the 16.**
@@ -75,10 +182,12 @@ pengunjung"* — still natural, little known, few visitors.**
 | | |
 |---|---|
 | ⭐⭐ **09:30** | **Up late. Leave the hotel** |
-| **09:30 – 10:10** | 🚗 **To Desa Kamumu, Luwuk Utara** *(26 km)* |
-| ⭐ **10:10 – 11:50** | ⭐ **`AIR TERJUN KAMUMU` 13.5 — 1 H 40.** **Parking in the village, good enough for a car** |
-| **11:50 – 12:30** | 🚗 **Back to Luwuk** |
-| ⭐⭐ **12:30 onward** | ⭐ **NOTHING. The afternoon is yours** |
+| **09:30 – 10:10** | 🚗 **To Desa Kamumu, Luwuk Utara** *(26.5 km, ~40 min)* |
+| 🔴 **10:10 – 10:30** | 🥾 **TREK IN — 15–20 min, ~1 km.** **Mostly gentle, slippery when wet** ⭐ **This was missing from the first draft** |
+| ⭐ **10:30 – 12:10** | ⭐ **`AIR TERJUN KAMUMU` 13.5 — 1 H 40.** **Shallow tiered pools, safe for everyone. Rp 5,000** |
+| **12:10 – 12:30** | 🥾 **Trek out** |
+| **12:30 – 13:10** | 🚗 **Back to Luwuk** |
+| ⭐⭐ **13:10 onward** | ⭐ **NOTHING. The afternoon is yours** |
 
 ⚠️ **`Kamumu`'s 13.5 may be too LOW — the crowd evidence says quiet and the
 score was never read against it.** ⭐ **Expect better than the number.**
