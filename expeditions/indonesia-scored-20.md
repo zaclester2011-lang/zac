@@ -26617,3 +26617,68 @@ route given.** 🔴 **`Mokokawa` is tiered so you can move up it, but nobody
 describes going to the top — treat that as unknown until he is standing there.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 367 — ⭐ HIS RESTRUCTURE. THE ROAD IS RIGHT, THE CLOCK REFUSES ONE PART.
+
+Zac: *"i dont want mini instead i want 801 akar darah on one day with laumarang.
+kamumu and uwe molino on the way back. then one day for mokokawa and one day for
+piala and pulo dua in the middle."*
+
+### ⭐⭐ HE IS RIGHT ABOUT THE ROAD
+
+⭐ **`Kamumu` IS on the Balantak road.** **The Luwuk–Balantak axis runs on the
+Jalan Trans Sulawesi through Luwuk Utara and Kamumu sits on it, ~30 km out;
+Balantak is 80–185 km further.** ⭐ **And `Uwe Molino` is on the Tontouan road,
+so it drops onto the Mokokawa return exactly as he said.**
+
+### 🔴🔴 BUT `KAMUMU` ON THE PULO DUA RETURN DOES NOT FIT
+
+| | |
+|---|---|
+| **Pulo Dua day** | **06:00 → 18:00. Already twelve hours** |
+| **`Kamumu` needs** | 🔴 **20 trek in · 1 h+ · 20 trek out = 1 h 40 minimum** |
+| 🔴 **Bolted on** | 🔴🔴 **Arrive ~16:30, trek in 16:50, trekking OUT IN THE DARK — sunset ~17:45** |
+
+⭐⭐ **Three ways round, recorded: ① `Kamumu` on the way OUT, costing two hours of
+the island · ⭐ ② its own short morning, a fifth Luwuk day · ③ drop it.**
+
+⭐ **My call is ②: `Kamumu` is the one place with shallow tiered pools *"relatif
+aman, termasuk untuk anak-anak dan lansia"*, in pine forest, with a warung and
+toilets. Squeezing it onto a twelve-hour island run wastes exactly what it is
+good for.**
+
+> **382. A stop can be on the route and still not fit.** ⭐ **"On the way back"
+> is a geography claim and it was correct; the obstacle is that the day it
+> attaches to is already twelve hours long.** 🔴 **Check the clock of the HOST
+> day before accepting a stop onto it, not just the map.**
+
+### ⭐ The four days
+
+| | | |
+|---|---|---|
+| **17** | **`801` + `Akar Darah` + `Laumarang`** | **08:00 → 14:30** |
+| **18** | ⭐⭐ **`PULO DUA`** | **06:00 → 18:00** |
+| **19** | ⭐⭐ **`MOKOKAWA` + `Uwe Molino` on the return** | **08:00 → 14:30** |
+| **20** | ⭐ **`PIALA`, early** | **07:30 → 11:20** |
+
+⭐ **`Piala` given 2 H 30 rather than 1 h 30 — with its own day there is no reason
+to rush it, and the 4-metre pool is worth a long session.** ⭐⭐ **The early start
+is the point: `Piala` is the busy one.**
+
+### 🔴 DAY 17 IS THE RISKY ONE
+
+🔴 **TWO OF ITS THREE STOPS HAVE AN UNPROVEN WATER GATE.** **Nothing anywhere
+describes a pool, swimming or a height at `801` or `Akar Darah`.** ⭐
+**`Laumarang` is the only one he knows he can swim in, and the only one with a
+score.** 🔴 **If the other two are look-only, Day 17 is 1 h 30 in the water
+against four hours of driving.** ⚠️ **Upside: `Akar Darah` is reportedly walkable
+from Hanga-Hanga in 1–2 h on a dirt track — it is genuinely in the forest.**
+
+⚠️ **`Akar Darah`'s location is still disputed — Tontouan per the travel press,
+Hanga-Hanga per Google and Evendo. Both are 25–45 min from Luwuk, so the day
+works either way; only the driving order changes.**
+
+**`Air Terjun Mini` dropped on his instruction. No row added, removed or
+re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
