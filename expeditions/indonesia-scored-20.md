@@ -27276,3 +27276,43 @@ carrying the Lion Air Group counter close at 14:35** *(the Betoambari finding,
 reused)*. **All six days verified.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 380 — 🔴 THE LUWUK DURATIONS WERE MINE, NOT RESEARCHED — AND THEY RAN BACKWARDS TO THE SCORES
+
+Zac: *"are these exactly how long we need for each."* 🔴 **No, and the audit is
+worse than "approximate": the allocation was INVERTED against the scores.**
+
+| | was | now | |
+|---|---|---|---|
+| ⭐⭐ **`Mokokawa` 16** | **2 h** | ⭐ **3 h** | 🔴 **The highest score on the arm had the second-SHORTEST slot** |
+| 🔴 **`Piala` 12.5** | **2 h 30** | **1 h 30** | 🔴 **The lowest score had the second-LONGEST** |
+| **`Laumarang` 15** | **1 h 30** | **2 h** | ⭐ **The only confirmed swim of its day** |
+| 🔴 **`801` + `Akar Darah`** | **2 h** | **1 h 30** | 🔴🔴 **Two hours for two places the file itself calls *"Blind"*** |
+
+⭐⭐ **ONE duration on the whole arm rests on anything real: `Pulo Dua`'s five
+hours — and it is not a judgement about Pulo Dua. Arrive 09:30, leave 14:30 to
+beat the dark. The DRIVE set it.** **Every other figure is my allocation dressed
+in a minute-by-minute breakdown, which is exactly the thing CLAUDE.md warns about:
+*"a judgement wearing a decimal point."***
+
+> **398. A minute-by-minute breakdown looks like evidence and is usually
+> arithmetic.** 🔴 **"25 cave · 40 swim · 15 under the fall" reads as researched
+> and was a 90-minute guess divided into three.** ⭐ **Say which durations come
+> from a source and which are allocations — and if none do, say that.**
+
+> **399. Check the time budget against the scores before presenting it.** 🔴
+> **Piala at 12.5 held 2 h 30 while Mokokawa at 16 held 2 h, across five passes
+> and three rewrites of the day, and nobody compared the two columns.** ⭐ **The
+> audit is one sort and it catches an inversion no gap-check can see.**
+
+⭐ **Day 1 still ends 14:30 · Day 4 now 14:40 · Day 5 now 10:20** *(which
+strengthens the pass-379 case for moving Piala onto the flying day)*. **All six
+days re-verified.**
+
+🔴 **The real fix is not re-balancing guesses: ask the driver or a local operator
+how long people actually spend at each, and whether `801` and `Akar Darah` can be
+entered at all.** ⭐ **Recorded in the file as the standing instruction.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
