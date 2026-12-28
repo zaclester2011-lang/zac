@@ -36,11 +36,11 @@ instead of 11:20.**
 
 | | | |
 |---|---|---|
-| **1** | ⭐ **`Laumarang` 15 · `801` · `Akar Darah`** | **08:00 → 14:30** |
-| **2** | ⭐ **`Kamumu` 13.5**, ⭐ **`Uwe Molino` on the way back** | **08:30 → 13:30** |
+| **1** | ⭐ **`Laumarang` 15 · `801` · `Akar Darah`** | **08:00 → 17:00** 🔴 *padded* |
+| **2** | ⭐ **`Kamumu` 13.5**, ⭐ **`Uwe Molino` on the way back** | **08:30 → 17:00** ⭐ *honest* |
 | **3** | ⭐⭐ **`PULO DUA` 15.5** | **06:00 → 18:00** |
-| **4** | ⭐⭐ **`MOKOKAWA` 16** | **08:00 → 14:40** |
-| **5** | ⭐ **`PIALA` 12.5**, early | **07:30 → 10:20** |
+| **4** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** ⭐⭐ *gained a place* |
+| 🔴 **5** | ⭐ **`PIALA` 12.5**, early | **07:30 → 10:20** 🔴 *cannot fill a day* |
 | ⭐ **6** | ⭐ **LUWUK → KENDARI** | **13:00 → 18:15** ⭐ *morning free* |
 
 ---
@@ -51,18 +51,19 @@ instead of 11:20.**
 |---|---|
 | **08:00 – 08:30** | 🚗 **To `LAUMARANG`** *(Hanga-Hanga, Bukit Mambual)* |
 | 🥾 **08:30 – 08:45** | **Uphill forest walk** ⚠️ **slippery when wet** |
-| ⭐⭐ **08:45 – 10:45** | ⭐ **`AIR TERJUN LAUMARANG` 15 — TWO HOURS** ⭐ *(was 1 h 30 — it is the only confirmed swim of the three)* |
-| | **10 arrive · ⭐⭐ 35 THE CAVE beside the fall — shoot the waterfall framed by the mouth · 55 swim, the pool is NOT deep · 20 sit under the 30 m fall** |
-| **10:45 – 11:00** | 🥾 **Back down** |
-| **11:00 – 11:45** | 🚗 **To `AIR TERJUN 801`** *(Tontouan road — ⭐ SOUTH at the Mokokawa junction)* |
-| ⚠️ **11:45 – 12:30** | **`801` — 45 MIN, as a STOP not a destination.** 🔴 **Nothing written about a pool, swimming or height. An hour was invented for a place with no evidence** |
-| **12:30 – 13:00** | 🚗 **To `AKAR DARAH`** 🔴 **Tontouan or Hanga-Hanga — sources disagree. Ask the driver** |
-| ⚠️ **13:00 – 13:45** | **`AKAR DARAH` — 45 MIN.** 🔴 **Also no swimming information** ⭐ **Reportedly walkable from Hanga-Hanga in 1–2 h on a dirt track, so it is genuinely in forest** |
-| **13:45 – 14:30** | 🚗 **To Luwuk** |
+| ⭐⭐ **08:45 – 11:45** | ⭐ **`AIR TERJUN LAUMARANG` 15 — THREE HOURS** |
+| | **10 arrive · ⭐⭐ 50 THE CAVE beside the fall — shoot the waterfall framed by the mouth · 80 swim, the pool is NOT deep · 30 sit under the 30 m fall · 10 dry** |
+| **11:45 – 12:00** | 🥾 **Back down** |
+| **12:00 – 12:45** | 🚗 **To `AIR TERJUN 801`** *(Tontouan road — ⭐ SOUTH at the Mokokawa junction)* |
+| 🔴 **12:45 – 14:30** | **`801` — 1 H 45.** 🔴🔴 **A FULL DAY FORCED THIS. The file's own word for 801 is *"Blind"* — no pool, no swim, no height recorded** |
+| **14:30 – 15:00** | 🚗 **To `AKAR DARAH`** 🔴 **Tontouan or Hanga-Hanga — sources disagree. Ask the driver** |
+| 🔴 **15:00 – 16:15** | **`AKAR DARAH` — 1 H 15.** 🔴 **Also blind** ⭐ **Reportedly walkable from Hanga-Hanga in 1–2 h on a dirt track — ⭐⭐ WALK IT IN if the driver can meet you, and the day earns itself instead of being padded** |
+| **16:15 – 17:00** | 🚗 **To Luwuk** |
 
-⭐ **Laumarang first deliberately — it is the only one of the three you KNOW you
-can swim in, so if 801 and Akar Darah are look-only you have already had the
-day.**
+🔴🔴 **READ THIS BEFORE BOOKING DAY 1: `801` and `Akar Darah` now carry THREE
+HOURS between them and nothing is known about either.** ⭐ **Laumarang is first
+deliberately — it is the only confirmed swim of the three, so if the other two are
+roadside viewpoints you have already had the day and you come home early.**
 
 ---
 
@@ -72,23 +73,24 @@ day.**
 |---|---|
 | **08:30 – 09:10** | 🚗 **To Desa Kamumu, Luwuk Utara** *(26–30 km, Jalan Trans Sulawesi)* |
 | 🥾 **09:10 – 09:30** | **TREK IN — 15–20 min, ~1 km. Mostly gentle** |
-| ⭐⭐ **09:30 – 11:10** | ⭐ **`AIR TERJUN KAMUMU` 13.5 — 1 H 40.** **Rp 5,000** |
-| | **10 arrive · ⭐⭐ 50 THE SHALLOW TIERS — *"relatif aman, termasuk untuk anak-anak dan lansia"* · 30 the deeper pools ⚠️ depths vary, current can be strong · 10 dry** |
-| **11:10 – 11:30** | 🥾 **Trek out** |
-| **11:30 – 12:10** | 🚗 **Back toward Luwuk** |
-| ⭐ **12:10 – 12:20** | 🥾 **~300 m DOWN THE STEPS to `UWE MOLINO`** |
-| ⭐ **12:20 – 13:05** | **`UWE MOLINO` — 45 min. Pools between the rocks. Free, nothing sold** |
-| **13:05 – 13:15** | 🥾 **Back up** |
-| **13:15 – 13:30** | 🚗 **To Luwuk** ⭐ **Afternoon free** |
+| ⭐⭐ **09:30 – 13:30** | ⭐ **`AIR TERJUN KAMUMU` 13.5 — FOUR HOURS.** **Rp 5,000** |
+| | **10 arrive · ⭐⭐ 110 THE SHALLOW TIERS — *"relatif aman, termasuk untuk anak-anak dan lansia"* · 70 the deeper pools ⚠️ depths vary, current can be strong · ⭐ 50 🍱 LUNCH at the warung in the pine forest · 10 dry** |
+| **13:30 – 13:50** | 🥾 **Trek out** |
+| **13:50 – 14:30** | 🚗 **Back toward Luwuk** |
+| ⭐ **14:30 – 14:40** | 🥾 **~300 m DOWN THE STEPS to `UWE MOLINO`** |
+| ⭐⭐ **14:40 – 16:40** | **`UWE MOLINO` — TWO HOURS. Pools between the rocks. Free, nothing sold** |
+| **16:40 – 16:50** | 🥾 **Back up** |
+| **16:50 – 17:00** | 🚗 **To Luwuk** |
 
-⚠️ **One thing I could not verify: `Uwe Molino` is on the TONTOUAN road and
-`Kamumu` is north on the Trans Sulawesi.** ⭐ **You said it is on the way back
-and your road calls have been right every time — so it is built that way.** 🔴
-**If the two roads do not meet, Uwe Molino moves to the Mokokawa day, which is
-the same road for certain.**
+⭐⭐ **This is the one that takes a full day HONESTLY. Kamumu is the gentlest
+water on the arm — shallow tiers rated safe for children, a pine forest, a car
+park, toilets and a warung. Four hours there is a long relaxed morning, not
+padding.**
 
-⭐ **Pine forest, car park, public toilets, a small warung. The gentlest water on
-the arm and the right day to take slowly.**
+⚠️ **Still unverified: `Uwe Molino` is on the TONTOUAN road and `Kamumu` is north
+on the Trans Sulawesi.** ⭐ **You said it is on the way back and your road calls
+have been right every time.** 🔴 **If the roads do not meet, Uwe Molino moves to
+the Mokokawa day.**
 
 ---
 
@@ -109,17 +111,28 @@ Masama fatality, 17 Nov 2026.** ⭐ **No entry ticket; boat Rp 300–500k return
 
 ---
 
-# ⭐⭐ DAY 4 — MOKOKAWA
+# ⭐⭐ DAY 4 — MOKOKAWA, AND ⭐ `UWE SANGKOLONG` 40 MINUTES BEYOND IT
 
 | | |
 |---|---|
-| **08:00 – 08:50** | 🚗 **The Tontouan road** *(~50 min, unsealed, ⭐ NORTH at the junction)* |
-| 🥾 **08:50 – 09:35** | **TREK IN — 30–45 min. Forest, rocks, small stream crossings** |
-| ⭐⭐ **09:35 – 12:35** | ⭐ **`AIR TERJUN MOKOKAWA` 16 — THREE HOURS** ⭐⭐ *(was 2 h — it is the BEST thing on the arm and had the second-shortest slot)* |
-| | **10 arrive · ⭐⭐ 80 WORK UP THE TIERS — a pool on *setiap tingkatannya*, and that is open-ended by nature · ⭐ 55 SWIM THE BOTTOM POOL, the one sources call safe · 35 🍱 lunch** |
-| 🥾 **12:35 – 13:20** | **TREK OUT** |
-| **13:20 – 14:10** | 🚗 **Back down the Tontouan road** |
-| **14:10 – 14:40** | 🚗 **To Luwuk** |
+| **07:00 – 07:50** | 🚗 **The Tontouan road** *(~50 min, unsealed, ⭐ NORTH at the junction)* |
+| 🥾 **07:50 – 08:35** | **TREK IN — 30–45 min. Forest, rocks, small stream crossings** |
+| ⭐⭐ **08:35 – 11:35** | ⭐ **`AIR TERJUN MOKOKAWA` 16 — THREE HOURS** |
+| | **10 arrive · ⭐⭐ 90 WORK UP THE TIERS — a pool on *setiap tingkatannya* · ⭐ 70 SWIM THE BOTTOM POOL, the one sources call safe · 10 dry** |
+| ⭐⭐ **11:35 – 12:15** | 🥾 **WALK ON TO `UWE SANGKOLONG` — 30–50 min on foot from Mokokawa** |
+| ⭐⭐ **12:15 – 14:15** | ⭐ **`UWE SANGKOLONG` — TWO HOURS.** **A spring with NO river outflow, forming a pool in forest** ⚠️ **Colour unproven — nobody has written down what it looks like** |
+| | **⭐ 30 🍱 lunch · 80 swim the spring pool · 10 dry** |
+| 🥾 **14:15 – 14:55** | **WALK BACK to Mokokawa** |
+| 🥾 **14:55 – 15:40** | **TREK OUT** |
+| **15:40 – 16:30** | 🚗 **Back down the Tontouan road** |
+| **16:30 – 17:00** | 🚗 **To Luwuk** |
+
+⭐⭐⭐ **THIS IS THE BEST FULL DAY ON THE ARM, and it is the only one where the
+extra hours bought a PLACE instead of padding.** **`Uwe Sangkolong` is one of the
+four Luwuk waterfalls Beritabanggai lists that the catalogue never scored — a
+forest spring 30–50 minutes on foot beyond Mokokawa, Discovery ~8.** 🔴 **It is
+NOT in the index and gets no score here: its colour has never been described by
+anyone.**
 
 ⭐ **Dry season is the RIGHT season — the trail crosses streams and is safer
 dry.** ⚠️ **Nobody records dry-season water volume.** ⭐⭐ **Go before the new road
@@ -127,18 +140,42 @@ opens: Rp 6.9 bn rebuild under way, the Governor says 10–15 min approach.**
 
 ---
 
-# ⭐ DAY 5 — PIALA, EARLY
+# 🔴🔴 DAY 5 — PIALA CANNOT BE A FULL DAY
+
+**Everything else stretched. ⭐ Day 2 honestly, Day 4 by gaining a place, Day 1 by
+padding two blind falls. 🔴 PIALA CANNOT, and here is the arithmetic:**
+
+| | |
+|---|---|
+| **Drive from Luwuk** | **30 min — it is 8.7 km away** |
+| **Trek in** | **10 minutes** |
+| **What is there** | **One deep pool *(4 m in places)* and steps,** ***"menyerupai tangga"*** |
+| 🔴 **To end at 17:00 from an 07:30 start** | 🔴🔴 **SEVEN HOURS AND FIFTY MINUTES IN ONE POOL** |
+
+🔴 **It is the LOWEST score on the arm at 12.5, it is the BUSIEST — weekends draw
+domestic and foreign visitors and it has had celebrities and ministers — and it is
+thirty minutes from your hotel.** ⭐⭐ **A full day there is not a plan, it is a
+number being satisfied.**
+
+## ⭐⭐ THE THREE WAYS OUT — pick one
+
+| | |
+|---|---|
+| ⭐⭐ **① Move Piala to DAY 6's morning and delete Day 5** | **07:30 out, hotel 11:20, airport 13:00.** ⭐ **Frees a whole day.** 🔴 **Costs your entire flight margin — a missed `ID6235` costs a Labengki day** |
+| ⭐ **② Day 5 = Piala + whichever blind fall Day 1 sheds** | **Piala 2 h 30 + `801` 2 h, both on the Hanga-Hanga/Tontouan roads.** ⭐ **Ends ~14:30 — still not 17:00, but it un-pads Day 1** |
+| ⭐ **③ Keep Day 5 as a HALF day** | **07:30 → 10:20, afternoon free in Luwuk.** ⭐ **The only option that does not pretend** |
+
+⭐ **Current state below is option ③. Say the word and I will build ① or ②.**
 
 | | |
 |---|---|
 | ⭐ **07:30 – 08:00** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* |
 | 🥾 **08:00 – 08:10** | **Trek in — 10 min** |
-| ⭐⭐ **08:10 – 09:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — 1 H 30** 🔴 *(was 2 h 30 — the LOWEST score on the arm had the second-longest slot)* |
+| ⭐⭐ **08:10 – 09:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — 1 H 30** |
 | | **10 arrive, Rp 15,000 · ⭐ 30 THE STEPS, *"menyerupai tangga"* · ⭐⭐ 40 SWIM THE DEEP POOL 🔴 4 METRES in places — take a float · 10 dry** |
 | **09:40 – 10:20** | 🥾 🚗 **Out and back to Luwuk** |
 
-⭐⭐ **The early start IS the plan: `Piala` is the busy one — weekends bring
-domestic and foreign visitors, and it has drawn celebrities and ministers.**
+⭐⭐ **The early start IS the plan: `Piala` is the busy one.**
 🔴 **After heavy rain in the hills, do not swim near the fall.**
 
 ---
