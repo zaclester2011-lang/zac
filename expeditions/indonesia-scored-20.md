@@ -26393,3 +26393,59 @@ measured; counted as a whole day here because nobody has checked).**
 📁 **`expeditions/TRIP-DAY-BUDGET.md` written.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 363 — ⭐⭐ HIS ANCHOR: DAY 16 DONE, LUWUK STARTS 17. YES, IT CAN BE SLOW.
+
+Zac: *"im on day 16 and first luwuk day is 17."*
+
+🔴 **Pass 362 put everything-before-Luwuk at 18 days. His build does it in 16.**
+⭐ **He is TWO DAYS LEANER than my tally — my budget was padding something he has
+already solved** *(likeliest: `Raha → Kadena` folded in, `Kendari → Muna`
+absorbed)*. ⭐ **Worth asking which, so the budget stops being mine.**
+
+> **376. When his count differs from yours, his is the anchor and yours is the
+> question.** ⭐ **Two days of difference is not a rounding error — it means a leg
+> I costed as a day is not one.** 🔴 **Do not quietly adopt his number; find out
+> which block shrank, because that block is costed wrong somewhere else too.**
+
+### ⭐⭐ THE ANSWER
+
+| day | |
+|---:|---|
+| ⭐ **17** | ⭐ **LUWUK A — Tontouan road: `Uwe Molino` · `Air Terjun Mini` · `Akar Darah` · `801` · ⭐⭐ `Mokokawa` 16** |
+| ⭐ **18** | ⭐ **LUWUK B — behind the town: `Laumarang` 15 · `Hanga-Hanga` · `Piala` 12.5** |
+| ⭐ **19** | ⭐ **LUWUK C — north: `Salodik` · `Kamumu` 13.5 · `Uwe Sangkolong`** |
+| ⭐ **20** | ⭐ **LUWUK D — `Pulo Dua` 15.5** |
+| **21** | **Fly home** |
+
+⭐⭐ **Four Luwuk days, home on day 21 — a three-week trip. Twelve places over
+four days is three a day, all but one within an hour of town. Slow by any
+measure.**
+
+### 🔴 ONE DAY BREAKS THE RELAXING AND IT IS `PULO DUA`
+
+**Days 17–19 are genuinely slow — everything is 2 to 27 km from Luwuk.**
+🔴🔴 **Day 20 is 2.5–3 h EACH WAY plus a boat, the distance is disputed 85 vs
+185 km, OCTOBER IS OUTSIDE its March–September calm crossing window, and it
+carries the crocodile flag.**
+
+| | |
+|---|---|
+| ⭐ **Keep it** | **21 days. Three slow days and one long one** |
+| ⭐⭐ **Drop it** | ⭐ **20 days, and LUWUK IS ENTIRELY SLOW. He loses a 15.5 he may not be able to cross to anyway** |
+
+🔴 **Given "relax" is the stated priority, dropping `Pulo Dua` delivers it — and
+the season is arguing the same way independently.**
+
+> **377. When the season and the stated priority point at the same cut, take
+> it.** ⭐ **`Pulo Dua` is both the only hard day in Luwuk AND the one place on
+> the arm whose crossing window October sits outside.** 🔴 **Two unrelated
+> reasons agreeing is the cheapest decision in a plan.**
+
+⚠️ **Standing caveat: FIVE of the twelve Luwuk places have never been scored —
+`Salodik`, `801`, `Akar Darah`, `Hanga-Hanga`, `Uwe Sangkolong`. Days 17 and 19
+are partly built on unknowns.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

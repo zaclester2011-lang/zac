@@ -1,64 +1,56 @@
-# THE DAY BUDGET — can Luwuk be slow?
+# THE DAY BUDGET — anchored on HIS numbers
 
-**Everything currently built, counted, so the Luwuk question answers itself.**
+**Zac: *"im on day 16 and first luwuk day is 17."*** ⭐⭐ **That is the anchor,
+and it replaces my estimate.**
 
----
-
-# ⭐ THE TALLY
-
-| | days | |
-|---|---:|---|
-| **Arrive Kendari** | **1** | |
-| ⭐⭐ **Labengki + Sombori** | **5** | 🔴 **6 if Sombori needs two days — the Labengki→Sombori boat leg decides it** |
-| **Kendari → Muna** | **1** | ⚠️ **never costed** |
-| ⭐ **Muna — Lohia, Masalili, Randano, Moko** | **4** | **all built** |
-| 🔴 **Raha → Kadena** | **1** | 🔴 **THE MISSING DAY. Never costed** |
-| ⭐ **Buton Tengah caves → Baubau** | **1** | **built** |
-| ⭐ **Baubau → Makassar → Luwuk → Peleng** | **1** | **built** |
-| ⭐ **Peleng + Banggai Laut** | **3** | **built** |
-| ⭐ **Salakan → Luwuk** | **1** | **built** |
-| **SUBTOTAL BEFORE LUWUK** | ⭐ **18** | |
-| ⭐⭐ **LUWUK MAINLAND** | **?** | **1 to 4** |
-| **Fly home from Luwuk** | **1** | |
+🔴 **My tally put everything-before-Luwuk at 18 days. His build does it in 16.**
+⭐ **He is TWO DAYS LEANER than I had it — worth knowing which two, because my
+budget was padding something he has already solved** *(the likeliest candidates:
+`Raha → Kadena` folded in, and `Kendari → Muna` absorbed into a travel day)*.
 
 ---
 
-# ⭐⭐ SO THE ANSWER IS A SUM
+# ⭐⭐ THE ANSWER: YES, LUWUK CAN BE SLOW
 
-| Luwuk days | **TRIP LENGTH** | |
-|---:|---:|---|
-| **1** | **20** | 🔴 **Mokokawa only. The arm you care most about reduced to one morning** |
-| **2** | **21** | **Mokokawa + Laumarang, and the island or the falls — not both** |
-| ⭐ **3** | **22** | ⭐ **Everything but `Pulo Dua`, unhurried** |
-| ⭐⭐ **4** | ⭐ **23** | ⭐⭐ **All twelve, including the island, and you can be slow** |
+| day | | |
+|---:|---|---|
+| **1–16** | **Everything else** | **Kendari · Labengki + Sombori · Muna · Buton · Peleng + Banggai Laut · Salakan → Luwuk** |
+| ⭐ **17** | ⭐ **LUWUK A — the Tontouan road** | **`Uwe Molino` · `Air Terjun Mini` · `Akar Darah` · `801` · ⭐⭐ `Mokokawa` 16** |
+| ⭐ **18** | ⭐ **LUWUK B — behind the town** | **⭐ `Laumarang` 15 · `Hanga-Hanga` · `Piala` 12.5** |
+| ⭐ **19** | ⭐ **LUWUK C — north** | **`Salodik` · `Kamumu` 13.5 · `Uwe Sangkolong`** |
+| ⭐ **20** | ⭐ **LUWUK D — the island** | **`Pulo Dua` 15.5** |
+| **21** | **Fly home from Luwuk** | |
 
-🔴🔴 **So taking your time in Luwuk means a 22–23 DAY TRIP. That is the number
-to check against what you actually have.**
-
----
-
-# ⭐ IF IT HAS TO COME DOWN, WHERE THE SLACK IS
-
-🔴 **NOT Luwuk. You have said that is the part that interests you most, so it is
-the last thing to cut, not the first.**
-
-| | saves | costs |
-|---|---|---|
-| ⭐⭐ **Labengki/Sombori 5 → 4** | **1 day** | ⭐ **Fold `Mauwang` into the Tobelo day. Tight but real** |
-| 🔴 **Labengki/Sombori 5 → 3** *(the sold package)* | **2 days** | 🔴🔴 **Loses `Tobelo` 17.5 AND `Mauwang` 17.5 — two of the five best places on the whole trip** |
-| ⭐ **Raha → Kadena folded into the Moko day's evening** | **1 day** | ⚠️ **Moko already ends 17:20 in Raha. A 2–3 h transfer after it is a dark drive** |
-| ⭐ **Muna: drop one of the four** | **1 day** | **Randano is the hardest (3 h 30 on foot); Moko is six lakes in one day** |
-
-⭐⭐ **The cheapest single day to find is Labengki/Sombori 5 → 4. The most
-expensive is anything at 17+.**
+⭐⭐ **FOUR LUWUK DAYS AND YOU FLY HOME ON DAY 21. A three-week trip, and twelve
+places over four days is three a day — all but one within an hour of town.**
+**That is a slow arm by any measure.**
 
 ---
 
-# 🔴 TWO NUMBERS THAT COULD MOVE THE TOTAL
+# 🔴 ONE DAY BREAKS THE RELAXING, AND IT IS `PULO DUA`
 
 | | |
 |---|---|
-| 🔴 **`Labengki → Sombori` by boat** | **Nobody publishes it. If Sombori needs two days the trip is 23–24** |
-| 🔴 **`Raha → Kadena`** | **Never measured. It is a road transfer on one island, so probably half a day — but it is currently a whole day in this tally because nobody has checked** |
+| ⭐ **Days 17, 18, 19** | ⭐⭐ **Genuinely slow. Everything is 2 km to 27 km from Luwuk. You could do two falls a morning and be back for lunch** |
+| 🔴 **Day 20 — `Pulo Dua`** | 🔴🔴 **2.5–3 h EACH WAY plus a boat. Distance disputed 85 vs 185 km. And OCTOBER IS OUTSIDE its March–September calm crossing window** ⚠️ **plus the crocodile flag** |
 
-⭐ **Settle those two and the budget is firm to within a day.**
+## ⭐⭐ SO THE REAL CHOICE
+
+| | |
+|---|---|
+| ⭐ **Keep `Pulo Dua`** | **21 days. Three slow days and one long one. The 15.5 is the second-best thing on the arm** |
+| ⭐⭐ **Drop `Pulo Dua`** | ⭐ **20 days, and LUWUK IS ENTIRELY SLOW.** **You lose a 15.5 you may not be able to cross to anyway in October** |
+
+🔴 **If "relax" is the priority you stated, dropping `Pulo Dua` is the move that
+delivers it — and the season is already arguing for the same thing.**
+
+---
+
+# ⚠️ WHAT WOULD STILL CHANGE THE NUMBER
+
+**① 🔴 Which two days your build saves that mine did not — so the budget is
+honest**
+**② 🔴 `Pulo Dua` in October: ask locally whether the crossing runs**
+**③ ⚠️ Five of the twelve Luwuk places have NEVER been scored — `Salodik`,
+`801`, `Akar Darah`, `Hanga-Hanga`, `Uwe Sangkolong`. Days 17 and 19 are partly
+built on unknowns**
