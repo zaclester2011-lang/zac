@@ -12,6 +12,77 @@
 
 ---
 
+# 🔴🔴 CORRECTION — THE SCORES BELOW WERE BUILT ON A PROXY, NOT A COUNT
+
+**Zac: *"they r beautiful and empty. this is the part of the holiday that
+interests me most so i want to maximise all of it."***
+
+🔴🔴 **He is right about the method and the file says so in writing.** **I scored
+`Uwe Molino` ~12 and `Air Terjun Mini` ~11 on *minutes from a city* and
+*appearances on listicles* — both PROXIES for crowds.** ⭐ **CLAUDE.md: *"How many
+people are actually there? This is the column's whole definition, so spend the
+effort here… If you find nothing, say the score is UNPROVEN rather than
+inventing one."*** **I invented one.**
+
+⭐ **And the proxy was wrong in kind: "fifteen minutes from the centre of Luwuk"
+is not "fifteen minutes from a European city." Luwuk is a small regency town
+most Indonesians never visit.**
+
+## ⭐⭐ SO I WENT AND FOUND THE CROWD EVIDENCE. IT IS MIXED — AND THAT MATTERS
+
+| | | |
+|---|---|---|
+| 🔴 **`Air Terjun Piala`** | 🔴 **BUSY — the score HOLDS** | **ANTARA: *"ramai dikunjungi wisatawan baik nusantara maupun mancanegara, terutama setiap AKHIR PEKAN atau musim liburan."*** 🔴 **And Banggai Kece: it has drawn CELEBRITIES AND GOVERNMENT MINISTERS** |
+| ⭐⭐ **`Air Terjun Kamumu`** | ⭐⭐ **QUIET — and its 13.5 may be TOO LOW** | ***"Masih alami dan KURANG DIKENAL… cocok kalau kamu ingin menikmati suasana alam TANPA TERLALU RAMAI PENGUNJUNG."*** **That is a Crowd band 1 reading** |
+| **`Air Terjun Salodik`** | ⚠️ **Popular with Luwuk residents**, busy at Lebaran | |
+| ⭐⭐ **`Piala` AND `Laumarang`** | ⭐ **NEITHER IS MANAGED BY DISPAR BANGGAI** | ***"Tidak masuk dalam desa binaan Dinas Pariwisata… belum bisa dikelola oleh Dispar."* They sit under DINAS KEHUTANAN — forestry land.** ⭐ **No booth, no management, no development: a Build 0–1 signal** |
+
+> 🔴 **What this changes: not "everything is better than I said."** ⭐ **`Piala`
+> really is the busy one — I had that right. `Kamumu` really is the empty one,
+> and I had it too low. The blanket was the error, not the direction.**
+
+---
+
+# ⭐⭐ THE FULL LUWUK LIST — IT IS TWELVE PLACES, NOT SEVEN
+
+**Beritabanggai's *"8 pilihan air terjun di Kota Luwuk"*, ordered by distance
+from the centre, names: `Mini Tontouan` · `Hanga-Hanga` · `Piala` ·
+`Ayus/Laumarang` · `Akar Darah` · `Mokokawa` · `Uwe Sangkolong` · *(the eighth
+not visible)*.**
+
+| | score | status |
+|---|---|---|
+| ⭐⭐ **`Air Terjun Mokokawa`** | **16** | **in index** |
+| ⭐ **`Pulo Dua`** | **15.5** ⚠️ | **in index · a whole day on its own** |
+| ⭐ **`Air Terjun Laumarang / Ayus`** | **15** ⚠️ | **in index · ⭐ unmanaged, forestry land** |
+| ⭐ **`Air Terjun Kamumu`** | **13.5** | **below bar — ⭐⭐ evidence says QUIET, likely UNDER-scored** |
+| 🔴 **`Air Terjun Piala`** | **12.5** | **below bar — 🔴 evidence says BUSY. Holds** |
+| **`Uwe Molino`** | **~12** ⚠️ | **not in index · unproven, not scored properly** |
+| **`Air Terjun Mini Tontouan`** | **~11** ⚠️ | **not in index · may BE Uwe Molino** |
+| ⭐⭐ **`Air Terjun Salodik`** | **?** | 🔴 **NEVER SCORED — tiered, swimmable, 20–27 km** |
+| ⭐ **`Air Terjun 801`** | **?** | 🔴 **NEVER SCORED — Tontouan, on the Mokokawa road** |
+| ⭐ **`Air Terjun Akar Darah`** | **?** | 🔴 **NEVER SCORED — Tontouan** |
+| ⭐ **`Air Terjun Hanga-Hanga`** | **?** | 🔴 **NEVER SCORED** |
+| ⭐ **`Uwe Sangkolong`** | **?** | 🔴 **NEVER SCORED** |
+
+🔴🔴 **FIVE of the twelve have never been scored at all, and all five are in the
+part of the trip he says interests him most.**
+
+# ⭐⭐ WHAT MAXIMISING IT ACTUALLY MEANS
+
+| | |
+|---|---|
+| ⭐ **Days** | 🔴 **Two does not cover this. Twelve places is THREE to FOUR days** |
+| ⭐ **Day A — the Tontouan road** | **`Uwe Molino` · `Air Terjun Mini` · `Akar Darah` · `801` · `Mokokawa` 16 — all one village and one road** |
+| ⭐ **Day B — behind the town** | **`Laumarang/Ayus` 15 · `Hanga-Hanga` · `Piala` 12.5 — all Hanga-Hanga side, all minutes out** |
+| ⭐ **Day C — north** | **`Salodik` · `Kamumu` 13.5 · `Uwe Sangkolong` — Luwuk Utara, 20–27 km** |
+| ⭐ **Day D — the island** | **`Pulo Dua` 15.5 — cannot share a day** |
+
+⭐⭐ **Four days and you would see everything, with the two unmanaged ones and the
+quiet one all in there.**
+
+---
+
 # ⭐⭐ LAUMARANG IS PINNED — and it is 20 MINUTES FROM LUWUK
 
 🔴 **The catalogue said it had *"no confirmed location at all."*** ⭐⭐ **It does

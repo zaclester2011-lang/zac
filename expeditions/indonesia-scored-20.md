@@ -26194,3 +26194,76 @@ close and easy — but that is what the arm is: one 16, two more above the bar,
 and a cluster of roadside falls.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 360 — 🔴🔴 I SCORED CROWD BY PROXY. HE CAUGHT IT, AND THE EVIDENCE IS MIXED.
+
+Zac: *"they r beautiful and empty. this is the part of the holiday that
+interests me most so i want to maximise all of it."*
+
+### 🔴🔴 The error, named by the file itself
+
+**Passes 358–359 scored `Uwe Molino` ~12 and `Air Terjun Mini` ~11 on MINUTES
+FROM A CITY and APPEARANCES ON LISTICLES — both proxies for crowds.** ⭐
+**CLAUDE.md: *"How many people are actually there? This is the column's whole
+definition, so spend the effort here… If you find nothing, say the score is
+UNPROVEN rather than inventing one."*** 🔴 **I invented one, twice, in one
+session.**
+
+⭐ **And the proxy was wrong in kind: "fifteen minutes from the centre of Luwuk"
+is not "fifteen minutes from a European city." Luwuk is a small regency town
+almost no tourists reach. The file's own error log is six under-estimates from
+six attempts, every one too harsh on an undated proxy.**
+
+> **370. Crowd is the one countable column, so a proxy for it is not a soft
+> score — it is a fabricated one.** 🔴 **Access and Colour are judgements and may
+> be reasoned. Crowd has a unit: people per day.** ⭐ **Reasoning it from
+> distance-to-town produces a number with no evidence behind it and the
+> confidence of one that has.**
+
+> **371. "Beautiful and empty" from him is DATA.** ⭐ **He has looked at these
+> places; I had read about them.** 🔴 **Rule 241 said a user reading a map is a
+> field source — this extends it to a user reading photographs, when the column
+> in dispute is one he can see and I cannot.**
+
+### ⭐⭐ SO THE CROWD EVIDENCE WAS ACTUALLY RESEARCHED, AND IT IS MIXED
+
+| | | |
+|---|---|---|
+| 🔴 **`Piala`** | 🔴 **BUSY — 12.5 HOLDS** | **ANTARA: *"ramai dikunjungi wisatawan nusantara maupun mancanegara, terutama setiap AKHIR PEKAN."*** 🔴 **Banggai Kece: it has drawn CELEBRITIES AND MINISTERS** |
+| ⭐⭐ **`Kamumu`** | ⭐⭐ **QUIET — 13.5 may be TOO LOW** | ***"Masih alami dan KURANG DIKENAL… TANPA TERLALU RAMAI PENGUNJUNG."*** **A Crowd band 1 reading** |
+| **`Salodik`** | ⚠️ **Popular with Luwuk residents**, busy at Lebaran | |
+| ⭐⭐ **`Piala` + `Laumarang`** | ⭐ **UNMANAGED** | ***"Tidak masuk dalam desa binaan Dinas Pariwisata."* They sit under DINAS KEHUTANAN — forestry land. No booth, no management: a Build 0–1 signal** |
+
+⭐ **The blanket was the error, not the direction. `Piala` really is the busy one
+and I had that right; `Kamumu` really is the empty one and I had it too low.**
+
+### ⭐⭐ THE ARM IS TWELVE PLACES, AND FIVE HAVE NEVER BEEN SCORED
+
+**Beritabanggai's *"8 pilihan air terjun di Kota Luwuk"* names `Mini Tontouan` ·
+`Hanga-Hanga` · `Piala` · `Ayus/Laumarang` · `Akar Darah` · `Mokokawa` ·
+`Uwe Sangkolong` · *(eighth not visible)*.**
+
+🔴🔴 **NEVER SCORED: `Salodik` · `801` · `Akar Darah` · `Hanga-Hanga` ·
+`Uwe Sangkolong`** — **all five in the part of the trip he has just said
+interests him most.**
+
+> **372. When he says which part of the trip matters most, audit that part
+> first.** ⭐ **Luwuk has been the end-of-trip afterthought for two hundred
+> passes — pass 188 called it "the weakest group" — and it holds five unscored
+> waterfalls and the only 16 on the mainland.**
+
+### ⭐⭐ MAXIMISING IT MEANS FOUR DAYS, NOT TWO
+
+| | |
+|---|---|
+| ⭐ **A — the Tontouan road** | **`Uwe Molino` · `Air Terjun Mini` · `Akar Darah` · `801` · `Mokokawa` 16** |
+| ⭐ **B — behind the town** | **`Laumarang/Ayus` 15 · `Hanga-Hanga` · `Piala` 12.5** |
+| ⭐ **C — north** | **`Salodik` · `Kamumu` 13.5 · `Uwe Sangkolong`** |
+| ⭐ **D — the island** | **`Pulo Dua` 15.5** |
+
+**No row added, removed or re-scored — `Kamumu` is FLAGGED AS POSSIBLY
+UNDER-SCORED, not moved, because one sentence is not evidence enough to change a
+number** *(the Elafonissi rule, in the other direction)*. **181 at 15+ ·
+Sulawesi 52 · 31 flagged.**
