@@ -27094,3 +27094,33 @@ Maleo's only way out is back through Palu, the reversed version puts the
 > DIRECTIONS, and the direction decides where the risky connection sits.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 376 — 🔴 LUWUK → SOMBORI IS A 6 H 30 JOURNEY THAT TAKES TWO DAYS
+
+Zac: *"show me the day of luwuk to sombori."* ⭐ **It is two days, and the reason
+is worth stating in the file so no later pass tries to compress it.**
+
+| | |
+|---|---|
+| **Land `MOH` Maleo** | **14:45** |
+| **Maleo → Molore** *(Bungku en route, 3 h – 3 h 30)* | **18:00 – 18:30** |
+| 🔴 **+ 25 min boat** | 🔴 **18:25 – 18:55** |
+| 🔴 **Sunset at Menui** | 🔴 **≈ 18:00** |
+
+🔴 **The crossing lands after dark and he would reach Mbokita having never seen
+the water.** ⭐⭐ **Actual moving time Luwuk → Sombori is about 6 h 30 — flight
+1 h 15, connection 20 min, flight 1 h, road 3 h – 3 h 30, boat 25 min. It is a
+one-day journey defeated by a 14:45 arrival.**
+
+> **393. When a journey's moving time fits in a day and the journey does not,
+> name the hour that broke it.** ⭐ **"Luwuk to Sombori takes two days" invites a
+> later pass to compress it; "the flight lands at 14:45 and the sun sets at 18:00"
+> does not.** 🔴 **Record the binding constraint, not the duration.**
+
+⭐ **Corollary recorded: the free Luwuk morning is the only flexible block in the
+six days, because nothing flies `LUW` before noon. It is the natural place for
+the buffer the Palu connection wants — do not fill it.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

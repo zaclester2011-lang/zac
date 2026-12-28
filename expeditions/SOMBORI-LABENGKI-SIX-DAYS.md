@@ -130,6 +130,29 @@ tersebut."***
 
 ---
 
+## 🔴 WHY DAY 1 STOPS AT BUNGKU — AND IT IS NOT THE DISTANCE
+
+**Run it straight through and the arithmetic is fine. The daylight is not.**
+
+| | |
+|---|---|
+| **Land `MOH` Maleo** | **14:45** |
+| **Out of the airport** | **15:00** |
+| **Maleo → Molore** *(Bungku is on the way; 3 h – 3 h 30)* | **18:00 – 18:30** |
+| 🔴 **Boat Molore → Sombori** *(25 min)* | 🔴 **18:25 – 18:55** |
+| 🔴 **Sunset at Menui** | 🔴 **≈ 18:00** |
+
+🔴 **You would cross in the dark and reach the Mbokita homestay at 19:00 having
+never seen the water.** ⭐⭐ **Total moving time Luwuk → Sombori is only about
+6 h 30. It is a one-day journey that no longer fits in one day because the
+flight lands at a quarter to three.**
+
+> ⭐ **This is also why the free Luwuk morning is worth keeping rather than
+> filling: nothing flies before noon, so the only flexible hours in the whole
+> block sit at the front of Day 1.**
+
+---
+
 # ⭐⭐ DAY 2 — BUNGKU → MOLORE → SOMBORI · `KAYANGAN` 18
 
 | | |
