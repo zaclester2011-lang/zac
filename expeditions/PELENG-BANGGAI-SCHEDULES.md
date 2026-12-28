@@ -61,95 +61,77 @@ minutes only if you are running early.**
 
 ---
 
-# ⭐⭐ TOBING, NOT BONITON — settled by the regency's own regulation
+# ⭐⭐ DAY 3 — SALAKAN TO SALAKAN BY BOAT. FOUR STOPS, NO CAR.
 
-**`Perda No. 6 Tahun 2023`, the RTRW of Kabupaten Banggai Kepulauan, lists all
-three separately:**
+⭐⭐⭐ **Zac's plan, and it beats every version before it on every axis.** **The
+charter collects at Salakan, so the two hours of driving to Tobing vanish — and
+with them the Tobing-or-Boniton question.**
 
-| | class | kecamatan | what it actually is |
-|---|---|---|---|
-| ⭐⭐ **`TOBING`** | ⭐ **Pelabuhan penyeberangan KELAS II** | **TINANGKUNG SELATAN** | ⭐⭐ **THE SPEEDBOAT CROSSING.** **30 min to Kota Banggai, ~Rp 80,000 shared. This is the one** |
-| 🔴 **`BONITON`** | **Kelas III** | **TOTIKUM SELATAN** *(Desa Tonuson)* | 🔴 **THE RORO CAR-FERRY TERMINAL** — `KMP Teluk Tolo`, `KMP Tanjung Api` |
-| **`KALUMBATAN`** | **Pelabuhan pengumpan lokal** | **Totikum Selatan** | **A second speedboat port; charters to Tanjung Gundul are sold from here** |
+| | ⭐⭐ **THIS** | **the Tobing version** |
+|---|---|---|
+| ⭐ **At the places** | ⭐⭐ **5 h 00** | 🔴 **3 h 15** |
+| ⭐ **Moving** | ⭐⭐ **3 h 15** | 🔴 **6 h 00** |
+| **Stops** | ⭐ **FOUR** | **two** |
+| **Door to door** | ⭐ **8 h 15** | **11 h 30** |
+| **Car** | ⭐⭐ **NONE** | **2 h** |
+| **Home** | ⭐ **17:15, in daylight** | **18:00, dark** |
 
-## ⭐⭐ Why TOBING, on two independent grounds
-
-**① You want a speedboat, not a car ferry.** ⭐ **Tobing is the speedboat
-crossing — the guides describe the two regencies as *"connected by the short
-speedboat crossing at Tobing."*** **Boniton exists to move vehicles on a roro,
-and a roro is no use for a charter day hopping three beaches.**
-
-**② It is the CLOSER one.** ⭐ **Tobing is in Tinangkung Selatan — the kecamatan
-next to Salakan's own Tinangkung — which is why the sources give "about an hour
-from Salakan to the Tobing jetty."** 🔴 **Boniton and Kalumbatan are in Totikum
-Selatan, which the same sources put at 1 h 30 – 2 h from Salakan.** **Going to
-Boniton would cost an extra hour each way for a worse boat.**
-
-🔴 **A CORRECTION: an earlier pass said Boniton was *"the same kecamatan as
-Tobing."* It is not** — **Tobing is Tinangkung Selatan, Boniton is Totikum
-Selatan.** ⚠️ *(Wikipedia's Tobing page is internally inconsistent — its title
-says Tinangkung Selatan, its body says Tinangkung. The RTRW is the authority.)*
-
-⚠️ **The "Tobing is permanently closed" comment is now weaker: Luwuk Post
-reported budgeted MAINTENANCE for the Tobing and Kalumbatan speedboat ports in
-2022, so it existed and was being kept up.** ⭐ **Still worth one question at the
-hotel — and `Kalumbatan` is the fallback if Tobing is down.**
-
----
-
-# ⭐⭐ DAY 3 — TANJUNG GUNDUL AND OYAMA, FROM SALAKAN
-
-🔴 **`ODAI TWIN BEACH` IS CUT, on his call — and it is the right one.**
-
-⭐⭐ **I had recommended cutting `Tanjung Gundul` and that was backwards.**
-**Tanjung Gundul is a 17 with three consistent sources and a named feature — a
-limestone arch cut by wind and waves, white pebbles, kept coral. `Odai` has six
-fruitless searches and a map pin.** 🔴 **I argued from "its boat leg is
-speculative" and ignored that Odai's EXISTENCE is more speculative than any boat
-leg.**
-
-**Cutting Odai frees 1 h 15** *(the hour there, plus the 15-minute hop)*, **and
-all of it goes to the start.**
+🔴🔴 **The ratio is exactly reversed. That is the whole argument.**
 
 | | |
 |---|---|
-| ⭐⭐ **07:45** | **Up, Salakan — 1 h 15 later** |
-| **08:00 – 08:30** | **Breakfast, or take it with you** |
-| 🔴 **08:30 – 09:30** | 🚗 **DRIVE Salakan → TOBING — 1 hour** |
-| **09:30 – 09:45** | **Find the boat, load, settle up** |
-| **09:45 – 10:45** | 🚤 **Charter Tobing → `Tanjung Gundul`, DIRECT** ⚠️ *(~1 h, estimated)* |
-| ⭐ **10:45 – 11:45** | **`PANTAI TANJUNG GUNDUL` 17 — ONE HOUR.** **White PEBBLES not sand, a limestone ARCH cut by wind and waves, snorkelling over kept coral** |
-| **11:45 – 13:15** | 🚤 **→ Lokotoy** ⚠️ *(~1 h 30, estimated)* |
-| ⭐⭐ **13:15 – 15:30** | ⭐ **`PANTAI OYAMA` 17 — TWO HOURS FIFTEEN. THE MAIN EVENT.** **Desa Lokotoy, Kec. Banggai Utara · Rp 20,000. Late lunch here** |
-| 🔴 **15:30 – 17:00** | 🚤 **Back to Tobing** |
-| 🔴 **17:00 – 18:00** | 🚗 **DRIVE Tobing → SALAKAN — 1 hour** ⚠️ **sunset ~17:45** |
-| ⭐ **18:00** | 🏨 **SALAKAN** |
+| **07:30** | **Up, Salakan** |
+| **07:45 – 08:30** | **Breakfast** |
+| **08:30 – 09:00** | **To Salakan port, load, settle up** |
+| **09:00 – 09:45** | 🚤 **Salakan → `Pantai Mandel`** *(~45 min, SE down Peleng's east coast)* |
+| ⭐ **09:45 – 10:45** | **`PANTAI MANDEL` — 1 HOUR.** ⚠️ **Unscored, but it costs nothing here: the boat passes it anyway** |
+| **10:45 – 11:30** | 🚤 **→ `Tanjung Gundul`** *(~45 min across the strait)* |
+| ⭐ **11:30 – 12:30** | **`PANTAI TANJUNG GUNDUL` 17 — 1 HOUR.** ⭐ **The rock arch, `BATU LOBANG`. White pebbles, kept coral** 🔴 **NOT "Teluk Lalong" — see below** |
+| **12:30 – 12:50** | 🚤 **→ `Pasir Panjang`** *(~20 min north)* |
+| ⭐ **12:50 – 13:50** | **`PANTAI PASIR PANJANG` — 1 HOUR.** 🍱 **Packed lunch here.** ⭐ **CONFIRMED: Jadesta lists it in Desa Lokotoy — Oyama's OWN village — so the 20-minute hop to Oyama is sound** |
+| **13:50 – 14:10** | 🚤 **→ `Oyama`** *(~20 min)* |
+| ⭐⭐ **14:10 – 16:10** | ⭐ **`PANTAI OYAMA` 17 — TWO HOURS.** **Late-afternoon light** |
+| 🔴 **16:10 – 17:15** | 🚤 **Oyama → SALAKAN** *(~1 h 5 across the Peleng Strait)* 🔴 **THE FIGURE EVERYTHING RESTS ON** |
+| ⭐ **17:15** | **SALAKAN PORT.** **Sunset ~17:45 — half an hour of light in hand** |
 
-## ⭐ Or split the 1 h 15 differently
+## 🔴 ONE THING TO STRIKE FROM THE PLAN
 
-| | up | home | |
-|---|---|---|---|
-| ⭐⭐ **All of it as sleep** | ⭐ **07:45** | **18:00** | ⚠️ **last 15 min of the drive in the dark** |
-| **Split it** | **07:15** | **17:30** | **lands right on dusk** |
-| **All of it as daylight** | **06:30** | ⭐ **16:45** | **home in full light, but the early alarm is back** |
+🔴🔴 **`Teluk Lalong` is NOT at Tanjung Gundul. It is LUWUK's own waterfront bay,
+on the MAINLAND, ~150 km away.** ⭐ **It comes from an aggregator that also
+places Tanjung Gundul "30 km from Luwuk" — the same contaminated source flagged
+earlier.** ⭐⭐ **`Batu Lobang` IS right — it is Tanjung Gundul's other name and
+it is the arch.** **Tell the boatman `Desa Pasir Putih` / `Batu Lobang`, never
+Teluk Lalong.**
 
-## 🔴 WHAT CUTTING ODAI COSTS — and you should hear it
+## 🔴 THE FIGURE TO CONFIRM: OYAMA → SALAKAN IN 1 H 5
 
-| | with Odai | ⭐ **without** |
-|---|---|---|
-| **At the places** | **4 h 15** | 🔴 **3 h 15** |
-| **Moving** | **6 h 15** | 🔴 **6 h 00** |
+🔴 **Everything after 16:10 depends on it, and it is the longest open-water leg
+of the day.** ⭐ **For scale: shared speedboats do Tobing → Kota Banggai in 30
+min, and `Samudra Jaya`'s Salakan-side boats quote 55 min (small) and 1 h 10
+(large) on their own route. So 1 h 5 is aggressive but not absurd for a fast
+boat.** ⚠️ **Ask the operator directly. If it is 1 h 30, you land at 17:40 — on
+sunset.**
 
-🔴🔴 **The ratio gets WORSE, not better: six hours of transport for three and a
-quarter in the water.** ⭐ **Odai was the cheapest hour in the day — a 15-minute
-hop off a stop you were already making — so removing it saves little travel and
-all of the time.**
+## ⭐⭐ WHAT THE CHARTER COSTS — it is priced per BOAT, not per hour
 
-⭐⭐ **That is not an argument to put Odai back. It is the argument that this day
-is a long haul for two places, and the honest question is whether two 17s are
-worth six hours of boats and cars.** **They probably are — `Pantai Oyama` and
-`Pantai Tanjung Gundul` are the two highest-scoring places on the whole Peleng
-and Banggai leg, and nothing else on these four days comes near them.**
+| | |
+|---|---|
+| ⭐ **`Samudra Jaya`, Salakan side** | **Small, 5 passengers — ⭐ Rp 3,000,000** · **Large, 15 passengers — Rp 5,000,000** |
+| **A guide's full-day figure** | **~Rp 1,000,000–1,500,000 for boat, beaches and reefs** — *"more if the day ends in Salakan"* |
+| ⭐ **For three of you** | ⭐ **The small boat. ~£150, and it is the whole day's transport** |
+
+⭐ **There is already a Salakan-side operator running speedboat day trips
+(Samudra Jaya, to Paisupok and Laut Poganda), so a Salakan charter is not a
+thing you have to invent.**
+
+## ⚠️ THE REST OF THE RISK
+
+**① The two strait crossings are open water. October is in the calm window
+(May–Oct), which is the right side of it.**
+**② `Pantai Mandel` is unscored — go knowing nothing, but it is free here.**
+**③ Oyama drops from 2 h 15 to 2 h. Your call, and it buys the fourth stop.**
+**④ 🔴 The crocodile question for Banggai Laut is STILL unasked, and Oyama is
+ringed with mangrove.**
 
 # ⭐⭐ DAY 4 — SALAKAN → LUWUK
 

@@ -25881,3 +25881,67 @@ else across these four days is close.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
 ⚠️ **`Odai Twin Beach` was never in the index — it leaves the itinerary only.**
+
+---
+
+## PASS 355 — ⭐⭐⭐ HIS SALAKAN-TO-SALAKAN BOAT DAY BEATS EVERY VERSION BEFORE IT
+
+Zac supplied a full Salakan→Salakan boat schedule, 09:00–17:15, four stops.
+
+### ⭐⭐ It reverses the ratio, and that is the whole argument
+
+| | ⭐⭐ **HIS** | **the Tobing version** |
+|---|---|---|
+| ⭐ **At the places** | ⭐⭐ **5 h 00** | 🔴 **3 h 15** |
+| ⭐ **Moving** | ⭐⭐ **3 h 15** | 🔴 **6 h 00** |
+| **Stops** | ⭐ **FOUR** | **two** |
+| **Door to door** | ⭐ **8 h 15** | **11 h 30** |
+| **Car** | ⭐⭐ **NONE** | **2 h** |
+| **Home** | ⭐ **17:15, 30 min of light** | **18:00, dark** |
+
+🔴🔴 **The charter collects at Salakan, so the two hours of driving to Tobing
+vanish — and with them the whole Tobing-or-Boniton question that pass 353 spent
+itself on.**
+
+> **361. When the ratio is bad, ask whether the VEHICLE can come to you.** 🔴
+> **Four passes moved him to the boat — an hour each way to Tobing — because the
+> charter was assumed to start at a crossing port.** ⭐ **It is a charter. It
+> starts wherever it is paid to start, and Salakan has an operator already
+> running speedboat day trips.**
+
+### ⭐ What checked out
+
+| | |
+|---|---|
+| ⭐⭐ **`Pantai Pasir Panjang`** | **CONFIRMED — Jadesta lists it in Desa Lokotoy, Kec. Banggai Utara: OYAMA'S OWN VILLAGE.** **So the 20-minute hop to Oyama is sound** |
+| ⭐⭐ **A Salakan-side charter exists** | **`Samudra Jaya` run two speedboats on Paisupok / Laut Poganda day trips** |
+| ⭐ **Charter pricing, per BOAT not per hour** | **Small 5-pax ⭐ Rp 3,000,000 · large 15-pax Rp 5,000,000.** **A guide gives ~Rp 1–1.5 m for a full day, *"more if the day ends in Salakan."*** ⭐ **For three, the small boat — ~£150 for the day's entire transport** |
+
+### 🔴 ONE THING STRUCK FROM HIS PLAN
+
+🔴🔴 **`Teluk Lalong` is NOT at Tanjung Gundul — it is LUWUK's own waterfront
+bay, on the MAINLAND ~150 km away.** ⭐ **Pass 339 already flagged the aggregator
+that pairs them and also puts Tanjung Gundul "30 km from Luwuk". His plan has
+picked up that same contaminated source.** ⭐⭐ **`Batu Lobang` IS correct — it is
+Tanjung Gundul's other name and it is the arch.**
+
+> **362. A bad source propagates into the plan, not just into the notes.** ⭐
+> **Pass 339 identified the Teluk Lalong error and recorded it as a geography
+> warning; sixteen passes later it reappeared inside a schedule.** 🔴 **When a
+> source is found contaminated, write the CORRECTION into the itinerary, not
+> only the caution into the narrative.**
+
+### 🔴 THE FIGURE EVERYTHING RESTS ON
+
+🔴 **`Oyama → Salakan in 1 h 5`, the longest open-water leg.** ⭐ **For scale:
+shared speedboats do Tobing → Kota Banggai in 30 min, and Samudra Jaya quote
+55 min (small) and 1 h 10 (large) on their own route — so 1 h 5 is aggressive
+but not absurd.** ⚠️ **If it is 1 h 30 he lands at 17:40, on sunset. Ask the
+operator.**
+
+⚠️ **Remaining risk: two open-strait crossings (October is in the May–Oct calm
+window) · `Pantai Mandel` still unscored but free here · Oyama 2 h 15 → 2 h, his
+call, and it buys the fourth stop · 🔴 the crocodile question for Banggai Laut is
+STILL unasked and Oyama is mangrove-ringed.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
