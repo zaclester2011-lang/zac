@@ -26682,3 +26682,61 @@ works either way; only the driving order changes.**
 
 **`Air Terjun Mini` dropped on his instruction. No row added, removed or
 re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 368 — ⭐ SIX LUWUK DAYS IN HIS ORDER. 🔴🔴 DAY 6 IS 16–18 HOURS OVERLAND.
+
+Zac: *"day 1 laumarang and 801 and akar darah. day 2 kamumu then uwe molino as a
+stop on the way back. day 3 pulo dua. day 4 mokokawa day 5 piala. day 6 transit
+to sombori somehow."*
+
+| | | |
+|---|---|---|
+| **1** | ⭐ **`Laumarang` 15 · `801` · `Akar Darah`** | **08:00 → 14:30** |
+| **2** | ⭐ **`Kamumu` 13.5 · `Uwe Molino` on the return** | **08:30 → 13:30** |
+| **3** | ⭐⭐ **`PULO DUA` 15.5** | **06:00 → 18:00** |
+| **4** | ⭐⭐ **`MOKOKAWA` 16** | **08:00 → 13:40** |
+| **5** | ⭐ **`PIALA` 12.5, early** | **07:30 → 11:20** |
+
+⭐ **All five verified: no gaps, no table breaks.** ⭐ **`Laumarang` put FIRST on
+Day 1 deliberately — it is the only one of the three he knows he can swim in, so
+if `801` and `Akar Darah` are look-only he has already had the day.**
+
+### 🔴🔴 DAY 6 — LUWUK → SOMBORI OVERLAND IS 16–18 HOURS
+
+| | |
+|---|---|
+| 🔴 **Via Kolo + ferry** | **Luwuk → Kolo 3 h · ⭐ Kolo → Kolonodale FERRY 09:00 → 17:00, EIGHT HOURS · Kolonodale → Bungku 2 h · Bungku → Desa Tanda Oleo 1.5 h · Tanda Oleo → Sombori 3 h by *perahu kantinting*** |
+| 🔴 **All road** | **Luwuk → Ampana → Tentena → Taripa → Lembontonara → Tomata → Beteleme → Kolonodale = TWELVE HOURS, then the same 6.5 h onward** |
+
+🔴 **Both are two days of transit.**
+
+### ⭐⭐ WHAT WORKS — AND IT REFRAMES THE WHOLE BLOCK
+
+| | |
+|---|---|
+| ⭐⭐ **Via KENDARI** | **Luwuk → Makassar → Kendari, then 40–60 min road and ~2 h boat.** ⭐⭐ **AND THIS IS HOW LABENGKI IS REACHED TOO** |
+| ⭐ **Via MOROWALI** | **Luwuk → Palu → Bandara Maleo (~1 h), Bungku 30–60 min, then Bungku → Sombori 2 h by speedboat — OR ⭐⭐ Bungku → MOLORE 2.5 h by car and MOLORE → SOMBORI IN 25 MINUTES** |
+
+⭐⭐ **`MOLORE` is the find: 25 minutes against two hours from Bungku.**
+
+🔴🔴 **THE STRATEGIC POINT: `Sombori` and `Labengki` are ONE BLOCK OF TWELVE
+PLACES, five of them at 17+, and both are reached from KENDARI.** ⭐ **Going to
+Sombori alone from Luwuk means doing the pair twice or splitting the best
+cluster on the trip. Day 6 should be a flying day to Kendari and the
+Labengki–Sombori block follows it.**
+
+> **383. "Somehow" is him flagging that he knows the leg is hard.** ⭐ **He did
+> not guess at a route — he left the word in.** 🔴 **Answer it with the route AND
+> with what the route implies, which here is that the destination belongs to a
+> different hub and drags its twin with it.**
+
+⚠️ **One thing I could NOT verify and said so in the file: whether the Tontouan
+road meets the Kamumu road.** ⭐ **Built his way because his road calls have been
+right every time; flagged that `Uwe Molino` moves to the Mokokawa day if they do
+not meet, which is the same road for certain.**
+
+📁 **`LUWUK-FOUR-DAYS.md` → `LUWUK-SIX-DAYS.md`. `Air Terjun Mini` stays out.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
