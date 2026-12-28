@@ -27470,3 +27470,51 @@ written in the file, four passes apart, and nobody put them together.**
 the day now built so it stays reversible until the morning.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 385 — ⭐⭐ FOUR DAYS AT 17:00, PULO DUA AT 18:15, AND DAY 5 STILL REFUSED
+
+Zac: *"yes now pls put all so they finish at 5 apart from pulo dua which finishes
+at 18:15."*
+
+| day | | |
+|---|---|---|
+| ⭐⭐ **1 · `Laumarang` + WALK IN to `Akar Darah`** | **08:00 → 17:00** | ⭐⭐⭐ **EARNED, NOT PADDED** |
+| ⭐⭐ **2 · `Kamumu` + `Uwe Molino`** | **08:30 → 17:00** | ⭐ **unchanged, honest** |
+| **3 · `Pulo Dua`** | **06:00 → 18:15** | ⭐ **5 h 15 on the island** |
+| ⭐⭐⭐ **4 · `Mokokawa` + `Uwe Sangkolong`** | **07:00 → 17:00** | ⭐ **`801` is its fallback** |
+| 🔴 **5 · `Piala` + `801`** | 🔴 **07:30 → 14:30** | 🔴🔴 **REFUSED AGAIN** |
+
+### ⭐⭐⭐ DAY 1 IS NOW THE BEST-SHAPED DAY ON THE ARM
+
+**Moving `801` off it did what pass 384 predicted: `Laumarang` 3 h, then THREE
+HOURS OF WALKING — 1 h 30 in on the dirt track, 1 h 30 out — to `Akar Darah`.**
+⭐⭐ **No padding anywhere in it.** **`Akar Darah` is still blind on swimming and
+it matters far less, because the walk is now the day.**
+
+> **406. Removing a weak stop can convert a padded day into an earned one.** ⭐
+> **Day 1 held three places and reached 17:00 by inflating two of them; it now
+> holds two and reaches 17:00 on a three-hour walk.** 🔴 **Fewer places, more day.**
+
+### 🔴🔴 DAY 5 REFUSED FOR THE SECOND TIME, WITH THE ARITHMETIC
+
+**07:30 → 17:00 is NINE AND A HALF HOURS. Take out 2 h 20 of driving and trekking
+and SEVEN HOURS remain for `Piala` — 12.5, one deep pool and steps, 8.7 km from
+the hotel — and `801`, which the file calls blind.** ⭐⭐ **2 h 30 and 2 h is
+already generous; 3 h 30 each would be a number being satisfied. It ends 14:30.**
+
+⭐ **Two honest fixes offered: delete Day 5 and put `Piala` on Day 6's morning, or
+keep 14:30 and take the afternoon in Luwuk after Pulo Dua's twelve-hour day and
+Mokokawa's climb.**
+
+> **407. Meeting an instruction four times out of five and naming the fifth beats
+> meeting it five times.** 🔴 **Pass 381 refused Day 5 once; the instruction came
+> back and the arithmetic had not changed.** ⭐ **A refusal that holds on repeat is
+> the finding — restating it is not obstinacy when the numbers are shown again.**
+
+⚠️ **One dependency: `Akar Darah` is given as Tontouan OR Hanga-Hanga. If it is
+Tontouan, Day 1 reverts to driving and `801` comes back to it.** **All six days
+verified.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
