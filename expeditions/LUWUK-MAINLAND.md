@@ -285,6 +285,66 @@ bar, and a cluster of easy roadside falls.**
 
 ---
 
+# ⭐⭐ THE FIVE UNSCORED, RESEARCHED
+
+## ⭐⭐⭐ `UWE SANGKOLONG` — THE FIND
+
+| | |
+|---|---|
+| ⭐⭐ **What it is** | ***"Mata air yang TIDAK MEMILIKI ALIRAN SUNGAI, dan airnya membentuk KOLAM di kawasan hutan"*** — **a spring with no river outflow, forming a POOL in forest** |
+| ⭐⭐⭐ **How you reach it** | ⭐ **ON FOOT FROM `AIR TERJUN MOKOKAWA` — 30 to 50 MINUTES' WALK** |
+| ⭐ **Water gate** | ⭐ **PASSES — it forms a *kolam*** |
+| ⭐ **Discovery** | ⭐⭐ **~8.** **A forest spring 30–50 min on foot BEYOND a place that is already 50 min of road plus a 30–45 min trek from Luwuk. Nothing built. Nothing sold** |
+| ⚠️ **Colour** | 🔴 **UNPROVEN — and I am not inventing it.** **No source gives a colour word. Spring-fed pools are usually clear (the Kuza Cave / Mokokawa physics) but nobody has written it down** |
+
+⭐⭐ **If Colour comes back at 7.5 or better this is a 15.5+ and belongs in the
+index.** 🔴 **It is the only one of the five with the DNA shape: earned on foot,
+nothing built, a pool at the end.**
+
+⭐⭐⭐ **And it attaches to Mokokawa — walk on from the falls. Day 17 becomes a
+real hiking day.**
+
+## 🔴🔴 `AIR TERJUN HANGA-HANGA` — DO NOT ROUTE IT
+
+🔴 ***"Air terjunnya TIDAK STABIL saat MUSIM KEMARAU, airnya SANGAT SEDIKIT"***
+— **unstable in the dry season, very little water.** ⭐⭐ **You are going in the
+dry season. This is the Lemelu shape and it comes straight off Day 18.**
+
+## ⭐ `AIR TERJUN SALODIK` — ~13, below the bar
+
+**Desa Salodik, Luwuk Utara, 20–27 km.** ⭐ **Tiered — *"tersusun seperti anak
+tangga"* — with pools you can swim in.** 🔴 **Discovery ~6: ticketed
+(Rp 1,000–5,500), published opening hours, and *"populer di kalangan masyarakat
+Kota Luwuk."*** **Colour ~7 — *"bersih dan jernih"*, nobody says turquoise.**
+⚠️ **Depth disputed: one source ~5 m, several say mostly shallow.**
+
+## ⚠️ `AIR TERJUN 801` — WATER GATE UNPROVEN
+
+**Desa Tontouan, ~30 min from the village.** ⭐⭐ **SAME ROAD AS MOKOKAWA — at
+the junction, 801 turns SOUTH and Mokokawa turns NORTH.** ⭐ **Free, parking
+right at the entrance.** 🔴 **Road still under construction (*"tahap
+pengerasan"*).** 🔴🔴 **NOT ONE SOURCE mentions a pool, swimming or the height.
+It cannot be scored — it is logged, not rated.**
+
+## ⚠️ `AIR TERJUN AKAR DARAH` — WATER GATE UNPROVEN
+
+**25–30 min from central Luwuk.** 🔴 **Location disputed: a video says Desa
+Tontouan, aggregators say Hanga-Hanga, Luwuk Selatan** *(Plus Code `3P7X+8M8`,
+≈ −0.937, 122.750)*. 🔴 **No pool or swimming information found. Logged, not
+rated.**
+
+---
+
+# ⭐ ONE THING THE SEARCH ALSO SETTLED ABOUT `PIALA`
+
+⭐ **Its natural pools are *"berwarna HIJAU KEBIRUAN"* — blue-green — depth
+varies, 8.7 km / ~30 min from Luwuk, then a 10-minute trek from the PLTMH
+Hanga-Hanga. Rp 15,000.** 🔴 **But the crowd evidence holds its Discovery down:
+busy at weekends, domestic AND foreign visitors, celebrities and ministers. The
+12.5 stands.**
+
+---
+
 # ⭐⭐ THE SHAPE THIS SUGGESTS
 
 | | |

@@ -26449,3 +26449,71 @@ the season is arguing the same way independently.**
 are partly built on unknowns.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 364 — ⭐⭐ THE FIVE UNSCORED LUWUK PLACES. ONE IS A FIND, ONE MUST NOT BE ROUTED.
+
+**Picking Indonesia back up on his word. Days 17 and 19 were built on five
+places nobody had ever researched, so they were researched.**
+
+### ⭐⭐⭐ `UWE SANGKOLONG` — the find, and it attaches to Mokokawa
+
+| | |
+|---|---|
+| ⭐⭐ **What** | ***"Mata air yang TIDAK MEMILIKI ALIRAN SUNGAI, dan airnya membentuk KOLAM di kawasan hutan"*** — a spring with NO river outflow, forming a pool in forest |
+| ⭐⭐⭐ **Access** | ⭐ **ON FOOT FROM `AIR TERJUN MOKOKAWA`, 30–50 MINUTES' WALK** |
+| ⭐ **Gate** | ⭐ **PASSES — it forms a *kolam*** |
+| ⭐ **Discovery** | ⭐⭐ **~8** — **a forest spring 30–50 min on foot BEYOND a place already 50 min of road plus a 30–45 min trek from Luwuk. Nothing built, nothing sold** |
+| ⚠️ **Colour** | 🔴 **UNPROVEN, AND NOT INVENTED.** **No source gives a colour word** |
+
+⭐⭐ **If Colour returns 7.5+ this is 15.5+ and belongs in the index.** 🔴 **It is
+the only one of the five with the DNA shape — earned on foot, nothing built, a
+pool at the end.** ⭐⭐⭐ **And Day 17 becomes a real hiking day: Mokokawa, then
+walk on.**
+
+> **378. The place worth finding was the one with no article.** ⭐ **`Salodik`
+> has a dozen write-ups and scores ~13. `Uwe Sangkolong` has one sentence and may
+> be the best thing on the arm.** 🔴 **Volume of coverage is a Discovery signal
+> running the WRONG WAY — the catalogue finds places by searching, which
+> systematically surfaces the written-up ones first.**
+
+### 🔴🔴 `AIR TERJUN HANGA-HANGA` — DO NOT ROUTE
+
+🔴 ***"Air terjunnya TIDAK STABIL saat MUSIM KEMARAU, airnya SANGAT SEDIKIT."***
+⭐⭐ **He is going in the dry season. The Lemelu shape, and it comes off Day 18.**
+
+### ⭐ `AIR TERJUN SALODIK` — ~13
+
+**Luwuk Utara, 20–27 km. Tiered, *"tersusun seperti anak tangga"*, swimmable
+pools.** 🔴 **Discovery ~6: ticketed Rp 1,000–5,500, published hours, *"populer
+di kalangan masyarakat Kota Luwuk."*** **Colour ~7 — *"bersih dan jernih"*,
+nobody says turquoise.** ⚠️ **Depth disputed: ~5 m vs mostly shallow.**
+
+### ⚠️ `AIR TERJUN 801` and `AIR TERJUN AKAR DARAH` — WATER GATE UNPROVEN
+
+🔴 **NOT ONE SOURCE mentions a pool, swimming or a height for either.** ⭐ **They
+are LOGGED, NOT RATED** *(the Kabalutan treatment)*.
+
+**`801`:** ⭐⭐ **same road as Mokokawa — at the junction 801 turns SOUTH,
+Mokokawa NORTH.** **Free, parking at the entrance, road still *"tahap
+pengerasan."***
+**`Akar Darah`:** **25–30 min from Luwuk.** 🔴 **Location disputed — a video says
+Tontouan, aggregators say Hanga-Hanga, Luwuk Selatan** *(Plus Code `3P7X+8M8`,
+≈ −0.937, 122.750)*.
+
+> **379. "Unproven" is a verdict, not a failure to reach one.** ⭐ **Two of the
+> five cannot be scored because nothing says whether you can get in the water,
+> and pass 360's lesson was that inventing the missing column is worse than
+> leaving it empty.**
+
+### ⭐ And `PIALA` got better described without getting better
+
+⭐ **Its pools are *"berwarna HIJAU KEBIRUAN"* — blue-green — depth varies,
+8.7 km / ~30 min, then a 10-min trek from PLTMH Hanga-Hanga, Rp 15,000.** 🔴
+**The crowd evidence still holds its Discovery down. 12.5 stands.**
+
+🔴 **Knock-on: Day 18 loses `Hanga-Hanga` (dry) and Day 19 is now just `Salodik`
+~13 and `Kamumu` 13.5 — thin. Day 17 gains `Uwe Sangkolong` and a walk.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
