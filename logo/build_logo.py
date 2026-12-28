@@ -157,7 +157,7 @@ def rule_path(y, left=190.0, right=1410.0, half=9.0, taper=70.0):
             f"L{fmt(right - taper)},{fmt(y + half)} L{fmt(left + taper)},{fmt(y + half)} Z")
 
 
-def build(underline=False):
+def build(underline=False, spotlight=True):
     random.seed(SEED)
     cx, cy, r = BALL
     h = H + (UNDERLINE_EXTRA if underline else 0)
@@ -173,7 +173,7 @@ def build(underline=False):
         f'stroke="url(#edge)" stroke-width="2.5" stroke-linejoin="round"/>'
         for d in LETTERS
     )
-    beams = "".join(
+    beams = "" if not spotlight else "".join(
         f'<polygon points="%s" fill="url(#{grad})" filter="url(#{blur})"/>'
         % " ".join(f"{fmt(x)},{fmt(y)}" for x, y in cone(SPREAD * k, h - LAMP_Y + 40))
         for k, grad, blur in ((1.0, "beam", "wide"), (0.66, "beam", "wide"),
@@ -181,7 +181,7 @@ def build(underline=False):
     )
 
     haze = []
-    for _ in range(90):
+    for _ in range(90 if spotlight else 0):
         y = random.uniform(0, h)
         half = (y - LAMP_Y) * math.tan(math.radians(SPREAD)) * 0.95
         x = LAMP_X + random.uniform(-half, half)
@@ -190,6 +190,14 @@ def build(underline=False):
                 f'<circle cx="{fmt(x)}" cy="{fmt(y)}" r="{fmt(random.uniform(1.3, 3.4))}" '
                 f'fill="#eef4ff" opacity="{random.uniform(0.05, 0.2):.2f}"/>'
             )
+
+    light = "" if not spotlight else f'''<!-- the spotlight: beam, the dust in it, and the pool it throws -->
+  <g>
+    {beams}
+    <ellipse cx="{fmt(LAMP_X)}" cy="{h - 24}" rx="760" ry="120" fill="url(#pool)"/>
+    <ellipse cx="{fmt(LAMP_X)}" cy="0" rx="300" ry="110" fill="url(#flare)"/>
+    {"".join(haze)}
+  </g>'''
 
     tiles = "".join(
         '<polygon points="%s" fill="%s"/>'
@@ -291,24 +299,18 @@ def build(underline=False):
 
   <rect width="{W}" height="{h}" fill="url(#bg)"/>
 
-  <!-- the spotlight: beam, the dust hanging in it, and the pool it throws -->
-  <g>
-    {beams}
-    <ellipse cx="{fmt(LAMP_X)}" cy="{h - 24}" rx="760" ry="120" fill="url(#pool)"/>
-    <ellipse cx="{fmt(LAMP_X)}" cy="0" rx="300" ry="110" fill="url(#flare)"/>
-    {"".join(haze)}
-  </g>
+  {light}
 
   <ellipse cx="{fmt(cx)}" cy="{fmt(cy)}" rx="{fmt(r * 2.1)}" ry="{fmt(r * 2.1)}" fill="url(#halo)"/>
 
   <g filter="url(#lift)">{letters}</g>
   {rule}
 
-  <!-- the gleam the spotlight lays across the metal -->
+  <!-- the gleam lying across the metal -->
   <g clip-path="url(#wordClip)">
     <g transform="rotate(-16 800 350)">
-      <rect x="-300" y="236" width="2200" height="74" fill="url(#gleam)" opacity="0.52" filter="url(#sweep)"/>
-      <rect x="-300" y="334" width="2200" height="22" fill="url(#gleam)" opacity="0.46" filter="url(#soft)"/>
+      <rect x="-300" y="236" width="2200" height="74" fill="url(#gleam)" opacity="{0.52 if spotlight else 0.4}" filter="url(#sweep)"/>
+      <rect x="-300" y="334" width="2200" height="22" fill="url(#gleam)" opacity="{0.46 if spotlight else 0.36}" filter="url(#soft)"/>
     </g>
   </g>
 
@@ -324,7 +326,8 @@ def build(underline=False):
 
 
 if __name__ == "__main__":
-    for name, underlined in (("jacob-logo.svg", False),
-                             ("jacob-logo-underline.svg", True)):
-        open(name, "w").write(build(underlined))
+    for name, underlined, lit in (("jacob-logo.svg", False, True),
+                                  ("jacob-logo-underline.svg", True, True),
+                                  ("jacob-logo-no-spotlight.svg", False, False)):
+        open(name, "w").write(build(underlined, lit))
         print("wrote", name)

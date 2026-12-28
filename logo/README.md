@@ -3,8 +3,10 @@
 The name in silver letters, with the **O** drawn as a disco ball, lit by one big
 spotlight thrown from above and outside the frame — the beam is drawn, the lamp is not.
 
-Two versions, built from the same artwork: plain, and with the name underlined by a
-tapered chrome rule. The underlined artboard is a little taller so the margins stay even.
+Three versions, built from the same artwork: plain, with the name underlined by a tapered
+chrome rule, and without the spotlight at all. The underlined artboard is a little taller
+so the margins stay even. The unlit version keeps the gleam across the letters, pulled
+back a little — the metal still catches light, there is just no beam drawn.
 
 ## Files
 
@@ -17,6 +19,10 @@ tapered chrome rule. The underlined artboard is a little taller so the margins s
 | `jacob-logo-underline.png` | Underlined, 1600 × 740. |
 | `jacob-logo-underline@3x.png` | Underlined, 4800 × 2220. |
 | `jacob-logo-underline.pdf` | Underlined, print-ready PDF. |
+| `jacob-logo-no-spotlight.svg` | No spotlight: just the name and the ball on the dark ground. |
+| `jacob-logo-no-spotlight.png` | No spotlight, 1600 × 700. |
+| `jacob-logo-no-spotlight@3x.png` | No spotlight, 4800 × 2100. |
+| `jacob-logo-no-spotlight.pdf` | No spotlight, print-ready PDF. |
 | `font-options.png` | Specimen sheet: the name in 50 lettering options, the disco ball standing in for the O in each. |
 | `build_logo.py` | Builds both SVGs. |
 | `render.js` | Rasterises an SVG to PNG at a given scale. |
@@ -54,7 +60,7 @@ tapered chrome rule. The underlined artboard is a little taller so the margins s
 ```bash
 cd logo
 python3 build_logo.py                        # writes both SVGs
-for v in "" "-underline"; do
+for v in "" "-underline" "-no-spotlight"; do
   node render.js "jacob-logo$v.svg" "jacob-logo$v.png" 1
   node render.js "jacob-logo$v.svg" "jacob-logo$v@3x.png" 3
   node topdf.js "jacob-logo$v.svg" "jacob-logo$v.pdf"
