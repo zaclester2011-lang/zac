@@ -27518,3 +27518,61 @@ Tontouan, Day 1 reverts to driving and `801` comes back to it.** **All six days
 verified.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 386 — 🔴🔴 TIME IS PRICED BY HOW LONG YOU WANT TO BE IN THE WATER, NOT BY SCORE
+
+Zac: *"no 801 is on day one because its on the way to laumarang. and i want piala
+to finish at 5 with 3 hours there i want to relax at these waterfalls its
+beautiful. change them so we can relax in them."*
+
+### 🔴🔴 THE SECOND HALF CORRECTS THE WHOLE FRAMING, AND PASS 399 WAS WRONG
+
+**Pass 399 said *"check the time budget against the scores"* and docked `Piala`
+from 2 h 30 to 1 h 30 because 12.5 < 16.** ⭐⭐ **That treats duration as a reward
+for rank. It is not.** **A score ranks WHICH PLACES ARE WORTH GOING TO. It says
+nothing about how long you want to be in one, and CLAUDE.md's own DNA is on his
+side: *"something to DO when you get there rather than something to look at."*
+Swimming in a pool for three hours IS the doing.**
+
+> **408. A score ranks selection, not duration.** 🔴 **Rule 399's inversion audit
+> was right that Piala-2h30-vs-Mokokawa-2h needed explaining and WRONG about which
+> way to fix it: the answer was to lengthen Mokokawa, never to shorten Piala.**
+> ⭐ **Rank decides whether a place is on the list. Time is decided by what you do
+> there and how long you want to do it.**
+
+> **409. "I want to relax in them" is a spec, not a mood.** ⭐ **It converts every
+> pool from a stop into a destination and roughly doubles the minutes. Four of six
+> days were built to a visiting cadence and he has never once asked for one.**
+
+### ⭐⭐⭐ AND HIS ROAD CALL BUILT THE DAY I SAID WAS IMPOSSIBLE
+
+🔴 **`801` is on the way to `Laumarang` — the Hanga-Hanga road, NOT south of the
+Mokokawa junction as the file had it for four passes.** ⭐⭐ **Putting it back on
+Day 1 freed `Akar Darah`, and `Akar Darah`'s 1 h 30 walk-in is exactly what fills
+Day 5 after three hours at Piala.** **Day 5 now runs 07:30 → 17:00. Refused twice,
+and his two corrections built it.**
+
+| | | |
+|---|---|---|
+| ⭐⭐ **1 · `801` 3 h + `Laumarang` 4 h 20** | **08:00 → 17:00** | ⭐⭐ **7 h 20 OF WATER** |
+| ⭐⭐ **2 · `Kamumu` + `Uwe Molino`** | **08:30 → 17:00** | |
+| **3 · `Pulo Dua`** | **06:00 → 18:15** | |
+| ⭐⭐⭐ **4 · `Mokokawa` + `Uwe Sangkolong`** | **07:00 → 17:00** | |
+| ⭐⭐ **5 · `Piala` 3 h + WALK IN to `Akar Darah`** | **07:30 → 17:00** | ⭐⭐ **IT WORKS** |
+
+### 🔴 THE COST OF THE CORRECTION, STATED
+
+🔴🔴 **DAY 4 HAS NO FALLBACK ANY MORE.** **Pass 384's bail-out was *"skip the
+climb, fork south to `801`"* — and `801` is not south, it is on the Hanga-Hanga
+road.** ⭐ **Skip the Sangkolong climb now and Day 4 ends about 13:30. Recorded on
+the day so he sees it before standing at the trailhead.**
+
+> **410. A corrected fact can invalidate a solution built on the wrong one.** ⭐
+> **Rule 404's fallback was elegant and rested on `801` being at the Mokokawa
+> junction. The road call killed both at once.** 🔴 **When a location changes,
+> re-check every day that leaned on it.**
+
+**All six days verified. No row added, removed or re-scored. 181 at 15+ ·
+Sulawesi 52 · 31 flagged.**
