@@ -27170,3 +27170,72 @@ prepared."*** **Added to the Day 2 row. No score moved: this is about the beds,
 not the water.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 378 — ⭐⭐⭐ LABENGKI NIRWANA AS THE BASE. HE IS RIGHT, AND THE OLD PLAN WAS STRUCTURALLY WRONG.
+
+Zac: *"the hotel on labengki does private speedboats to sombori and does private
+speedboats from kendari to the hotel… 15:05 flight to kendari, stay the night,
+private speedboat at 8:30am, arrive 10:15. the hotel is labengki nirwana."*
+
+### 🔴 THE PART THAT MATTERS IS NOT THE LOGISTICS — IT IS THE SPLIT
+
+**Read off the live CSV: ⭐⭐ EIGHT of the twelve places are LABENGKI, FOUR are
+Sombori.** **Labengki: `Tobelo` 17.5 · `Mauwang` 17.5 · `Mahumalalang` 17 ·
+`Pasir Panjang` 16.5 · `Twin Lagoon` 16 · `Pasir Merah` 15.5 · `Goa Kolam
+Renang` 15 · `Teluk Cinta` 15. **Sombori: `Kayangan` 18 · `Gua Allo` 17 · `Air
+Kiri` 16.5 · `Goa Berlian` 15.5.**
+
+🔴 **And `Mauwang 7 Wonders` 17.5 is *"karst islets off LABENGKI, Lasolo"* — the
+old plan put it on the Sombori side. It never was there.**
+
+> **395. The base belongs on the side with the most places, not the side with the
+> highest one.** 🔴 **The old plan slept at Mbokita — four places — and gave the
+> eight-place side the back half of the trip, because `Kayangan 18` anchored the
+> thinking.** ⭐⭐ **One 18 does not outweigh three 17s and five more behind them.
+> Count the rows before choosing where to sleep.**
+
+### ⭐⭐ ONE BOOKING CLOSES SIX OPEN PROBLEMS
+
+**The 20-minute Palu connection · the one-way charter nobody sells · 3 h of
+unverified road to Molore · the Bungku night and 04:30 start · Mbokita's
+*"come prepared"* buildings · which jetty and who meets the boat.** ⭐ **All gone.**
+
+> **396. When a fact arrives from him, re-read the OPEN QUESTIONS before
+> re-reading the plan.** ⭐ **Six items in TO CONFIRM died at once, and none of
+> them was what he was telling me about.**
+
+### ⭐ HIS TIMINGS ARE CORROBORATED, WITH ONE CATCH
+
+**A guide gives the hotel's own pattern — *"pickup pukul 08.00, lalu 40 menit ke
+Pelabuhan Tanasa"* — and Kendari → Labengki is *"sekitar satu jam dengan
+speedboat."*** ⭐⭐ **40 min road + ~65 min boat = 1 h 45, exactly his 08:30 →
+10:15.** 🔴 **So 08:30 is the HOTEL PICKUP, not the boat; the speedboat leaves
+Tanasa ~09:10. If it turns out to be the Tanasa departure his morning starts at
+07:45.**
+
+### ⭐ `Labengki Nirwana` CONFIRMED
+
+**Over-water villas, AC, 24-hour power, proper bathrooms. Rp 1.1–2.5 m a night**
+*(Villa Laut Nirwana 4-pax, Villa Lagoon 2-pax, AC and non-AC)*.
+
+🔴 **THE COST, STATED: a 4D3N package AT Nirwana with private speedboat starts at
+Rp 20,000,000** *(Pacebo)*, **against Rp 1.3–1.5 m PER PERSON for an open trip
+3D2N from Kendari airport** *(Sept 2026)*. ⭐ **Roughly 4–5× the open trip; five
+nights for three plausibly Rp 25–30 m, about £1,200–1,450.** ⭐⭐ **That sits just
+under the £1,500–2,000 that removed the four Mafia waters from Zanzibar — a
+decision, not a blocker, and the biggest single cost in the trip.** ⚠️ **All from
+undated aggregators.**
+
+### 📁 `expeditions/LABENGKI-NIRWANA-BASE.md` — SIX DAYS, ALL TWELVE PLACES
+
+**Day 1 Luwuk → Kendari *(`ID6235` 15:05 · 1 h at `UPG` · `JT996` → `KDI` 18:15)*
+· Day 2 transfer + Swimming Pool Cave, Teluk Cinta, `Mahumalalang` 17 · ⭐⭐ Day 3
+SOMBORI, all four, `Kayangan 18` AT SEVEN IN THE MORNING · Day 4 `Tobelo` 17.5 +
+`Twin Lagoon` 16 + Puncak Kimaboe · Day 5 `Mauwang` 17.5 + both beaches · Day 6
+out.** **All six verified for gaps, overlaps and split tables.**
+⭐ **`SOMBORI-LABENGKI-SIX-DAYS.md` kept as the fallback — it holds the Molore
+and Bungku research.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
