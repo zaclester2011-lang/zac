@@ -25609,3 +25609,65 @@ three-days-a-week does not.** ⚠️ **It is a December release — confirm Octo
 the alternative if he wants another day on Banggai island.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 350 — ⭐⭐ SALAKAN DELETES THE NINE-HOUR FERRY, AND HANDS BACK TEDUANG
+
+Zac: *"day 3 we are staying in salakan."*
+
+### ⭐⭐ It is the right call and it saves 6½ hours at sea
+
+🔴 **Pass 349's Google route was Boniton → Banggai → Luwuk: 9 hours at sea on a
+ZERO-MINUTE connection.** ⭐⭐ **From Salakan you go STRAIGHT to Luwuk in
+2 h 30 – 4 h. The whole Banggai leg disappears.**
+
+| from Salakan | depart | arrive | |
+|---|---|---|---|
+| ⭐⭐ **Marina Express / Sadewa** | ⭐ **16:00** | ⭐⭐ **18:30** | **2 h 30 · ~Rp 100–150k** |
+| **KMP Dolosi** *(Saiyong, Salakan)* | **15:00**, Sun–Fri | — | |
+| **KM Terra Sancta / KM Fungka** | **~15:00–16:00** | — | |
+| **ASDP ferry** | **19:00** *(Sun/Tue/Thu)* · **21:00** *(Fri)* | **~22:30** | **3.5–4 h · ~Rp 75k** |
+
+🔴🔴 **THERE ARE NO MORNING SAILINGS FROM SALAKAN — the sources say so outright.
+Everything leaves 15:00–21:00.** ⭐ **So Day 4 is a free morning and an afternoon
+crossing. That is a shape, not a problem.**
+
+### ⭐ Day 3's ending, costed
+
+**`Salakan ↔ Tobing` is ~1 HOUR by car** — **two independent sources, one
+Indonesian and one English** *("driving about an hour from Salakan to the Tobing
+jetty")*. ⭐ **Charter back to Tobing 17:00, drive to Salakan, in by 18:00.**
+⚠️ **The drive is after dark; sunset ~17:45.**
+
+### ⭐ And staying in Salakan on Day 2 as well would be WRONG
+
+🔴 **Salakan → Luk Panenteng is 3.5 h against Tobing's 3 h, and Salakan → Tobing
+is another hour before an 08:30 charter — a 06:30 alarm, destroying the lie-in
+Day 3 just bought.** ⭐ **Tobing on Day 2 night, Salakan on Day 3 night, exactly
+as he said. Confirmed, not adjusted.**
+
+### ⭐⭐ `PANTAI TEDUANG` COMES BACK — and the pass-348 ruling still stands
+
+**It is 15 minutes from Salakan** *(Desa Ambelang, Kec. Tinangkung)*. 🔴 **Pass
+348 cut it on its merits and those merits have not changed: the heart is stacked
+stones built by the manager, it sits on the trunk road, Discovery ~4.** ⭐⭐ **But
+348's ruling was about spending AN HOUR OF SLEEP on it. Day 4's morning is
+already free and nothing sails before 15:00, so the price is now zero.**
+
+> **352. A verdict is about a price, not only about a place.** ⭐ **Teduang was
+> cut because an hour of sleep was too much for it, and it returns unchanged when
+> the hour costs nothing.** 🔴 **Record WHAT a rejection was paid in — a place
+> refused at one price can be right at another, and nothing in this file was
+> storing the price.**
+
+> **353. Where he sleeps is a routing decision, and it can delete a leg.** ⭐
+> **"We are staying in Salakan" removed a 9-hour ferry, a zero-minute connection
+> and the entire Boniton question in one sentence.** 🔴 **Pass 349 spent a whole
+> pass fixing a connection that the right overnight makes vanish.**
+
+⭐ **Day 4 built: free morning, Marina Express 16:00 → Luwuk 18:30.** ⚠️ **All
+Salakan schedule data found is 760+ days old — confirm the 16:00, with the ASDP
+19:00 as backstop.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
