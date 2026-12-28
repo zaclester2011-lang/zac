@@ -26130,3 +26130,67 @@ is a ~12 and that what it lacks is the thing the scale is built around.**
 like `Paisu Pok 13` and `Kolam Alam Tilanga 13.5` on his word.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 359 — ⭐ `AIR TERJUN MINI` IS REAL, AND IT MAY BE `UWE MOLINO`
+
+Zac: *"and air terjun mini. so 7 overall."*
+
+### ⭐⭐ It exists — the seventh name he has produced that searches could not
+
+**`Air Terjun Mini`, Desa Tontouan, Kecamatan Luwuk — ~2 KM, 5–10 MINUTES from
+the city centre.** **Beritabanggai names it the closest waterfall to the centre
+of Luwuk; a local blog calls it *"objek wisata alam CM3 — cepat, murah, menarik,
+memuaskan."*** 🔴 **The first search for the exact phrase returned nothing; a
+second, narrower one found it.**
+
+### 🔴🔴 BUT THE COUNT OF SEVEN MAY BE SIX
+
+🔴 **One blog calls `Uwe Molino` *"AER JATO MINI"* — the local for *air terjun
+kecil*, a small waterfall.** ⭐ **Both are in Desa Tontouan, both are small falls
+with pools on a river, and both sit 5–15 minutes from the same city centre. The
+only thing separating them is 5–10 min against 10–15 min.**
+
+> **368. A generic name is a duplicate risk by construction.** 🔴 **"Air Terjun
+> Mini" is a DESCRIPTION — small waterfall — and the place it might duplicate is
+> recorded under a local name meaning exactly that.** ⭐ **Rule 71 said check the
+> name against the index and check on the WATER; this adds: when the name is a
+> common noun, assume duplication until something separates them.**
+
+### 🔴 What it would score: ~11
+
+**Discovery ~4.5 — TWO KILOMETRES from a city centre and sold as *"cepat,
+murah"*, fast and cheap, which is the precise opposite of earned. Colour ~6.5 if
+it is a different water from Uwe Molino.** 🔴 **The lowest thing on the arm.**
+
+### ⭐⭐ THREE MORE LUWUK WATERFALLS THE CATALOGUE HAS NEVER SEEN
+
+🔴 **Beritabanggai runs an article titled *"8 pilihan air terjun di Kota Luwuk."*
+The catalogue holds four.**
+
+| | |
+|---|---|
+| ⭐ **`Air Terjun 801`** | **Desa Tontouan — ON THE MOKOKAWA ROUTE, ~30 min from the village, parking at the entrance** *(Tribun Palu)* |
+| ⭐ **`Air Terjun Akar Darah`** | **Tontouan. Video only so far** |
+| ⭐⭐ **`Air Terjun Salodik`** | **Desa Salodik, Luwuk Utara, 20–27 km, ~1 h.** ⭐ **TIERED — *"tersusun seperti anak tangga."* Swimmable pools, ticket Rp 1,000–5,500** 🔴 **depth disputed: one source ~5 m, several say mostly shallow** |
+
+⭐ **`Salodik` is worth a proper score — tiered waterfalls are a strong type here
+(`Riam Bedawan` is named one of the two best in the file).** ⚠️ **Ticketed with
+opening hours, which caps Discovery.**
+
+> **369. When a local outlet lists more of a thing than the catalogue has, the
+> catalogue has not finished looking.** ⭐ **"8 air terjun di Kota Luwuk" against
+> four scored rows is not a disagreement — it is a to-do list.**
+
+### 🔴 THE HONEST STATE OF THE SEVEN
+
+**`Mokokawa` 16 · `Pulo Dua` 15.5 ⚠️ · `Laumarang` 15 ⚠️ · `Kamumu` 13.5 ·
+`Piala` 12.5 · `Uwe Molino` ~12 · `Air Terjun Mini` ~11.**
+
+🔴🔴 **Four of the seven are under 13, and three of those four are within fifteen
+minutes of a city centre.** ⭐ **Not an argument against going — they are free,
+close and easy — but that is what the arm is: one 16, two more above the bar,
+and a cluster of roadside falls.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

@@ -142,6 +142,78 @@ carried below the bar like `Paisu Pok 13` and `Kolam Alam Tilanga 13.5`.**
 
 ---
 
+# ⭐ `AIR TERJUN MINI` — REAL, BUT IT MAY BE `UWE MOLINO`
+
+## ⭐⭐ It exists
+
+| | |
+|---|---|
+| ⭐ **Where** | **Desa Tontouan, Kecamatan Luwuk** — ⭐⭐ **~2 KM / 5–10 MINUTES from the city centre** |
+| ⭐ **Beritabanggai** | **Names it the CLOSEST waterfall destination to the centre of Luwuk** |
+| **A local blog** | ***"Objek wisata alam CM3 — cepat, murah, menarik, memuaskan"*** *(fast, cheap, interesting, satisfying)* |
+
+## 🔴🔴 BUT IT MAY BE THE SAME PLACE AS `UWE MOLINO`
+
+🔴 **One blog calls Uwe Molino *"AER JATO MINI"* — which is the local language
+for *"air terjun kecil"*, a small waterfall.** ⭐ **Both are in Desa Tontouan,
+both are small falls with pools on a river, and both are 5–15 minutes from the
+same city centre.**
+
+⚠️ **The only thing separating them is a distance: Beritabanggai puts "Air
+Terjun Mini" at 5–10 min, and Uwe Molino is logged at 10–15 min.** ⭐ **That
+could be two spots on one river — or one place, measured twice.**
+
+> 🔴 **This is the `Danau Maobu` / `Goa Maobu` problem again** *(rule 71 — check
+> on the WATER, not the name)*. **Settle it on the ground, or with one call, and
+> only then count seven.**
+
+## 🔴 What it would score
+
+| | | |
+|---|---|---|
+| **Discovery** | 🔴 **~4.5** | **TWO KILOMETRES from a city centre, and sold locally as *"cepat, murah"* — fast and cheap. That is the precise opposite of earned** |
+| **Colour** | **~6.5** | **Same river system as Uwe Molino, if it is not Uwe Molino** |
+| 🔴 **TOTAL** | 🔴🔴 **~11** | **Four below the bar, and the lowest thing on the arm** |
+
+---
+
+# ⭐⭐ THREE MORE LUWUK WATERFALLS THE CATALOGUE HAS NEVER SEEN
+
+🔴 **Beritabanggai carries an article titled *"8 pilihan air terjun di Kota
+Luwuk"* — EIGHT waterfalls in Luwuk city. The catalogue holds four.**
+
+| | |
+|---|---|
+| ⭐ **`Air Terjun 801`** | **Desa Tontouan — ON THE MOKOKAWA ROUTE.** **~30 min from Tontouan village, parking right at the entrance** *(Tribun Palu)* |
+| ⭐ **`Air Terjun Akar Darah`** | **Tontouan. Only a video found so far** |
+| ⭐⭐ **`Air Terjun Salodik`** | **Desa Salodik, Kec. Luwuk Utara, 20–27 km / ~1 h from Luwuk.** ⭐ **TIERED — *"tersusun seperti anak tangga."*** **Pools for swimming. Ticket Rp 1,000–5,500** 🔴 **depth DISPUTED: one source says ~5 m, several say the pools are mostly SHALLOW** |
+
+⭐ **`Salodik` is the one worth scoring properly** — **tiered waterfalls are a
+known strong type in this file** *(`Riam Bedawan` is called one of the two best
+in the catalogue)*. ⚠️ **It is ticketed and has opening hours, which caps
+Discovery.**
+
+---
+
+# 🔴 THE HONEST STATE OF THE SEVEN
+
+| | score | |
+|---|---|---|
+| ⭐⭐ **`Air Terjun Mokokawa`** | **16** | **The only thing on this arm well clear of the bar** |
+| ⭐ **`Pulo Dua`** | **15.5** ⚠️ | **A whole day. October is outside its calm window** |
+| ⭐ **`Air Terjun Laumarang`** | **15** ⚠️ | **20–30 min from town. Its Discovery looks high** |
+| **`Air Terjun Kamumu`** | **13.5** | **Below the bar** |
+| **`Air Terjun Piala`** | **12.5** | **Below the bar. Worst Discovery in Banggai** |
+| **`Uwe Molino`** | **~12** | **Below the bar** |
+| 🔴 **`Air Terjun Mini`** | 🔴 **~11** | **Below the bar — and possibly the same place as Uwe Molino** |
+
+🔴🔴 **Four of the seven are under 13, and three of those four are within fifteen
+minutes of a city centre.** ⭐ **That is not an argument against going — they are
+cheap, free and close — but it is what the arm is: one 16, two more above the
+bar, and a cluster of easy roadside falls.**
+
+---
+
 # ⭐⭐ THE SHAPE THIS SUGGESTS
 
 | | |
