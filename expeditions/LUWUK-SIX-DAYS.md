@@ -36,58 +36,61 @@ instead of 11:20.**
 
 | | | |
 |---|---|---|
-| ⭐⭐ **1** | **`801`** 2 h, ⭐ **`Laumarang` 15** 3 h | **08:00 → 14:40** |
+| ⭐⭐ **1** | **`801`** 45 min, ⭐ **`Laumarang` 15** 3 h, **`Akar Darah`** | ⭐ **09:30 → 17:00** |
 | **2** | ⭐ **`Kamumu` 13.5**, ⭐ **`Uwe Molino` on the way back** | **08:30 → 17:00** ⭐ *honest* |
 | **3** | ⭐⭐ **`PULO DUA` 15.5** | **06:00 → 18:15** |
 | **4** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** ⭐⭐ *gained a place* |
-| ⭐⭐ **5** | ⭐ **`PIALA` 12.5** 3 h, ⭐⭐ **WALK IN to `Akar Darah`** | **07:30 → 17:00** ⭐⭐ *it works* |
+| 🔴 **5** | ⭐ **`PIALA` 12.5** 3 h | **08:00 → 12:20** 🔴 *the short day* |
 | ⭐ **6** | ⭐ **LUWUK → KENDARI** | **13:00 → 18:15** ⭐ *morning free* |
 
 ---
 
-# ⭐⭐ DAY 1 — `801`, THEN `LAUMARANG` — SEVEN AND A HALF HOURS OF WATER
+# ⭐⭐ DAY 1 — `801` QUICK, `LAUMARANG` SLOW, `AKAR DARAH` — 09:30 START
 
 | | |
 |---|---|
-| **08:00 – 08:20** | 🚗 **To `AIR TERJUN 801`** ⭐ **ON THE WAY to Laumarang — your road call** |
-| ⭐⭐ **08:20 – 10:20** | **`801` — TWO HOURS** 🔴 **Blind: nothing recorded about a pool, swimming or height. If there is nothing to get into, you go on to Laumarang early and it gets the time** |
-| **10:20 – 10:40** | 🚗 **On to `LAUMARANG`** *(Hanga-Hanga, Bukit Mambual)* |
-| 🥾 **10:40 – 10:55** | **Uphill forest walk** ⚠️ **slippery when wet** |
-| ⭐⭐⭐ **10:55 – 13:55** | ⭐ **`AIR TERJUN LAUMARANG` 15 — THREE HOURS** |
-| | ⭐⭐ **40 the cave beside the fall · ⭐⭐⭐ 100 SIT IN THE POOL AND TALK — it is not deep, so you can stand in it all afternoon · 40 🍱 lunch under the 30 m fall** |
-| **13:55 – 14:10** | 🥾 **Back down** |
-| **14:10 – 14:40** | 🚗 **To Luwuk** |
+| ⭐⭐ **09:30** | **A RESTED MORNING. Out at half nine** |
+| **09:30 – 09:50** | 🚗 **To `AIR TERJUN 801`** ⭐ **ON THE WAY to Laumarang — your road call** |
+| ⚠️ **09:50 – 10:35** | **`801` — 45 MIN. A LOOK, NOT A SWIM** 🔴 **Blind: nothing recorded about a pool, swimming or height. If there is water to get into, you will know in five minutes and can stay longer** |
+| **10:35 – 10:55** | 🚗 **On to `LAUMARANG`** *(Hanga-Hanga, Bukit Mambual)* |
+| 🥾 **10:55 – 11:10** | **Uphill forest walk** ⚠️ **slippery when wet** |
+| ⭐⭐⭐ **11:10 – 14:10** | ⭐ **`AIR TERJUN LAUMARANG` 15 — THREE HOURS. THIS IS THE RELAX** |
+| | ⭐⭐ **40 the cave beside the fall · ⭐⭐⭐ 100 SIT IN THE POOL AND TALK — it is not deep, so you can stand in it the whole time · 40 🍱 lunch under the 30 m fall** |
+| **14:10 – 14:25** | 🥾 **Back down** |
+| **14:25 – 14:55** | 🚗 **To `AKAR DARAH`** |
+| ⭐ **14:55 – 16:15** | **`AKAR DARAH` — 1 H 20** 🔴 **Blind on swimming too** |
+| **16:15 – 17:00** | 🚗 **To Luwuk** |
 
-⭐⭐ **TWO waterfalls, not three — because three means a clock and you said you
-want to relax in them.** 🔴 **`Akar Darah` moved to DAY 5, where it is the walk
-that gives Piala a full day.**
+⭐⭐ **`801` is a stop and `Laumarang` is the day — which is what you asked for, and
+it is the right way round: `Laumarang` is the only one of the three with anything
+written about its water.**
+
+🔴 **`Akar Darah` is DRIVEN here, not walked. Three places and a three-hour round
+trip on foot do not both fit.** ⚠️ **It also needs a road — your Tontouan call.**
 
 ---
 
-# ⭐ DAY 2 — `KAMUMU`, THEN `UWE MOLINO` ON THE WAY BACK
+# ⭐ DAY 2 — `KAMUMU`, THEN `UWE MOLINO` — 10:00 START
 
 | | |
 |---|---|
-| **08:30 – 09:10** | 🚗 **To Desa Kamumu, Luwuk Utara** *(26–30 km, Jalan Trans Sulawesi)* |
-| 🥾 **09:10 – 09:30** | **TREK IN — 15–20 min, ~1 km. Mostly gentle** |
-| ⭐⭐ **09:30 – 12:00** | ⭐ **`AIR TERJUN KAMUMU` 13.5 — 2 H 30.** **Rp 5,000** |
+| ⭐⭐ **10:00** | **THE LATEST START OF THE TRIP. Take the morning** |
+| **10:00 – 10:40** | 🚗 **To Desa Kamumu, Luwuk Utara** *(26–30 km, Jalan Trans Sulawesi)* |
+| 🥾 **10:40 – 11:00** | **TREK IN — 15–20 min, ~1 km. Mostly gentle** |
+| ⭐⭐ **11:00 – 13:30** | ⭐ **`AIR TERJUN KAMUMU` 13.5 — 2 H 30.** **Rp 5,000** |
 | | ⭐⭐⭐ **90 SIT IN THE SHALLOW TIERS AND TALK — *"relatif aman, termasuk untuk anak-anak dan lansia"*, so you can just stay in them · 30 the deeper pools if you want them ⚠️ depths vary · 30 🍱 the warung in the pine forest** |
-| **12:00 – 12:20** | 🥾 **Trek out** |
-| **12:20 – 13:00** | 🚗 **Back toward Luwuk** |
-| ⭐ **13:00 – 13:10** | 🥾 **~300 m DOWN THE STEPS to `UWE MOLINO`** |
-| ⭐⭐ **13:10 – 15:10** | **`UWE MOLINO` — TWO HOURS. ⭐⭐ Pools between the rocks and nothing sold — sit in one** |
-| **15:10 – 15:20** | 🥾 **Back up** |
-| **15:20 – 15:30** | 🚗 **To Luwuk** |
+| **13:30 – 13:50** | 🥾 **Trek out** |
+| **13:50 – 14:30** | 🚗 **Back toward Luwuk** |
+| ⭐ **14:30 – 14:40** | 🥾 **~300 m DOWN THE STEPS to `UWE MOLINO`** |
+| ⭐⭐ **14:40 – 16:40** | **`UWE MOLINO` — TWO HOURS. ⭐⭐ Pools between the rocks and nothing sold — sit in one** |
+| **16:40 – 16:50** | 🥾 **Back up** |
+| **16:50 – 17:00** | 🚗 **To Luwuk** |
 
-⭐⭐ **This is the one that takes a full day HONESTLY. Kamumu is the gentlest
-water on the arm — shallow tiers rated safe for children, a pine forest, a car
-park, toilets and a warung. Four hours there is a long relaxed morning, not
-padding.**
+⭐⭐ **The gentlest water on the arm and the latest start — this is the rested day.**
 
 ⚠️ **Still unverified: `Uwe Molino` is on the TONTOUAN road and `Kamumu` is north
-on the Trans Sulawesi.** ⭐ **You said it is on the way back and your road calls
-have been right every time.** 🔴 **If the roads do not meet, Uwe Molino moves to
-the Mokokawa day.**
+on the Trans Sulawesi.** ⭐ **You said it is on the way back.** 🔴 **If the roads do
+not meet, Uwe Molino moves to the Mokokawa day.**
 
 ---
 
@@ -167,10 +170,11 @@ thing you did not want.**
 | ⭐ **Climb** | **Sangkolong 2 h, home 17:00** |
 | ⭐⭐ **Don't** | **Come down and do `AKAR DARAH` instead — and Day 5 then becomes `Piala` alone, which is fine** |
 
-⚠️ **This needs `Akar Darah` to be on the TONTOUAN road. Sources give Tontouan OR
-Hanga-Hanga and you have called it for Tontouan — your road calls have been right
-every time, so it is built that way.** 🔴 **If it turns out to be Hanga-Hanga,
-Day 4 has no fallback and skipping the climb ends it at about 13:30.**
+🔴🔴 **`AKAR DARAH` HAS MOVED TO DAY 1, so this fallback now BORROWS from Day 1
+rather than Day 5 — skip the climb, do `Akar Darah` here, and Day 1 drops to `801`
+plus `Laumarang` with a 10:30 start.** ⚠️ **It still needs `Akar Darah` to be on
+the TONTOUAN road, which is your call against a split source.** 🔴 **If it is
+Hanga-Hanga, there is no fallback and skipping the climb ends Day 4 at 13:30.**
 
 🔴 **So the climb is genuinely optional and costs nothing either way. That is the
 only version of this day where saying no to a 50–60° scramble does not cost you
@@ -203,29 +207,28 @@ opens: Rp 6.9 bn rebuild under way, the Governor says 10–15 min approach.**
 
 ---
 
-# ⭐⭐ DAY 5 — `PIALA` THREE HOURS, THEN WALK IN TO `AKAR DARAH`
+# ⭐ DAY 5 — `PIALA`, AND IT IS THE SHORT DAY
 
 | | |
 |---|---|
-| ⭐ **07:30 – 08:00** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* |
-| 🥾 **08:00 – 08:10** | **Trek in — 10 min** |
-| ⭐⭐⭐ **08:10 – 11:10** | ⭐ **`AIR TERJUN PIALA` 12.5 — THREE HOURS, as asked** |
+| ⭐ **08:00 – 08:30** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* |
+| 🥾 **08:30 – 08:40** | **Trek in — 10 min** |
+| ⭐⭐⭐ **08:40 – 11:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — THREE HOURS** |
 | | **10 arrive, Rp 15,000 · ⭐ 30 the steps, *"menyerupai tangga"* · ⭐⭐⭐ 130 SIT IN THE DEEP POOL AND TALK 🔴 4 METRES in places — TAKE A FLOAT and you can stay in it for hours · 20 dry** |
-| **11:10 – 11:20** | 🥾 **Trek out** |
-| **11:20 – 11:35** | 🚗 **To the Hanga-Hanga trailhead** |
-| ⭐⭐⭐ **11:35 – 13:05** | 🥾 **WALK IN TO `AKAR DARAH` — 1 H 30 ON A DIRT TRACK** |
-| ⭐ **13:05 – 14:45** | **`AKAR DARAH` — 1 H 40, lunch there.** 🔴 **Blind on swimming — but the walk is the point** |
-| ⭐⭐ **14:45 – 16:15** | 🥾 **WALK OUT — 1 H 30** |
-| **16:15 – 17:00** | 🚗 **To Luwuk** |
+| **11:40 – 11:50** | 🥾 **Trek out** |
+| **11:50 – 12:20** | 🚗 **To Luwuk** ⭐ **Afternoon free** |
 
-⭐⭐⭐ **THIS IS THE DAY I SAID COULD NOT EXIST, AND YOUR TWO CORRECTIONS BUILT
-IT.** **Putting `801` back on Day 1 freed `Akar Darah`, and three hours at Piala is
-what fills the morning. 🔴 I was pricing time by SCORE; you are pricing it by how
-long you want to be in the water. Yours is right.**
+## 🔴 IT ENDS 12:20, AND THAT IS THE COST OF MOVING `AKAR DARAH` TO DAY 1
+
+**`Piala` is 8.7 km from the hotel with a ten-minute trek. Three hours in the pool
+is the right amount and there is nothing else on this road to pair it with now.**
+⭐⭐ **It is also the day AFTER Mokokawa's 50–60° climb, so a short one is not a
+waste — and the free afternoon is where a weather day goes if Pulo Dua gets blown
+out.**
 
 ⭐⭐ **The early start still matters: `Piala` is the busy one — weekends bring
-domestic and foreign visitors and it has drawn celebrities and ministers. Three
-hours there starting at 08:10 means you get the quiet two.**
+domestic and foreign visitors and it has drawn celebrities and ministers. 08:40
+gets you the quiet hours.**
 🔴 **After heavy rain in the hills, do not swim near the fall.**
 
 ---

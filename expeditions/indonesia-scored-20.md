@@ -27636,3 +27636,53 @@ fallback and skipping the climb ends it at 13:30.**
 that was padding, and he has just said so.** **All six verified.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 388 — ⭐⭐ LATER STARTS, `801` DEMOTED TO A STOP, `AKAR DARAH` BACK ON DAY 1
+
+Zac: *"no relaxing in 801 just laumarang and add akar darah to day 1 pls and i will
+start later to finish at 5 i like a rested morning when i can."*
+
+⭐⭐ **A RESTED MORNING IS A PLANNING VARIABLE AND IT HAS NEVER BEEN ONE IN THIS
+FILE.** **Every Luwuk day was pinned to 07:00–08:30 because waterfalls are quiet
+early — a crowd argument applied to places with no crowd. Only `Piala` has crowd
+evidence, and it is the one day that keeps its early start.**
+
+> **413. Early starts need a reason per day, not a habit.** 🔴 **Five days opened
+> between 07:00 and 08:30 and only `Piala` had evidence for it; `Pulo Dua` and
+> `Mokokawa` are set by travel time, which is a different reason.** ⭐ **Where
+> neither applies, the start time belongs to him.**
+
+| day | | |
+|---|---|---|
+| ⭐⭐ **1 · `801` 45 min · `Laumarang` 3 h · `Akar Darah` 1 h 20** | ⭐ **09:30 → 17:00** | ⭐ **rested** |
+| ⭐⭐ **2 · `Kamumu` 2 h 30 · `Uwe Molino` 2 h** | ⭐⭐ **10:00 → 17:00** | ⭐⭐ **the latest start of the trip** |
+| **3 · `Pulo Dua` 5 h 15** | **06:00 → 18:15** | 🔴 **travel-bound** |
+| ⭐⭐⭐ **4 · `Mokokawa` 3 h · `Uwe Sangkolong` 2 h** | **07:00 → 17:00** | 🔴 **ten hours — no slack to start later** |
+| 🔴 **5 · `Piala` 3 h** | 🔴 **08:00 → 12:20** | ⭐ **the only crowd-justified early start** |
+
+### ⭐ `801` DEMOTED, AND IT IS THE RIGHT CALL
+
+**From 3 h → 2 h → 45 MINUTES, *"a look, not a swim."*** ⭐⭐ **Correct, and the
+reasoning is the file's own: `Laumarang` is the only one of the three with anything
+written about its water. Giving the relax to the researched place and a look to the
+blind one is exactly the right way round** — **and it is what Day 1's original note
+said before four passes of time-filling buried it.**
+
+### 🔴 THE COST, STATED
+
+**`Akar Darah` on Day 1 strips Day 5 of its only partner — Day 5 is `Piala` alone,
+ending 12:20.** ⭐ **It is the day after Mokokawa's 50–60° climb, and the free
+afternoon is where a weather day goes if `Pulo Dua` is blown out.** 🔴 **`Akar
+Darah` is also DRIVEN now, not walked: three places and a three-hour round trip on
+foot do not both fit.** ⚠️ **Day 4's fallback now borrows from Day 1 instead of
+Day 5.**
+
+> **414. The third move of the same place is a sign it has no home.** ⭐ **`Akar
+> Darah` has been Day 1 driven → Day 5 walked → Day 4's fallback → Day 1 driven in
+> four passes, because its ROAD is unresolved** *(Tontouan or Hanga-Hanga)*. 🔴
+> **Settle the location and the placement settles itself.**
+
+**All six days verified. No row added, removed or re-scored. 181 at 15+ ·
+Sulawesi 52 · 31 flagged.**
