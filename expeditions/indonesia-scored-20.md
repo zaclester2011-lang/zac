@@ -25771,3 +25771,55 @@ budgeted and needs his confirmation.** ⭐ **Day 4 unchanged — it was always f
 Salakan.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 353 — ⭐⭐ TOBING, NOT BONITON — AND THE RTRW SETTLES IT
+
+Zac: *"Is it tobing or boniton."*
+
+⭐⭐ **Answered by the regency's own spatial-planning regulation, `Perda No. 6
+Tahun 2023 RTRW Kabupaten Banggai Kepulauan`, which lists all three as separate
+ports:**
+
+| | class | kecamatan | what it is |
+|---|---|---|---|
+| ⭐⭐ **`TOBING`** | **penyeberangan KELAS II** | **TINANGKUNG SELATAN** | ⭐⭐ **The SPEEDBOAT crossing — 30 min to Kota Banggai, ~Rp 80k shared** |
+| 🔴 **`BONITON`** | **Kelas III** | **TOTIKUM SELATAN** *(Desa Tonuson)* | 🔴 **The RORO car-ferry terminal** |
+| **`KALUMBATAN`** | **pengumpan lokal** | **Totikum Selatan** | **Second speedboat port; charters to Tanjung Gundul sold here** |
+
+### ⭐ Two independent grounds, both pointing at Tobing
+
+**① A charter day hopping three beaches wants a SPEEDBOAT, not a roro.** ⭐ **The
+guides call the two regencies *"connected by the short speedboat crossing at
+Tobing."***
+
+**② Tobing is CLOSER.** ⭐ **Tinangkung Selatan borders Salakan's own Tinangkung
+— hence *"about an hour from Salakan to the Tobing jetty."*** 🔴 **Boniton and
+Kalumbatan are Totikum Selatan, which the same sources put at 1 h 30 – 2 h from
+Salakan. Boniton would cost an extra hour each way for a worse boat.**
+
+### 🔴 CORRECTING PASS 349
+
+**Pass 349 wrote that Boniton is *"the SAME kecamatan as Tobing."*** 🔴 **It is
+not. Tobing is Tinangkung Selatan; Boniton is Totikum Selatan.** ⚠️ **The error
+came from pinning Boniton to Totikum Selatan correctly and then assuming Tobing
+was there too, because the two had been discussed together for four passes.**
+
+> **357. Pinning one place does not pin its neighbour.** ⭐ **Boniton was pinned
+> from a real source and Tobing was never pinned at all — it had simply been
+> named beside it so often that it inherited the location.** 🔴 **Rule 88's shape
+> at kecamatan scale: pin each one separately, even when they do the same job.**
+
+> **358. For administrative facts, the regency's own RTRW beats everything.** ⭐
+> **Four passes of travel blogs and one Wikipedia page that contradicts its own
+> title were settled instantly by `Perda No. 6 Tahun 2023`, which classifies
+> every port in the regency.** 🔴 **When the question is "which place is where
+> and what class is it", search for the spatial plan, not the travel web.**
+
+⚠️ **The "Tobing permanently closed" claim weakens: Luwuk Post reported budgeted
+MAINTENANCE for the Tobing and Kalumbatan speedboat ports in 2022.** ⭐
+**`Kalumbatan` is the fallback if Tobing is down.** ⭐ **Boniton is now irrelevant
+to the trip anyway — Day 4 goes Salakan → Luwuk direct.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

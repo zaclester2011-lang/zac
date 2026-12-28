@@ -61,6 +61,42 @@ minutes only if you are running early.**
 
 ---
 
+# ⭐⭐ TOBING, NOT BONITON — settled by the regency's own regulation
+
+**`Perda No. 6 Tahun 2023`, the RTRW of Kabupaten Banggai Kepulauan, lists all
+three separately:**
+
+| | class | kecamatan | what it actually is |
+|---|---|---|---|
+| ⭐⭐ **`TOBING`** | ⭐ **Pelabuhan penyeberangan KELAS II** | **TINANGKUNG SELATAN** | ⭐⭐ **THE SPEEDBOAT CROSSING.** **30 min to Kota Banggai, ~Rp 80,000 shared. This is the one** |
+| 🔴 **`BONITON`** | **Kelas III** | **TOTIKUM SELATAN** *(Desa Tonuson)* | 🔴 **THE RORO CAR-FERRY TERMINAL** — `KMP Teluk Tolo`, `KMP Tanjung Api` |
+| **`KALUMBATAN`** | **Pelabuhan pengumpan lokal** | **Totikum Selatan** | **A second speedboat port; charters to Tanjung Gundul are sold from here** |
+
+## ⭐⭐ Why TOBING, on two independent grounds
+
+**① You want a speedboat, not a car ferry.** ⭐ **Tobing is the speedboat
+crossing — the guides describe the two regencies as *"connected by the short
+speedboat crossing at Tobing."*** **Boniton exists to move vehicles on a roro,
+and a roro is no use for a charter day hopping three beaches.**
+
+**② It is the CLOSER one.** ⭐ **Tobing is in Tinangkung Selatan — the kecamatan
+next to Salakan's own Tinangkung — which is why the sources give "about an hour
+from Salakan to the Tobing jetty."** 🔴 **Boniton and Kalumbatan are in Totikum
+Selatan, which the same sources put at 1 h 30 – 2 h from Salakan.** **Going to
+Boniton would cost an extra hour each way for a worse boat.**
+
+🔴 **A CORRECTION: an earlier pass said Boniton was *"the same kecamatan as
+Tobing."* It is not** — **Tobing is Tinangkung Selatan, Boniton is Totikum
+Selatan.** ⚠️ *(Wikipedia's Tobing page is internally inconsistent — its title
+says Tinangkung Selatan, its body says Tinangkung. The RTRW is the authority.)*
+
+⚠️ **The "Tobing is permanently closed" comment is now weaker: Luwuk Post
+reported budgeted MAINTENANCE for the Tobing and Kalumbatan speedboat ports in
+2022, so it existed and was being kept up.** ⭐ **Still worth one question at the
+hotel — and `Kalumbatan` is the fallback if Tobing is down.**
+
+---
+
 # ⭐⭐ DAY 3 — BANGGAI LAUT, OUT AND BACK FROM SALAKAN
 
 🔴🔴 **Basing in Salakan adds TWO HOURS of driving — an hour each way to Tobing —
