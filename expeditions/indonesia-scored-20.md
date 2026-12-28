@@ -27401,3 +27401,31 @@ climb, forest, no road, a spring pool nobody photographs.** **Day 4 re-verified,
 07:00 → 17:00.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 383 — ⭐ THE SEARCH TERMS FOR `UWE SANGKOLONG`, AND THE BACK DOOR TO ITS PICTURES
+
+Zac: *"what do i type in to see it."*
+
+⭐⭐ **The best lead is not the spring's name at all — it is the EXPEDITION's.**
+**Luwuk Post names the Dec 2025 visit *"Ekspedisi Air Untuk Masa Depan"*, run by
+National Geographic Indonesia with DSLNG and `Iguana Tompotika`.** 🔴 **That is the
+only documented visit found, so its coverage is where any photograph will be.**
+
+⭐⭐ **And the second-best is MOKOKAWA.** **Two-wheelers stop at Mokokawa and the
+spring is 30–50 min of 50–60° climb above it — so anyone who reached Sangkolong
+filmed Mokokawa on the way. Searching the famous neighbour finds the obscure
+place.**
+
+> **403. To find pictures of an unphotographed place, search the thing people
+> went THROUGH to reach it.** ⭐ **Mokokawa has eight listicles; Sangkolong has a
+> name that means "a piece of water". The footage of the second is inside the
+> first.** *(Rule 348 said research what is NEXT to a place with no evidence; this
+> is its imaging half.)*
+
+⭐ **Also recorded: drop the *"Uwe"* — it is the local word for water, so
+`Sangkolong` alone is the wider net.** **Terms written into
+`LUWUK-SIX-DAYS.md`, including `waduk air bersih Luwuk Sangkolong` for the dam.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

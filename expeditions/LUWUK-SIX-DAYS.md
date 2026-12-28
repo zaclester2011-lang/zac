@@ -148,6 +148,19 @@ of a municipal water supply — except the thing being built would consume the w
 itself. Scheduled 2026, and it is already December 2026, so it may be under way.**
 ⭐ **CONFIRM BEFORE THE TREK — this is a 50–60° climb to find out.**
 
+### ⭐⭐ WHAT TO TYPE TO SEE IT
+
+| where | what to type |
+|---|---|
+| ⭐⭐ **The best lead by far** | ***"Ekspedisi Air Untuk Masa Depan"*** · **`Iguana Tompotika`** — ⭐ **the National Geographic Indonesia expedition of Dec 2025 is the ONLY documented visit, so its coverage is where the pictures are** |
+| **Google / Images** | **`"Uwe Sangkolong"`** *(in quotes)* · **`mata air sangkolong luwuk`** · **`sangkolong banggai`** · **`air sepotong luwuk`** |
+| ⭐ **YouTube · TikTok** | **`sangkolong`** · **`mata air sangkolong`** · ⭐⭐ **`mokokawa`** — **anyone who climbed past Mokokawa to it filmed BOTH, so the Mokokawa footage is the back door** |
+| **Google Maps** | **`Uwe Sangkolong`**, then **`Mata Air Sangkolong`**. ⚠️ **If neither pins, drop a pin on `Air Terjun Mokokawa` and look UPHILL — the spring is 30–50 min above it** |
+| 🔴 **The dam** | **`waduk air bersih Luwuk Sangkolong`** · **`PUPR Banggai bendungan Sangkolong`** — ⭐ **check this before the trek** |
+
+⭐ **Drop the *"Uwe"* if nothing comes back — it is the local word for water, so
+`Sangkolong` alone is the wider net.**
+
 ⭐ **It is NOT in the index and gets no score: six sources and not one describes
 its colour.** ⭐⭐ **On everything else it reads like the DNA almost exactly — a
 steep climb, forest, no road, a spring pool nobody photographs.**
