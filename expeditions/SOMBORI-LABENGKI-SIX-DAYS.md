@@ -130,6 +130,39 @@ tersebut."***
 
 ---
 
+## ⭐⭐ THE NIGHT-ARRIVAL QUESTION — ASKED, COSTED, AND THERE IS A BETTER VERSION
+
+**Zac: *"could we not get back after sunset."* ⭐ The instinct is right and the
+gain is real: Day 2 spends 06:00–08:55 getting to Sombori, so sleeping at
+Mbokita instead of Bungku buys ~2 H 45 ON THE WATER and a dawn start.**
+
+🔴 **What kills it is not the darkness. It is that MOLORE HAS NOWHERE TO SLEEP.**
+**Every source treats it as a village and a jetty — the departure point, not a
+stop. So the choice is not "Bungku or Molore". It is "Bungku, or cross to
+Mbokita in the dark."**
+
+| the four costs of running through | |
+|---|---|
+| 🔴 **An unverified road, driven at night** | **Morowali's own tourism department rates access as *"sedang"* — MODERATE. Not a highway** |
+| 🔴 **The crossing at its roughest hour** | ***"Semakin sore ombak lebih kerap muncul"*** |
+| 🔴🔴 **Every minute of delay buffer, gone** | **Wings Air, two legs, a 20-min connection. A ROUTINE 45-min delay puts the boat an hour into darkness — ⭐ whereas with the Bungku night a 45-min delay costs nothing at all** |
+| ⚠️ **A boat and driver waiting at 18:30** | **An arrangement, not a service** |
+
+### ⭐⭐ THE BETTER VERSION — LEAVE BUNGKU AT 04:30, NOT 06:00
+
+| | |
+|---|---|
+| **04:30 – 07:00** | 🚗 **Bungku → Molore** |
+| ⭐ **07:00 – 07:25** | 🚤 **Molore → Sombori** |
+| ⭐⭐ **07:30** | **ON `KAYANGAN` 18 — ninety minutes earlier, at the calmest hour** |
+
+⭐⭐ **That recovers 1 h 30 of the 2 h 45 at ZERO risk.** 🔴 **The asymmetry is
+the whole argument: dark driving BEFORE dawn is cheap — you are fresh, the road
+is seen in daylight for its second half, and the sea is flat. A dark boat
+crossing AFTER a delayed flight is not.**
+
+---
+
 ## 🔴 WHY DAY 1 STOPS AT BUNGKU — AND IT IS NOT THE DISTANCE
 
 **Run it straight through and the arithmetic is fine. The daylight is not.**
@@ -167,7 +200,7 @@ flight lands at a quarter to three.**
 | **14:15 – 14:30** | 🚤 **→ `Air Kiri`** |
 | ⭐ **14:30 – 15:30** | **`AIR KIRI` 16.5 — 1 HOUR.** **The freshwater spring on the LEFT of the beach** |
 | **15:30 – 16:15** | 🚤 **→ Desa Mbokita** |
-| ⭐ **16:15** | 🏨 **MBOKITA homestay** |
+| ⭐ **16:15** | 🏨 **MBOKITA homestay.** ⚠️ **COME PREPARED — Sombori's buildings are reported neglected and the government homestay in poor shape** |
 
 ⭐ **Sombori's crowd: 7,234 visitors in 2021 — about twenty a day across the
 whole group.**

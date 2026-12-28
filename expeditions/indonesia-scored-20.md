@@ -27124,3 +27124,49 @@ six days, because nothing flies `LUW` before noon. It is the natural place for
 the buffer the Palu connection wants — do not fill it.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 377 — ⭐⭐ THE NIGHT ARRIVAL IS KILLED BY MOLORE HAVING NO BEDS, NOT BY THE DARK
+
+Zac: *"could we not get back after sunset."* ⭐ **He is right that pass 376
+understated the gain.** **Day 2 spends 06:00–08:55 reaching Sombori, so sleeping
+at Mbokita instead of Bungku buys ~2 h 45 on the water plus a dawn start. That is
+a lot, and "arriving having seen nothing" was the wrong framing.**
+
+🔴 **But MOLORE HAS NO ACCOMMODATION.** Every source treats it as the village and
+jetty you leave from. ⭐⭐ **So the choice is not Bungku-or-Molore; it is Bungku,
+or a dark crossing to Mbokita.** **Four costs:**
+
+| | |
+|---|---|
+| 🔴 **Unverified road at night** | **Morowali's tourism department rates access *"sedang"* — moderate** |
+| 🔴 **Roughest hour** | ***"Semakin sore ombak lebih kerap muncul"*** |
+| 🔴🔴 **All delay buffer** | **A routine 45-min Wings Air delay puts the boat an hour into darkness; with the Bungku night it costs nothing** |
+| ⚠️ **A boat waiting at 18:30** | **An arrangement, not a service** |
+
+### ⭐⭐ THE ANSWER THAT KEEPS MOST OF HIS GAIN: LEAVE BUNGKU AT 04:30
+
+**04:30 – 07:00 drive · 07:00 – 07:25 boat · ⭐⭐ on `Kayangan` by 07:30 — ninety
+minutes earlier at the calmest hour, for nothing.**
+
+> **394. Dark at the START of a travel day is cheap; dark at the END is dear.**
+> ⭐ **Pre-dawn driving costs alertness you have and daylight you will get back.
+> A night arrival spends the road, the sea state AND the delay buffer at once.**
+> 🔴 **When he asks to run later, check whether running EARLIER buys the same
+> thing.**
+
+### ⭐ TWO FINDINGS ON SOMBORI ITSELF
+
+⭐⭐ **CROWD CORROBORATED from a non-operator direction:** a local outlet headline
+— ***"Destinasi Wisata Sombori Sepi Wisatawan: Apa yang Terjadi?"*** **Sombori is
+EMPTY of tourists and a regional outlet is asking why.** **`Pulau Kayangan 18`'s
+Crowd band 1 no longer rests only on the 2021 figure of 7,234.**
+
+⚠️ **AND A WARNING ON THE MBOKITA NIGHT:** **buildings in Sombori reported
+*"neglected and deteriorating because no one looks after them"*, the
+government-owned homestay *"in poor shape"*, facilities *"still inadequate — come
+prepared."*** **Added to the Day 2 row. No score moved: this is about the beds,
+not the water.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
