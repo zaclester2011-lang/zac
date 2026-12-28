@@ -27734,3 +27734,38 @@ forest link and walk-out are short.**
 
 **Both versions verified. No row added, removed or re-scored. 181 at 15+ ·
 Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 390 — ⭐⭐ DAY 1 LOCKED ON THE 10:00 TRAVERSE · 3 H 15 WATER / 2 H 45 FOOT / 1 H CAR
+
+Zac chose the 10:00 version. **Day 1 is now his traverse started ninety minutes
+earlier, so `Laumarang` holds 1 H 45 instead of 45 minutes.**
+
+**10:00 drop at `3Q66+5X3` · 30 min down into the canyon · ⭐⭐⭐ `LAUMARANG` 1 H 45
+*(25 the cave BEHIND the falls · 60 SIT IN THE TURQUOISE POOL AND TALK · 20 lunch)*
+· 30 out to the ridge · ⭐⭐ 1 H plantation hike to `3P7X+8M8` · `AKAR DARAH` 45 min
+· 15 min forest link · ⭐ `801` 45 MIN IN THE EMERALD BASIN · 30 out to `3P7W+PC` ·
+17:00 Luwuk.**
+
+### ⭐⭐ THE RATIO IS THE POINT
+
+| ⭐⭐⭐ **3 H 15 IN THE WATER** | ⭐⭐ **2 H 45 ON FOOT** | **1 H IN THE CAR** |
+|---|---|---|
+
+⭐⭐ **Best ratio of any day on the arm, and it is HIS shape — every version this
+file built drove between the three falls.** *(Rule 355: state the ratio, not the
+total.)*
+
+> **417. The best version of a day is often the same places in a different
+> ORDER OF MOVEMENT.** 🔴 **Nine passes tuned durations and start times across
+> three out-and-back drives and never asked whether the three falls CONNECT.**
+> ⭐ **When places cluster, test for a traverse before optimising a schedule.**
+
+🔴 **The one risk is restated on the day: point-to-point means no vehicle behind
+him, the forest link and walk-out are short, and THE ONLY REAL UNKNOWN IS THE
+ONE-HOUR MIDDLE LEG. The fallback rendezvous at `3Q66+5X3` is to be agreed before
+he gets out of the car.**
+
+**Verified. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 ·
+31 flagged.**
