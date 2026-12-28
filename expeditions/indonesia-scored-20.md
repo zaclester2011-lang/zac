@@ -26896,3 +26896,55 @@ unpublished.** ⭐ **The link is PROVEN — every operator runs both groups on o
 boat — only the duration is unknown.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 372 — ⭐⭐ SIX DAYS SOMBORI → LABENGKI, AND BOTH UNKNOWNS CLOSED
+
+Zac: *"do the day plan for all six days."*
+
+### ⭐⭐ THE TWO BLOCKING FIGURES ARE NOW KNOWN
+
+| | |
+|---|---|
+| ⭐⭐⭐ **`SOMBORI → LABENGKI`** | ⭐ **~1 HOUR by boat** — *"dari Konawe Utara ke Labengki sekitar 2 jam, lalu ke Sombori 1 jam lagi."* 🔴 **Flagged unknown since pass 361 and load-bearing since 371** |
+| ⭐⭐ **Sleeping on Sombori** | ⭐ **`DESA MBOKITA` has local homestays** — *"wisatawan biasanya akan menginap di homestay lokal di Desa Mbokita."* ⚠️ **Very basic — fan, mattress, bathroom; sometimes the *balai desa*** |
+
+⭐ **Bungku has real hotels: Metro Bungku · Soldadu Morowali · Morowali Beach.**
+🔴 **Operators warn against booking Sombori accommodation separately from the
+boat and guide.**
+
+### ⭐ THE SIX DAYS
+
+| | | |
+|---|---|---|
+| **1** | **LUW 12:10 → PLW → MOH 14:45 → Bungku** | **free morning in Luwuk** |
+| ⭐⭐ **2** | **Bungku → MOLORE *(2 h 30)* → ⭐ 25-min boat · `KAYANGAN` 18 · `Gua Allo` 17 · `Air Kiri` 16.5 → Mbokita** | **06:00 → 16:15** |
+| ⭐ **3** | **`Goa Berlian` · ⭐ THE CROSSING *(1 h)* · `Mahumalalang` 17 · `Twin Lagoon` 16** | **07:00 → 15:00** |
+| ⭐⭐ **4** | **`TOBELO` 17.5 · `Goa Kolam Renang` · `Pasir Panjang` 16.5** | **08:00 → 15:45** |
+| ⭐⭐ **5** | **`MAUWANG` 17.5 · `Teluk Cinta` · `Pasir Merah` · ⭐ Puncak Kimaboe** | **07:30 → 17:00** |
+| **6** | **Labengki → jetty *(2 h)* → Kendari** | **07:00 → 10:00** |
+
+⭐ **All chains verified, no gaps. Twelve places, five at 17+: `Kayangan` 18 ·
+`Tobelo` 17.5 · `Mauwang` 17.5 · `Gua Allo` 17 · `Mahumalalang` 17.**
+
+### 🔴 THE THING MOST LIKELY TO BREAK IT
+
+🔴🔴 **This is NOT the packaged direction.** **Every operator sells Kendari-out-
+and-back. Morowali-in / Kendari-out may need a private charter, and a boat that
+starts at Molore and ends at the Kendari jetty is a one-way job nobody
+advertises.** ⭐ **That is confirmation item ③ and it is the real risk.**
+
+> **388. Building the day plan is what finds the booking problem.** ⭐ **The
+> route read fine as a line on a map for a whole pass. Writing the six days made
+> it obvious that one boat has to start in Morowali and finish in Konawe Utara —
+> which is not a product anyone sells.**
+
+⭐ **`Puncak Kimaboe` is in Day 5 as a FACT, not an entry — a viewpoint, and what
+it looks down on is `Tobelo`, `Mahumalalang` and `Twin Lagoon`, all already
+swum** *(rule 87 and the no-Adventure-column rule, both held)*.
+
+📁 **`expeditions/SOMBORI-LABENGKI-SIX-DAYS.md` written, with seven things to
+confirm.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
