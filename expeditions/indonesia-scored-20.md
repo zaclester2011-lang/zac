@@ -26740,3 +26740,48 @@ not meet, which is the same road for certain.**
 📁 **`LUWUK-FOUR-DAYS.md` → `LUWUK-SIX-DAYS.md`. `Air Terjun Mini` stays out.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 369 — ⭐ THE AIRPORT CODES, AND TWO WARNINGS ABOUT SKYSCANNER
+
+Zac: *"what do i put on skyscanner."*
+
+### ⭐ The codes
+
+**`CGK` Jakarta · ⭐ `UPG` Makassar *(the hub everything connects through)* ·
+`KDI` Kendari · `LUW` Luwuk *(domestic only)* · `BUW` Baubau *(Buton's only
+airport)* · `RAQ` Raha/Muna ⚠️ *(city code RAH)* · `PLW` Palu ·
+⚠️ `MOH` Morowali — sources also give `BGK` and `MRW`, so verify.**
+
+### ⭐⭐ The searches
+
+**`LON → UPG` · `UPG → KDI` · ⚠️ `KDI → RAQ` · ⭐ `BUW → UPG` · `UPG → LUW` ·
+⭐⭐ `LUW → KDI` · `KDI → UPG → CGK → LON`.**
+
+### 🔴 TWO WARNINGS
+
+**① ⚠️ Skyscanner's OWN Lion Air Indonesia page returns *"Sorry, we can't find
+any flight deals with LionAir Indonesia right now."*** 🔴 **That page is 261
+days stale, so it is a CAUTION not a finding — but the Lion group is `Lion Air`,
+`Batik Air`, `Super Air Jet` and `Wings Air`, and those four fly nearly every
+leg of this trip.** ⭐⭐ **Cross-check on `Traveloka` or `tiket.com`, which carry
+the group directly. Skyscanner for the international leg and for seeing what
+routes exist; book the domestic legs where they actually appear.**
+
+**② 🔴 `LUW → KDI` HAS NO DIRECT FLIGHT.** **Luwuk is domestic-only and routes
+through Makassar.** ⭐ **If the same-day connection does not exist, Day 6 becomes
+`LUW → UPG`, a night in Makassar, and `UPG → KDI` on Day 7 — which costs a day.**
+
+> **384. Give him the SEARCH, not the answer, when the answer changes weekly.**
+> ⭐ **Flight schedules go stale faster than anything else in this file; a code
+> and a route do not.** 🔴 **And say where the search will LIE — a metasearch
+> that cannot see the dominant domestic carrier will show him an empty route
+> that runs five times a day.**
+
+⚠️ **Open: whether `RAQ` (Raha, Muna) has scheduled service at all. If not, Muna
+is reached by FERRY from Kendari and the trip's shape in that week changes.**
+
+📁 **`expeditions/FLIGHTS-WHAT-TO-SEARCH.md` written.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
