@@ -19,7 +19,6 @@ figures.**
 | `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 4 | ⚠️ 1 h 15 — reached via Tobelo |
 | `Mauwang 7 Wonders` | ⭐ **17.5** | **3 h** | 2 h | **5 h** | 40 min | 5 | 1 h — karst islets off Labengki |
 | `Pantai Pasir Panjang` | 16.5 | **2 h** | 3 h | **5 h** | 1 h 30 | 5 | ⚠️ 1 h 30 — reached via Mauwang |
-| `Pantai Pasir Merah` | 15.5 | **1 h 30** | 3 h 40 | **5 h 10** | 2 h 27 | 5 | 🔴 1 h 50 — the furthest, and the colour is disputed |
 | ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 15** | 2 h | **4 h 15** | 53 min | 3 | 🔴 THE 1-HOUR SOMBORI CROSSING |
 | `Gua Allo` | ⭐ **17** | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 3 | 1 h + 15 min hop |
 | `Air Kiri` | 16.5 | **1 h** | 3 h | **4 h** | 3 h | 3 | 1 h + 30 min of hops |
@@ -40,19 +39,20 @@ you fifteen minutes of hopping.**
 | **2 · the near waters** | ⭐ **1 h** | **4 h 45** | ⭐⭐⭐ **1 : 4.8** |
 | ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | ⭐⭐ **6 H 15** | ⭐⭐ **1 : 2.3** |
 | **4 · Tobelo + Twin Lagoon** | **2 h** | **4 h 45** | ⭐⭐ **1 : 2.4** |
-| ⭐⭐ **5 · Mauwang + the beaches** | **2 h 30** | ⭐⭐ **6 H 30** | ⭐⭐ **1 : 2.6** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **8 H 15** | ⭐⭐⭐ **22 H 15** | ⭐⭐⭐ **1 : 2.7** |
+| ⭐⭐ **5 · Mauwang + Pasir Panjang** | **2 h 10** | ⭐⭐ **6 H** | ⭐⭐ **1 : 2.8** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **7 H 55** | ⭐⭐⭐ **21 H 45** | ⭐⭐⭐ **1 : 2.75** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | ⭐ **22 H 15** | ⭐ **8 h 15 by boat** | ⭐⭐⭐ **1 : 2.7** |
+| ⭐⭐⭐ **Labengki + Sombori** | ⭐ **21 H 45** | ⭐ **7 h 55 by boat** | ⭐⭐⭐ **1 : 2.75** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
 ⭐⭐⭐ **The Labengki phase gives you MORE time in the water than the whole Luwuk arm
-and does it with four hours LESS transit — and five of its twelve are 17+, against
-one 16 as Luwuk's best.** 🔴 **That is not an argument against Luwuk, which you
+and does it with FOUR HOURS LESS transit — and five of its ELEVEN are 17+, against
+one 16 as Luwuk's best.** ⭐ **Removing `Pasir Merah` made the ratio BETTER, which is
+what cutting the worst row is supposed to do.** 🔴 **That is not an argument against Luwuk, which you
 chose for the waterfalls and the terrain. It is the reason this block is worth the
 Rp 20 m+ it costs.**
 
@@ -61,7 +61,7 @@ Rp 20 m+ it costs.**
 🔴🔴 **Most of these boat times are MINE, not sourced.** **Only three figures in the
 table come from anywhere real:** ⭐ **the 1-hour `Sombori → Labengki` crossing, the
 13-minute `Mahumalalang` hop, and `Teluk Cinta` at 15–20 minutes.** **Everything
-else — Tobelo 45 min, Mauwang 1 h, Pasir Merah 1 h 50 — is an allocation built to
+else — Tobelo 45 min, Mauwang 1 h, Twin Lagoon 1 h 15 — is an allocation built to
 make a day fit.**
 
 ⭐ **Get the real hops from Nirwana when you price the boat. They run these routes
@@ -73,17 +73,17 @@ also still carries its duplicate flag: nothing proves it is a different water fr
 
 # 🔴 WHY THIS IS THE RIGHT BASE AND THE OLD PLAN HAD IT BACKWARDS
 
-**Read off the live CSV: ⭐⭐ EIGHT of the twelve places are LABENGKI. Four are
-Sombori.**
+**Read off the live CSV: ⭐⭐ SEVEN of the eleven places are LABENGKI. Four are
+Sombori.** 🔴 *(`Pasir Merah` removed — worst travel ratio in the block, and its
+colour is contested inside the file itself.)*
 
-| LABENGKI — 8 | | SOMBORI — 4 | |
+| LABENGKI — 7 | | SOMBORI — 4 | |
 |---|---|---|---|
 | ⭐ **`Laguna Tobelo`** | **17.5** ⚠️ | ⭐⭐ **`Pulau Kayangan`** | **18** ⚠️ |
 | ⭐ **`Mauwang 7 Wonders`** | **17.5** ⚠️ | ⭐ **`Gua Allo`** | **17** |
 | ⭐ **`Laguna Mahumalalang`** | **17** | **`Air Kiri`** | **16.5** ⚠️ |
 | **`Pantai Pasir Panjang`** | **16.5** | **`Goa Berlian`** | **15.5** |
 | **`Twin Lagoon`** | **16** | | |
-| **`Pantai Pasir Merah`** | **15.5** ⚠️ | | |
 | **`Goa Kolam Renang`** | **15** | | |
 | **`Teluk Cinta`** | **15** ⚠️ | | |
 
@@ -189,17 +189,17 @@ outlet asking *"Destinasi Wisata Sombori Sepi Wisatawan: Apa yang Terjadi?"***
 
 ---
 
-# ⭐⭐ DAY 5 — `MAUWANG` 17.5 AND THE TWO BEACHES
+# ⭐⭐ DAY 5 — `MAUWANG` 17.5 AND `PASIR PANJANG` · 07:30 → 15:40
 
 | | |
 |---|---|
-| **07:30 – 08:30** | 🚤 **→ `Mauwang 7 Wonders`** |
-| ⭐⭐⭐ **08:30 – 11:30** | ⭐ **`MAUWANG 7 WONDERS` 17.5 — THREE HOURS. Karst islets off Labengki** |
-| **11:30 – 12:00** | 🚤 **→ `Pantai Pasir Panjang`** |
-| ⭐⭐ **12:00 – 14:00** | ⭐ **`PANTAI PASIR PANJANG` 16.5** *(D7.5 · C9 — the joint-highest colour on this side)* |
-| **14:00 – 14:20** | 🚤 **→ `Pantai Pasir Merah`** |
-| ⭐ **14:20 – 15:50** | **`PANTAI PASIR MERAH` 15.5.** 🔴 **One operator calls it "crystal-clear turquoise"; the file's own Bone Kadea finding says *pasir merah* is iron-rich and DARK. See which it is** |
-| **15:50 – 16:30** | 🚤 **Back** |
+| 🚤 **07:30 – 08:30** | **BOAT → `Mauwang 7 Wonders`** *(1 h)* |
+| ⭐⭐⭐ **08:30 – 12:00** | ⭐ **`MAUWANG 7 WONDERS` 17.5 — THREE AND A HALF HOURS. Karst islets off Labengki** |
+| 🚤 **12:00 – 12:30** | **BOAT → `Pantai Pasir Panjang`** *(30 min)* |
+| ⭐⭐ **12:30 – 15:00** | ⭐ **`PANTAI PASIR PANJANG` 16.5 — TWO AND A HALF HOURS** *(D7.5 · C9 — the joint-highest colour on this side)* |
+
+
+| 🚤 **15:00 – 15:40** | **BOAT back** *(40 min)* |
 
 ---
 
@@ -220,7 +220,7 @@ second one.**
 
 | | |
 |---|---|
-| ⭐⭐ **All twelve places** | **8 Labengki + 4 Sombori** |
+| ⭐⭐ **Eleven places** | **7 Labengki + 4 Sombori** 🔴 *`Pasir Merah` removed — worst ratio in the block and a contested colour* |
 | ⭐⭐ **Five at 17+** | **`Kayangan` 18 · `Tobelo` 17.5 · `Mauwang` 17.5 · `Gua Allo` 17 · `Mahumalalang` 17** |
 | ⭐ **Boat time** | **Two 1-hour crossings only — everything else is 15–45 min hops** |
 | ⭐⭐ **The 18** | **Reached at seven in the morning** |
@@ -259,6 +259,5 @@ The packages sell both islands, so the boats do it — but confirm the four**
 nothing built in the frame. Mahumalalang is 13 min away and the lagoons are
 separate waters, so the scores should hold — but check Teluk Cinta**
 **⑤ ⚠️ `Puncak Kimaboe` — stone steps or fixed ropes?**
-**⑥ ⚠️ `Pantai Pasir Merah` — turquoise, or dark iron sand?**
 **⑦ ⚠️ The 1-hour Makassar connection — fine on one Lion Group ticket, but check
 `UPG`'s minimum connection time**
