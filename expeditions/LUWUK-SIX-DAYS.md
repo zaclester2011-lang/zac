@@ -4,7 +4,7 @@
 |---|---|---|---|
 | ⭐⭐ **`Pulo Dua`** | **15.5** | **4 h 45** | ⭐ **YOURS — you asked for 4 h 45** |
 | ⭐ **`Mokokawa`** | ⭐ **16** | **3 h** | **Mine. The 30–45 min trek and *"kolam di setiap tingkatannya"* are researched; the duration is not** |
-| ⭐ **`Piala`** | **12.5** | **3 h** | ⭐ **YOURS — you asked for 3 h** |
+| ⭐ **`Piala`** | **12.5** | **3 h** | ⭐ **YOURS — you asked for 3 h, starting 13:40** |
 | **`Kamumu`** | **13.5** | **2 h 30** | **Mine, trimmed on your *"not too much"*** |
 | ⭐ **`Uwe Sangkolong`** | *unscored* | **2 h** | **Mine** |
 | **`Uwe Molino`** | — | **2 h** | **Mine. Only the ~300 m of steps is researched** |
@@ -29,7 +29,7 @@ drive rather than the place.**
 | ⭐⭐⭐ **1** | ⭐⭐ **THE TRAVERSE** — `Laumarang` → `Akar Darah` → `801` **ON FOOT** | ⭐ **10:00 → 17:00** |
 | ⭐⭐ **2** | ⭐ **`Kamumu` 13.5** 2 h 30, **`Uwe Molino`** 2 h | ⭐⭐ **10:00 → 17:00** *latest start* |
 | ⭐⭐ **3** | ⭐⭐ **`PULO DUA` 15.5 — 4 H 45** | ⭐ **06:30 → 17:45** |
-| ⭐ **4** | ⭐ **`PIALA` 12.5** — 3 h in the deep pool | **08:00 → 12:20** ⭐ *rest before the big one* |
+| ⭐ **4** | ⭐ **`PIALA` 12.5** — 3 h in the deep pool | ⭐⭐ **13:00 → 17:20** *free morning* |
 | ⭐⭐⭐ **5** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** ⭐⭐ *the finale* |
 | ⭐ **6** | ⭐ **LUWUK → KENDARI** | **13:00 → 18:15** ⭐ *morning free* |
 
@@ -184,16 +184,16 @@ drive — you leave at 07:30 and are home by 16:45, with the dusk question gone.
 ---
 
 
-# ⭐ DAY 4 — `PIALA`, THE SHORT DAY
+# ⭐ DAY 4 — `PIALA`, LATE · 13:00 → 17:20
 
 | | |
 |---|---|
-| ⭐ **08:00 – 08:30** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* |
-| 🥾 **08:30 – 08:40** | **Trek in — 10 min** |
-| ⭐⭐⭐ **08:40 – 11:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — THREE HOURS** |
+| ⭐⭐ **13:00 – 13:30** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* ⭐ **A WHOLE FREE MORNING FIRST** |
+| 🥾 **13:30 – 13:40** | **Trek in — 10 min** |
+| ⭐⭐⭐ **13:40 – 16:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — THREE HOURS** |
 | | **10 arrive, Rp 15,000 · ⭐ 30 the steps, *"menyerupai tangga"* · ⭐⭐⭐ 130 SIT IN THE DEEP POOL AND TALK 🔴 4 METRES in places — TAKE A FLOAT and you can stay in it for hours · 20 dry** |
-| **11:40 – 11:50** | 🥾 **Trek out** |
-| **11:50 – 12:20** | 🚗 **To Luwuk** ⭐ **Afternoon free** |
+| **16:40 – 16:50** | 🥾 **Trek out** |
+| **16:50 – 17:20** | 🚗 **To Luwuk** |
 
 ## ⭐⭐ THE SHAPE OF THE DAY — THE BEST WATER RATIO OF THE WEEK
 
@@ -208,9 +208,15 @@ point of it.**
 ## ⭐⭐ WHAT THIS DAY IS FOR, NOW THAT IT IS DAY 4
 
 ⭐⭐ **It sits between `Pulo Dua`'s SIX HOURS OF DRIVING and `Mokokawa`'s TEN-HOUR
-climb day. Three hours in one pool, home at 12:20, and a free afternoon.** ⭐ **That
-afternoon is also where a weather day goes if `Pulo Dua` gets blown out — which is
-live, because October is outside the calm crossing window.**
+climb day — and pushing it back five hours puts the rest WHERE IT IS NEEDED: a whole
+free morning the day after getting home at 17:45, instead of a free afternoon you
+would have earned by getting up early.**
+
+⚠️ **One knock-on: you are now home at 17:20 and up at 06:00 for the biggest day of
+the trip. Still a full night, but the evening is shorter than it was.**
+
+⭐ **The free MORNING is now the weather spare if `Pulo Dua` gets blown out — which
+is live, because October is outside the calm crossing window.**
 
 ## 🔴🔴 THE FLOAT IS NOT OPTIONAL — IT IS WHAT MAKES THE DAY WORK
 
@@ -223,9 +229,20 @@ from any toko. One each.** ⭐⭐ **Contrast `Laumarang` on Day 1 and `Kamumu` o
 where the water is shallow and you can stand all afternoon with nothing at all —
 Piala is the only one of the five that needs kit.**
 
-⭐⭐ **The early start IS the plan: `Piala` is the busy one — weekends bring
-domestic and foreign visitors and it has drawn celebrities and ministers. 08:40
-gets you the quiet hours.**
+## 🔴 THE CROWD ARGUMENT WAS A WEEKEND ARGUMENT, NOT A MORNING ONE
+
+🔴🔴 **The file has said for passes that *"the early start IS the plan"* because
+`Piala` is the busy one. Read the actual evidence: ANTARA reports WEEKENDS bringing
+domestic and foreign visitors, and celebrities and ministers.** ⭐⭐ **Not one source
+says mornings are quiet. "Get there early to beat the crowd" was MY inference —
+the same inference you already corrected on Days 1 and 2.**
+
+⭐⭐ **So the real lever is WHICH DAY OF THE WEEK this falls on, not what time you
+arrive.** 🔴 **Put `Piala` on a weekday and 13:40 costs you very little. Put it on a
+Saturday and 08:40 would not have saved you either.**
+
+⭐ **Check the date before you lock the order — it is the only place on the arm with
+real crowd evidence, and the lever is the calendar.**
 🔴 **After heavy rain in the hills, do not swim near the fall.**
 
 ---

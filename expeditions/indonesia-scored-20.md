@@ -28184,3 +28184,39 @@ hours of driving and `Mokokawa`'s ten-hour climb, with the free afternoon as the
 weather spare if the October crossing fails.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 401 — ⭐⭐ PIALA PUSHED TO 13:00, AND ITS "EARLY START" WAS NEVER EVIDENCED
+
+Zac: *"push back 5 hours."* **Day 4 is now 13:00 → 17:20, with a whole free
+morning.**
+
+### 🔴🔴 AND THE COST IS SMALLER THAN THE FILE CLAIMED, BECAUSE THE FILE WAS INFERRING
+
+**For passes this day has carried *"the early start IS the plan — `Piala` is the
+busy one."*** ⭐⭐ **Read the evidence: ANTARA reports WEEKENDS bringing domestic and
+foreign visitors, and celebrities and ministers. NOT ONE SOURCE SAYS MORNINGS ARE
+QUIET.**
+
+🔴 **"Get there early to beat the crowd" was my inference — the same inference he
+already corrected twice, when rule 413 found five days opening at 07:00–08:30 for
+no reason.** ⭐⭐ **`Piala` was the one day I said had a real reason, and it had half
+a reason: the crowd evidence is about the DAY OF THE WEEK, not the hour.**
+
+> **434. Check whether the evidence for a constraint is about the axis you are
+> applying it to.** 🔴 **"Busy at weekends" is real and is not an argument for an
+> 08:40 arrival.** ⭐ **Put `Piala` on a weekday and 13:40 costs almost nothing; put
+> it on a Saturday and 08:40 would not have saved him either. The lever is the
+> CALENDAR.**
+
+### ⭐⭐ AND THE LATE START PUTS THE REST WHERE IT IS NEEDED
+
+⭐⭐ **A free MORNING the day after getting home at 17:45 from six hours of driving
+beats a free afternoon he would have had to get up early to earn.** ⚠️ **Knock-on
+recorded: home 17:20 and up at 06:00 for the biggest day of the trip — still a full
+night, but a shorter evening.** ⭐ **The weather spare for a blown-out `Pulo Dua`
+moves from the afternoon to the morning.**
+
+**All six days verified against the summary table. No row added, removed or
+re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
