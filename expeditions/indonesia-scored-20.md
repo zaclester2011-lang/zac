@@ -28391,3 +28391,47 @@ is where ankles go — take it slowly, the day before a flight.**
 
 **All six days and the summary verified. No row added, removed or re-scored.
 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 406 — 🔴🔴 SPLITTING DRIVE FROM TREK CAUGHT A 30-MINUTE ERROR ON DAY 5
+
+Zac: *"i want a distinction between the drive and the trek."*
+
+⭐ **Done — every day now carries a MOVEMENT table with 🚗 drive, 🥾 trek, 🚤 boat
+and 💧 water as separate columns, and every row is explicitly tagged.**
+
+| day | 🚗 **DRIVE** | 🥾 **TREK** | 💧 **WATER** |
+|---|---|---|---|
+| ⭐⭐⭐ **1 · the traverse** | ⭐ **1 h** | ⭐⭐ **2 h 45** | **3 h 15** |
+| ⭐⭐ **2 · Kamumu** | **1 h 30** | **1 h** | ⭐⭐⭐ **4 h 30** |
+| 🔴 **3 · Pulo Dua** | 🔴🔴 **6 H** | **NONE** | **4 h 45** *(+30 min boat)* |
+| ⭐ **4 · Piala** | **1 h** | **20 min** | ⭐⭐⭐ **3 h** |
+| ⭐⭐⭐ **5 · Mokokawa** | **2 h 40** | ⭐⭐ **2 h 50** | ⭐⭐⭐ **5 H** |
+
+### 🔴🔴 AND IT IMMEDIATELY FOUND A FAULT
+
+**Day 5 had FIFTY MINUTES inbound and EIGHTY MINUTES outbound ON THE SAME ROAD.**
+🔴 **The Luwuk → Tontouan junction leg was in the evening and missing from the
+morning — inherited from pass 381 and carried through five rewrites of that day.**
+⭐ **Fixed by starting at 06:30 instead of 07:00, which keeps the 17:00 finish; the
+alternative, a 17:30 end, is noted on the day.**
+
+> **441. Merged categories hide arithmetic errors.** 🔴 **"07:00–08:35 drive and
+> trek in" passed every gap check ever run on it, because the gap check only asks
+> whether times join — not whether the same road takes the same time in both
+> directions.** ⭐ **Separating the kinds of movement is not presentation, it is a
+> CHECK: an outbound leg and an inbound leg should match, and you cannot see that
+> while they are bundled with a walk.**
+
+> **442. He asked for a distinction and got a bug fix.** ⭐ **Three of this
+> session's best catches came from him asking for a VIEW of the data — the ratio,
+> the summary table, and now this.** 🔴 **A request to see something differently is
+> worth treating as an audit instruction.**
+
+⭐ **Also notable from the new table: Day 3 is the only day with SIX HOURS of
+driving and NOT ONE STEP of walking, and Day 1 is the only one with the least
+driving and nearly the most walking — the traverse earning itself.**
+
+**All six days and the summary verified. No row added, removed or re-scored.
+181 at 15+ · Sulawesi 52 · 31 flagged.**

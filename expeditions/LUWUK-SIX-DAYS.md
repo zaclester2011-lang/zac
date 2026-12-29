@@ -30,7 +30,7 @@ drive rather than the place.**
 | ⭐⭐ **2** | ⭐ **`Kamumu` 13.5** 2 h 30, **`Uwe Molino`** 2 h | ⭐⭐ **10:00 → 17:00** *latest start* |
 | ⭐⭐ **3** | ⭐⭐ **`PULO DUA` 15.5 — 4 H 45** | ⭐ **06:30 → 17:45** |
 | ⭐ **4** | ⭐ **`PIALA` 12.5** — 3 h in the deep pool | ⭐⭐ **13:00 → 17:20** *free morning* |
-| ⭐⭐⭐ **5** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** ⭐⭐ *the finale* |
+| ⭐⭐⭐ **5** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **06:30 → 17:00** ⭐⭐ *the finale* |
 | ⭐ **6** | ⭐ **LUWUK → KENDARI** | **13:00 → 18:15** ⭐ *morning free* |
 
 ---
@@ -55,6 +55,15 @@ drive rather than the place.**
 | ⭐⭐ **15:15 – 16:00** | ⭐ **`AIR TERJUN 801` — 45 MIN IN THE EMERALD BASIN** |
 | 🥾 **16:00 – 16:30** | **Out along the Tontouan forest path to `3P7W+PC`** *(15-min buffer inside this)* |
 | **16:30 – 17:00** | 🚗 **Dry clothes from the car, back to Luwuk** |
+
+## 🚗🥾💧 MOVEMENT — DRIVE, TREK AND WATER KEPT APART
+
+| 🚗 **DRIVE** | 🥾 **TREK** | 💧 **IN THE WATER** |
+|---|---|---|
+| **1 h** *(30 in · 30 out)* | ⭐⭐ **2 H 45** *(30 down · 30 up · ⭐ 60 plantation · 15 link · 30 out)* | ⭐⭐⭐ **3 H 15** |
+
+⭐⭐ **The least driving of any day and the most walking bar one. That is the
+traverse paying off — you are dropped at one end and collected at the other.**
 
 ## ⭐⭐ THE SHAPE OF THE DAY, IN ONE LINE
 
@@ -106,6 +115,14 @@ same pickup — this just moves an hour of it into the pool.)*
 | **16:40 – 16:50** | 🥾 **Back up** |
 | **16:50 – 17:00** | 🚗 **To Luwuk** |
 
+## 🚗🥾💧 MOVEMENT
+
+| 🚗 **DRIVE** | 🥾 **TREK** | 💧 **IN THE WATER** |
+|---|---|---|
+| **1 h 30** *(40 · 40 · 10)* | **1 h** *(20 in · 20 out · 10 down the steps · 10 up)* | ⭐⭐⭐ **4 H 30** |
+
+⭐⭐ **The most water and the least walking — the rested day, as it should be.**
+
 ## ⭐⭐ THE SHAPE OF THE DAY
 
 | ⭐⭐⭐ **4 H 30 IN THE WATER** | **1 H ON FOOT** | **1 H 30 IN THE CAR** |
@@ -152,6 +169,15 @@ call, and it rests on one measurement.**
 | **14:30 – 14:45** | 🚤 **Boat back** |
 | **14:45 – 17:45** | 🚗 **To Luwuk** |
 
+## 🚗🚤💧 MOVEMENT
+
+| 🚗 **DRIVE** | 🚤 **BOAT** | 🥾 **TREK** | 💧 **ON THE ISLAND** |
+|---|---|---|---|
+| 🔴🔴 **6 H** *(3 h each way)* | **30 min** *(15 · 15)* | **none** | **4 H 45** |
+
+🔴🔴 **Six hours of driving and not one step of walking. The only day where the
+journey costs more than the place.**
+
 ## ⭐⭐ CUTTING TWO HOURS BUYS YOU BOTH ENDS OF THE DAY
 
 | | 05:00 version | ⭐ **this one** |
@@ -194,6 +220,15 @@ drive — you leave at 07:30 and are home by 16:45, with the dusk question gone.
 | | **10 arrive, Rp 15,000 · ⭐ 30 the steps, *"menyerupai tangga"* · ⭐⭐⭐ 130 SIT IN THE DEEP POOL AND TALK 🔴 4 METRES in places — TAKE A FLOAT and you can stay in it for hours · 20 dry** |
 | **16:40 – 16:50** | 🥾 **Trek out** |
 | **16:50 – 17:20** | 🚗 **To Luwuk** |
+
+## 🚗🥾💧 MOVEMENT
+
+| 🚗 **DRIVE** | 🥾 **TREK** | 💧 **IN THE WATER** |
+|---|---|---|
+| **1 h** *(30 · 30)* | **20 min** *(10 in · 10 out)* | ⭐⭐⭐ **3 H** |
+
+⭐⭐⭐ **Three hours in a pool for twenty minutes of walking — the best water ratio
+of the week.**
 
 ## ⭐⭐ THE SHAPE OF THE DAY — THE BEST WATER RATIO OF THE WEEK
 
@@ -246,22 +281,23 @@ real crowd evidence, and the lever is the calendar.**
 🔴 **After heavy rain in the hills, do not swim near the fall.**
 
 ---
-# ⭐⭐⭐ DAY 5 — MOKOKAWA, AND ⭐ `UWE SANGKOLONG` 40 MINUTES BEYOND IT
+# ⭐⭐⭐ DAY 5 — MOKOKAWA, THEN THE UPPER POOL · 06:30 → 17:00
 
 | | |
 |---|---|
-| **07:00 – 07:50** | 🚗 **The Tontouan road** *(~50 min, unsealed, ⭐ NORTH at the junction)* |
-| 🥾 **07:50 – 08:35** | **TREK IN — 30–45 min. Forest, rocks, small stream crossings** |
+| 🚗 **06:30 – 07:00** | **DRIVE — Luwuk → the Tontouan junction** *(30 min)* |
+| 🚗 **07:00 – 07:50** | **DRIVE — up the Tontouan road** *(50 min, unsealed, ⭐ NORTH at the junction)* |
+| 🥾 **07:50 – 08:35** | **TREK IN — 45 min. Forest, rocks, small stream crossings** |
 | ⭐⭐ **08:35 – 11:35** | ⭐ **`AIR TERJUN MOKOKAWA` 16 — THREE HOURS** |
 | | ⭐ **40 up the tiers — a pool on *setiap tingkatannya*, pick one · 40 🍱 lunch · ⭐⭐⭐ 100 SIT IN THE BOTTOM POOL AND TALK, the one sources call safe** |
-| ⭐⭐ **11:35 – 12:15** | 🥾 **CLIMB ON TO `UWE SANGKOLONG` — 30–50 min.** 🔴🔴 **NOT A WALK: 50–60 DEGREES. Two-wheelers reach only Mokokawa; past it, legs** |
+| ⭐⭐ **11:35 – 12:15** | 🥾 **TREK — CLIMB ON TO `UWE SANGKOLONG`, 40 min.** 🔴🔴 **NOT A WALK: 50–60 DEGREES. Two-wheelers reach only Mokokawa; past it, legs** |
 | ⭐⭐⭐ **12:15 – 14:15** | ⭐ **`UWE SANGKOLONG` — TWO HOURS. THE UPPER POOL, AND THE END OF THE DAY** |
 | | **A spring with NO river outflow, pooling deep in forest. *"Air sepotong"* — a piece of water. Reported discharge 600 LITRES PER SECOND** ⚠️ **Colour unproven: six sources, not one describes it** |
 | | **15 get your breath · ⭐⭐⭐ 100 IN THE SPRING POOL — no river, no road, nobody · 5 dry** |
-| 🥾 **14:15 – 14:55** | **BACK DOWN to Mokokawa** ⚠️ **50–60° descending, tired — take it slowly** |
-| 🥾 **14:55 – 15:40** | **TREK OUT** |
-| **15:40 – 16:30** | 🚗 **Back down the Tontouan road** |
-| **16:30 – 17:00** | 🚗 **To Luwuk** |
+| 🥾 **14:15 – 14:55** | **TREK — back down to Mokokawa, 40 min** ⚠️ **50–60° descending, tired — take it slowly** |
+| 🥾 **14:55 – 15:40** | **TREK OUT — 45 min** |
+| 🚗 **15:40 – 16:30** | **DRIVE — back down the Tontouan road** *(50 min)* |
+| 🚗 **16:30 – 17:00** | **DRIVE — junction → Luwuk** *(30 min)* |
 
 ⭐⭐⭐ **THIS IS THE BEST FULL DAY ON THE ARM, and the only one where the extra
 hours bought a PLACE instead of padding.**
@@ -283,6 +319,17 @@ hours bought a PLACE instead of padding.**
 of a municipal water supply — except the thing being built would consume the water
 itself. Scheduled 2026, and it is already December 2026, so it may be under way.**
 ⭐ **CONFIRM BEFORE THE TREK — this is a 50–60° climb to find out.**
+
+## 🚗🥾💧 MOVEMENT — AND A 30-MINUTE ERROR THIS EXPOSED
+
+| 🚗 **DRIVE** | 🥾 **TREK** | 💧 **IN THE WATER** |
+|---|---|---|
+| **2 h 40** *(30 + 50 in · 50 + 30 out)* | ⭐⭐ **2 H 50** *(45 in · ⭐ 40 CLIMB · 40 down · 45 out)* | ⭐⭐⭐ **5 H** |
+
+🔴🔴 **Splitting drive from trek caught this: the day had 50 MINUTES inbound and
+80 MINUTES outbound ON THE SAME ROAD.** **The Luwuk → junction leg was missing from
+the morning.** ⭐ **Fixed by starting at 06:30 rather than 07:00, which keeps the
+17:00 finish.** ⚠️ **If you would rather keep the 07:00 start, the day ends 17:30.**
 
 ## ⭐⭐ THE SHAPE OF THE DAY — THE BIGGEST ONE ON THE ARM
 
