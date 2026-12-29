@@ -252,13 +252,13 @@ real crowd evidence, and the lever is the calendar.**
 |---|---|
 | **07:00 – 07:50** | 🚗 **The Tontouan road** *(~50 min, unsealed, ⭐ NORTH at the junction)* |
 | 🥾 **07:50 – 08:35** | **TREK IN — 30–45 min. Forest, rocks, small stream crossings** |
-| ⭐⭐⭐ **08:35 – 09:15** | 🥾 **STRAIGHT UP TO `UWE SANGKOLONG` — 30–50 min.** 🔴🔴 **NOT A WALK: 50–60 DEGREES. Two-wheelers reach only Mokokawa; past it, legs.** ⭐⭐ **DONE ON FRESH ONES** |
-| ⭐⭐⭐ **09:15 – 11:15** | ⭐ **`UWE SANGKOLONG` — TWO HOURS. THE UPPER POOL** |
-| | **A spring with NO river outflow, pooling deep in forest. *"Air sepotong"* — a piece of water. Reported discharge 600 LITRES PER SECOND** ⚠️ **Colour unproven: six sources, not one describes it** |
-| | **20 get your breath · ⭐⭐⭐ 90 IN THE SPRING POOL — no river, no road, nobody · 10 dry** |
-| 🥾 **11:15 – 11:55** | **BACK DOWN to Mokokawa** ⚠️ **50–60° descending — but on legs that have only climbed once** |
-| ⭐⭐ **11:55 – 14:55** | ⭐ **`AIR TERJUN MOKOKAWA` 16 — THREE HOURS** |
+| ⭐⭐ **08:35 – 11:35** | ⭐ **`AIR TERJUN MOKOKAWA` 16 — THREE HOURS** |
 | | ⭐ **40 up the tiers — a pool on *setiap tingkatannya*, pick one · 40 🍱 lunch · ⭐⭐⭐ 100 SIT IN THE BOTTOM POOL AND TALK, the one sources call safe** |
+| ⭐⭐ **11:35 – 12:15** | 🥾 **CLIMB ON TO `UWE SANGKOLONG` — 30–50 min.** 🔴🔴 **NOT A WALK: 50–60 DEGREES. Two-wheelers reach only Mokokawa; past it, legs** |
+| ⭐⭐⭐ **12:15 – 14:15** | ⭐ **`UWE SANGKOLONG` — TWO HOURS. THE UPPER POOL, AND THE END OF THE DAY** |
+| | **A spring with NO river outflow, pooling deep in forest. *"Air sepotong"* — a piece of water. Reported discharge 600 LITRES PER SECOND** ⚠️ **Colour unproven: six sources, not one describes it** |
+| | **15 get your breath · ⭐⭐⭐ 100 IN THE SPRING POOL — no river, no road, nobody · 5 dry** |
+| 🥾 **14:15 – 14:55** | **BACK DOWN to Mokokawa** ⚠️ **50–60° descending, tired — take it slowly** |
 | 🥾 **14:55 – 15:40** | **TREK OUT** |
 | **15:40 – 16:30** | 🚗 **Back down the Tontouan road** |
 | **16:30 – 17:00** | 🚗 **To Luwuk** |
@@ -325,24 +325,31 @@ wanted.**
 
 ⭐ **The 50–60° climb now sits the day before a 15:05 flight, with a full night and
 a free morning between — fine.** 
-## ⭐⭐⭐ LOCKED — AND THE ORDER IS NOW RIGHT
+## ⭐⭐⭐ LOCKED, AND MOKOKAWA FIRST — YOUR CALL, AND YOUR OWN FILE BACKS IT
 
-**Zac: *"im here once in my life and its an upper pool im doing it. its my
-favourite day of my itenary."*** ⭐⭐ **Settled. No lie-in version, no fallback
-needed.**
+**Zac: *"im here once in my life and its an upper pool im doing it"* and
+*"mokokawa to uwe sangkolong i want it at the end."*** ⭐⭐ **Both taken. The
+alternatives offered earlier are withdrawn.**
 
-🔴🔴 **But the order was backwards, so it has been reversed. CLIMB FIRST.**
+🔴 **I reversed this order for "exertion before rest" and you put it back. You are
+right, and the reason is already written on DAY 1:**
 
-| | old order | ⭐ **now** |
-|---|---|---|
-| 🔴 **The 50–60° climb** | **after 3 hours in a pool** | ⭐⭐ **FIRST, ON FRESH LEGS** |
-| ⭐⭐ **The long sit** | **first, when you are fresh** | ⭐⭐⭐ **LAST, when you want to sit** |
-| **Lunch** | **up at the spring, 12:15** | ⭐ **at Mokokawa, ~12:35 — the natural place** |
-| ⭐ **The day ends** | **descending from a spring** | ⭐⭐ **in Mokokawa's bottom pool** |
+> ⭐ ***"`Laumarang` is first deliberately — it is the only confirmed swim of the
+> three, so if the other two are roadside viewpoints you have already had the
+> day."***
 
-⭐⭐⭐ **Same contents, same 07:00 → 17:00, better day.** **You do the hard thing
-before you are tired and the restful thing when you are, and you finish at the
-water you can swim in rather than forty minutes above it.**
+⭐⭐⭐ **Same logic, same arm. `MOKOKAWA` IS THE 16 WITH A POOL SOURCES CALL SAFE.
+`UWE SANGKOLONG` HAS NO COLOUR DESCRIPTION FROM SIX SOURCES AND A RESERVOIR
+SCHEDULED OVER IT.** 🔴 **My order put the unproven place first and the certain one
+second — which is backwards on evidence, and the file had already settled that
+question on another day.**
+
+⭐⭐ **And it makes the upper pool the FINALE of your favourite day, which is what it
+should be. Mine demoted the thing you came for to a warm-up.**
+
+⚠️ **The cost, named: the 50–60° climb comes after three hours in the water, and
+the descent at 14:15 is on tired legs with a 45-minute trek still after it. Take
+the descent slowly — that is where ankles go.**
 
 ## ⚠️ ONE NOTE ON SPENDING THE RISK ON THE LAST DAY
 

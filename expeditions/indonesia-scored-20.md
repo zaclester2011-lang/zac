@@ -28347,3 +28347,47 @@ Sangkolong, scheduled 2026 — it is a 50–60° climb to find out.**
 
 **All six days and the summary verified. No row added, removed or re-scored.
 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 405 — 🔴 HE PUT THE ORDER BACK, AND DAY 1's OWN RULE SAYS HE IS RIGHT
+
+Zac: *"no mokokawa to uwe sangkolong i want it at the end."*
+
+🔴 **Pass 404 reversed Day 5 on "exertion before rest" (rule 438). He reversed it
+back, and the file had ALREADY SETTLED THIS on Day 1:**
+
+> ⭐ ***"`Laumarang` is first deliberately — it is the only confirmed swim of the
+> three, so if the other two are roadside viewpoints you have already had the
+> day."***
+
+⭐⭐⭐ **Same arm, same logic. `MOKOKAWA` IS THE 16 WITH A POOL SOURCES CALL SAFE;
+`UWE SANGKOLONG` HAS NO COLOUR DESCRIPTION FROM SIX SOURCES AND A Rp 46 BN
+RESERVOIR SCHEDULED OVER IT.** 🔴 **Pass 404 put the unproven place first and the
+certain one second.**
+
+> **439. Rule 438 is outranked: put the CERTAIN water first, not the easier
+> exertion.** ⭐ **Doing the proven pool first means a disappointing or dammed
+> second stop costs nothing — the day is already had.** 🔴 **"Exertion before rest"
+> is a fitness heuristic; "confirmed before unproven" is an evidence one, and this
+> file is about evidence.**
+
+> **440. When a rule is invented for one day, check whether the file already has a
+> rule for that situation.** 🔴 **Day 1's ordering note has been in the file since
+> pass 381 and pass 404 did not look at it — it reasoned from scratch and got the
+> opposite answer.**
+
+⭐⭐ **And the second reason, which is his: it makes the upper pool the FINALE of
+the day he calls his favourite. Pass 404 demoted the thing he came for to a
+warm-up.**
+
+**Day 5 restored: 07:50 trek in · ⭐ 08:35–11:35 `MOKOKAWA` 3 h with lunch ·
+11:35 CLIMB · ⭐⭐⭐ 12:15–14:15 `UWE SANGKOLONG`, 100 minutes in the spring pool ·
+down 14:15 · out by 17:00.**
+
+⚠️ **Cost named on the day: the 50–60° climb comes after three hours in the water,
+and the descent at 14:15 is on tired legs with a 45-minute trek still to come. That
+is where ankles go — take it slowly, the day before a flight.**
+
+**All six days and the summary verified. No row added, removed or re-scored.
+181 at 15+ · Sulawesi 52 · 31 flagged.**
