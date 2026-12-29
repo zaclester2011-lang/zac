@@ -163,9 +163,47 @@ call, and it rests on one measurement.**
 | **14:45 – 15:15** | 🚤 **Boat back** |
 | **15:15 – 18:15** | 🚗 **To Luwuk** ⚠️ **last stretch after dark** |
 
-🔴🔴 **① OCTOBER IS OUTSIDE the March–September calm crossing window — ask before
-driving three hours. ② Crocodile flag: Balantak is the same coast as the Masama
-fatality, 17 Nov 2026.** ⭐ **No entry ticket; boat Rp 300–500k return.**
+## 🔴🔴 THE SHAPE OF THE DAY, AND IT IS THE WORST ON THE ARM
+
+| ⭐ **5 H 15 ON THE ISLAND** | **1 H ON THE BOAT** | 🔴🔴 **SIX HOURS IN THE CAR** |
+|---|---|---|
+
+🔴🔴 **SEVEN HOURS OF TRANSIT FOR 5 H 15 ON SITE.** ⭐⭐ **Compare Day 1 — 3 h 15 in
+the water for 1 h in the car. This is the only day where the journey costs more
+than the place.**
+
+🔴 **And it carries two more flags: ① OCTOBER IS OUTSIDE the March–September calm
+crossing window — ask before driving three hours. ② Balantak is the SAME COAST as
+the Masama crocodile fatality of 17 Nov 2026.** ⭐ **No entry ticket; boat
+Rp 300–500k return.**
+
+## ⭐⭐⭐ THE FIX THAT COSTS NOTHING: SLEEP IN BALANTAK, AND PAY FOR IT WITH DAY 5
+
+🔴 **`Piala` on Day 5 ends at 12:20 and the afternoon is dead. ⭐⭐ Spend that
+afternoon driving to Balantak.**
+
+| | |
+|---|---|
+| ⭐ **DAY A** *(was Day 5)* | **08:00 `PIALA` 3 h → Luwuk 12:20 → ⭐ 13:30 DRIVE TO BALANTAK → 16:30 arrive, overnight** |
+| ⭐⭐⭐ **DAY B** *(was Day 3)* | **07:00 boat → ⭐⭐ 07:30–14:00 PULO DUA — SIX AND A HALF HOURS → 14:30 boat back → 17:30 Luwuk** |
+
+⭐⭐ **What that buys: the 06:00 start disappears, the island goes from 5 h 15 to
+6 h 30, three hours of driving move off the island day, and NO DAY IS LOST — the
+drive out is Piala's dead afternoon.** ⭐ **You also cross in the morning, which is
+when the sea is calmest.**
+
+⚠️ **It rests on ONE unknown: is there anywhere to sleep in Balantak?** 🔴 **Nobody
+has checked. That is the question that decides this.**
+
+## 🔴 TWO MEASUREMENTS THAT DECIDE WHETHER DAY 3 SHOULD EXIST AT ALL
+
+**① ⚠️ LUWUK → BALANTAK IS GIVEN AS 80 KM *OR* 185 KM.** 🔴🔴 **That is the
+difference between a 2-hour drive and a 4-hour one — between a good day and an
+untenable one, and it has sat unresolved for passes.** ⭐⭐ **Pin `Balantak` and
+`Desa Kampanga` the way you pinned Laumarang and measure it.**
+
+**② ⚠️ IS THE CROSSING RUNNING IN YOUR MONTH?** ⭐ **Ask locally before you commit
+to the drive — this is the one day that can be wasted entirely.**
 
 ---
 

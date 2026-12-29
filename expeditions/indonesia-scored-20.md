@@ -27805,3 +27805,51 @@ is already short.** ⚠️ **Rests on one measurement, so offered, not applied.*
 > from another day moves the problem; a stop already on the route solves it.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 392 — 🔴🔴 PULO DUA IS SEVEN HOURS OF TRANSIT FOR 5 H 15, AND DAY 5 CAN PAY TO FIX IT
+
+Zac: *"ok next day."* **Day 3 shown, and the ratio treatment makes its problem
+impossible to miss.**
+
+| ⭐ **5 H 15 ON THE ISLAND** | **1 H BOAT** | 🔴🔴 **SIX HOURS IN THE CAR** |
+|---|---|---|
+
+🔴🔴 **Seven hours of transit for 5 h 15 on site — against Day 1's 3 h 15 in the
+water for 1 h in the car.** ⭐⭐ **The only day on the arm where the journey costs
+more than the place, and five passes of scheduling never said so, because the day
+was always checked for GAPS and never for SHAPE.**
+
+> **420. Audit every day with the same three-number ratio.** ⭐ **Water / foot /
+> car, side by side, turns a verified schedule into a judgement you can act on.**
+> 🔴 **Pulo Dua passed every gap check it was ever given and is 1.3:1 against
+> itself.**
+
+### ⭐⭐⭐ THE FIX COSTS NO DAYS: SLEEP IN BALANTAK, PAID FOR BY DAY 5's DEAD AFTERNOON
+
+| | |
+|---|---|
+| ⭐ **DAY A** *(was 5)* | **`PIALA` 3 h → Luwuk 12:20 → ⭐ 13:30 DRIVE TO BALANTAK → overnight** |
+| ⭐⭐⭐ **DAY B** *(was 3)* | **07:00 boat → ⭐⭐ 6 H 30 ON PULO DUA → 17:30 Luwuk** |
+
+⭐⭐ **The 06:00 start disappears, the island gains 1 h 15, three hours of driving
+move off the island day, the crossing happens in the calm morning, and NOTHING IS
+LOST — the drive out is an afternoon that was already dead.**
+
+> **421. A short day is spare transit capacity.** 🔴 **Day 5 was logged four times
+> as "the short day, acceptable" and never once as the thing that could absorb
+> another day's driving.** ⭐ **Before adding a day or cutting a place, look for the
+> afternoon that is already free.**
+
+⚠️ **Rests on one unknown: IS THERE ANYWHERE TO SLEEP IN BALANTAK? Nobody has
+checked.**
+
+### 🔴 AND TWO MEASUREMENTS THAT DECIDE WHETHER DAY 3 SHOULD EXIST
+
+**① ⚠️ Luwuk → Balantak is 80 KM *OR* 185 KM — a 2-hour drive or a 4-hour one.**
+⭐⭐ **Now that he pins places with Plus Codes, this is a five-minute job and it has
+sat open for passes.** **② Is the crossing running in his month? October is outside
+the March–September window.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
