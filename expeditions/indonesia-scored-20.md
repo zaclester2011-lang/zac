@@ -28220,3 +28220,40 @@ moves from the afternoon to the morning.**
 
 **All six days verified against the summary table. No row added, removed or
 re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 402 — ⭐⭐ DAY 5's LIE-IN EXISTS, AND IT COSTS THE UPPER POOL
+
+Zac: *"next day."* **Day 5 — `Mokokawa` + `Uwe Sangkolong`, 07:00 → 17:00, the
+biggest day on the arm: 5 H WATER · 2 H 50 FOOT · 2 H 10 CAR.**
+
+### ⭐⭐ THE FILE SAID "NO SLACK TO START LATER." THERE IS SLACK — IT IS JUST NOT IN THE SCHEDULE.
+
+| | |
+|---|---|
+| ⭐⭐⭐ **With `Uwe Sangkolong`** | **07:00 → 17:00** |
+| ⭐⭐ **`Mokokawa` alone, 3 h** | ⭐⭐ **10:20 → 17:00 — a rested morning** |
+| ⭐ **`Mokokawa` alone, 4 h** | ⭐ **09:20 → 17:00 — an HOUR MORE in the pool than with Sangkolong in** |
+
+⭐⭐ **Dropping the upper pool buys back THREE HOURS TWENTY — 2 h there plus 1 h 20 of
+50–60° climbing.** 🔴 **The file has said "ten hours end to end, no slack" for four
+passes, which is true of the ITINERARY and false of the DAY: the slack was inside an
+optional item nobody had priced as removable.**
+
+> **435. "No slack" usually means "no slack given the contents."** ⭐ **Price the
+> optional item's FULL cost — the stop plus the travel to reach it — before saying a
+> day cannot move.** 🔴 **Sangkolong's two hours were visible; the 1 h 20 of climbing
+> that goes with it was not being counted against it.**
+
+### ⚠️ AND A NOTE ON SPENDING THE RISK ON THE LAST DAY
+
+⚠️ **A 50–60° descent on the final activity day, with a flight the next afternoon
+and a Makassar connection.** 🔴 **A turned ankle on Day 5 is a turned ankle on a
+travel day.** ⭐ **Not a reason to move it — the finale placement is right and the
+climb is decided at the trailhead — but it is now written down.**
+
+⭐ **The decision stays open: a 07:00 start keeps both versions alive, and he can
+turn back at the bottom of the climb and still be home by 17:00.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
