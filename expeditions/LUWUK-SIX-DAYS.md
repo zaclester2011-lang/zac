@@ -116,11 +116,39 @@ same pickup — this just moves an hour of it into the pool.)*
 | **16:40 – 16:50** | 🥾 **Back up** |
 | **16:50 – 17:00** | 🚗 **To Luwuk** |
 
-⭐⭐ **The gentlest water on the arm and the latest start — this is the rested day.**
+## ⭐⭐ THE SHAPE OF THE DAY
 
-⚠️ **Still unverified: `Uwe Molino` is on the TONTOUAN road and `Kamumu` is north
-on the Trans Sulawesi.** ⭐ **You said it is on the way back.** 🔴 **If the roads do
-not meet, Uwe Molino moves to the Mokokawa day.**
+| ⭐⭐⭐ **4 H 30 IN THE WATER** | **1 H ON FOOT** | **1 H 30 IN THE CAR** |
+|---|---|---|
+
+⭐⭐ **The most water of any day, and the least walking.** ⭐ **That is the right
+character for it: Day 1 is terrain, Day 2 is the gentlest water on the arm and the
+latest start. This is the rested day and it should not be made to work for its
+living.**
+
+## 🔴🔴 DAY 1 JUST MADE THIS DAY CHECKABLE — AND MAY HAVE BROKEN IT
+
+**`Uwe Molino` is on the TONTOUAN road. ⭐⭐ Day 1 just pinned that road's far end
+at `3P7W+PC`, and `801` and `Akar Darah` are on it too.** 🔴 **`Kamumu` is 26–30 km
+NORTH on the Trans Sulawesi. Those are opposite directions out of Luwuk.**
+
+⭐⭐ **You can settle it in a minute now that we have a pin: drop `3P7W+PC` into
+Maps and measure it to Desa Kamumu. If Uwe Molino sits near the Day 1 walk-out, it
+is NOT on the way back from Kamumu and this day is two separate trips.**
+
+### ⭐⭐⭐ AND IF IT IS ON THAT ROAD, IT FIXES DAY 4
+
+🔴 **Day 4 currently has to BORROW `Akar Darah` from Day 1 as its bail-out if the
+Sangkolong climb is off.** ⭐⭐ **`Uwe Molino` is a better fallback and costs
+nothing: it is on the Tontouan road — the SAME ROAD as Mokokawa — it is a 300 m
+step down, and it takes TWO HOURS, which is exactly the Sangkolong slot.**
+
+⭐ **Skip the climb → come down → stop at `Uwe Molino` on the way out → home at
+17:00 anyway. No detour, no borrowing from another day.**
+
+🔴 **Day 2 would then be `Kamumu` alone, 10:00 → about 14:30 — which is fine, because
+`Piala` on Day 5 is already the short day and this would make two.** ⚠️ **Your
+call, and it rests on one measurement.**
 
 ---
 

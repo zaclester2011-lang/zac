@@ -27769,3 +27769,39 @@ he gets out of the car.**
 
 **Verified. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 ·
 31 flagged.**
+
+---
+
+## PASS 391 — 🔴🔴 DAY 1's PLUS CODE MAKES DAY 2 CHECKABLE, AND MAY FIX DAY 4
+
+Zac: *"next day."* **Day 2 shown — `Kamumu` 2 h 30 + `Uwe Molino` 2 h, 10:00 →
+17:00.** ⭐ **Ratio: 4 H 30 WATER · 1 H FOOT · 1 H 30 CAR — the most water and the
+least walking of any day, which is the right character for the rested day.**
+
+### 🔴🔴 THE CROSS-CHECK DAY 1 ENABLED
+
+**`Uwe Molino` is on the TONTOUAN road. ⭐⭐ Pass 389 pinned that road's far end at
+`3P7W+PC`, with `801` and `Akar Darah` on it.** 🔴 **`Kamumu` is 26–30 km NORTH on
+the Trans Sulawesi — the opposite direction out of Luwuk.** ⭐⭐ **The file has
+carried *"still unverified: if the roads do not meet, Uwe Molino moves"* for four
+passes and it is now a ONE-MINUTE MEASUREMENT: `3P7W+PC` to Desa Kamumu.**
+
+> **418. A pin earned on one day audits every other day on the same road.** ⭐
+> **Day 1's traverse produced three Plus Codes for the Hanga-Hanga/Tontouan system,
+> and `Uwe Molino`, `801`, `Akar Darah` and `Mokokawa` all sit on it.** 🔴 **A
+> coordinate is not local to the day that found it.**
+
+### ⭐⭐⭐ AND IF UWE MOLINO IS ON THAT ROAD, IT REPAIRS DAY 4
+
+🔴 **Day 4's bail-out currently BORROWS `Akar Darah` from Day 1.** ⭐⭐ **`Uwe
+Molino` is strictly better: same road as Mokokawa, a 300 m step down, and TWO HOURS
+— exactly the Sangkolong slot it would replace.** **Skip the climb → come down →
+stop on the way out → 17:00 anyway, with no detour and nothing borrowed.**
+
+🔴 **Day 2 would then be `Kamumu` alone, 10:00 → ~14:30 — acceptable, since `Piala`
+is already short.** ⚠️ **Rests on one measurement, so offered, not applied.**
+
+> **419. A fallback should come from the day's OWN road.** ⭐ **Borrowing a stop
+> from another day moves the problem; a stop already on the route solves it.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
