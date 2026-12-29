@@ -28435,3 +28435,42 @@ driving and nearly the most walking — the traverse earning itself.**
 
 **All six days and the summary verified. No row added, removed or re-scored.
 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 407 — ⭐ DAY 5 KEEPS 07:00 AND ENDS 17:30
+
+Zac: *"no on mokokawa day"* — read as **no to the 06:30 start.** ⭐ **The 30 minutes
+pass-406 found go on the END, not the front: Day 5 is 07:00 → 17:30.**
+
+**07:00 drive · 07:30 up the Tontouan road · 08:20 trek in · ⭐ 09:05–12:05
+`MOKOKAWA` 3 h · 12:05 CLIMB · ⭐⭐⭐ 12:45–14:45 `UWE SANGKOLONG` · 14:45 down ·
+15:25 trek out · 16:10 drive · 17:30 Luwuk.** ⭐ **Drive now symmetric: 2 h 40, 80
+minutes each way.**
+
+### ⚠️ ONE CONSEQUENCE WORTH HAVING ON THE ROW
+
+⚠️ **Sunset is about 18:00, so the finish leaves THIRTY MINUTES of light on an
+UNSEALED road.** ⭐ **Acceptable, and it is the only day of the five where a late
+finish lands on a bad surface** *(Day 3's late finish is on the Balantak trunk
+road)*. 🔴 **So the instruction written on the day: if `Mokokawa` overruns, cut the
+climb, not the margin.**
+
+> **443. State where the slack goes when a correction adds time.** ⭐ **Pass 406's
+> missing 30 minutes could sit at either end and the two are not equivalent: at the
+> front it costs a lie-in, at the back it costs dusk margin on an unsealed road.**
+> 🔴 **He chose the lie-in, which is his call — but the cost belongs on the row, not
+> in a reply.**
+
+⭐ **Current state of the arm, all verified against the summary table:**
+
+| | | 🚗 | 🥾 | 💧 |
+|---|---|---|---|---|
+| ⭐⭐⭐ **1** | **10:00 → 17:00** | **1 h** | **2 h 45** | **3 h 15** |
+| ⭐⭐ **2** | **10:00 → 17:00** | **1 h 30** | **1 h** | **4 h 30** |
+| 🔴 **3** | **06:30 → 17:45** | 🔴 **6 h** | **—** | **4 h 45** |
+| ⭐ **4** | **13:00 → 17:20** | **1 h** | **20 min** | **3 h** |
+| ⭐⭐⭐ **5** | **07:00 → 17:30** | **2 h 40** | **2 h 50** | **5 h** |
+| ⭐ **6** | **13:00 → 18:15** | *fly* | — | — |
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
