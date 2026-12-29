@@ -252,12 +252,13 @@ real crowd evidence, and the lever is the calendar.**
 |---|---|
 | **07:00 – 07:50** | 🚗 **The Tontouan road** *(~50 min, unsealed, ⭐ NORTH at the junction)* |
 | 🥾 **07:50 – 08:35** | **TREK IN — 30–45 min. Forest, rocks, small stream crossings** |
-| ⭐⭐ **08:35 – 11:35** | ⭐ **`AIR TERJUN MOKOKAWA` 16 — THREE HOURS** |
-| | ⭐ **50 up the tiers — a pool on *setiap tingkatannya*, pick one · ⭐⭐⭐ 120 SIT IN THE BOTTOM POOL AND TALK, the one sources call safe · 10 dry** |
-| ⭐⭐ **11:35 – 12:15** | 🥾 **CLIMB ON TO `UWE SANGKOLONG` — 30–50 min on foot.** 🔴🔴 **NOT A WALK: the trail is 50–60 DEGREES. Two-wheelers only reach Mokokawa; from there it is legs** |
-| ⭐⭐ **12:15 – 14:15** | ⭐ **`UWE SANGKOLONG` — TWO HOURS.** **A spring with NO river outflow, pooling deep in forest. The name means *"air sepotong"* — a piece of water. Reported discharge 600 LITRES PER SECOND** ⚠️ **Colour still unproven — six sources and not one describes it** |
-| | **⭐ 30 🍱 lunch · ⭐⭐ 90 IN THE SPRING POOL — no river, no road, nobody** |
-| 🥾 **14:15 – 14:55** | **BACK DOWN to Mokokawa** ⚠️ **50–60° descending, after a day in the water** |
+| ⭐⭐⭐ **08:35 – 09:15** | 🥾 **STRAIGHT UP TO `UWE SANGKOLONG` — 30–50 min.** 🔴🔴 **NOT A WALK: 50–60 DEGREES. Two-wheelers reach only Mokokawa; past it, legs.** ⭐⭐ **DONE ON FRESH ONES** |
+| ⭐⭐⭐ **09:15 – 11:15** | ⭐ **`UWE SANGKOLONG` — TWO HOURS. THE UPPER POOL** |
+| | **A spring with NO river outflow, pooling deep in forest. *"Air sepotong"* — a piece of water. Reported discharge 600 LITRES PER SECOND** ⚠️ **Colour unproven: six sources, not one describes it** |
+| | **20 get your breath · ⭐⭐⭐ 90 IN THE SPRING POOL — no river, no road, nobody · 10 dry** |
+| 🥾 **11:15 – 11:55** | **BACK DOWN to Mokokawa** ⚠️ **50–60° descending — but on legs that have only climbed once** |
+| ⭐⭐ **11:55 – 14:55** | ⭐ **`AIR TERJUN MOKOKAWA` 16 — THREE HOURS** |
+| | ⭐ **40 up the tiers — a pool on *setiap tingkatannya*, pick one · 40 🍱 lunch · ⭐⭐⭐ 100 SIT IN THE BOTTOM POOL AND TALK, the one sources call safe** |
 | 🥾 **14:55 – 15:40** | **TREK OUT** |
 | **15:40 – 16:30** | 🚗 **Back down the Tontouan road** |
 | **16:30 – 17:00** | 🚗 **To Luwuk** |
@@ -324,18 +325,24 @@ wanted.**
 
 ⭐ **The 50–60° climb now sits the day before a 15:05 flight, with a full night and
 a free morning between — fine.** 
-## ⭐⭐ IT IS TEN HOURS — AND THE ONLY WAY TO START LATER IS TO DROP THE UPPER POOL
+## ⭐⭐⭐ LOCKED — AND THE ORDER IS NOW RIGHT
 
-| | |
-|---|---|
-| ⭐⭐⭐ **With `Uwe Sangkolong`** | **07:00 → 17:00.** ⭐ **5 h water, 2 h 50 foot — the biggest day on the arm** |
-| ⭐⭐ **`Mokokawa` alone, 3 h** | ⭐⭐ **10:20 → 17:00 — a rested morning, 6 h 40 door to door** |
-| ⭐ **`Mokokawa` alone, 4 h** | ⭐ **09:20 → 17:00 — an hour MORE in the pool than you get with Sangkolong in** |
+**Zac: *"im here once in my life and its an upper pool im doing it. its my
+favourite day of my itenary."*** ⭐⭐ **Settled. No lie-in version, no fallback
+needed.**
 
-🔴 **Dropping the upper pool buys back THREE HOURS AND TWENTY MINUTES — the 2 h
-there plus 1 h 20 of 50–60° climbing.** ⭐⭐ **You do not have to decide now: a 07:00
-start keeps both alive, and you can turn back at the bottom of the climb and still
-be home by 17:00.**
+🔴🔴 **But the order was backwards, so it has been reversed. CLIMB FIRST.**
+
+| | old order | ⭐ **now** |
+|---|---|---|
+| 🔴 **The 50–60° climb** | **after 3 hours in a pool** | ⭐⭐ **FIRST, ON FRESH LEGS** |
+| ⭐⭐ **The long sit** | **first, when you are fresh** | ⭐⭐⭐ **LAST, when you want to sit** |
+| **Lunch** | **up at the spring, 12:15** | ⭐ **at Mokokawa, ~12:35 — the natural place** |
+| ⭐ **The day ends** | **descending from a spring** | ⭐⭐ **in Mokokawa's bottom pool** |
+
+⭐⭐⭐ **Same contents, same 07:00 → 17:00, better day.** **You do the hard thing
+before you are tired and the restful thing when you are, and you finish at the
+water you can swim in rather than forty minutes above it.**
 
 ## ⚠️ ONE NOTE ON SPENDING THE RISK ON THE LAST DAY
 

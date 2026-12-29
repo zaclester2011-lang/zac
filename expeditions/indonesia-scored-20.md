@@ -28307,3 +28307,43 @@ but now written down.**
 
 **All six days and the summary table verified. No row added, removed or re-scored.
 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 404 — ⭐⭐⭐ THE UPPER POOL IS LOCKED, AND THE DAY'S ORDER WAS BACKWARDS
+
+Zac: *"im here once in my life and its an upper pool im doing it. its my favourite
+day of my itenary."*
+
+⭐⭐ **Settled, and he is right — "once in my life" against a 50–60° climb is the
+entire reason the Discovery column exists.** **No lie-in version, no fallback
+needed, and the three alternatives offered in pass 403 are withdrawn.**
+
+### 🔴🔴 BUT THE ORDER WAS WRONG, SO IT IS REVERSED — CLIMB FIRST
+
+| | was | ⭐ **now** |
+|---|---|---|
+| 🔴 **The 50–60° climb** | **after 3 hours in a pool** | ⭐⭐ **FIRST, ON FRESH LEGS** |
+| ⭐⭐ **The long sit** | **first, when fresh** | ⭐⭐⭐ **LAST, when he wants to sit** |
+| **Lunch** | **at the spring, 12:15** | ⭐ **at Mokokawa, ~12:35 — the natural place** |
+| ⭐ **The day ends** | **descending from a spring** | ⭐⭐ **in Mokokawa's bottom pool** |
+
+⭐⭐⭐ **Same contents, same 07:00 → 17:00, better day.** **07:50 trek in · 08:35
+CLIMB · 09:15–11:15 the upper pool · 11:55–14:55 Mokokawa · out by 17:00.**
+
+> **437. When a day is locked, stop pricing alternatives and start improving the
+> thing itself.** 🔴 **Three passes offered ways to shorten or skip the climb. Not
+> one asked whether the two stops were in the right ORDER — and reversing them cost
+> nothing and improved everything.** ⭐ **"Can we do less of this" is a different
+> question from "is this arranged well."**
+
+> **438. Put the exertion before the rest, not after.** ⭐ **The old order did the
+> three-hour sit on fresh legs and the 50–60° climb on tired ones, then made him
+> descend from the thing he came for.** 🔴 **It also put lunch two hours up a
+> mountain instead of beside the pool he swims in.**
+
+⚠️ **Still to confirm before the trek: the Rp 46 bn reservoir drawing on
+Sangkolong, scheduled 2026 — it is a 50–60° climb to find out.**
+
+**All six days and the summary verified. No row added, removed or re-scored.
+181 at 15+ · Sulawesi 52 · 31 flagged.**
