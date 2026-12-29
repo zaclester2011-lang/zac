@@ -27982,3 +27982,36 @@ drive: leave 07:00, home 16:15.**
 
 **Verified. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 ·
 31 flagged.**
+
+---
+
+## PASS 396 — ⭐ THE EXTRA HALF HOUR GOES ON THE FRONT, AND THE DUSK MARGIN IS NOW FIFTEEN MINUTES
+
+Zac: *"we can get back at 17:45 today."*
+
+⭐⭐ **All thirty minutes went to the START, not the island — because he had just
+specified 4 H 45 and that figure is not a budget to refill.** **Day 3 is now
+06:30 → 17:45, the second-latest start of the trip.**
+
+> **425. When he gives time back, do not re-spend it on the thing he just
+> shortened.** ⭐ **"We can get back at 17:45" is permission to finish later, and he
+> had already said what the island gets.** 🔴 **The temptation was to read it as
+> "so the island can have 5 h 15."**
+
+### ⚠️ AND THE COST IS NAMED, BECAUSE PASS 395 MADE IT THE POINT
+
+🔴 **Last pass's whole finding was that 17:15 took the last mountain stretch out of
+the dark — sunset is about 18:00, so the margin was FORTY-FIVE MINUTES.** ⚠️ **At
+17:45 it is FIFTEEN.** ⭐⭐ **The trade is fine and it is his: half an hour in bed
+against half an hour of dusk margin. But it is stated on the day, with 06:00 → 17:15
+offered as the same day with the cushion back.**
+
+> **426. A gain you argued for last pass must be re-priced when it is traded
+> away.** 🔴 **Accepting 17:45 silently would have quietly reversed the one safety
+> finding on this day.** ⭐ **Say what the change costs the thing you were pleased
+> about.**
+
+⭐ **At the 80 km figure the question disappears: leave 07:30, home 16:45.**
+
+**Verified. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 ·
+31 flagged.**
