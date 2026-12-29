@@ -28685,3 +28685,39 @@ off that table, and I quoted the table thirty-odd times.**
 `21 H 45` water to `7 H 55` boat — a ratio of **1 : 2.75**, BETTER than before.
 Cutting the worst row improved the whole phase, which is what cutting the worst row
 is supposed to do.**
+
+---
+
+## PASS 412 — 🔴 THE COST TABLE HAD NOT FOLLOWED DAY 5's REBUILD
+
+Zac: *"show me my updated table with pantai pasir merah out."* ⭐ **Reading it to
+show him caught that it was wrong in two places.**
+
+| | |
+|---|---|
+| 🔴 **`Mauwang` and `Pasir Panjang` still carried their OLD durations** | **Pass 411 rebuilt Day 5 to `Mauwang` 3 H 30 and `Pasir Panjang` 2 H 30 to absorb the removed stop — and the table still said 3 h and 2 h** |
+| 🔴 **The title still said "ALL TWELVE PLACES"** | **It is eleven** |
+
+⭐⭐ **Corrected and re-sorted: `Mauwang` now 5 h 30 door to door at 34 min per hour
+in the water, `Pasir Panjang` 5 h 30 at 1 h 12 — which moves it AHEAD of `Twin
+Lagoon` and `Gua Allo` in the ranking.**
+
+> **451. A derived table does not follow the thing it was derived from.** 🔴 **Rule
+> 431 caught the Luwuk summary disagreeing with its day blocks; this is the same
+> fault in the Labengki file one pass after a rebuild.** ⭐ **When a day's durations
+> change, re-derive every table that quotes them — and assert the agreement, as the
+> check now does.**
+
+⭐ **The verification now asserts three things about the table: travel + water
+equals door-to-door on every row, the rows are in ascending ratio order, and the
+`Mauwang` / `Pasir Panjang` figures match Day 5's actual times.**
+
+**⭐ THE TABLE AS IT NOW STANDS** *(round trip by boat from Nirwana)*:
+**`Mahumalalang` 15 min/h · `Goa Kolam Renang` 24 · `Teluk Cinta` 27 · `Tobelo` 33 ·
+⭐ `Mauwang` 34 · `Kayangan` 53 · `Pasir Panjang` 1 h 12 · `Twin Lagoon` 1 h 15 ·
+`Gua Allo` 1 h 15 · `Air Kiri` 3 h · `Goa Berlian` 3 h.**
+
+⭐⭐ **Block unchanged at 21 H 45 water to 7 H 55 boat — 1 : 2.75.**
+
+**188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged** *(read off the CSV, per rule
+103).*

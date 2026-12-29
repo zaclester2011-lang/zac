@@ -1,4 +1,4 @@
-# ⭐⭐ LABENGKI NIRWANA AS THE BASE — SIX DAYS, ALL TWELVE PLACES
+# ⭐⭐ LABENGKI NIRWANA AS THE BASE — SIX DAYS, ALL ELEVEN PLACES
 
 **Supersedes the Morowali-in plan. `SOMBORI-LABENGKI-SIX-DAYS.md` is kept as the
 fallback — it holds the Molore and Bungku research.**
@@ -12,14 +12,14 @@ figures.**
 
 | water | /20 | in the water | boat *(return)* | **DOOR TO DOOR** | per hour in | day | the approach |
 |---|---|---|---|---|---|---|---|
-| `Goa Kolam Renang` | 15 | **1 h 15** | 30 min | **1 h 45** | 24 min | 2 | Labengki Kecil — 15 min |
 | `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 2 | ⭐ 13 min from the village |
-| `Teluk Cinta` | 15 | **1 h 30** | 40 min | **2 h 10** | 27 min | 2 | 20 min ⚠️ *and may be the same water as the lagoons* |
+| `Goa Kolam Renang` | 15 | **1 h 15** | 30 min | **1 h 45** | 24 min | 2 | Labengki Kecil — 15 min |
+| `Teluk Cinta` | 15 | **1 h 30** | 40 min | **2 h 10** | 27 min | 2 | 20 min ⚠️ *may be the same water as the lagoons* |
 | `Laguna Tobelo` | ⭐ **17.5** | **2 h 45** | 1 h 30 | **4 h 15** | 33 min | 4 | 45 min north |
-| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 4 | ⚠️ 1 h 15 — reached via Tobelo |
-| `Mauwang 7 Wonders` | ⭐ **17.5** | **3 h** | 2 h | **5 h** | 40 min | 5 | 1 h — karst islets off Labengki |
-| `Pantai Pasir Panjang` | 16.5 | **2 h** | 3 h | **5 h** | 1 h 30 | 5 | ⚠️ 1 h 30 — reached via Mauwang |
+| ⭐ `Mauwang 7 Wonders` | ⭐ **17.5** | **3 h 30** | 2 h | **5 h 30** | 34 min | 5 | 1 h — karst islets off Labengki |
 | ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 15** | 2 h | **4 h 15** | 53 min | 3 | 🔴 THE 1-HOUR SOMBORI CROSSING |
+| `Pantai Pasir Panjang` | 16.5 | **2 h 30** | 3 h | **5 h 30** | 1 h 12 | 5 | ⚠️ 1 h 30 — reached via Mauwang |
+| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 4 | ⚠️ 1 h 15 — reached via Tobelo |
 | `Gua Allo` | ⭐ **17** | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 3 | 1 h + 15 min hop |
 | `Air Kiri` | 16.5 | **1 h** | 3 h | **4 h** | 3 h | 3 | 1 h + 30 min of hops |
 | `Goa Berlian` | 15.5 | **1 h** | 3 h | **4 h** | 3 h | 3 | 1 h + 30 min of hops |
