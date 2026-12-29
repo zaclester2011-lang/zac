@@ -27853,3 +27853,54 @@ sat open for passes.** **② Is the crossing running in his month? October is ou
 the March–September window.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 393 — ⭐⭐⭐ THE BALANTAK OVERNIGHT IS IN, AND THE WEEK REORDERED AROUND IT
+
+Zac: *"day b."* **Taken. `Piala` and `Pulo Dua` are now consecutive and the week
+renumbers.**
+
+| | | |
+|---|---|---|
+| ⭐⭐⭐ **1** | **The Hanga-Hanga → Tontouan TRAVERSE** | **10:00 → 17:00** |
+| ⭐⭐ **2** | **`Kamumu` + `Uwe Molino`** | **10:00 → 17:00** |
+| ⭐ **3** | **`Piala` 3 h, then TRANSFER TO BALANTAK** | **08:00 → 16:30** |
+| ⭐⭐⭐ **4** | **`PULO DUA` — 6 H 30 from Balantak** | ⭐ **06:30 → 17:00** |
+| ⭐⭐⭐ **5** | **`Mokokawa` + `Uwe Sangkolong`** | **07:00 → 17:00** |
+| ⭐ **6** | **Luwuk → Kendari** | **13:00 → 18:15** |
+
+### ⭐⭐ WHAT THE OVERNIGHT BOUGHT, FOR NOTHING
+
+| | before | after |
+|---|---|---|
+| ⭐⭐⭐ **On the island** | **5 h 15** | ⭐ **6 H 30** |
+| ⭐⭐ **Car on the island day** | 🔴 **6 h** | ⭐ **3 h** |
+| ⭐⭐ **The crossing** | **09:00** | ⭐ **06:45 — DAWN, calmest water, FIRST ON IT** |
+| ⭐⭐ **Days spent** | **1** | ⭐⭐ **STILL 1** |
+
+⭐⭐ **It also picks the better jetty — `Desa Kampanga`'s 15-minute crossing rather
+than Balantak pier's 30 — which the file has had for passes and never used,
+because from Luwuk the two were indistinguishable at the end of a three-hour drive.**
+
+> **422. Moving the base changes which of a place's access options is best.**
+> ⭐ **Two jetties 15 and 30 minutes out are the same thing after three hours of
+> driving and are not the same thing from a bed nearby.** *(The Tanasa finding on
+> Labengki, again — rule 374's shape.)*
+
+### ⭐ AND THE REORDER PUTS THE WEEK IN A BETTER SHAPE BY ACCIDENT
+
+⭐⭐ **`Mokokawa` + `Uwe Sangkolong` moves to Day 5 — the best thing on the arm now
+lands last, and its 50–60° climb sits the day before a 15:05 flight, which is
+fine.** ⭐ **`Piala` moves to Day 3, gentle after nothing in particular, and its
+early start is preserved because the crowd reason is an HOUR argument, not a DAY
+one.**
+
+⚠️ **Two things still gate the pair: BEDS IN BALANTAK (nobody has checked) and
+whether the crossing runs in October.** ⚠️ **And a crocodile line is now on Day 3,
+because he will be SLEEPING on the Balantak coast — the Masama fatality of
+17 Nov 2026 was there. Stated, not escalated: the file's five cases are four lakes
+and a village dock, none on a reef.**
+
+**All six days verified. No row added, removed or re-scored. 181 at 15+ ·
+Sulawesi 52 · 31 flagged.**
