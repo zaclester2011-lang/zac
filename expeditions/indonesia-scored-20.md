@@ -28096,3 +28096,48 @@ DURATIONS ARE NOW HIS FIGURES, NOT MINE.**
 
 **All six days verified: order, gaps, overlaps, split tables, and retired strings
 absent. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 399 — ⭐⭐ PIALA FOURTH, MOKOKAWA LAST — AND MY "COST" FOR IT WAS IMAGINARY
+
+Zac: *"acc i want piala the next day and finish on mokokawa."*
+
+🔴 **Pass 398 offered this swap and attached *"⚠️ Cost: `Mokokawa` stops being
+last"* — which is self-contradictory.** ⭐⭐ **Swapping Days 4 and 5 puts `Piala`
+fourth and `Mokokawa` FIFTH, so Mokokawa IS last. The swap buys the rest AND the
+finale, and costs nothing.** **He found it by simply stating what he wanted.**
+
+> **430. Check that a stated cost survives the operation you attached it to.** 🔴
+> **"Swap 4 and 5, but then the best thing is not last" is wrong on its face — the
+> swap is exactly what makes it last.** ⭐ **An invented trade-off makes a free
+> improvement look like a decision, and he nearly did not take it.**
+
+| | | |
+|---|---|---|
+| ⭐⭐⭐ **1** | **THE TRAVERSE** — `Laumarang` → `Akar Darah` → `801` on foot | **10:00 → 17:00** |
+| ⭐⭐ **2** | **`Kamumu` 2 h 30 + `Uwe Molino` 2 h** | **10:00 → 17:00** |
+| ⭐⭐ **3** | **`PULO DUA` — 4 h 45** | **06:30 → 17:45** |
+| ⭐ **4** | **`PIALA` — 3 h in the deep pool** | **08:00 → 12:20** ⭐ *the rest* |
+| ⭐⭐⭐ **5** | **`MOKOKAWA` + `UWE SANGKOLONG`** | **07:00 → 17:00** ⭐⭐ *the finale* |
+| ⭐ **6** | **LUWUK → KENDARI** | **13:00 → 18:15** |
+
+⭐⭐ **Day 3 gets home at 17:45 from six hours of driving · Day 4 is three hours in
+one pool and a free afternoon · Day 5 is the biggest day on the arm with a full
+night in front of it · Day 6 flies.** ⭐ **The 50–60° climb sits the day before a
+15:05 departure with a night and a free morning between.**
+
+### 🔴 TWO MORE DEFECTS FOUND IN THE SUMMARY TABLE
+
+🔴 **The header table listed `MOKOKAWA` as BOTH Day 4 and Day 5** *(the swap wrote
+row 5 and row 4 kept its old text)*, **and Day 2's row still said 08:30 when the
+block says 10:00 — stale since pass 388.**
+
+> **431. Verify the summary against the blocks, not only the blocks against
+> themselves.** ⭐ **Every gap check in this session read the day tables; none ever
+> asked whether the index at the top agreed with them.** 🔴 **Two wrong rows
+> survived eleven passes.** **The check now asserts start and finish per day in
+> both places.**
+
+**All six days verified, and the summary now provably agrees with them. No row
+added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

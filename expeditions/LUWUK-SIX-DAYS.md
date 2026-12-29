@@ -27,10 +27,10 @@ drive rather than the place.**
 | | | |
 |---|---|---|
 | ⭐⭐⭐ **1** | ⭐⭐ **THE TRAVERSE** — `Laumarang` → `Akar Darah` → `801` **ON FOOT** | ⭐ **10:00 → 17:00** |
-| **2** | ⭐ **`Kamumu` 13.5**, ⭐ **`Uwe Molino` on the way back** | **08:30 → 17:00** ⭐ *honest* |
+| ⭐⭐ **2** | ⭐ **`Kamumu` 13.5** 2 h 30, **`Uwe Molino`** 2 h | ⭐⭐ **10:00 → 17:00** *latest start* |
 | ⭐⭐ **3** | ⭐⭐ **`PULO DUA` 15.5 — 4 H 45** | ⭐ **06:30 → 17:45** |
-| ⭐⭐⭐ **4** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** |
-| ⭐ **5** | ⭐ **`PIALA` 12.5** 3 h | **08:00 → 12:20** |
+| ⭐ **4** | ⭐ **`PIALA` 12.5** — 3 h in the deep pool | **08:00 → 12:20** ⭐ *rest before the big one* |
+| ⭐⭐⭐ **5** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** ⭐⭐ *the finale* |
 | ⭐ **6** | ⭐ **LUWUK → KENDARI** | **13:00 → 18:15** ⭐ *morning free* |
 
 ---
@@ -126,10 +126,9 @@ NORTH on the Trans Sulawesi. Those are opposite directions out of Luwuk.**
 Maps and measure it to Desa Kamumu. If Uwe Molino sits near the Day 1 walk-out, it
 is NOT on the way back from Kamumu and this day is two separate trips.**
 
-### ⭐⭐⭐ AND IF IT IS ON THAT ROAD, IT FIXES DAY 4
+### ⭐⭐⭐ AND IF IT IS ON THAT ROAD, IT FIXES DAY 5
 
-🔴 **Day 4 currently has to BORROW `Akar Darah` from Day 1 as its bail-out if the
-Sangkolong climb is off.** ⭐⭐ **`Uwe Molino` is a better fallback and costs
+🔴 **Day 5 has NO bail-out if the Sangkolong climb is off.** ⭐⭐ **`Uwe Molino` is a better fallback and costs
 nothing: it is on the Tontouan road — the SAME ROAD as Mokokawa — it is a 300 m
 step down, and it takes TWO HOURS, which is exactly the Sangkolong slot.**
 
@@ -185,7 +184,28 @@ drive — you leave at 07:30 and are home by 16:45, with the dusk question gone.
 ---
 
 
-# ⭐⭐⭐ DAY 4 — MOKOKAWA, AND ⭐ `UWE SANGKOLONG` 40 MINUTES BEYOND IT
+# ⭐ DAY 4 — `PIALA`, THE SHORT DAY
+
+| | |
+|---|---|
+| ⭐ **08:00 – 08:30** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* |
+| 🥾 **08:30 – 08:40** | **Trek in — 10 min** |
+| ⭐⭐⭐ **08:40 – 11:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — THREE HOURS** |
+| | **10 arrive, Rp 15,000 · ⭐ 30 the steps, *"menyerupai tangga"* · ⭐⭐⭐ 130 SIT IN THE DEEP POOL AND TALK 🔴 4 METRES in places — TAKE A FLOAT and you can stay in it for hours · 20 dry** |
+| **11:40 – 11:50** | 🥾 **Trek out** |
+| **11:50 – 12:20** | 🚗 **To Luwuk** ⭐ **Afternoon free** |
+
+⭐⭐ **It ends 12:20 and that is right: it comes the day after `Mokokawa`'s 50–60°
+climb, and the free afternoon is where a weather day goes if `Pulo Dua` is blown
+out.**
+
+⭐⭐ **The early start IS the plan: `Piala` is the busy one — weekends bring
+domestic and foreign visitors and it has drawn celebrities and ministers. 08:40
+gets you the quiet hours.**
+🔴 **After heavy rain in the hills, do not swim near the fall.**
+
+---
+# ⭐⭐⭐ DAY 5 — MOKOKAWA, AND ⭐ `UWE SANGKOLONG` 40 MINUTES BEYOND IT
 
 | | |
 |---|---|
@@ -249,42 +269,26 @@ from here.**
 ⭐ **Either way you decide AT Mokokawa, standing at the bottom of the trail — not
 from a listicle and not now.**
 
-## 🔴 A SEQUENCING PROBLEM NOW THAT DAY 3 FINISHES AT 17:45
+## ⭐⭐ THE SEQUENCING IS NOW RIGHT, AND IT COST NOTHING
 
-🔴🔴 **Home at 17:45 from a six-hour round trip, then up at 06:00 for the hardest
-day of the trip.** ⭐⭐ **`Piala` on Day 5 is 08:00 → 12:20 and gentle. Swapping
-Days 4 and 5 puts the easy day after the long drive and gives this one a proper
-night in front of it.** ⚠️ **Cost: `Mokokawa` stops being last.**
+⭐⭐⭐ **`Piala` on Day 4 ends at 12:20, so this day has a FREE AFTERNOON AND A FULL
+NIGHT in front of it — which is what the hardest day of the trip needs after Day 3's
+six-hour round trip home at 17:45.** ⭐ **And `Mokokawa`, the best thing on the arm,
+is still LAST.**
 
-🔴 **There is no slack inside this day to start it later — it is ten hours end to
-end.**
+🔴 **I called that a trade and it is not one.** **Swapping Days 4 and 5 puts `Piala`
+fourth and `Mokokawa` fifth — the rest AND the finale, both. The "cost: Mokokawa
+stops being last" line was simply wrong and you caught it by saying what you
+wanted.**
+
+⭐ **The 50–60° climb now sits the day before a 15:05 flight, with a full night and
+a free morning between — fine.** 🔴 **There is still no slack inside this day to
+start it later: it is ten hours end to end.**
 
 ⭐ **Dry season is the RIGHT season — the trail crosses streams and is safer dry.**
 ⚠️ **Nobody records dry-season water volume.** ⭐⭐ **And go before the new road
 opens: a Rp 6.9 bn rebuild is under way and the Governor says it will cut the
 approach to 10–15 minutes.**
-
----
-
-# ⭐ DAY 5 — `PIALA`, THE SHORT DAY
-
-| | |
-|---|---|
-| ⭐ **08:00 – 08:30** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* |
-| 🥾 **08:30 – 08:40** | **Trek in — 10 min** |
-| ⭐⭐⭐ **08:40 – 11:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — THREE HOURS** |
-| | **10 arrive, Rp 15,000 · ⭐ 30 the steps, *"menyerupai tangga"* · ⭐⭐⭐ 130 SIT IN THE DEEP POOL AND TALK 🔴 4 METRES in places — TAKE A FLOAT and you can stay in it for hours · 20 dry** |
-| **11:40 – 11:50** | 🥾 **Trek out** |
-| **11:50 – 12:20** | 🚗 **To Luwuk** ⭐ **Afternoon free** |
-
-⭐⭐ **It ends 12:20 and that is right: it comes the day after `Mokokawa`'s 50–60°
-climb, and the free afternoon is where a weather day goes if `Pulo Dua` is blown
-out.**
-
-⭐⭐ **The early start IS the plan: `Piala` is the busy one — weekends bring
-domestic and foreign visitors and it has drawn celebrities and ministers. 08:40
-gets you the quiet hours.**
-🔴 **After heavy rain in the hills, do not swim near the fall.**
 
 ---
 # ⭐ DAY 6 — LUWUK → KENDARI
