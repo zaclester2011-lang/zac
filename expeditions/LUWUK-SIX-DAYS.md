@@ -427,6 +427,39 @@ approach to 10–15 minutes.**
 | **17:15 – 18:15** | ✈ **`JT996` MAKASSAR → `KDI` KENDARI** |
 | ⭐ **18:15** | 🏨 **KENDARI.** ⭐ **Speedboat to Labengki Nirwana at 08:30 tomorrow** |
 
+## 🚗✈⏳ MOVEMENT — YOU SPEND LONGER WAITING THAN FLYING
+
+| 🚗 **DRIVE** | ✈ **IN THE AIR** | ⏳ **WAITING** |
+|---|---|---|
+| **20 min** | **2 h 10** *(70 + 60)* | 🔴 **2 H 45** *(1 h 45 at `LUW` · 1 h at `UPG`)* |
+
+⭐⭐ **The `LUW` wait is the one you can cut. The Lion Air Group counter shuts at
+14:35, so leaving the hotel at 13:40 puts you there at 14:00 — still 35 minutes
+clear — and buys you another forty minutes of morning.** ⚠️ **13:00 is the safe
+version; `LUW` is small and you have bags off a five-day waterfall trip.**
+
+## ⭐⭐ WHAT THE FREE MORNING IS ACTUALLY FOR
+
+🔴 **It is the only real buffer left in the whole arm.** **Day 5 ends at 17:30 after
+a 50–60° descent, and this morning is what absorbs it if anything slipped — a late
+finish, a lost hour, a sore ankle.** ⭐ **Do not plan anything into it. Pack, eat,
+and dry out five days of wet kit.**
+
+## ⚠️ THREE THINGS TO SORT BEFORE YOU LAND
+
+**① 🔴 THE KENDARI HOTEL MUST BE ONE `LABENGKI NIRWANA` WILL COLLECT FROM.** **The
+08:30 is a PICKUP, not a jetty departure — confirm the address with them before you
+book it.**
+
+**② ⚠️ THE ONE-HOUR `UPG` CONNECTION.** ⭐ **`ID` is Batik and `JT` is Lion, so it is
+one Lion Air Group ticket and they carry you if it goes wrong.** 🔴 **But Makassar is
+a big airport and an hour is at the edge of a domestic minimum connection — check
+whether your bags are through-tagged to `KDI` or whether you have to reclaim them.**
+
+**③ ⭐ DRY BAGS.** **Tomorrow is 1 h 45 to Labengki, 40 minutes of it by road and an
+hour in an open speedboat.** ⭐⭐ **Everything that cannot get wet needs to be in a
+dry bag before you leave Kendari, not after you see the boat.**
+
 
 
 # ⚠️ TO CONFIRM

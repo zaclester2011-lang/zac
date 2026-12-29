@@ -28474,3 +28474,52 @@ climb, not the margin.**
 | ⭐ **6** | **13:00 → 18:15** | *fly* | — | — |
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 408 — ⭐ DAY 6: MORE TIME WAITING THAN FLYING, AND THE FREE MORNING IS THE ARM'S ONLY BUFFER
+
+Zac: *"next day transit to kendari."* **Day 6, 13:00 → 18:15.**
+
+| 🚗 **DRIVE** | ✈ **IN THE AIR** | ⏳ **WAITING** |
+|---|---|---|
+| **20 min** | **2 h 10** *(70 + 60)* | 🔴 **2 H 45** *(1 h 45 at `LUW` · 1 h at `UPG`)* |
+
+🔴 **He spends longer waiting than flying, and the movement split is what showed
+it.** ⭐⭐ **The `LUW` wait is the cuttable one: the Lion Air Group counter shuts at
+14:35, so a 13:40 departure puts him there at 14:00 with 35 minutes clear and buys
+forty more minutes of morning.** ⚠️ **13:00 kept as the safe version — `LUW` is
+small and he has five days of wet kit.**
+
+> **444. Count waiting as a category of its own.** ⭐ **Drive, trek, water and boat
+> were split in pass 406 and a travel day's biggest block was still invisible,
+> because waiting had never been named.** 🔴 **2 h 45 of it, against 2 h 10 in the
+> air.**
+
+### ⭐⭐ WHAT THE FREE MORNING IS FOR — AND IT IS NOT A SPARE DAY
+
+🔴 **It is the ONLY buffer left in the arm.** **Day 5 now ends at 17:30 after a
+50–60° descent; this morning is what absorbs a late finish, a lost hour or a sore
+ankle.** ⭐ **Written on the day: plan nothing into it.**
+
+### ⚠️ THREE THINGS NOW ON THE DAY
+
+**① 🔴 THE KENDARI HOTEL MUST BE ONE `LABENGKI NIRWANA` WILL COLLECT FROM** — the
+08:30 is a PICKUP, not a jetty departure, so the address has to be agreed before the
+hotel is booked. ⭐ **This is the pass-378 finding turning into a booking
+constraint.**
+
+**② ⚠️ THE ONE-HOUR `UPG` CONNECTION** — one Lion Air Group ticket, so he is carried
+if it fails, 🔴 **but an hour is at the edge of a domestic minimum at a big airport:
+check whether bags are through-tagged to `KDI` or must be reclaimed.**
+
+**③ ⭐ DRY BAGS, BOUGHT BEFORE KENDARI** — tomorrow is 40 min of road and an hour in
+an open speedboat. ⭐⭐ **Everything that cannot get wet needs bagging before he sees
+the boat, not after.**
+
+> **445. The last day of one leg is where the next leg's kit decisions fall due.**
+> ⭐ **Nothing about Day 6 needs a dry bag; everything about Day 7 does, and Day 6 is
+> the last chance to buy one.**
+
+**All six days verified against the summary. No row added, removed or re-scored.
+181 at 15+ · Sulawesi 52 · 31 flagged.**
