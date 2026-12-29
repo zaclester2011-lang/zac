@@ -323,8 +323,27 @@ stops being last" line was simply wrong and you caught it by saying what you
 wanted.**
 
 ⭐ **The 50–60° climb now sits the day before a 15:05 flight, with a full night and
-a free morning between — fine.** 🔴 **There is still no slack inside this day to
-start it later: it is ten hours end to end.**
+a free morning between — fine.** 
+## ⭐⭐ IT IS TEN HOURS — AND THE ONLY WAY TO START LATER IS TO DROP THE UPPER POOL
+
+| | |
+|---|---|
+| ⭐⭐⭐ **With `Uwe Sangkolong`** | **07:00 → 17:00.** ⭐ **5 h water, 2 h 50 foot — the biggest day on the arm** |
+| ⭐⭐ **`Mokokawa` alone, 3 h** | ⭐⭐ **10:20 → 17:00 — a rested morning, 6 h 40 door to door** |
+| ⭐ **`Mokokawa` alone, 4 h** | ⭐ **09:20 → 17:00 — an hour MORE in the pool than you get with Sangkolong in** |
+
+🔴 **Dropping the upper pool buys back THREE HOURS AND TWENTY MINUTES — the 2 h
+there plus 1 h 20 of 50–60° climbing.** ⭐⭐ **You do not have to decide now: a 07:00
+start keeps both alive, and you can turn back at the bottom of the climb and still
+be home by 17:00.**
+
+## ⚠️ ONE NOTE ON SPENDING THE RISK ON THE LAST DAY
+
+⚠️ **A 50–60° descent on your final activity day, with a flight the next afternoon
+and a Makassar connection.** 🔴 **A turned ankle on Day 5 is a turned ankle on a
+travel day.** ⭐ **Not a reason to move it — the finale placement is right and the
+climb is decided at the trailhead. Just worth knowing which day carries the risk.**
+
 
 ⭐ **Dry season is the RIGHT season — the trail crosses streams and is safer dry.**
 ⚠️ **Nobody records dry-season water volume.** ⭐⭐ **And go before the new road

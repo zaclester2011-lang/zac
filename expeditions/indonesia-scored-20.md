@@ -28257,3 +28257,53 @@ climb is decided at the trailhead — but it is now written down.**
 turn back at the bottom of the climb and still be home by 17:00.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 403 — 🔴 PASS 402's EDIT FAILED AND COMMITTED ANYWAY. RULE 429, ONE PASS LATER.
+
+🔴🔴 **Pass 399 wrote rule 429 — *"if the guard fails, nothing downstream may
+run"* — after pass 397 did exactly this. Pass 402 then did it again, three passes
+later: the anchor assert threw, the heredoc appended the narrative regardless, and
+the commit went in describing an edit that was never applied.**
+
+⭐ **The cause was mundane: the anchor text wraps across a line break in the file
+and was quoted unwrapped.** 🔴 **The cause does not matter. The structure does —
+`python3 - <<PY` and `cat >> file` are separate commands, so the `&&` only guards
+the steps AFTER the heredoc, never the heredoc itself.**
+
+> **436. Do not chain a record to an edit inside one command. Edit and verify
+> first, print a sentinel, read it, and only then write the record.** 🔴 **Three
+> occurrences in one session — 341, 397, 402 — and the narrative was wrong every
+> time, which is the worst possible failure for a file whose only purpose is to be
+> the record.** ⭐ **Applied from this pass on: the edit runs alone and must print
+> `EDIT_OK` before anything is appended.**
+
+### ⭐⭐ WHAT PASS 402 SHOULD HAVE SAID, NOW ACTUALLY IN THE FILE
+
+**Day 5 — `Mokokawa` + `Uwe Sangkolong`, 07:00 → 17:00: 5 H WATER · 2 H 50 FOOT ·
+2 H 10 CAR, the biggest day on the arm.**
+
+| | |
+|---|---|
+| ⭐⭐⭐ **With `Uwe Sangkolong`** | **07:00 → 17:00** |
+| ⭐⭐ **`Mokokawa` alone, 3 h** | ⭐⭐ **10:20 → 17:00 — a rested morning** |
+| ⭐ **`Mokokawa` alone, 4 h** | ⭐ **09:20 → 17:00 — an HOUR MORE in the pool than with Sangkolong in** |
+
+⭐⭐ **Dropping the upper pool buys back THREE HOURS TWENTY — 2 h there plus 1 h 20
+of 50–60° climbing.** 🔴 **The file said "ten hours end to end, no slack" for four
+passes: true of the itinerary, false of the day. The slack sat inside an optional
+item nobody had priced as removable.**
+
+> **435. "No slack" usually means "no slack given the contents."** ⭐ **Price an
+> optional stop's FULL cost — the stop plus the travel to reach it.** 🔴
+> **Sangkolong's two hours were visible; the 1 h 20 of climbing was not being
+> charged to it.**
+
+⚠️ **And recorded: a 50–60° descent on the final activity day, with a flight the
+next afternoon and a Makassar connection. A turned ankle on Day 5 is a turned ankle
+on a travel day. Not a reason to move it — the climb is decided at the trailhead —
+but now written down.**
+
+**All six days and the summary table verified. No row added, removed or re-scored.
+181 at 15+ · Sulawesi 52 · 31 flagged.**
