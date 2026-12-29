@@ -27947,3 +27947,38 @@ window, the crocodile flag on the Balantak coast, and the 80-km-or-185-km disput
 
 **All six days verified. No row added, removed or re-scored. 181 at 15+ ·
 Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 395 — ⭐⭐ PULO DUA CUT TO 4 H 45, AND THE SAVING GOES ON BOTH ENDS
+
+Zac: *"i dont need 6 hours 45 i only want 4 and 45."*
+
+⭐⭐ **Two hours out of the island, and the obvious move — start later — is only half
+the answer. Split the saving:**
+
+| | 05:00 version | ⭐ **now** |
+|---|---|---|
+| **On the island** | **6 h 45** | **4 H 45** |
+| ⭐ **Out of bed** | 🔴 **05:00** | ⭐ **06:00** |
+| ⭐⭐ **Home** | **18:15** | ⭐⭐ **17:15** |
+| ⭐⭐⭐ **The last stretch** | 🔴 **AFTER DARK** | ⭐⭐ **IN DAYLIGHT** |
+
+⭐⭐⭐ **THE LAST ROW IS THE FINDING AND IT IS A SAFETY ONE.** **The 18:15 finish
+put the final hour of a mountain road in darkness — the file has carried *"last
+stretch after dark"* on this day since it was written and treated it as a note.
+Coming home at 17:15 removes it, because sunset is about 18:00.**
+
+> **424. When he shortens an activity, spend the saving on BOTH ends and look at
+> what the earlier finish removes.** 🔴 **Four passes would have taken the whole
+> two hours off the front as a lie-in.** ⭐ **Half of it bought something no amount
+> of extra sleep would: the drive home in daylight.**
+
+⭐ **The morning crossing is kept — 09:00, still the calm half of the day.**
+
+⚠️ **Unchanged: October is outside the March–September window, the Balantak
+crocodile flag, and the 80-km-or-185-km dispute.** ⭐ **At 80 km it is a 2-hour
+drive: leave 07:00, home 16:15.**
+
+**Verified. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 ·
+31 flagged.**

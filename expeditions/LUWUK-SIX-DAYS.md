@@ -38,7 +38,7 @@ instead of 11:20.**
 |---|---|---|
 | ⭐⭐⭐ **1** | ⭐⭐ **THE TRAVERSE** — `Laumarang` → `Akar Darah` → `801` **ON FOOT** | ⭐ **10:00 → 17:00** |
 | **2** | ⭐ **`Kamumu` 13.5**, ⭐ **`Uwe Molino` on the way back** | **08:30 → 17:00** ⭐ *honest* |
-| ⭐⭐ **3** | ⭐⭐ **`PULO DUA` 15.5 — 6 H 45** | ⭐ **05:00 → 18:15** |
+| ⭐⭐ **3** | ⭐⭐ **`PULO DUA` 15.5 — 4 H 45** | ⭐ **06:00 → 17:15** |
 | ⭐⭐⭐ **4** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** |
 | ⭐ **5** | ⭐ **`PIALA` 12.5** 3 h | **08:00 → 12:20** |
 | ⭐ **6** | ⭐ **LUWUK → KENDARI** | **13:00 → 18:15** ⭐ *morning free* |
@@ -152,39 +152,42 @@ call, and it rests on one measurement.**
 
 ---
 
-# ⭐⭐ DAY 3 — PULO DUA, EARLY · 05:00 → 18:15
+# ⭐⭐ DAY 3 — PULO DUA · 06:00 → 17:15
 
 | | |
 |---|---|
-| ⭐⭐ **05:00 – 08:00** | 🚗 **DRIVE to Balantak** *(2.5–3 h)* ⚠️ **80 km or 185 km — sources disagree** |
-| ⭐ **08:00 – 08:15** | 🚤 **From `Desa Kampanga` — the 15-MIN crossing, not Balantak pier's 30** |
-| ⭐⭐⭐ **08:15 – 15:00** | ⭐ **`PULO DUA` 15.5 — SIX HOURS FORTY-FIVE** |
-| | ⭐⭐ **125 SNORKEL THE REEF · ⭐⭐ 95 SIT ON THE WHITE SAND AND SWIM · ⭐⭐ 60 CLIMB THE HILL for the panorama · 60 🍱 lunch and shade · ⭐ 65 one last long swim** |
-| **15:00 – 15:15** | 🚤 **Boat back** |
-| **15:15 – 18:15** | 🚗 **To Luwuk** ⚠️ **last stretch after dark** |
+| **06:00 – 09:00** | 🚗 **DRIVE to Balantak** *(2.5–3 h)* ⚠️ **80 km or 185 km — sources disagree** |
+| ⭐ **09:00 – 09:15** | 🚤 **From `Desa Kampanga` — the 15-MIN crossing, not Balantak pier's 30** |
+| ⭐⭐⭐ **09:15 – 14:00** | ⭐ **`PULO DUA` 15.5 — FOUR HOURS FORTY-FIVE** |
+| | ⭐⭐ **100 SNORKEL THE REEF · ⭐⭐ 70 SIT ON THE WHITE SAND AND SWIM · ⭐⭐ 55 CLIMB THE HILL for the panorama · 60 🍱 lunch and shade** |
+| **14:00 – 14:15** | 🚤 **Boat back** |
+| **14:15 – 17:15** | 🚗 **To Luwuk** |
 
-## ⭐⭐ THE EARLY START IS WORTH AN HOUR AND A HALF
+## ⭐⭐ CUTTING TWO HOURS BUYS YOU BOTH ENDS OF THE DAY
 
-| | was 06:00 | ⭐ now 05:00 |
+| | 05:00 version | ⭐ **this one** |
 |---|---|---|
-| ⭐⭐⭐ **On the island** | **5 h 15** | ⭐ **6 H 45** |
-| ⭐ **The crossing** | **09:00–09:30** | ⭐ **08:00 — morning, calmer** |
-| ⭐ **Jetty** | *unspecified* | ⭐ **`Desa Kampanga`, 15 min** |
+| **On the island** | **6 h 45** | **4 H 45** |
+| ⭐ **Out of bed** | 🔴 **05:00** | ⭐ **06:00 — an hour back** |
+| ⭐⭐ **Home** | **18:15** | ⭐⭐ **17:15 — AN HOUR EARLIER** |
+| ⭐⭐⭐ **The last stretch** | 🔴 **AFTER DARK** | ⭐⭐ **IN DAYLIGHT — sunset is about 18:00** |
 
-⭐⭐ **An hour earlier out of Luwuk buys ninety minutes on the island — and MORE
-island time than the Balantak-overnight version would have.** 🔴 **The cost you are
-keeping is the six hours in the car. That is the honest trade and it is your call.**
+⭐⭐⭐ **That last row is the real gain and it is a safety one, not a comfort one.
+The 18:15 finish put the final hour of a mountain road in the dark; 17:15 does not.**
+
+⭐ **And you keep the morning crossing, which is the calm one.**
 
 🔴🔴 **① OCTOBER IS OUTSIDE the March–September calm crossing window — ask before
 driving three hours; this is the one day that can be wasted entirely. ② Crocodile
 flag: Balantak is the same coast as the Masama fatality, 17 Nov 2026.** ⭐ **No
 entry ticket; boat Rp 300–500k return.**
 
-⭐⭐ **And settle the drive: `Luwuk → Balantak` is given as 80 KM *or* 185 KM — a
-2-hour drive or a 4-hour one. Pin `Balantak` and `Desa Kampanga` the way you pinned
-Laumarang.** ⭐ **At 80 km you leave at 06:00 and still get the 6 h 45.**
+⭐⭐ **Settle the drive: `Luwuk → Balantak` is 80 KM *or* 185 KM. Pin `Balantak`
+and `Desa Kampanga` the way you pinned Laumarang.** ⭐ **At 80 km it is a 2-hour
+drive — you leave at 07:00 and are home by 16:15.**
 
 ---
+
 
 # ⭐⭐⭐ DAY 4 — MOKOKAWA, AND ⭐ `UWE SANGKOLONG` 40 MINUTES BEYOND IT
 
