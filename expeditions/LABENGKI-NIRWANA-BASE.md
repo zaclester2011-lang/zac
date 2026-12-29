@@ -3,7 +3,75 @@
 **Supersedes the Morowali-in plan. `SOMBORI-LABENGKI-SIX-DAYS.md` is kept as the
 fallback — it holds the Molore and Bungku research.**
 
-## 🔴 WHY THIS IS THE RIGHT BASE AND THE OLD PLAN HAD IT BACKWARDS
+## ⏱ WHAT EACH WATER COSTS — TIME IN IT, AND TIME TO REACH IT
+
+**Round trip BY BOAT from `Labengki Nirwana`, as if that water were the only thing
+you did. Sorted by travel per hour in the water.** ⚠️ **Read the caveat at the foot
+first: unlike Luwuk, most of these boat times are my allocations, not sourced
+figures.**
+
+| water | /20 | in the water | boat *(return)* | **DOOR TO DOOR** | per hour in | day | the approach |
+|---|---|---|---|---|---|---|---|
+| `Goa Kolam Renang` | 15 | **1 h 15** | 30 min | **1 h 45** | 24 min | 2 | Labengki Kecil — 15 min |
+| `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 2 | ⭐ 13 min from the village |
+| `Teluk Cinta` | 15 | **1 h 30** | 40 min | **2 h 10** | 27 min | 2 | 20 min ⚠️ *and may be the same water as the lagoons* |
+| `Laguna Tobelo` | ⭐ **17.5** | **2 h 45** | 1 h 30 | **4 h 15** | 33 min | 4 | 45 min north |
+| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 4 | ⚠️ 1 h 15 — reached via Tobelo |
+| `Mauwang 7 Wonders` | ⭐ **17.5** | **3 h** | 2 h | **5 h** | 40 min | 5 | 1 h — karst islets off Labengki |
+| `Pantai Pasir Panjang` | 16.5 | **2 h** | 3 h | **5 h** | 1 h 30 | 5 | ⚠️ 1 h 30 — reached via Mauwang |
+| `Pantai Pasir Merah` | 15.5 | **1 h 30** | 3 h 40 | **5 h 10** | 2 h 27 | 5 | 🔴 1 h 50 — the furthest, and the colour is disputed |
+| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 15** | 2 h | **4 h 15** | 53 min | 3 | 🔴 THE 1-HOUR SOMBORI CROSSING |
+| `Gua Allo` | ⭐ **17** | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 3 | 1 h + 15 min hop |
+| `Air Kiri` | 16.5 | **1 h** | 3 h | **4 h** | 3 h | 3 | 1 h + 30 min of hops |
+| `Goa Berlian` | 15.5 | **1 h** | 3 h | **4 h** | 3 h | 3 | 1 h + 30 min of hops |
+
+## ⭐⭐⭐ THIS BLOCK BEHAVES NOTHING LIKE LUWUK, AND THE REASON IS CLUSTERING
+
+🔴 **On the Luwuk arm each water was effectively its own trip — nine waters, nine
+drives.** ⭐⭐ **Here they come in groups off one boat, so the "if it were the only
+thing" column is PESSIMISTIC for every row after the first in each day.** **`Air
+Kiri` reads 3 h of travel per hour in it; visited fourth on the Sombori day it costs
+you fifteen minutes of hopping.**
+
+### ⭐⭐ SO THE NUMBER THAT ACTUALLY MATTERS IS PER DAY
+
+| day | 🚤 **BOAT** | 💧 **IN THE WATER** | ratio |
+|---|---|---|---|
+| **2 · the near waters** | ⭐ **1 h** | **4 h 45** | ⭐⭐⭐ **1 : 4.8** |
+| ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | ⭐⭐ **6 H 15** | ⭐⭐ **1 : 2.3** |
+| **4 · Tobelo + Twin Lagoon** | **2 h** | **4 h 45** | ⭐⭐ **1 : 2.4** |
+| ⭐⭐ **5 · Mauwang + the beaches** | **2 h 30** | ⭐⭐ **6 H 30** | ⭐⭐ **1 : 2.6** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **8 H 15** | ⭐⭐⭐ **22 H 15** | ⭐⭐⭐ **1 : 2.7** |
+
+## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
+
+| | 💧 **water** | 🚤🚗 **transit** | ratio |
+|---|---|---|---|
+| ⭐⭐⭐ **Labengki + Sombori** | ⭐ **22 H 15** | ⭐ **8 h 15 by boat** | ⭐⭐⭐ **1 : 2.7** |
+| **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
+
+⭐⭐⭐ **The Labengki phase gives you MORE time in the water than the whole Luwuk arm
+and does it with four hours LESS transit — and five of its twelve are 17+, against
+one 16 as Luwuk's best.** 🔴 **That is not an argument against Luwuk, which you
+chose for the waterfalls and the terrain. It is the reason this block is worth the
+Rp 20 m+ it costs.**
+
+## ⚠️ THE CAVEAT, AND IT IS BIGGER THAN LUWUK'S
+
+🔴🔴 **Most of these boat times are MINE, not sourced.** **Only three figures in the
+table come from anywhere real:** ⭐ **the 1-hour `Sombori → Labengki` crossing, the
+13-minute `Mahumalalang` hop, and `Teluk Cinta` at 15–20 minutes.** **Everything
+else — Tobelo 45 min, Mauwang 1 h, Pasir Merah 1 h 50 — is an allocation built to
+make a day fit.**
+
+⭐ **Get the real hops from Nirwana when you price the boat. They run these routes
+every week and the whole table turns over on their answer.** ⚠️ **`Teluk Cinta`
+also still carries its duplicate flag: nothing proves it is a different water from
+`Tobelo`, `Mahumalalang` or `Twin Lagoon`.**
+
+---
+
+# 🔴 WHY THIS IS THE RIGHT BASE AND THE OLD PLAN HAD IT BACKWARDS
 
 **Read off the live CSV: ⭐⭐ EIGHT of the twelve places are LABENGKI. Four are
 Sombori.**

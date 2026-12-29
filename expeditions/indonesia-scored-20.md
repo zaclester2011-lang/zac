@@ -28581,3 +28581,61 @@ road unconfirmed · `Pulo Dua` 80 km or 185 km, so 11 h 15 could be 9 h 15 · an
 every "in the water" figure is a choice, not a measurement.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 410 — ⏱ THE LABENGKI BLOCK COSTED THE SAME WAY, AND IT BEATS LUWUK ON BOTH AXES
+
+Zac: *"no for the next phase."* **Same table, built for the twelve Labengki +
+Sombori waters: round trip by boat from `Labengki Nirwana`, sorted by travel per
+hour in the water. Arithmetic verified on all twelve rows.**
+
+### ⭐⭐⭐ IT BEHAVES NOTHING LIKE LUWUK, BECAUSE THESE CLUSTER
+
+🔴 **On the Luwuk arm, nine waters meant nine drives — the standalone column was the
+real cost.** ⭐⭐ **Here they come in groups off one boat, so that column is
+PESSIMISTIC for every row after the first in each day: `Air Kiri` reads 3 h of
+travel per hour in it, and visited fourth on the Sombori day it costs fifteen
+minutes of hopping.**
+
+> **448. The same measure means different things in a clustered region and a
+> dispersed one.** 🔴 **"If it were the only thing you did" is the true cost on a
+> road arm and a fiction on a boat day.** ⭐ **Give the per-DAY ratio alongside it,
+> or the table recommends cutting the cheapest stops.**
+
+| day | 🚤 **BOAT** | 💧 **WATER** | ratio |
+|---|---|---|---|
+| **2** | ⭐ **1 h** | **4 h 45** | ⭐⭐⭐ **1 : 4.8** |
+| ⭐⭐ **3 · SOMBORI** | **2 h 45** | ⭐⭐ **6 h 15** | **1 : 2.3** |
+| **4** | **2 h** | **4 h 45** | **1 : 2.4** |
+| ⭐⭐ **5** | **2 h 30** | ⭐⭐ **6 h 30** | **1 : 2.6** |
+| ⭐⭐⭐ **WHOLE BLOCK** | **8 H 15** | ⭐⭐⭐ **22 H 15** | ⭐⭐⭐ **1 : 2.7** |
+
+### ⭐⭐⭐ AND THE HEADLINE IS THE COMPARISON
+
+| | 💧 **water** | **transit** | ratio |
+|---|---|---|---|
+| ⭐⭐⭐ **Labengki + Sombori** | ⭐ **22 H 15** | ⭐ **8 h 15 boat** | ⭐⭐⭐ **1 : 2.7** |
+| **Luwuk, 5 activity days** | **20 h 30** | 🔴 **12 h 10 road** | **1 : 1.7** |
+
+⭐⭐⭐ **The Labengki phase delivers MORE water than the whole Luwuk arm with FOUR
+HOURS LESS transit, and five of its twelve are 17+ against Luwuk's best of one 16.**
+🔴 **Not an argument against Luwuk — he chose that for waterfalls and terrain, and
+`Mokokawa` is a 16 he will swim in for three hours. It is the justification for the
+Rp 20 m+ this block costs, which pass 378 flagged as the biggest single cost of the
+trip.**
+
+> **449. Cost the phases against each other before defending either.** ⭐ **The
+> Nirwana price looked like the trip's weak point until the two blocks were put on
+> the same axes.**
+
+### ⚠️ AND THE CAVEAT IS BIGGER HERE THAN AT LUWUK
+
+🔴🔴 **Only THREE figures in the whole table are sourced: the 1-hour `Sombori →
+Labengki` crossing, the 13-minute `Mahumalalang` hop, and `Teluk Cinta` at 15–20
+min.** **Tobelo 45 min, Mauwang 1 h, Pasir Merah 1 h 50 — all allocations built to
+make days fit.** ⭐ **Written on the table: get the real hops from Nirwana when
+pricing the boat; the whole thing turns over on their answer.** ⚠️ **`Teluk Cinta`
+also still carries its duplicate flag.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
