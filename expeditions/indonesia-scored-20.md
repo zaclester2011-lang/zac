@@ -28015,3 +28015,42 @@ offered as the same day with the cushion back.**
 
 **Verified. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 ·
 31 flagged.**
+
+---
+
+## PASS 397 — ⭐⭐ DAY 4 IS THE BIGGEST DAY, AND DAY 3's NEW FINISH CREATED A TURNAROUND PROBLEM
+
+Zac: *"next day mokokawa and the upper pool i cant remeber the name."*
+
+⭐⭐ **`UWE SANGKOLONG` — and *"the upper pool"* is an independent corroboration of
+the thing pass 382 was least sure of.** **He said it does not exist, then described
+it by position without being told; the sources say *"30–50 menit berjalan kaki
+DARI Air Terjun Mokokawa"* and *"di pegunungan Luwuk."*** ⭐ **Two readings of the
+same geometry from opposite directions.**
+
+| ⭐⭐⭐ **5 H IN THE WATER** | ⭐⭐ **2 H 50 ON FOOT** | **2 H 10 IN THE CAR** |
+|---|---|---|
+
+⭐⭐⭐ **The most water of any day on the arm and the most demanding walking.**
+*(Day 1: 3 h 15 / 2 h 45 / 1 h · Day 2: 4 h 30 / 1 h / 1 h 30 · Day 3: 4 h 45 /
+0 / 6 h.)*
+
+### 🔴 THE TURNAROUND, WHICH PASS 396 CREATED WITHOUT NOTICING
+
+🔴🔴 **Day 3 now ends at 17:45 after a six-hour round trip, and Day 4 starts at
+06:00 for a 45-min trek plus a 40-min climb at 50–60°.** ⭐⭐ **`Piala` on Day 5 is
+08:00 → 12:20 and gentle: swapping Days 4 and 5 puts the easy day after the long
+drive and gives the hardest day a proper night.** ⚠️ **Cost: `Mokokawa` stops being
+last.**
+
+> **427. Changing one day's finish changes the next day's start quality.** 🔴 **Pass
+> 396 moved Day 3 from 17:15 to 17:45 and checked the gap table, the dusk margin and
+> the island budget — not the night in front of the trip's hardest morning.** ⭐
+> **After moving a finish time, look at what the NEXT day asks of him.**
+
+⚠️ **Unchanged on this day: the Rp 46 bn dam scheduled for 2026 — confirm before a
+50–60° climb to find out · no fallback if the climb is off, since `Akar Darah` went
+to Day 1 · Mokokawa's Rp 6.9 bn road rebuild, so go before it opens · and dry season
+is the right season because the trail crosses streams.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
