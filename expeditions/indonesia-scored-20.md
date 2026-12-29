@@ -27904,3 +27904,46 @@ and a village dock, none on a reef.**
 
 **All six days verified. No row added, removed or re-scored. 181 at 15+ ·
 Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 394 — 🔴 "DAY B" MEANT PULO DUA WITH AN EARLY START. THE OVERNIGHT IS REVERTED.
+
+Zac: *"no b was just pulo dua and early start."*
+
+🔴 **Pass 393 read a request to SEE one day as acceptance of a two-day
+restructure** — Balantak overnight, `Piala` moved to Day 3, `Mokokawa` to Day 5,
+the whole week renumbered. ⭐ **All reverted. Original order restored: Day 3 `Pulo
+Dua`, Day 4 `Mokokawa` + `Uwe Sangkolong`, Day 5 `Piala`.**
+
+> **423. When an option is presented in two parts, "the second one" may name only
+> the part he asked to see.** 🔴 **"Day B" was a LABEL I gave a timetable, and he
+> used it to point at the timetable, not to buy the plan around it.** ⭐ **Before
+> acting on a reply that fits a proposal, check whether it fits a narrower reading
+> too — and prefer the narrower one when the wider one restructures a week.**
+
+### ⭐⭐ WHAT SURVIVED THE REVERT IS THE PART HE ACTUALLY ASKED FOR
+
+**`Pulo Dua` now runs 05:00 → 18:15.**
+
+| | was 06:00 | ⭐ now 05:00 |
+|---|---|---|
+| ⭐⭐⭐ **On the island** | **5 h 15** | ⭐ **6 H 45** |
+| ⭐ **The crossing** | **09:00–09:30** | ⭐ **08:00 — morning, calmer** |
+| ⭐ **Jetty** | *unspecified* | ⭐ **`Desa Kampanga`, 15 min not 30** |
+
+⭐⭐ **An hour earlier out of Luwuk buys NINETY MINUTES on the island — and more
+island time than the overnight version would have given** *(6 h 45 vs 6 h 30)*.
+🔴 **The cost he keeps is the six hours in the car, and that is now an explicit
+trade on the day rather than an accident of scheduling.**
+
+⭐ **The jetty finding survived too — `Desa Kampanga`'s 15-minute crossing in place
+of Balantak pier's 30. Rule 422 holds in the simpler plan: the choice was always
+there, it was just never made.**
+
+⚠️ **Unchanged and still gating: October is outside the March–September calm
+window, the crocodile flag on the Balantak coast, and the 80-km-or-185-km dispute.**
+⭐ **At 80 km he leaves at 06:00 and still gets the 6 h 45.**
+
+**All six days verified. No row added, removed or re-scored. 181 at 15+ ·
+Sulawesi 52 · 31 flagged.**

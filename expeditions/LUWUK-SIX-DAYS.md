@@ -38,9 +38,9 @@ instead of 11:20.**
 |---|---|---|
 | ⭐⭐⭐ **1** | ⭐⭐ **THE TRAVERSE** — `Laumarang` → `Akar Darah` → `801` **ON FOOT** | ⭐ **10:00 → 17:00** |
 | **2** | ⭐ **`Kamumu` 13.5**, ⭐ **`Uwe Molino` on the way back** | **08:30 → 17:00** ⭐ *honest* |
-| ⭐ **3** | ⭐ **`PIALA` 12.5** 3 h, then ⭐⭐ **TRANSFER TO BALANTAK** | **08:00 → 16:30** |
-| ⭐⭐⭐ **4** | ⭐⭐ **`PULO DUA` 15.5 — 6 H 30 from Balantak** | ⭐ **06:30 → 17:00** |
-| ⭐⭐⭐ **5** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** |
+| ⭐⭐ **3** | ⭐⭐ **`PULO DUA` 15.5 — 6 H 45** | ⭐ **05:00 → 18:15** |
+| ⭐⭐⭐ **4** | ⭐⭐ **`MOKOKAWA` 16** ⭐ **+ `UWE SANGKOLONG`** | **07:00 → 17:00** |
+| ⭐ **5** | ⭐ **`PIALA` 12.5** 3 h | **08:00 → 12:20** |
 | ⭐ **6** | ⭐ **LUWUK → KENDARI** | **13:00 → 18:15** ⭐ *morning free* |
 
 ---
@@ -152,63 +152,41 @@ call, and it rests on one measurement.**
 
 ---
 
-# ⭐ DAY 3 — `PIALA`, THEN TRANSFER TO BALANTAK
+# ⭐⭐ DAY 3 — PULO DUA, EARLY · 05:00 → 18:15
 
 | | |
 |---|---|
-| ⭐ **08:00 – 08:30** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* |
-| 🥾 **08:30 – 08:40** | **Trek in — 10 min** |
-| ⭐⭐⭐ **08:40 – 11:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — THREE HOURS** |
-| | **10 arrive, Rp 15,000 · ⭐ 30 the steps, *"menyerupai tangga"* · ⭐⭐⭐ 130 SIT IN THE DEEP POOL AND TALK 🔴 4 METRES in places — TAKE A FLOAT and you can stay in it for hours · 20 dry** |
-| **11:40 – 12:20** | 🥾 🚗 **Trek out, back to Luwuk** |
-| **12:20 – 13:30** | 🏨 **Shower, repack, lunch. Leave the big bag at the Luwuk hotel** |
-| ⭐⭐ **13:30 – 16:30** | 🚗 **DRIVE TO BALANTAK** *(2.5–3 h)* ⚠️ **80 km or 185 km — unresolved** |
-| ⭐ **16:30** | 🏨 **BALANTAK, overnight** ⚠️ **beds unverified — this is the one thing that makes or breaks the pair** |
+| ⭐⭐ **05:00 – 08:00** | 🚗 **DRIVE to Balantak** *(2.5–3 h)* ⚠️ **80 km or 185 km — sources disagree** |
+| ⭐ **08:00 – 08:15** | 🚤 **From `Desa Kampanga` — the 15-MIN crossing, not Balantak pier's 30** |
+| ⭐⭐⭐ **08:15 – 15:00** | ⭐ **`PULO DUA` 15.5 — SIX HOURS FORTY-FIVE** |
+| | ⭐⭐ **125 SNORKEL THE REEF · ⭐⭐ 95 SIT ON THE WHITE SAND AND SWIM · ⭐⭐ 60 CLIMB THE HILL for the panorama · 60 🍱 lunch and shade · ⭐ 65 one last long swim** |
+| **15:00 – 15:15** | 🚤 **Boat back** |
+| **15:15 – 18:15** | 🚗 **To Luwuk** ⚠️ **last stretch after dark** |
 
-⭐⭐ **This afternoon was dead. Now it is the journey, and tomorrow's island day
-starts an hour offshore instead of three hours inland.**
+## ⭐⭐ THE EARLY START IS WORTH AN HOUR AND A HALF
 
-⭐⭐ **`Piala`'s early start still matters — it is the busy one, and 08:40 gets you
-the quiet hours.** 🔴 **After heavy rain in the hills, do not swim near the fall.**
-
-⚠️ **Crocodile note, since you are now SLEEPING on this coast: the Masama fatality
-of 17 Nov 2026 was on the Balantak coast. The five cases in the file are four lakes
-and one village dock — none on a reef or offshore sandbar — but ask locally.**
-
----
-
-# ⭐⭐⭐ DAY 4 — PULO DUA FROM BALANTAK · SIX AND A HALF HOURS ON THE ISLAND
-
-| | |
-|---|---|
-| **06:30 – 06:45** | 🚗 **Balantak → Desa Kampanga** ⭐ **the 15-min crossing, not the 30-min one from Balantak pier** |
-| ⭐⭐ **06:45 – 07:00** | 🚤 **ACROSS AT DAWN — the calmest water of the day** |
-| ⭐⭐⭐ **07:00 – 13:30** | ⭐ **`PULO DUA` 15.5 — SIX AND A HALF HOURS, AND YOU ARE FIRST ON IT** |
-| | ⭐⭐ **120 SNORKEL THE REEF · ⭐⭐ 90 SIT ON THE WHITE SAND AND SWIM · ⭐⭐ 60 CLIMB THE HILL for the panorama · 60 🍱 lunch and shade · ⭐ 60 one last long swim** |
-| **13:30 – 13:45** | 🚤 **Boat back** |
-| **13:45 – 14:00** | 🚗 **To Balantak** |
-| **14:00 – 17:00** | 🚗 **To Luwuk** *(2–3 h)* |
-
-## ⭐⭐ WHAT THE OVERNIGHT BOUGHT
-
-| | before | after |
+| | was 06:00 | ⭐ now 05:00 |
 |---|---|---|
-| ⭐⭐⭐ **On the island** | **5 h 15** | ⭐ **6 H 30** |
-| ⭐⭐ **In the car that day** | 🔴 **6 h** | ⭐ **3 h** |
-| ⭐ **Start** | 🔴 **06:00** | **06:30, and already on the coast** |
-| ⭐⭐ **The crossing** | **09:00** | ⭐ **06:45 — dawn, calmest water** |
-| ⭐⭐ **Days spent** | **1** | ⭐⭐ **STILL 1 — the drive out was Piala's dead afternoon** |
+| ⭐⭐⭐ **On the island** | **5 h 15** | ⭐ **6 H 45** |
+| ⭐ **The crossing** | **09:00–09:30** | ⭐ **08:00 — morning, calmer** |
+| ⭐ **Jetty** | *unspecified* | ⭐ **`Desa Kampanga`, 15 min** |
 
-⭐⭐ **No entry ticket; boat Rp 300–500k return.** 🔴 **Confirm the crossing is
-running: October is outside the March–September calm window, and this is the one
-day that can be wasted entirely.**
+⭐⭐ **An hour earlier out of Luwuk buys ninety minutes on the island — and MORE
+island time than the Balantak-overnight version would have.** 🔴 **The cost you are
+keeping is the six hours in the car. That is the honest trade and it is your call.**
 
-⭐ **If Luwuk–Balantak turns out to be the 80 km figure, the drive is 2 h and you
-are home by 16:00.**
+🔴🔴 **① OCTOBER IS OUTSIDE the March–September calm crossing window — ask before
+driving three hours; this is the one day that can be wasted entirely. ② Crocodile
+flag: Balantak is the same coast as the Masama fatality, 17 Nov 2026.** ⭐ **No
+entry ticket; boat Rp 300–500k return.**
+
+⭐⭐ **And settle the drive: `Luwuk → Balantak` is given as 80 KM *or* 185 KM — a
+2-hour drive or a 4-hour one. Pin `Balantak` and `Desa Kampanga` the way you pinned
+Laumarang.** ⭐ **At 80 km you leave at 06:00 and still get the 6 h 45.**
 
 ---
 
-# ⭐⭐⭐ DAY 5 — MOKOKAWA, AND ⭐ `UWE SANGKOLONG` 40 MINUTES BEYOND IT
+# ⭐⭐⭐ DAY 4 — MOKOKAWA, AND ⭐ `UWE SANGKOLONG` 40 MINUTES BEYOND IT
 
 | | |
 |---|---|
@@ -287,6 +265,28 @@ spare day in Luwuk is worth having; a missed `ID6235` costs you a Labengki day.*
 ⭐ **Your call. The safe version is above. The efficient version frees a day.**
 
 ---
+# ⭐ DAY 5 — `PIALA`, THE SHORT DAY
+
+| | |
+|---|---|
+| ⭐ **08:00 – 08:30** | 🚗 **To the PLTMH Hanga-Hanga** *(8.7 km)* |
+| 🥾 **08:30 – 08:40** | **Trek in — 10 min** |
+| ⭐⭐⭐ **08:40 – 11:40** | ⭐ **`AIR TERJUN PIALA` 12.5 — THREE HOURS** |
+| | **10 arrive, Rp 15,000 · ⭐ 30 the steps, *"menyerupai tangga"* · ⭐⭐⭐ 130 SIT IN THE DEEP POOL AND TALK 🔴 4 METRES in places — TAKE A FLOAT and you can stay in it for hours · 20 dry** |
+| **11:40 – 11:50** | 🥾 **Trek out** |
+| **11:50 – 12:20** | 🚗 **To Luwuk** ⭐ **Afternoon free** |
+
+⭐⭐ **It ends 12:20 and that is right: it comes the day after `Mokokawa`'s 50–60°
+climb, and the free afternoon is where a weather day goes if `Pulo Dua` is blown
+out.**
+
+⭐⭐ **The early start IS the plan: `Piala` is the busy one — weekends bring
+domestic and foreign visitors and it has drawn celebrities and ministers. 08:40
+gets you the quiet hours.**
+🔴 **After heavy rain in the hills, do not swim near the fall.**
+
+---
+
 
 # ⚠️ TO CONFIRM
 
