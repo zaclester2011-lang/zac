@@ -195,9 +195,33 @@ drive — you leave at 07:30 and are home by 16:45, with the dusk question gone.
 | **11:40 – 11:50** | 🥾 **Trek out** |
 | **11:50 – 12:20** | 🚗 **To Luwuk** ⭐ **Afternoon free** |
 
-⭐⭐ **It ends 12:20 and that is right: it comes the day after `Mokokawa`'s 50–60°
-climb, and the free afternoon is where a weather day goes if `Pulo Dua` is blown
-out.**
+## ⭐⭐ THE SHAPE OF THE DAY — THE BEST WATER RATIO OF THE WEEK
+
+| ⭐⭐⭐ **3 H IN THE WATER** | **20 MIN ON FOOT** | **1 H IN THE CAR** |
+|---|---|---|
+
+⭐⭐⭐ **Three hours in a pool for twenty minutes of walking. Nothing else on the arm
+comes close** — *Day 1: 3 h 15 / 2 h 45 / 1 h · Day 3: 4 h 45 / 0 / 6 h · Day 5:
+5 h / 2 h 50 / 2 h 10.* ⭐ **It is 8.7 km from your hotel and that is the whole
+point of it.**
+
+## ⭐⭐ WHAT THIS DAY IS FOR, NOW THAT IT IS DAY 4
+
+⭐⭐ **It sits between `Pulo Dua`'s SIX HOURS OF DRIVING and `Mokokawa`'s TEN-HOUR
+climb day. Three hours in one pool, home at 12:20, and a free afternoon.** ⭐ **That
+afternoon is also where a weather day goes if `Pulo Dua` gets blown out — which is
+live, because October is outside the calm crossing window.**
+
+## 🔴🔴 THE FLOAT IS NOT OPTIONAL — IT IS WHAT MAKES THE DAY WORK
+
+🔴 **The pool is FOUR METRES deep in places and you want to sit in it and talk for
+130 minutes.** ⭐⭐ **You cannot stand up in four metres. Without something to hold
+you, this is a swim, not a sit — and a swim is not what you asked for.**
+
+⭐ **Buy it in Luwuk rather than carrying it: an inflatable ring or a pool noodle
+from any toko. One each.** ⭐⭐ **Contrast `Laumarang` on Day 1 and `Kamumu` on Day 2,
+where the water is shallow and you can stand all afternoon with nothing at all —
+Piala is the only one of the five that needs kit.**
 
 ⭐⭐ **The early start IS the plan: `Piala` is the busy one — weekends bring
 domestic and foreign visitors and it has drawn celebrities and ministers. 08:40

@@ -28141,3 +28141,46 @@ block says 10:00 — stale since pass 388.**
 
 **All six days verified, and the summary now provably agrees with them. No row
 added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 400 — ⭐⭐ PIALA HAS THE BEST WATER RATIO ON THE ARM, AND THE FLOAT IS LOAD-BEARING
+
+Zac: *"show piala day."* **Day 4, 08:00 → 12:20.**
+
+| ⭐⭐⭐ **3 H IN THE WATER** | **20 MIN ON FOOT** | **1 H IN THE CAR** |
+|---|---|---|
+
+⭐⭐⭐ **Three hours in a pool for twenty minutes of walking — nothing else on the arm
+comes close.** *(Day 1: 3 h 15 / 2 h 45 / 1 h · Day 3: 4 h 45 / 0 / 6 h · Day 5:
+5 h / 2 h 50 / 2 h 10.)* ⭐ **Being 8.7 km from the hotel, long treated as the reason
+`Piala` could not fill a day, is exactly why it is the best-value water on the
+arm.**
+
+> **432. The feature that makes a place a poor DAY can make it the best HOUR.**
+> 🔴 **`Piala` was refused as a full day three times for being close, small and
+> busy — and those same facts give it the highest water-to-transit ratio of the
+> week once it stopped being asked to fill nine hours.** ⭐ **Score the place for the
+> slot it is in.**
+
+### 🔴🔴 THE FLOAT IS NOT A PRECAUTION, IT IS THE ENABLING ITEM
+
+🔴 **The pool is FOUR METRES deep in places and the day asks for 130 minutes
+sitting in it and talking. You cannot stand in four metres.** ⭐⭐ **Without
+something to hold you this is a swim, not a sit — and a sit is what he specified.**
+⭐ **Buy an inflatable ring or a pool noodle in Luwuk, one each, rather than
+carrying them.**
+
+⭐⭐ **And the contrast is the useful part: `Laumarang` and `Kamumu` are shallow
+enough to stand in all afternoon with nothing at all. `PIALA IS THE ONLY ONE OF THE
+FIVE THAT NEEDS KIT.**
+
+> **433. When the spec is "sit in it", depth stops being a safety note and becomes
+> an equipment requirement.** ⭐ **The 4 m figure has been on this row for passes as
+> a warning. Under the relax spec it is the reason to pack something.**
+
+⭐ **Day 4's purpose is also now written on it: the rest between `Pulo Dua`'s six
+hours of driving and `Mokokawa`'s ten-hour climb, with the free afternoon as the
+weather spare if the October crossing fails.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
