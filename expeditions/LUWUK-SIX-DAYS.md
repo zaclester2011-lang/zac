@@ -1,34 +1,24 @@
-# 🔴 HOW LONG DO WE ACTUALLY NEED? — THE HONEST ANSWER
+# ⏱ HOW LONG AT EACH — AND WHERE EVERY NUMBER CAME FROM
 
-**Zac: *"are these exactly how long we need for each."* 🔴 NO. Only ONE duration
-on this arm comes from anything real.**
-
-| place | score | time | where the number came from |
+| place | score | time | source of the figure |
 |---|---|---|---|
-| ⭐⭐ **`Pulo Dua`** | **15.5** | **5 h** | ⭐⭐ **THE ONLY REAL ONE — and it is not about the place. Arrive 09:30, leave 14:30 to beat the dark. The DRIVE set it** |
-| ⭐ **`Mokokawa`** | ⭐ **16** | **3 h** | **Mine. Trek 30–45 min and *"kolam di setiap tingkatannya"* are researched; the duration is not** |
-| **`Laumarang`** | **15** | **2 h** | **Mine. The cave, the 30 m fall and *"pool is not deep"* are researched** |
-| **`Kamumu`** | **13.5** | **1 h 40** | **Mine. The 15–20 min trek and *"relatif aman"* are researched** |
-| **`Piala`** | **12.5** | **1 h 30** | **Mine. The 4 m depth and *"menyerupai tangga"* are researched** |
-| **`Uwe Molino`** | — | **45 min** | **Mine. Only the ~300 m of steps is researched** |
-| 🔴 **`801`** | **unscored** | **45 min** | 🔴🔴 **INVENTED. The file says *"Blind — nothing written about a pool, swimming or height"*** |
-| 🔴 **`Akar Darah`** | **unscored** | **45 min** | 🔴🔴 **INVENTED. Same** |
+| ⭐⭐ **`Pulo Dua`** | **15.5** | **4 h 45** | ⭐ **YOURS — you asked for 4 h 45** |
+| ⭐ **`Mokokawa`** | ⭐ **16** | **3 h** | **Mine. The 30–45 min trek and *"kolam di setiap tingkatannya"* are researched; the duration is not** |
+| ⭐ **`Piala`** | **12.5** | **3 h** | ⭐ **YOURS — you asked for 3 h** |
+| **`Kamumu`** | **13.5** | **2 h 30** | **Mine, trimmed on your *"not too much"*** |
+| ⭐ **`Uwe Sangkolong`** | *unscored* | **2 h** | **Mine** |
+| **`Uwe Molino`** | — | **2 h** | **Mine. Only the ~300 m of steps is researched** |
+| ⭐ **`Laumarang`** | **15** | **1 h 45** | ⭐ **YOURS — the 10:00 traverse** |
+| ⭐ **`801`** | *unscored* | **45 min** | ⭐ **YOURS. 🔴 No longer "blind" — you have it as an EMERALD BASIN** |
+| ⭐ **`Akar Darah`** | *unscored* | **45 min** | ⭐ **YOURS — the traverse** |
 
-## 🔴 AND THE OLD ALLOCATION WAS BACKWARDS
+⭐⭐ **Six of the nine are now your figures, not mine.** 🔴 **The only duration on
+this arm that ever rested on evidence was `Pulo Dua`'s, and that was set by the
+drive rather than the place.**
 
-| | was | now | |
-|---|---|---|---|
-| ⭐⭐ **`Mokokawa` 16** | **2 h** | ⭐ **3 h** | 🔴 **The best thing on the arm had the second-SHORTEST slot** |
-| 🔴 **`Piala` 12.5** | **2 h 30** | **1 h 30** | 🔴 **The lowest score had the second-LONGEST** |
-| **`Laumarang` 15** | **1 h 30** | **2 h** | ⭐ **The only confirmed swim of its day** |
-| 🔴 **`801` + `Akar Darah`** | **2 h together** | **1 h 30** | 🔴 **Two hours for two places that may not be swimmable at all** |
-
-⭐ **Day 1 still ends 14:30. Day 4 ends 14:40 instead of 13:40. Day 5 ends 10:20
-instead of 11:20.**
-
-> 🔴 **The real fix is not re-balancing my guesses. It is asking the driver or a
-> local operator how long people actually spend at each — and asking whether you
-> can get into `801` and `Akar Darah` at all.**
+> 🔴 **The real fix is still to ask the driver how long people actually spend at
+> each — and whether `801` and `Akar Darah` can be swum, which your own plan says
+> they can.**
 
 ---
 
@@ -232,48 +222,50 @@ of a municipal water supply — except the thing being built would consume the w
 itself. Scheduled 2026, and it is already December 2026, so it may be under way.**
 ⭐ **CONFIRM BEFORE THE TREK — this is a 50–60° climb to find out.**
 
-## ⭐⭐ IF THE CLIMB IS OFF, THE DAY DOES NOT COLLAPSE — IT FORKS SOUTH
+## ⭐⭐ THE SHAPE OF THE DAY — THE BIGGEST ONE ON THE ARM
 
-🔴 **The risk you named: bail on the climb and Mokokawa ends at lunchtime.**
-**Three hours at the fall, out by 12:00, home by 13:30 — a half day, which is the
-thing you did not want.**
+| ⭐⭐⭐ **5 H IN THE WATER** | ⭐⭐ **2 H 50 ON FOOT** | **2 H 10 IN THE CAR** |
+|---|---|---|
 
-⭐⭐ **But look at the junction. `MOKOKAWA` IS NORTH AT THE TONTOUAN JUNCTION AND
-`801` IS SOUTH. They share it.**
+⭐⭐⭐ **The most water of any day AND the most demanding walking — 45 min of trek, a
+40-min climb at 50–60°, and both again coming back.** ⭐ **If one day on this arm is
+*the* day, this is it.**
 
-| decision point | |
+## 🔴🔴 IF THE CLIMB IS OFF, THERE IS NO FALLBACK — AND THAT IS YOUR ROAD CALL
+
+🔴 **The risk: bail on the climb and Mokokawa ends at lunchtime — three hours at the
+fall, out by 12:00, home by 13:30.**
+
+🔴🔴 **The old fallback was *"fork SOUTH at the junction to `801`"* and it is DEAD:
+you corrected `801` onto the Hanga-Hanga road, on the way to Laumarang, and it is a
+Day 1 place.** ⭐ **`Akar Darah` is on that traverse too. Neither can be reached
+from here.**
+
+| the one candidate | |
 |---|---|
-| ⭐⭐ **You decide AT Mokokawa, having SEEN the trail** | **Not before the trip, not from a listicle. Stand at the bottom of it and look** |
-| ⭐ **Climb** | **Sangkolong 2 h, home 17:00 — the day as built** |
-| ⭐⭐ **Don't climb** | **Trek out, drive to the junction, take the SOUTH FORK to `801` — 2 h there, home by ~17:00 anyway** |
+| ⭐⭐ **`UWE MOLINO`** | **On the TONTOUAN road — the SAME road as Mokokawa. A 300 m step down, and TWO HOURS, which is exactly the Sangkolong slot** |
+| ⚠️ **Unverified** | **Measure `3P7W+PC` to `Uwe Molino`. If it is on this road, Day 4 has a perfect bail-out and Day 2 becomes `Kamumu` alone** |
 
-#
-# ⭐ DAY 6 — LUWUK → KENDARI
+⭐ **Either way you decide AT Mokokawa, standing at the bottom of the trail — not
+from a listicle and not now.**
 
-| | |
-|---|---|
-| ⭐⭐ **Morning** | **FREE — nothing flies `LUW` before noon** |
-| **13:00 – 13:20** | 🚗 **Hotel → `LUW`** *(~10 km)* |
-| **13:20 – 15:05** | ⏳ **At `LUW`.** ⚠️ **Lion Air Group shuts the domestic counter 30 MIN before departure — 14:35** |
-| ⭐ **15:05 – 16:15** | ✈ **`ID6235` LUWUK → MAKASSAR** |
-| ⚠️ **16:15 – 17:15** | ⚠️ **ONE HOUR at `UPG`.** ⭐ **`ID` Batik + `JT` Lion = one Lion Air Group ticket** |
-| **17:15 – 18:15** | ✈ **`JT996` MAKASSAR → `KDI` KENDARI** |
-| ⭐ **18:15** | 🏨 **KENDARI.** ⭐ **Speedboat to Labengki Nirwana at 08:30 tomorrow** |
+## 🔴 A SEQUENCING PROBLEM NOW THAT DAY 3 FINISHES AT 17:45
 
-## ⭐⭐ DAY 5 AND DAY 6 ARE BOTH HALF-DAYS — THEY COULD BE ONE
+🔴🔴 **Home at 17:45 from a six-hour round trip, then up at 06:00 for the hardest
+day of the trip.** ⭐⭐ **`Piala` on Day 5 is 08:00 → 12:20 and gentle. Swapping
+Days 4 and 5 puts the easy day after the long drive and gives this one a proper
+night in front of it.** ⚠️ **Cost: `Mokokawa` stops being last.**
 
-**`Piala` finishes at 11:20. Day 6 does nothing until 13:00.** ⭐⭐ **Put Piala on
-Day 6's morning — 07:30 out, back at the hotel 11:20, airport at 13:00 — and
-DAY 5 BECOMES A WHOLE FREE DAY.**
+🔴 **There is no slack inside this day to start it later — it is ten hours end to
+end.**
 
-🔴 **The reason I am not just doing it: that spends your entire margin on the day
-you fly.** **If Piala overruns, or the Hanga-Hanga road is worse than expected,
-you are squeezing a flight that carries the only connection of the trip.** ⭐ **A
-spare day in Luwuk is worth having; a missed `ID6235` costs you a Labengki day.**
-
-⭐ **Your call. The safe version is above. The efficient version frees a day.**
+⭐ **Dry season is the RIGHT season — the trail crosses streams and is safer dry.**
+⚠️ **Nobody records dry-season water volume.** ⭐⭐ **And go before the new road
+opens: a Rp 6.9 bn rebuild is under way and the Governor says it will cut the
+approach to 10–15 minutes.**
 
 ---
+
 # ⭐ DAY 5 — `PIALA`, THE SHORT DAY
 
 | | |
@@ -295,6 +287,18 @@ gets you the quiet hours.**
 🔴 **After heavy rain in the hills, do not swim near the fall.**
 
 ---
+# ⭐ DAY 6 — LUWUK → KENDARI
+
+| | |
+|---|---|
+| ⭐⭐ **Morning** | **FREE — nothing flies `LUW` before noon** |
+| **13:00 – 13:20** | 🚗 **Hotel → `LUW`** *(~10 km)* |
+| **13:20 – 15:05** | ⏳ **At `LUW`.** ⚠️ **Lion Air Group shuts the domestic counter 30 MIN before departure — 14:35** |
+| ⭐ **15:05 – 16:15** | ✈ **`ID6235` LUWUK → MAKASSAR** |
+| ⚠️ **16:15 – 17:15** | ⚠️ **ONE HOUR at `UPG`.** ⭐ **`ID` Batik + `JT` Lion = one Lion Air Group ticket** |
+| **17:15 – 18:15** | ✈ **`JT996` MAKASSAR → `KDI` KENDARI** |
+| ⭐ **18:15** | 🏨 **KENDARI.** ⭐ **Speedboat to Labengki Nirwana at 08:30 tomorrow** |
+
 
 
 # ⚠️ TO CONFIRM

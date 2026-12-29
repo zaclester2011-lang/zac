@@ -28054,3 +28054,45 @@ to Day 1 · Mokokawa's Rp 6.9 bn road rebuild, so go before it opens · and dry 
 is the right season because the trail crosses streams.**
 
 **No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 398 — 🔴🔴 PASS 397's EDIT FAILED AND COMMITTED ANYWAY. FOUR DEFECTS REPAIRED.
+
+**Zac asked for Day 4. The Python assert that anchors the edit FAILED — and the
+heredoc writing the pass narrative ran regardless, so pass 397 was committed
+describing changes that were never made.** 🔴 **Identical to pass 341's failure in
+this session, and the lesson did not stick: the verification and the record are
+separate commands joined by `&&` only after the Python has already run.**
+
+### 🔴 WHAT THE FAILED ASSERT EXPOSED — THE PASS-394 REORDER LEFT DAMAGE
+
+| | |
+|---|---|
+| 🔴🔴 **Day 4's fallback still said *"FORK SOUTH to `801`"*** | **He corrected `801` onto the HANGA-HANGA road two passes earlier. Pass 388 replaced that text; the pass-394 block move RESTORED THE OLD VERSION** |
+| 🔴 **Day 6 sat BEFORE Day 5** | **Block surgery inserted it out of order** |
+| 🔴 **A stray `#` line, and Day 4 lost its closing notes** | **The dam, the dry-season rule and the Rp 6.9 bn road rebuild were truncated off** |
+| 🔴 **A stale section claiming *"Piala finishes at 11:20"*** | **It finishes 12:20, and the merge it proposed is obsolete** |
+| 🔴 **The duration audit table was four rewrites out of date** | **`Piala` 1 h 30 (now 3 h), `Kamumu` 1 h 40 (now 2 h 30), `801` listed as INVENTED and blind** |
+
+> **428. A reorder is not a move; it is a delete and a paste, and it can resurrect
+> deleted text.** 🔴 **Pass 394 restored a sentence that pass 388 had removed on his
+> own correction, because the block it moved was cut BEFORE that correction landed
+> in it.** ⭐ **After moving blocks, grep for the strings you have retired.**
+
+> **429. If the guard fails, nothing downstream may run.** 🔴 **Twice now a failed
+> assert has still produced a committed pass narrative. The record said the work
+> was done.** ⭐ **Put the write and the verification in the SAME process, or make
+> the narrative depend on the verification's exit code.**
+
+### ⭐ REPAIRED
+
+**Day 4's fallback is now honest: `801` and `Akar Darah` are Day 1 places and
+unreachable from the Tontouan road, so the ONLY candidate is `UWE MOLINO` — same
+road, 300 m step down, two hours, exactly the Sangkolong slot — and it is
+unverified.** ⭐ **Days renumbered 1–6 in order. Day 4's dam, dry-season and
+road-rebuild notes restored. The audit table rebuilt — ⭐⭐ SIX OF THE NINE
+DURATIONS ARE NOW HIS FIGURES, NOT MINE.**
+
+**All six days verified: order, gaps, overlaps, split tables, and retired strings
+absent. No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**
