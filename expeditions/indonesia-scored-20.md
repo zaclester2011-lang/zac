@@ -28523,3 +28523,61 @@ the boat, not after.**
 
 **All six days verified against the summary. No row added, removed or re-scored.
 181 at 15+ · Sulawesi 52 · 31 flagged.**
+
+---
+
+## PASS 409 — ⏱ WHAT EACH LUWUK WATER COSTS DOOR TO DOOR, AND THE SORT IS AN INDICTMENT OF THE SCORE
+
+Zac: *"please draw a table for how long each water body takes include getting
+there."*
+
+**Built: round trip from the Luwuk hotel as if each water were the only thing that
+day, sorted by TRAVEL PER HOUR IN THE WATER. Arithmetic verified — travel + water
+equals door-to-door on all nine rows.**
+
+| water | /20 | in it | travel | **DOOR TO DOOR** | per hour in |
+|---|---|---|---|---|---|
+| ⭐⭐⭐ **`Piala`** | **12.5** | **3 h** | **1 h 20** | **4 h 20** | ⭐⭐ **26 min** |
+| **`Uwe Molino`** | — | **2 h** | **1 h 20** | **3 h 20** | **40 min** |
+| **`Kamumu`** | **13.5** | **2 h 30** | **2 h** | **4 h 30** | **48 min** |
+| ⭐ **`801`** | *unscored* | **45 min** | **40 min** | ⭐ **1 H 25** | **53 min** |
+| **`Laumarang`** | **15** | **1 h 45** | **2 h** | **3 h 45** | **1 h 09** |
+| 🔴 **`Pulo Dua`** | **15.5** | **4 h 45** | **6 h 30** | 🔴🔴 **11 H 15** | **1 h 22** |
+| **`Mokokawa`** | ⭐ **16** | **3 h** | **4 h 10** | **7 h 10** | **1 h 23** |
+| 🔴 **`Akar Darah`** | *unscored* | **45 min** | **2 h** | **2 h 45** | 🔴 **2 h 40** |
+| 🔴 **`Uwe Sangkolong`** | *unscored* | **2 h** | **5 h 30** | 🔴 **7 H 30** | 🔴🔴 **2 H 45** |
+
+### 🔴🔴 THE SORT RUNS ALMOST EXACTLY BACKWARDS TO THE SCORES
+
+⭐⭐⭐ **`Piala` is the LOWEST-scoring water on the arm at 12.5 and the best value on
+it by a distance — 26 minutes of travel per hour in the water.** 🔴 **`Pulo Dua`
+15.5 costs ELEVEN HOURS FIFTEEN door to door, eight times `801`'s entire cost.**
+
+> **446. Cost-to-reach and quality are near-independent, and the catalogue only
+> measures one of them.** ⭐ **The /20 ranks how good a place is; nothing in it
+> knows that `Piala` is 8.7 km away and `Pulo Dua` is three hours each way.**
+> 🔴 **CLAUDE.md says cost removes REGIONS — this table shows it should sometimes
+> reorder a day.**
+
+### ⭐⭐⭐ AND THE TABLE CANNOT SEE THE BEST REASON ON THE ARM
+
+🔴 **By this measure `Uwe Sangkolong` is the worst-value water in the file — 2 h 45
+of travel per hour in it.** ⭐⭐ **He is still right to do it.** ***"I'm here once in
+my life and it's an upper pool"* is an argument neither this table nor the /20 can
+represent** — **a spring with no river outflow, no road, no photograph and nobody
+there is precisely what the DNA is for.**
+
+> **447. Give him the measure AND where it stops applying, in the same breath.**
+> ⭐ **A ratio table handed over without that reads as a recommendation to cut the
+> thing he just said was his favourite.** 🔴 **Written on the table: use it for the
+> places you are UNSURE about, not the ones already decided.**
+
+⭐ **On that reading it says one thing clearly: `Akar Darah` at 2 h 40 per hour is
+the weakest line on the arm, and survives only because the traverse reaches it ON
+FOOT between two places he wants anyway.**
+
+⚠️ **Caveats on the table: `Akar Darah`'s driven access unverified · `Uwe Molino`'s
+road unconfirmed · `Pulo Dua` 80 km or 185 km, so 11 h 15 could be 9 h 15 · and
+every "in the water" figure is a choice, not a measurement.**
+
+**No row added, removed or re-scored. 181 at 15+ · Sulawesi 52 · 31 flagged.**

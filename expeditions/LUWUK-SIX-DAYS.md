@@ -1,3 +1,49 @@
+# ⏱ WHAT EACH WATER BODY COSTS — TIME IN IT, AND TIME TO REACH IT
+
+**Every figure is the ROUND TRIP from your Luwuk hotel as if that water were the
+only thing you did that day. Sorted by the last column: travel per hour in the
+water.**
+
+| water | /20 | in the water | travel *(return)* | **DOOR TO DOOR** | per hour in | the approach |
+|---|---|---|---|---|---|---|
+| `Piala` | 12.5 | **3 h** | 1 h 20 | **4 h 20** | 26 min | 30 drive + 10 trek, each way |
+| `Uwe Molino` | — | **2 h** | 1 h 20 | **3 h 20** | 40 min | 30 drive + 10 down the steps |
+| `Kamumu` | 13.5 | **2 h 30** | 2 h | **4 h 30** | 48 min | 40 drive + 20 trek |
+| `801` | *unscored* | **45 min** | 40 min | **1 h 25** | 53 min | 20 min drive — ⭐ on the way to Laumarang |
+| `Laumarang` | 15 | **1 h 45** | 2 h | **3 h 45** | 1 h 09 | 30 drive + 30 DOWN into the canyon |
+| `Pulo Dua` | 15.5 | **4 h 45** | 6 h 30 | **11 H 15** | 1 h 22 | 3 h drive + 15 min boat |
+| `Mokokawa` | 16 | **3 h** | 4 h 10 | **7 h 10** | 1 h 23 | 80 drive + 45 trek |
+| `Akar Darah` | *unscored* | **45 min** | 2 h | **2 h 45** | 2 h 40 | ⚠️ driven — unverified; the traverse reaches it on foot |
+| `Uwe Sangkolong` | *unscored* | **2 h** | 5 h 30 | **7 H 30** | 2 h 45 | 80 drive + 45 trek + ⭐ 40 CLIMB at 50–60° |
+
+## ⭐⭐ WHAT THE SORT SHOWS
+
+| | |
+|---|---|
+| ⭐⭐⭐ **`Piala` is the best value on the arm** | **26 minutes of travel per hour in the water — and it is the LOWEST score. 8.7 km from your hotel** |
+| 🔴🔴 **`Pulo Dua` costs ELEVEN HOURS AND FIFTEEN MINUTES** | **For 4 h 45 in it. Eight times `801`'s whole cost** |
+| 🔴 **`Uwe Sangkolong` has the WORST ratio in the file** | **2 h 45 of travel for every hour in it — a 50–60° climb on top of 80 min of road and 45 of trek** |
+| ⭐ **`801` is the cheapest thing here** | **1 h 25 door to door, because it sits ON THE WAY to Laumarang** |
+
+## ⭐⭐⭐ AND THE RATIO IS NOT THE POINT, WHICH IS WHY IT IS WORTH HAVING
+
+🔴 **By this table, the finale of the day you call your favourite — `Uwe
+Sangkolong` — is the worst-value water on the whole arm.** ⭐⭐ **You are still right
+to do it.** ***"I'm here once in my life and it's an upper pool"* is an argument
+this table cannot see, and nor can the /20 score: a spring with no river outflow,
+no road, no photograph and nobody there is exactly what the DNA is about.**
+
+⭐ **Use the table for the places you are UNSURE about, not the ones you have
+already decided on.** 🔴 **On that reading it says one thing clearly: `Akar Darah`
+at 2 h 40 per hour is the weakest line on the arm, and the only reason it survives
+is that the traverse reaches it ON FOOT between two places you want anyway.**
+
+⚠️ **Caveats: `Akar Darah`'s driven access is unverified · `Uwe Molino`'s road is
+unconfirmed · `Pulo Dua`'s drive is 80 km or 185 km, so its 11 h 15 could be
+9 h 15 · and every "in the water" figure is a choice, not a measurement.**
+
+---
+
 # ⏱ HOW LONG AT EACH — AND WHERE EVERY NUMBER CAME FROM
 
 | place | score | time | source of the figure |
