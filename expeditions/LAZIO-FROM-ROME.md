@@ -1,3 +1,80 @@
+# ⭐⭐ THE FULL SWEEP — EVERYTHING 15+, AND THE ANSWER IS TWO
+
+**Fifteen places researched across Gaeta, Itri, Sperlonga, Ponza and Palmarola.**
+⭐⭐ **TWO clear the bar. Three more are live leads. Three fail the gate.**
+
+| | **late April /20** |
+|---|---|
+| ⭐⭐⭐ **`Spiaggia delle Bambole` / `Flacca Antica`** | ⭐⭐ **17** *(D8.5 · C8.5 — RAISED, see below)* |
+| ⭐⭐⭐ **`Palmarola`** | ⭐⭐ **17** *(D8.5 · C8.5)* |
+| ⭐⭐ **`Cala dei Finestroni`** | **~16** ⚠️ **duplicate risk with Bambole** |
+| ⭐ **`Piscine Naturali`** *(Ponza)* | **~15 in April, ~14 at peak** |
+| ⭐ **`Cala dei Quattro Venti`** | **D~8 · COLOUR UNPROVEN** |
+| ⚠️ **`Le tre baiette de le Batterie`** | **D~7.5 · COLOUR UNPROVEN** |
+| ⭐ **`Cala Feola`** *(Ponza)* | **~14** |
+| 🔴 **`Arenauta` ~7 · `Fontania` ~6 · `Cala delle Sirene` ~6 · `Spiaggia dell'Angolo` ~5 · `Monte Gelato` ~4.5** | **UNDER** |
+| 🔴🔴 **`Chiaia di Luna` · `Grotta del Turco` · `Zannone`** | 🔴 **FAIL THE WATER GATE** |
+| 🔴 **`Pozze del Diavolo`** | 🔴 **GATE UNPROVEN** |
+
+## ⭐⭐⭐ `BAMBOLE` RAISED TO 17 — ON NEW EVIDENCE, NOT A FEELING
+
+| what the sweep added | |
+|---|---|
+| 🔴🔴 **CLIFF EDGES** | **A walking guide recommends going WITH A LOCAL HIKING GUIDE because of the cliff edges on the approach** |
+| 🔴 **The path** | ***"Steep and rocky — sturdy footwear matters"*** |
+| ⭐ **Confirmed quiet** | ***"Rarely crowded and has clear water"*** — a third independent source |
+| ⭐ **Pinned** | **Near `Punta Cetarola`. Trail starts ~750 m along the public road from Sant'Agostino; the best of it ~800 m in** |
+
+⭐⭐ **That moves Access from band 4 into the ladder's 8.5 rung — *"a cliff descent,
+a coast path to somewhere with no road, and it conceals the place until you
+arrive."*** 🔴 **No signage, cliff edges, steep rock. Discovery 8 → 8.5, so 16.5 →
+17.**
+
+⭐⭐⭐ **It is now joint-top with `Palmarola` — and it is the one you can do on any
+day of the week without a boat, a ferry or a forecast.**
+
+## 🔴🔴 AND THE SWEEP CAUGHT A DUPLICATE I ALMOST SCORED TWICE
+
+**`SPIAGGIA DELLA FLACCA ANTICA` AND `SPIAGGIA DELLE BAMBOLE` ARE THE SAME WATER** —
+one source says outright that the beach *"is also called Spiaggia delle Bambole."*
+⚠️ **Another page titles itself *"Flacca Antica E Bambole"* as if they were two, so
+they may be adjacent rather than identical.** 🔴 **Flagged, not resolved — the
+`Teluk Cinta` treatment.**
+
+⚠️ **AND A THIRD NAME FOR POSSIBLY THE SAME PLACE: `CALA DEI FINESTRONI`.**
+**Bambole's path starts *"vicino alla galleria con grandi FINESTRONI ovali"* — the
+tunnel with the big oval windows. `Cala dei Finestroni` is named after that same
+tunnel, and is described identically: *"piccola insenatura selvaggia, poco
+frequentata, con acqua molto limpida"*, a macchia path off the Flacca, no services.**
+⭐⭐ **Three names, one tunnel, possibly one cove.** 🔴 **Settle this on the ground
+before planning two days.**
+
+## 🔴🔴 `CHIAIA DI LUNA` — CLOSED SINCE 2001, AND SOMEBODY DIED THERE
+
+**Ponza's most photographed beach.** 🔴🔴 ***"Inaccessibile dal 2001, quando una
+studentessa di 26 anni perse la vita a causa del crollo di alcuni massi."*** **Closed
+after a rockfall killed a 26-year-old student. Visible only from the sea.** ⚠️ **One
+source mentions a Roman tunnel recently made safe, so the sources are not aligned —
+but the default is CLOSED. FAILS THE GATE.**
+
+## ⭐ `PISCINE NATURALI` (PONZA) — ~15 IN APRIL AND IT IS MARGINAL
+
+⭐ **~300 steps cut into the rock, a path of *"minima difficoltà"*, access free,
+water clear with emerald tones.** 🔴 **Against it: *"in alta stagione sono MOLTO
+AFFOLLATE"*, and spiagge.it lists it as a `stabilimento balneare` WITH ONLINE
+BOOKING — which is a Build 2–3 signal.** ⭐ **In April: Discovery ~7, Colour 8 → 15.
+At peak: ~14.** ⭐ **Arrive by 09:30; *"dopo pranzo la zona si anima parecchio."***
+
+## ⚠️ AND ONE THING ABOUT SPERLONGA WORTH KNOWING
+
+🔴 ***"Nei periodi di punta l'accesso può richiedere PRENOTAZIONE tramite l'app
+ufficiale di Sperlonga Turismo."*** ⭐⭐ **Booking required at peak times — which is a
+crowd signal strong enough to downgrade anything inside the town's beaches.** ⭐ **The
+WWF-protected stretch also bans fishing and motorboats, which is good for the water
+and good for you.** ⭐ **In late April the booking requirement should not bite.**
+
+---
+
 # ⭐⭐ APRIL STANDS — SO HERE IS THE APRIL VERSION
 
 **Your call, taken. ⭐⭐ Two things make a 16 °C trip work, and the second is a

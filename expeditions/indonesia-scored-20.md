@@ -28983,3 +28983,71 @@ nothing booked out.**
 start date for daily Palmarola trips. Avoid the 25 April long weekend.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 417 — ⭐⭐ THE FULL LAZIO SWEEP: TWO AT 15+, A DUPLICATE CAUGHT, AND A FATALITY
+
+Zac: *"Find everything 15+."* **Fifteen places researched across Gaeta, Itri,
+Sperlonga, Ponza and Palmarola.**
+
+| | **late April /20** |
+|---|---|
+| ⭐⭐⭐ **`Spiaggia delle Bambole` / `Flacca Antica`** | ⭐⭐ **17** *(D8.5 · C8.5 — RAISED)* |
+| ⭐⭐⭐ **`Palmarola`** | ⭐⭐ **17** |
+| ⭐⭐ **`Cala dei Finestroni`** | **~16** ⚠️ *duplicate risk* |
+| ⭐ **`Piscine Naturali`** *(Ponza)* | **~15 April / ~14 peak** |
+| ⭐ **`Quattro Venti`** · ⚠️ **`Le Batterie`** | **COLOUR UNPROVEN** |
+| 🔴 **`Cala Feola` ~14 · `Arenauta` ~7 · `Fontania` ~6 · `Cala delle Sirene` ~6 · `Spiaggia dell'Angolo` ~5 · `Monte Gelato` ~4.5** | **UNDER** |
+| 🔴🔴 **`Chiaia di Luna` · `Grotta del Turco` · `Zannone`** | 🔴 **FAIL THE GATE** |
+
+### ⭐⭐⭐ `BAMBOLE` 16.5 → 17 ON NEW EVIDENCE
+
+🔴🔴 **A walking guide recommends going WITH A LOCAL HIKING GUIDE because of the
+CLIFF EDGES on the approach.** 🔴 **The path is *"steep and rocky — sturdy footwear
+matters."*** ⭐ **A third independent source: *"rarely crowded and has clear
+water."*** ⭐ **Pinned near `Punta Cetarola`; trail ~750 m along the public road from
+Sant'Agostino, best of it ~800 m in.**
+
+⭐⭐ **That is the ladder's 8.5 rung verbatim — *"a cliff descent, a coast path to
+somewhere with no road, and it conceals the place until you arrive."*** **Discovery
+8 → 8.5.** ⭐⭐⭐ **Joint-top with `Palmarola`, and the only one of the two that needs
+no boat, ferry or forecast.**
+
+### 🔴🔴 THREE NAMES, ONE TUNNEL, POSSIBLY ONE COVE
+
+**`FLACCA ANTICA` IS `BAMBOLE`** — one source says the beach *"is also called
+Spiaggia delle Bambole."* ⚠️ **Another titles itself *"Flacca Antica E Bambole"*, so
+they may be adjacent.** 🔴 **And `CALA DEI FINESTRONI` is named after the same
+tunnel — Bambole's path starts *"vicino alla galleria con grandi FINESTRONI ovali"* —
+and is described identically.**
+
+> **458. A region sold as a coastline gives every cove several names.** 🔴 **Three
+> names here may be one water, and I was one search away from scoring it three
+> times — `Flacca Antica` 16.5, `Bambole` 17, `Finestroni` 16.** ⭐ **Rule 71 again,
+> and the Labengki lesson: pin each cove to its tunnel, headland or jetty before
+> giving it a row.**
+
+### 🔴🔴 `CHIAIA DI LUNA` FAILS THE GATE — AND SOMEBODY DIED THERE
+
+**Ponza's most photographed beach:** ***"Inaccessibile dal 2001, quando una
+studentessa di 26 anni perse la vita a causa del crollo di alcuni massi."*** **Shut
+after a rockfall killed a 26-year-old student; visible only from the sea.** ⚠️ **One
+source mentions a Roman tunnel recently made safe — not aligned, so the default is
+CLOSED.**
+
+> **459. The most photographed thing in a region can be the thing you cannot go
+> to.** ⭐ **`Chiaia di Luna` is the image that sells Ponza and has been closed for
+> twenty-five years.** 🔴 **Fame does not convert — and here it does not even
+> admit.**
+
+### ⚠️ TWO CROWD SIGNALS WORTH THE ROW
+
+🔴 **`Piscine Naturali` is listed by spiagge.it as a `stabilimento balneare` WITH
+ONLINE BOOKING** — a Build 2–3 signal under what reads like a wild rock pool.
+🔴 **And Sperlonga: *"nei periodi di punta l'accesso può richiedere PRENOTAZIONE
+tramite l'app ufficiale di Sperlonga Turismo."*** ⭐ **A town that rations beach
+access by app is not a place to look for the hidden feeling — in late April neither
+should bite.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
