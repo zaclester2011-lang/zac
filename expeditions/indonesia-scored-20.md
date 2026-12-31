@@ -29051,3 +29051,66 @@ access by app is not a place to look for the hidden feeling — in late April ne
 should bite.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 418 — 🔴🔴🔴 "HOW MANY DAYS" IS THE WRONG QUESTION: LATE APRIL 2027 IS PESACH
+
+Zac: *"we have 3 days we are set on doing colloseum, vatican treve fountain and the
+synagogue how many days will we have."* 📁 **New file:
+`expeditions/ROME-THREE-DAYS.md`.**
+
+### 🔴🔴🔴 THE DATE PROBLEM OUTRANKS THE DAY COUNT
+
+⚠️ **Assuming 2027 — he has not given the year.** ⭐⭐ **Pesach 2027 runs sundown
+WED 21 APRIL to nightfall THU 29 APRIL in the Diaspora** *(Hebcal)*, **and the Museo
+Ebraico di Roma is *"chiuso ogni sabato, senza eccezioni, e nelle festività
+ebraiche"*, with festival eves on short hours.**
+
+| **Thu 22 · Fri 23** | 🔴 **yom tov — CLOSED** |
+|---|---|
+| **Sat 24** | 🔴 **Shabbat — CLOSED** |
+| ⚠️ **Sun 25** | **Chol HaMoed, but also LIBERATION DAY** |
+| ⭐⭐ **Mon 26 · Tue 27** | ⭐⭐ **THE ONLY RELIABLE WINDOW** |
+| **Wed 28 · Thu 29** | 🔴 **yom tov — CLOSED** |
+
+⭐⭐⭐ **So his three days want to be MON 26 – WED 28, or to start before the 21st.
+In any other late-April 2027 window one of his four fixed sights is shut.**
+
+> **460. When a fixed sight has religious or civic opening rules, settle the DATES
+> before counting the days.** 🔴 **He asked an arithmetic question and the binding
+> constraint was a nine-day festival that closes one of his four items for six of
+> those days.** ⭐ **CLAUDE.md already filters destinations for Jewish-friendliness;
+> this is the same question applied to an opening calendar, and no pass had asked
+> it.**
+
+> **461. Work out the weekday before reasoning about a date range.** ⭐ **21 April
+> 2027 is a Wednesday, which is what makes 26–27 the window rather than the
+> weekend.** **Computed, not assumed.**
+
+### ⭐ AND THE DAY COUNT — TREVI IS NOT A DAY
+
+**Colosseum + Forum + Palatine 3–4 h on one ticket · Vatican a FULL day · Synagogue
++ Museum 1.5–2 h · ⭐⭐ TREVI TWENTY MINUTES, ten from the Pantheon.**
+
+🔴🔴 **On the obvious shape he gets ZERO coast days — Day 3 ends with a free
+afternoon that cannot absorb 3 h 30 of driving to Gaeta and back.**
+
+⭐⭐ **The one shape that buys a coast day: Vatican on an EARLY ENTRY out by 13:00,
+Synagogue + Ghetto that same afternoon (25 min apart), leaving Day 3 free. Out 08:00,
+`BAMBOLE` by 10:00, four hours, home 17:00.** ⭐ **That buys exactly ONE water, and
+it should be `Bambole` 17 — joint-best in Lazio and the only one needing no boat,
+ferry or forecast.**
+
+🔴 **`Palmarola` 17 does not fit at all: a Formia ferry, a Ponza boat and a weather
+window is a two-day item.** ⭐ **It is the reason to come back, and `Formia` is
+fifteen minutes from Gaeta.**
+
+> **462. Answer "how many days will we have" with what each day actually BUYS.** ⭐
+> **"Zero" is useless; "zero, unless the Vatican becomes a half day, and then one —
+> and that one is Bambole" is the answer.**
+
+⭐ **Recommendation on the record: four days, with the last two based in GAETA — from
+there everything is under half an hour, and from Rome every one is 1 h 45 each way.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
