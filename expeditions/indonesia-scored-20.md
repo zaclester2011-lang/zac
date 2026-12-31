@@ -28781,3 +28781,80 @@ one photograph measured — both colour readings are from text.**
 anything he has stood in, and the Vundwe shape is what to watch for.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 414 — ⭐⭐ ALL NINE LAZIO CANDIDATES SCORED. ONE CLEARS THE BAR, AND MY `PALMAROLA` WAS WRONG BY THREE POINTS.
+
+Zac: *"score everything."* **Nine researched. 📁 `expeditions/LAZIO-FROM-ROME.md`
+rewritten.**
+
+| | verdict |
+|---|---|
+| ⭐⭐⭐ **`Spiaggia delle Bambole`** | ⭐⭐ **16.5** *(D8 · C8.5)* — **the only 15+ near Rome** |
+| 🔴 **`Palmarola`** | 🔴 **14 AT THE PEAK** *(D5.5 · C8.5)* · ⭐ **17 in a June/Sept morning** |
+| ⚠️ **`Le tre baiette de le Batterie`** | **D~7.5 · COLOUR UNPROVEN — unscorable** |
+| 🔴 **`Pozze del Diavolo`** | 🔴 **GATE UNPROVEN — found DRY in one report** |
+| 🔴 **`Arenauta` ~5 · `Fontania` ~6 · `Monte Gelato` ~4–5** | **CUT** |
+| 🔴🔴 **`Grotta del Turco`** | 🔴🔴 **FAILS THE GATE — SWIMMING BANNED** |
+
+### 🔴🔴 `PALMAROLA`: PASS 413's ~17 WAS THE OFF-PEAK NUMBER AND I DID NOT SAY SO
+
+**The colour researched well — 8.5, on *"verde smeraldo"*, *"sembra quasi una
+piscina artificiale grazie al riflesso della ROCCIA BIANCA"*, and Cala Brigantina's
+*"acqua limpida e profonda, perfetto per il bagno."*** 🔴🔴 **THE CROWD DESTROYED
+IT: *"CENTINAIA DI BARCHE ancorate contemporaneamente, musica, folla"* in Cala del
+Porto in July–August.**
+
+| | Discovery | Colour | **/20** |
+|---|---|---|---|
+| 🔴 **July–August** | **5.5** | **8.5** | 🔴 **14** |
+| ⭐ **June/Sept, morning** | **8.5** | **8.5** | ⭐ **17** |
+
+> **453. A provisional score with Crowd unresearched is the OFF-PEAK number by
+> default, and must be labelled as such.** 🔴 **Pass 413 offered *"~17"* for a place
+> with hundreds of boats and music, because Discovery was estimated from Access and
+> Build alone.** ⭐ **CLAUDE.md is explicit — *"where no dates are fixed, score the
+> peak and say so"* — and an unresearched Crowd is not a neutral input, it is the
+> one most likely to be band 4.**
+
+### 🔴🔴 `GROTTA DEL TURCO` FAILS THE GATE — AND PASS 413 ONLY SUSPECTED IT
+
+⭐⭐ **Castelli Notizie lists the access rules and they include *"IL DIVIETO DI
+BALNEAZIONE."*** 🔴 **Pass 413 wrote *"water gate unresolved — every source describes
+LOOKING at it."* The right instinct, and one search settled it: the `Moromaho` and
+`Mata Jitu` case. REMOVED.**
+
+⭐ **Recorded anyway because it reopened: shut ten years to the 60th step, fully
+reopened 15 Aug 2025, 275 steps to the sea, Tue–Sun, entry by donation. A
+spectacular walk down. Not a swim.**
+
+### 🔴 `POZZE DEL DIAVOLO` — THE GATE FAILS TWICE
+
+🔴 **① One source found the pools *"in secca"* — DRY. The `Danau Lemelu` problem,
+and nobody records which months hold water. ② No source says whether swimming is
+allowed.** ⭐ **Discovery would be 7.5–8 on a 15-minute mountain path with nothing
+built. Not scored.**
+
+### ⭐ THE CUTS, EACH ON EVIDENCE
+
+**`Arenauta` — 🔴 the staircases are PRIVATELY RUN AND CHARGED, *"si deve pagare il
+pedaggio"*, plus *"stabilimenti balneari, bar, docce"*. Build 3, Access 2, Discovery
+~5; rule 72, Colour not researched.** **`Fontania` — ⭐ nothing sold, but the path
+goes DOWN BETWEEN THE HOUSES with paid blue-line parking inside Gaeta: Discovery
+~6.** **`Monte Gelato` — a family picnic spot forty minutes from Rome with a car
+park: ~4–5.**
+
+### ⚠️ `LE TRE BAIETTE DE LE BATTERIE` IS THE ONE LEAD LEFT
+
+⭐⭐ ***"Tre calette di ciottoli bianchi raggiungibili SOLO A PIEDI O A NUOTO"***
+— **one of the strongest Access signals in the file.** 🔴 **But a hotel at the
+trailhead, no crowd data, and NOT ONE SOURCE DESCRIBES THE WATER. Discovery ~7.5,
+Colour unproven, not scored.**
+
+🔴 **Three limits unchanged: Regione Lazio's `Lista delle acque di balneazione` is
+still unparseable · no crowd COUNT exists for anything here, `Palmarola`'s
+*"centinaia di barche"* being the closest to a number · and not one photograph
+measured.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
