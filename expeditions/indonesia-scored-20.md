@@ -29114,3 +29114,62 @@ fifteen minutes from Gaeta.**
 there everything is under half an hour, and from Rome every one is 1 h 45 each way.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 419 — ⭐⭐ HIS DATES WORK, AND THE HIDDEN DAY HAS TO BE TUESDAY
+
+Zac: *"its sunday monday tuesday. my family wants sightseeing but i want a day of
+hidden i can squeeze in. remember its my niche."*
+
+⭐⭐ **Sun 25 · Mon 26 · Tue 27 lands exactly in the Chol HaMoed window pass 418
+identified, so the Synagogue is open. The dates are right.**
+
+### 🔴🔴 I HAD ONLY EVER SEARCHED THE COAST — INLAND FAILS THE GATE
+
+**Searching inland properly for the first time:**
+
+| | |
+|---|---|
+| 🔴🔴 **`Laghetto di San Benedetto`** *(Subiaco, ~1 h)* | **The place Romans name, *"smeraldo e turchese."*** 🔴 **FAILS: *"il bagno è vietato o sconsigliato"*, TICKETED €1.50–4, CONTINGENTED entry with online booking, a shuttle on busy days, *"acqua molto fredda."*** ⚠️ **One undated source says the road is closed to cars AND on foot** |
+| 🔴 **`Monte Gelato` ~4.5 · `Pozze del Diavolo` · Viterbo thermal pools** | **Picnic spot · 2 h 30 the wrong way and maybe dry · managed with membership cards** |
+| ⭐ **`Lago di Martignano` ~14** | ⭐⭐ **THE ONLY ONE THAT PASSES THE GATE** |
+
+⭐ **`Martignano`: CARS BANNED FROM THE SHORE for years — 900 m to 2 km on foot or a
+€2 shuttle — *"nessun centro abitato né strade"* on the banks bar a few farms, no
+motorboats, protected park, Crowd band 1 on an April weekday.** 🔴 **Against: a
+`stabilimento`, car parks and a shuttle (Build 2), water *"a volte torbida e con
+alghe"*, and a volcanic crater lake is not turquoise. Discovery ~7 · Colour ~6.5–7 →
+~14.**
+
+> **463. "Near the city" and "near the coast" are different searches.** 🔴 **Two
+> passes swept Lazio's coast and called it "near Rome"; the first inland sweep found
+> five places and four fail the gate.** ⭐ **When the constraint is a HALF DAY rather
+> than a region, search the radius, not the coastline.**
+
+### ⭐⭐⭐ THE ANSWER: DOUBLE UP MONDAY, AND TUESDAY IS HIS
+
+🔴 **Tuesday is already half free — the Synagogue is 1.5–2 h — but a Rome coast day
+is 3 H 30 OF DRIVING, so a free afternoon cannot take it.**
+
+| ⭐ **SUN 25** | **Colosseum + Forum + Palatine → Trevi → Pantheon, all on foot** |
+|---|---|
+| ⭐⭐ **MON 26** | **VATICAN early entry out by 13:00 → SYNAGOGUE + GHETTO that afternoon** *(25 min apart)* |
+| ⭐⭐⭐ **TUE 27** | ⭐⭐ **HIS DAY — `BAMBOLE` 17. Out 08:00, there 10:00, four hours, back 17:00** |
+
+### 🔴🔴 AND SUNDAY MUST NOT BE THE VATICAN DAY
+
+⭐⭐ **25 April 2027 is the LAST SUNDAY OF THE MONTH — Vatican Museums FREE and
+mobbed, and closed every other Sunday.** ⚠️ **Confirm for 2027.** ⭐ **The Colosseum
+is unaffected: Italian state museums are free on the FIRST Sunday, not the last.**
+
+> **464. Two independent constraints pointing at the same plan is the strongest
+> signal you get.** ⭐ **Sunday being a bad Vatican day (free-entry crowds on a bank
+> holiday) and Monday being the right day to double up are unrelated facts that
+> produce one itinerary.**
+
+> **465. When he says a thing is HIS and the family wants something else, the job is
+> to find the day that costs them nothing.** ⭐ **Not a squeezed morning — a whole
+> day bought by compressing two sights that happen to sit 25 minutes apart.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
