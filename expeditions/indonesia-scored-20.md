@@ -28858,3 +28858,68 @@ still unparseable · no crowd COUNT exists for anything here, `Palmarola`'s
 measured.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 415 — 🔴🔴 LATE APRIL: `PALMAROLA` 14 → 17 ON THE DATE ALONE, AND THE SEA IS 16 °C
+
+Zac: *"Late April."* **Dates set, so Crowd can be scored on the real days.**
+
+### ⭐⭐ WHAT THE DATE BUYS
+
+| | peak | ⭐ **late April** |
+|---|---|---|
+| ⭐⭐ **`Palmarola`** | 🔴 **14** | ⭐⭐ **17** |
+| ⭐ **`Bambole`** | **16.5** ⚠️ | ⭐ **16.5, FLAG OFF** |
+| 🔴 **`Arenauta`** | **~5** | ⭐ **~7** *(still under)* |
+
+⭐⭐ **`Palmarola` swings THREE POINTS on nothing but the date: the *"centinaia di
+barche"* are July–August, and one charter markets 25 April and 1 May as
+*"navigazione fuori stagione… baie poco frequentate."*** ⭐ **That is the Crowd
+column doing exactly what CLAUDE.md built it for — *"going out of season is a real
+planning lever."*** ⭐ **`Bambole` does NOT rise: its band 1 was already assumed, so
+April confirms it rather than improving it, and only the UNPROVEN mark comes off.**
+⭐ **`Arenauta` improves because the *stabilimenti*, bars and paid staircases are
+summer operations — and ~7 is still under the bar.**
+
+### 🔴🔴 BUT THE SEA IS 16 °C AND THE FILE ALREADY DREW THIS LINE
+
+**Sperlonga April mean 15.8 °C *(13.5–19.5)*; Gaeta identical; spring mean 16.3 °C;
+one optimistic source 17–18 °C.** ⭐ **Call it 16–18 °C.**
+
+🔴🔴 ***`sardinia-corsica-2026.md`: "Freshwater: 12–15 °C. Gorges and river pools are
+a QUICK DIP, NOT A SWIM."*** **16–18 °C sits just above that and far below a day in
+the water.**
+
+> **454. A date sets Crowd AND water temperature, and only one of them is in the
+> scale.** 🔴 **Late April moves `Palmarola` three points up and makes every sea
+> place here a ten-minute plunge.** ⭐⭐ **Measure the month against what he asked
+> for: *"enough time to sit in the pool and talk"* is impossible at 16 °C, and
+> nothing in Discovery or Colour can see that.** *(Crete in late October, where he
+> rated three anchors standing in the water, is 21–22 °C.)*
+
+### ⚠️ THE BOAT QUESTION LATE APRIL CREATES
+
+⭐ **Charters run for Easter and 25 April.** 🔴 **But DAILY Palmarola trips have no
+published start date — the barcaioli cooperative lists hours with no season.** 🔴
+**And 25 April is Liberation Day, so that long weekend is the one week in April that
+will not be quiet.** ⭐ **Aim late April but not the 25th; ring the barcaioli.
+€35–60 pp.**
+
+### ⭐⭐⭐ AND THE REJECTED PLACE BECOMES THE BEST ONE
+
+🔴 **`Grotta del Turco` fails the gate because swimming is BANNED — which means it is
+the only place here that does not care that the sea is 16 °C.** ⭐⭐ **275 steps into
+a split mountain, reopened Aug 2025 after ten years, Tue–Sun, entry by donation.**
+
+> **455. A place disqualified by the water gate can be the strongest option in a
+> cold month.** ⭐ **The gate asks whether you can get IN; it says nothing about
+> whether the day is worth having.** 🔴 **In April the thing that was cut outranks
+> the things that passed — it goes in the itinerary as a fact, never as an entry.**
+
+⭐ **`Pozze del Diavolo` also gains: late April is the best month for water to be
+present after a report found it dry.** 🔴 **But a Sabine mountain stream in spring
+will be COLDER than the sea — the 12–15 °C quick-dip band — and the swim-permission
+question is still unanswered.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**

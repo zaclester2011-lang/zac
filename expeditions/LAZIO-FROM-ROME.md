@@ -1,3 +1,73 @@
+# 🔴🔴 LATE APRIL — IT FIXES THE CROWDS AND BREAKS THE WATER
+
+**Dates set: LATE APRIL. ⭐ Crowd can now be scored on the real days instead of the
+peak, and that moves two scores. 🔴 But the month brings a problem bigger than
+either of them.**
+
+## 🔴🔴 THE SEA IS 16 °C, AND YOUR OWN FILE ALREADY DREW THIS LINE
+
+| | |
+|---|---|
+| **Sperlonga, April average** | 🔴 **15.8 °C** *(range 13.5 – 19.5)* |
+| **Gaeta, April average** | 🔴 **15.8 °C** — identical |
+| **Spring average** | **16.3 °C** |
+| ⭐ **One optimistic source** | **17–18 °C "already from April"** |
+
+⭐⭐ **Call it 16–18 °C in the last week of April.** 🔴🔴 **And `sardinia-corsica-2026.md`
+already set the standard: *"Freshwater: 12–15 °C. Gorges and river pools are a QUICK
+DIP, NOT A SWIM."*** **16–18 °C is above that line and a long way below a day spent
+in the water.**
+
+> 🔴 **Measure it against what you actually asked for in Luwuk: *"enough time to sit
+> in the pool of the waterfall and talk."* You cannot sit and talk in 16 °C.** ⭐ **A
+> Lazio cove in late April is a ten-minute plunge and a long dry-off, and the DNA
+> asks for *something to DO when you get there.***
+
+⭐ **For comparison: Crete in late October, where you rated Seitan, Glyka Nera and
+Preveli, sits around 21–22 °C.**
+
+## ⭐⭐ WHAT LATE APRIL FIXES — THE CROWD COLUMN
+
+| | peak | ⭐ **late April** | why |
+|---|---|---|---|
+| ⭐⭐ **`Palmarola`** | 🔴 **14** | ⭐⭐ **17** | **The *"centinaia di barche"* are a July–August thing. One charter markets 25 April and 1 May precisely as *"navigazione fuori stagione… baie poco frequentate"*** |
+| ⭐⭐ **`Spiaggia delle Bambole`** | **16.5** | ⭐ **16.5, flag OFF** | **Already *"affluenza bassa"* in high season; in April it is near-empty. The score does not rise — the UNPROVEN mark comes off** |
+| 🔴 **`Arenauta`** | **~5** | ⭐ **~7** | **The *stabilimenti*, bars and paid staircases are summer operations. Still under the bar** |
+
+⭐⭐ **That `Palmarola` swing — 14 to 17 on nothing but the date — is exactly what the
+Crowd column is for, and it is the single biggest thing late April buys you.**
+
+## ⭐⭐ AND IT RESCUES THE INLAND POOLS
+
+🔴 **`Pozze del Diavolo` was rejected partly because one report found it *"in
+secca"* — DRY.** ⭐⭐ **Late April is the best month it could have: after the winter
+rain and before the summer dry.** 🔴 **The swim-permission question is still
+unanswered, and spring water in a Sabine mountain stream will be COLDER than the
+sea — the 12–15 °C band, which is the quick-dip line.**
+
+## ⚠️ THE BOAT QUESTION, WHICH LATE APRIL CREATES
+
+| | |
+|---|---|
+| ⭐ **Charters DO run** | **Easter and the 25 April bank holiday are actively marketed for Ponza and Palmarola** |
+| 🔴 **Daily boat trips have NO published start date** | **The barcaioli cooperative lists 09:00–22:30 with no season. Nobody states when the daily Palmarola trips begin** |
+| 🔴 **And 25 April is a national holiday** | **Liberation Day makes it a long weekend — the one week in April that will NOT be quiet** |
+| ⭐ **Cost** | **€35–60 per person for the day trip** |
+
+⭐⭐ **So: aim for late April but NOT the 25th weekend, and ring the Ponza barcaioli
+before you build a day around Palmarola.**
+
+## ⭐⭐⭐ AND THE ONE THING LATE APRIL MAKES BETTER THAN ANY OTHER MONTH
+
+🔴 **`GROTTA DEL TURCO` fails the water gate — swimming is banned — so it is the one
+place here that does not care what the sea temperature is.** ⭐⭐ **275 steps down to
+the sea inside a split mountain, reopened August 2025 after ten years, Tue–Sun, entry
+by donation.** ⭐ **In a 16 °C month it goes from "disqualified" to "the best thing on
+this list that you can actually do."** **It stays out of the catalogue and goes in an
+itinerary as a fact, like the cave walk at Niamembe.**
+
+---
+
 # ⭐⭐ LAZIO FROM ROME — EVERYTHING SCORED
 
 **Searched in Italian. 🔴 Lazio had never been looked at before this. ⭐⭐ NINE
