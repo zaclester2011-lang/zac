@@ -28923,3 +28923,63 @@ will be COLDER than the sea — the 12–15 °C quick-dip band — and the swim-
 question is still unanswered.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 416 — ⭐⭐⭐ APRIL STANDS, AND THE REAL FIND IS THE BASE: GAETA, NOT ROME
+
+Zac: *"April stands"* and *"I will be fine."*
+
+### ⭐ THE TEMPERATURE — HE IS RIGHT AND I WAS MEASURING IT WRONG
+
+🔴 **Pass 415 made 16 °C the headline against *"sit in the pool and talk."*** ⭐⭐
+**But that is the LUWUK standard — two hours in a tropical pool — and a Lazio cove in
+April is not that. 16–18 °C is roughly Cornwall in August, and he swims there.**
+⭐ **Wetsuits downgraded from a condition to an option; no score moves.**
+
+> **456. Check which trip's standard you are applying before calling a month
+> wrong.** 🔴 **I carried "two hours sitting in the water" from a Sulawesi waterfall
+> onto a Mediterranean cove and produced a verdict out of a mismatch.** ⭐ **The DNA
+> asks for *"deep enough to swim in"*, not warm enough to linger in.**
+
+⚠️ **Kept on the record: `Pozze del Diavolo` sits in the 12–15 °C band — colder than
+the sea and the one genuine quick-dip water here.**
+
+### ⭐⭐⭐ THE STRUCTURAL FINDING — BASE IN GAETA AND THE TRANSIT DISAPPEARS
+
+**Everything but the mountain pools clusters around Gaeta, and `FORMIA` — the main
+year-round Ponza ferry port — is FIFTEEN MINUTES away.**
+
+| from Gaeta | |
+|---|---|
+| ⭐⭐ **`Bambole`** | **~20 min east on the Flacca** |
+| ⭐⭐ **`Le Batterie`** · ⭐⭐⭐ **`Grotta del Turco`** | **In Gaeta** |
+| ⭐ **`Arenauta`** | **On the Flacca between them** |
+| ⭐⭐ **`PALMAROLA` 17** | ⭐ **Ferry from Formia, 15 min away** |
+| 🔴 **`Pozze del Diavolo`** | 🔴 **Wrong side of Rome, 2 h 30+ — a separate trip** |
+
+🔴 **From Rome each is a 1 h 45 drive EACH WAY. From Gaeta all are under half an
+hour and the Ponza ferry leaves from next door.** ⭐⭐⭐ **That is the `Labengki
+Nirwana` and `Tanasa` finding for the third time this session: MOVING THE BASE
+DELETES THE TRANSIT.**
+
+> **457. When a region's places cluster away from the obvious gateway, the base is
+> the first decision, not the last.** 🔴 **Two passes scored nine Lazio waters and
+> both framed them as "near Rome" because that is where he asked from.** ⭐ **Nothing
+> on the list is near Rome; eight of nine are near Gaeta.**
+
+### ⭐⭐ RANKED FOR APRIL — THE ARRIVAL CARRIES THE DAY
+
+**⭐⭐⭐ `Grotta del Turco` *(indifferent to temperature)* · ⭐⭐⭐ `Bambole` 16.5
+*(the unmarked path IS the day)* · ⭐⭐ `Palmarola` 17 *(empty bays)* · ⭐ `Le
+Batterie` *(on foot or by swimming)* · ⭐ `Pozze del Diavolo` *(water present, but
+coldest)*.**
+
+⭐ **April's real advantages: air 18–20 °C for a steep unmarked path · `Palmarola`
+three points better · `Arenauta`'s beach clubs shut · the inland pools hold water ·
+nothing booked out.**
+
+⚠️ **To confirm: Formia–Ponza April sailing frequency, and the Ponza barcaioli's
+start date for daily Palmarola trips. Avoid the 25 April long weekend.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**

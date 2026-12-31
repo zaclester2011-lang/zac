@@ -1,3 +1,73 @@
+# ⭐⭐ APRIL STANDS — SO HERE IS THE APRIL VERSION
+
+**Your call, taken. ⭐⭐ Two things make a 16 °C trip work, and the second is a
+structural find.**
+
+## ⭐ ① THE TEMPERATURE — HIS CALL, AND HE IS RIGHT
+
+**Zac: *"I will be fine."*** ⭐⭐ **Taken, and it is a fair correction: 16–18 °C is
+roughly Cornwall in August, and he swims there.** 🔴 **I was measuring it against the
+Luwuk standard — two hours sitting in a tropical pool — which is not what a Lazio
+cove is for.**
+
+⭐ **So: no wetsuits needed. If anyone does want one, a 2 mm shorty turns a plunge
+into an hour, but it is an option and not a condition.**
+
+⚠️ **One thing that stays on the record: `Pozze del Diavolo` is a Sabine mountain
+stream in spring, which sits in the 12–15 °C band — colder than the sea and the
+one genuinely quick-dip water on this list.**
+
+## ⭐⭐⭐ ② BASE IN GAETA, NOT ROME — AND IT SOLVES PALMAROLA TOO
+
+**Everything on this list except the mountain pools clusters around Gaeta, and
+`FORMIA` — the main year-round Ponza ferry port — is FIFTEEN MINUTES from it.**
+
+| from a Gaeta base | |
+|---|---|
+| ⭐⭐ **`Spiaggia delle Bambole`** | **~20 min east along the Flacca** |
+| ⭐⭐ **`Le tre baiette de le Batterie`** | **In Gaeta** |
+| ⭐⭐⭐ **`Grotta del Turco`** | **In Gaeta — Montagna Spaccata** |
+| ⭐ **`Arenauta`** | **On the Flacca, between the two** |
+| ⭐⭐ **`PALMAROLA`** | ⭐ **Ferry from FORMIA, 15 min away, then the Ponza boat** |
+| 🔴 **`Pozze del Diavolo`** | 🔴 **The wrong side of Rome — 2 h 30+. A separate trip** |
+
+⭐⭐⭐ **From Rome, every one of these is a 1 h 45 drive each way. From Gaeta they are
+all under half an hour, and the Ponza ferry leaves from next door.** 🔴 **That is the
+Labengki Nirwana finding again: moving the base deletes the transit.**
+
+⚠️ **Confirm the Formia–Ponza sailings for your dates — it is the year-round route,
+but April frequency is lower than summer.**
+
+## ⭐⭐ RANKED FOR A COLD MONTH — THE ARRIVAL CARRIES THE DAY
+
+🔴 **In 16 °C water, Colour matters less and the ARRIVAL matters more, so this list
+re-sorts.**
+
+| | |
+|---|---|
+| ⭐⭐⭐ **1 · `Grotta del Turco`** | **The only thing here indifferent to the temperature. 275 steps into a split mountain** |
+| ⭐⭐⭐ **2 · `Spiaggia delle Bambole` 16.5** | **The unmarked steep path IS the day; a plunge at the end is a bonus, not the point** |
+| ⭐⭐ **3 · `Palmarola` 17** | **Empty bays in April, caves, *"centinaia di barche"* absent. Snorkelling needs the suit** |
+| ⭐ **4 · `Le tre baiette de le Batterie`** | **On foot or by swimming — Colour unproven, Access excellent** |
+| ⭐ **5 · `Pozze del Diavolo`** | **Best month for water to be there. Coldest water on the list** |
+
+## ⭐⭐ AND APRIL'S REAL ADVANTAGES, STATED
+
+| | |
+|---|---|
+| ⭐⭐ **Air 18–20 °C** | **Right for a steep unmarked path. August on the Flacca is punishing** |
+| ⭐⭐ **`Palmarola` at 17 instead of 14** | **Three points, free** |
+| ⭐ **`Arenauta`'s beach clubs shut** | **It goes from ~5 to ~7** |
+| ⭐ **The inland pools hold water** | **After winter rain, before the summer dry** |
+| ⭐⭐ **Nothing is booked out** | **No August queues on the Ponza boats** |
+
+> ⭐⭐ **The honest summary: April is the coolest month here for the water and the
+> BEST month for the arrivals — and your DNA says the arrival is what earns it.**
+> ⭐ **Empty bays, `Palmarola` three points better, 18–20 °C air for a steep unmarked
+> path, and nothing booked out. That is a good trip.**
+
+---
+
 # 🔴🔴 LATE APRIL — IT FIXES THE CROWDS AND BREAKS THE WATER
 
 **Dates set: LATE APRIL. ⭐ Crowd can now be scored on the real days instead of the
