@@ -28721,3 +28721,63 @@ equals door-to-door on every row, the rows are in ascending ratio order, and the
 
 **188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged** *(read off the CSV, per rule
 103).*
+
+---
+
+## PASS 413 — ⭐⭐⭐ LAZIO SCORED FOR THE FIRST TIME, AND `SPIAGGIA DELLE BAMBOLE` IS A 16.5
+
+Zac: *"anything else search deep"* — of 15+ places near Rome. **Searched in Italian
+per the file's own rule. 🔴 Lazio had never been looked at. 📁 New file:
+`expeditions/LAZIO-FROM-ROME.md`.**
+
+### ⭐⭐⭐ `SPIAGGIA DELLE BAMBOLE` 16.5 ⚠️ *(Itri, Latina — D8 · C8.5)*
+
+| | |
+|---|---|
+| ⭐⭐⭐ **No signage at all** | ***"Senza alcun segnale o indicazione, l'unico modo per raggiungerla è attraverso un RIPIDO SENTIERO situato al lato dell'ingresso del tunnel"*** |
+| ⭐⭐ **Enclosed** | ***"Incastonata tra due promontori rocciosi"*** |
+| ⭐⭐ **Colour** | ***"Ciottoli bianchi levigati… acqua di un TURCHESE INTENSO"*** |
+| ⭐⭐⭐ **Nothing sold** | ***"Non ci sono stabilimenti, chioschi o ristoranti"*** |
+| ⭐ **Quiet** | **A beach database: *"affluenza in alta stagione: BASSA"*** |
+
+⭐⭐ **Access band 4 · Crowd band 1 but UNPROVEN · Build 0–1 → Discovery 8. Colour
+8.5 on two independent turquoise-over-white-pebbles readings.** 🔴 **It is almost
+exactly `Seitan Limania`'s shape — a steep scramble off a road into a cleft with
+nothing in it — and it scores the same 16.5.**
+
+⭐⭐⭐ **That beats `Baia di Ieranto` 15, which was the only 15+ within reach of Rome
+and is one of only two blind-test anchors in the file.**
+
+> **452. A region with nothing in the catalogue is not a region with nothing in
+> it.** 🔴 **I answered "nothing near Rome" from the index, flagged that Lazio had
+> never been searched, and one pass of Italian found a 16.5 above the best thing
+> previously within reach.** ⭐ **Rule 61 applies to whole regions, not just names.**
+
+### ⭐⭐ `PALMAROLA` — PROVISIONAL ~17, COLOUR NOT RESEARCHED
+
+***"Quasi disabitata"*, rock walls, narrow inlets, caves, hidden coves, ONE
+restaurant open in summer, boat from Ponza.** ⭐⭐ **Access band 5 — the
+Wayag/Sombori rung.** 🔴 **Not scored: no colour source exists and no crowd figure
+either. Worth its own pass.**
+
+🔴 **`ZANNONE` FAILS THE WATER GATE** — ***"più esposta e priva di cale, calette poco
+invitanti."*** **Exposed, no coves.**
+
+⭐ **Chasing, unscored:** **`Le tre baiette de le Batterie`** *(Gaeta — "solo a piedi
+o a nuoto", but a hotel at the trailhead)* · **`Arenauta / i 300 Gradini`** ·
+**`Pozze del Diavolo`** *(Monti Sabini, emerald limestone basins)* · ⚠️ **`Grotta
+del Turco`** *(275 steps, 🔴 water gate unresolved — every source describes LOOKING
+at it)* · 🔴 **`Monte Gelato`** *(known picnic spot, swimming may be restricted)*.
+
+### 🔴 THREE THINGS THIS PASS COULD NOT DO
+
+**① ⭐⭐ Regione Lazio's official `Lista delle acque di balneazione` — the Dinas
+Pariwisata equivalent, which would settle the gate on every inland pool — came back
+as an unparseable PDF.** **② No crowd counts exist in anything searched: every
+attendance claim is an adjective, and Crowd is the one countable column.** **③ Not
+one photograph measured — both colour readings are from text.**
+
+⭐ **So `Bambole` 16.5 is a DESK score. Better evidenced than `Waeremat`, worse than
+anything he has stood in, and the Vundwe shape is what to watch for.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
