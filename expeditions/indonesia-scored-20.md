@@ -29293,3 +29293,54 @@ buildings in view. Forty minutes from Rome, so an afternoon, not a day.**
 > score stays 14 — the number is right and the usefulness is separate.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 422 — 🔴🔴 THE BAMBOLE RAISE IS WITHDRAWN: THE CLIFF EDGES BELONG TO A DIFFERENT WALK
+
+Zac: *"can u easily get to the cove."*
+
+### 🔴🔴 PASS 417 RAISED IT TO 17 ON EVIDENCE THAT IS NOT ABOUT THIS PATH
+
+**The *"go with a local hiking guide because of the cliff edges"* line comes from an
+article on `il sentiero di Ulisse / l'antica via Flacca` — AN ALL-DAY GUIDED CLIFFTOP
+TREK between Sperlonga and Gaeta that happens to PASS this beach.** ⭐ **Trekkingone
+run it as an organised event.** 🔴 **It is not the descent to the cove.**
+
+⭐⭐ **WITHDRAWN: Discovery 8.5 → 8, so 17 → 16.5.**
+
+> **472. An activity that passes a place is not the access to that place.** 🔴 **A
+> guided coastal trek's difficulty was read as the cove's arrival and moved the score
+> half a point.** ⭐ **Before using a difficulty claim, check whether the source is
+> describing getting TO the place or going PAST it.**
+
+### ⭐⭐⭐ AND THE ANSWER TO HIS QUESTION IS: YES, EASILY
+
+| | |
+|---|---|
+| ⭐⭐⭐ **A reviewer** | ***"Dopo appena 10 MINUTI DI DISCESA vieni ricompensato dalla baia più bella della Riviera di Ulisse"*** |
+| ⭐⭐ **Graded `E`** | **Escursionistico — the EASIEST grade in the Italian system. Elevation 19–71 m, stages under 30 min** |
+| ⭐⭐⭐ **No steps, no fixed ropes, no via ferrata** | **Nothing in any source mentions them** |
+| 🔴 **The only warning** | ***"Sentiero ripido e non raccomandato per chi non ha calzature adatte"*** |
+| **Bottom** | ***"Non sabbia ma ciottoli e piccoli sassolini bianchi"*** |
+
+⭐⭐⭐ **It is `Seitan Limania` almost exactly, and CLAUDE.md already ruled on the
+shape: *"Ten minutes down a cliff earns it as completely as two hours does."* Seitan
+is Discovery 8. So is this — which is the same conclusion reached from the right
+evidence.**
+
+### ⭐⭐ AND IT INVERTS PASS 421's RANKING
+
+🔴 **Pass 421 called `Bambole` *"the hardest ask — an unmarked cliff path nobody else
+wants to walk."*** ⭐⭐⭐ **It is a ten-minute walk down in trainers. Jacob could do it.
+THE ASK IS THE DRIVE, NOT THE WALK** — 1 h 45 each way from Rome, which is the real
+constraint for a fifteen-year-old with no car.
+
+> **473. Separate the hard part of an ask from the hard part of a place.** ⭐ **I had
+> Bambole down as unaskable because of the path; the path is trivial and the DRIVE is
+> the whole problem.** 🔴 **Price the legs separately or you mis-rank the options.**
+
+⭐ **Also found: Wikiloc carries a HIKE from the Sperlonga museum via the Grotte di
+Tiberio to Bambole, and a KAYAK route from Bambole to the Grotta di Tiberio.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**

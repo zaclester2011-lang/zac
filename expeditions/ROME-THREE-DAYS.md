@@ -38,7 +38,7 @@ crowd is manageable even without the dawn trick.**
 |---|---|---|
 | ⭐⭐⭐ **1 · `Cascate del Mulino`** | **Full day, ~2 h 15 each way** | ⭐⭐⭐ **EASIEST ASK — everyone wants to go** |
 | ⭐⭐ **2 · `Lago di Martignano` ~14** | ⭐ **Half day, 40 MIN each way** | ⭐⭐ **Easy — and see below** |
-| 🔴 **3 · `Bambole` 17** | **Full day, 1 h 45 each way** | 🔴 **HARDEST — an unmarked cliff path nobody else wants to walk** |
+| ⭐⭐ **3 · `Bambole` 16.5** | **Full day, 1 h 45 each way** | ⭐ **EASIER THAN I SAID — a TEN-MINUTE descent, grade E, no ropes or steps. The ask is the DRIVE, not the walk** |
 
 ### ⭐⭐⭐ AND `MARTIGNANO`'S WORST FEATURE IS WHAT MAKES IT POSSIBLE
 

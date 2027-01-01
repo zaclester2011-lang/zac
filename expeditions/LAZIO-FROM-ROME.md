@@ -5,7 +5,7 @@
 
 | | **late April /20** |
 |---|---|
-| ⭐⭐⭐ **`Spiaggia delle Bambole` / `Flacca Antica`** | ⭐⭐ **17** *(D8.5 · C8.5 — RAISED, see below)* |
+| ⭐⭐⭐ **`Spiaggia delle Bambole` / `Flacca Antica`** | ⭐⭐ **16.5** *(D8 · C8.5 — the raise to 17 is WITHDRAWN, see below)* |
 | ⭐⭐⭐ **`Palmarola`** | ⭐⭐ **17** *(D8.5 · C8.5)* |
 | ⭐⭐ **`Cala dei Finestroni`** | **~16** ⚠️ **duplicate risk with Bambole** |
 | ⭐ **`Piscine Naturali`** *(Ponza)* | **~15 in April, ~14 at peak** |
@@ -16,7 +16,7 @@
 | 🔴🔴 **`Chiaia di Luna` · `Grotta del Turco` · `Zannone`** | 🔴 **FAIL THE WATER GATE** |
 | 🔴 **`Pozze del Diavolo`** | 🔴 **GATE UNPROVEN** |
 
-## ⭐⭐⭐ `BAMBOLE` RAISED TO 17 — ON NEW EVIDENCE, NOT A FEELING
+## 🔴🔴 `BAMBOLE` IS BACK TO 16.5 — THE RAISE RESTED ON THE WRONG WALK
 
 | what the sweep added | |
 |---|---|
@@ -25,13 +25,32 @@
 | ⭐ **Confirmed quiet** | ***"Rarely crowded and has clear water"*** — a third independent source |
 | ⭐ **Pinned** | **Near `Punta Cetarola`. Trail starts ~750 m along the public road from Sant'Agostino; the best of it ~800 m in** |
 
-⭐⭐ **That moves Access from band 4 into the ladder's 8.5 rung — *"a cliff descent,
-a coast path to somewhere with no road, and it conceals the place until you
-arrive."*** 🔴 **No signage, cliff edges, steep rock. Discovery 8 → 8.5, so 16.5 →
-17.**
+🔴🔴 **THE CLIFF-EDGE LINE WAS ABOUT A DIFFERENT WALK.** **It comes from an article
+on `il sentiero di Ulisse / l'antica via Flacca` — an ALL-DAY GUIDED CLIFFTOP TREK
+between Sperlonga and Gaeta that happens to pass this beach.** ⭐ **Trekkingone run
+it as an organised event. It is not the descent to the cove, and the raise to 17
+rested on it. WITHDRAWN: Discovery 8, total 16.5.**
 
-⭐⭐⭐ **It is now joint-top with `Palmarola` — and it is the one you can do on any
-day of the week without a boat, a ferry or a forecast.**
+## ⭐⭐⭐ AND THE ACCESS IS EASY — TEN MINUTES
+
+| | |
+|---|---|
+| ⭐⭐⭐ **A reviewer** | ***"Dopo appena 10 MINUTI DI DISCESA vieni ricompensato dalla baia più bella della Riviera di Ulisse"*** |
+| ⭐⭐ **Graded `E`** | **Escursionistico — the EASIEST grade in the Italian system. Elevation 19–71 m, stages under 30 min** |
+| ⭐⭐⭐ **NO steps, NO fixed ropes, NO via ferrata** | **Nothing in any source mentions *scalinate, corde fisse* or *passaggi attrezzati*** |
+| 🔴 **The only real warning** | ***"Sentiero ripido e non raccomandato per chi non ha calzature adatte"*** — **steep, and not in flip-flops** |
+| **Bottom** | ***"Non sabbia ma ciottoli e piccoli sassolini bianchi"*** |
+| 🔴 **No facilities** | **Carry water and everything else** |
+
+⭐⭐⭐ **So it is `Seitan Limania` almost exactly, and CLAUDE.md already ruled on this
+shape: *"Ten minutes down a cliff earns it as completely as two hours does."*
+Seitan is Discovery 8. So is this.**
+
+⭐⭐ **It is ALSO the reason this is not a hard ask of your family: a ten-minute walk
+down in trainers, not a scramble.** ⭐ **Jacob could do it.**
+
+⭐ **Two route options found on Wikiloc: a HIKE from the Sperlonga museum via the
+Grotte di Tiberio, and a KAYAK route from Bambole to the Grotta di Tiberio.**
 
 ## 🔴🔴 AND THE SWEEP CAUGHT A DUPLICATE I ALMOST SCORED TWICE
 
