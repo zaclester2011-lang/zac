@@ -29403,3 +29403,14 @@ Zac asked whether Sombori needs two days. Recommended one: three swims do not fi
 > **476. Calculate sunset; do not round it.** Near the equator it barely moves with the season, but it does move with longitude inside the time zone, and eastern Sulawesi is early.
 
 187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.
+
+
+---
+
+## PASS 427 — `GOA BERLIAN` GOES BACK INTO THE SOMBORI DAY
+
+Zac: *"i wanted goa berlian arrange the day so it fits and i want to get back at 17:40."* Pass 426 had taken it out of the plan; he had agreed to the slower day, not clearly to losing the cave. Back in at 11:30–12:30, when the sun is high enough to light it. It is a place he wants to see, so the missing water is a fact about its score and not a reason to cut it.
+
+`Kayangan` 2 h 30, `Goa Berlian` 1 h, `Gua Allo` 1 h 15, `Air Kiri` 1 h 55. The 17:40 return lands on sunset (17:43 on 30 September); the 07:15 start that fixes it is offered, not applied.
+
+187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.
