@@ -30,12 +30,12 @@ figures.**
 | water | /20 | in the water | boat *(return)* | **DOOR TO DOOR** | per hour in | day | the approach |
 |---|---|---|---|---|---|---|---|
 | `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 2 | ⭐ 13 min from the village |
-| `Teluk Cinta` | 15 | **1 h 30** | 40 min | **2 h 10** | 27 min | 2 | 20 min ⚠️ *may be the same water as the lagoons* |
+| `Teluk Cinta` | 15 | **1 h 30** | 40 min | **2 h 10** | 27 min | 4 | 20 min ⚠️ *may be the same water as the lagoons* |
 | `Laguna Tobelo` | ⭐ **17.5** | **2 h 45** | 1 h 30 | **4 h 15** | 33 min | 4 | 45 min north |
 | ⭐ `Mauwang 7 Wonders` | ⭐ **17.5** | **3 h 30** | 2 h | **5 h 30** | 34 min | 5 | 1 h — karst islets off Labengki |
 | ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 3 | THE 1-HOUR SOMBORI CROSSING |
 | `Pantai Pasir Panjang` | 16.5 | **2 h 30** | 3 h | **5 h 30** | 1 h 12 | 5 | ⚠️ 1 h 30 — reached via Mauwang |
-| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 4 | ⚠️ 1 h 15 — reached via Tobelo |
+| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 2 | ⚠️ 1 h 15 — ~15 min from Mahumalalang |
 | `Air Kiri` | 16.5 | **1 h 55** | 3 h | **4 h 55** | 1 h 34 | 3 | 1 h + 30 min of hops |
 | `Gua Allo` | **17** | **1 h 15** | 2 h 30 | **3 h 45** | 2 h | 3 | 1 h + 15 min hop |
 | `Goa Berlian` ⚠️ | 15.5 | **1 h, a cave visit** | 2 h 30 | **3 h 30** | — | 3 | no water described |
@@ -52,9 +52,9 @@ you fifteen minutes of hopping.**
 
 | day | 🚤 **BOAT** | 💧 **IN THE WATER** | ratio |
 |---|---|---|---|
-| **2 · the near waters** | ⭐ **1 h** | **3 h 30** | ⭐⭐⭐ **1 : 3.5** |
+| **2 · Mahumalalang + Twin Lagoon** | **1 h** | **4 h** | **1 : 4** |
 | ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
-| **4 · Tobelo + Twin Lagoon** | **2 h** | **4 h 45** | ⭐⭐ **1 : 2.4** |
+| **4 · Tobelo + Teluk Cinta** | **2 h** | **4 h 15** | **1 : 2.1** |
 | ⭐⭐ **5 · Mauwang + Pasir Panjang** | **2 h 10** | ⭐⭐ **6 H** | ⭐⭐ **1 : 2.8** |
 | ⭐⭐⭐ **THE WHOLE BLOCK** | **7 H 55** | **19 H 55** | **1 : 2.5** |
 
@@ -142,24 +142,22 @@ to be the Tanasa departure, your morning starts at 07:45.**
 
 ---
 
-# ⭐⭐ DAY 2 — KENDARI → LABENGKI NIRWANA, THEN THE NEAR WATERS
+# ⭐⭐ DAY 2 — KENDARI → LABENGKI NIRWANA, THEN THE TWO LAGOONS · 08:30 → 16:15
 
 | | |
 |---|---|
 | **08:30 – 09:10** | 🚗 **DRIVE — pickup → `Pelabuhan Tanasa`** |
 | **09:10 – 10:15** | 🚤 **BOAT → Labengki Nirwana** |
-| **10:15 – 10:45** | 🏨 **Drop bags only** |
+| **10:15 – 10:45** | 🏨 **Drop bags only; pick up a packed lunch** |
 | **10:45 – 11:00** | 🚤 **BOAT → Mahumalalang** |
 | **11:00 – 13:00** | **`LAGUNA MAHUMALALANG` 17** — inside its 10:00–13:00 colour window |
-| **13:00 – 13:15** | 🚤 **BOAT back** |
-| **13:15 – 14:00** | 🍱 **Lunch, check in** |
-| **14:00 – 14:15** | 🚤 **BOAT → Teluk Cinta** |
-| **14:15 – 15:45** | **`TELUK CINTA` 15** |
-| **15:45 – 16:00** | 🚤 **BOAT back** |
+| **13:00 – 13:30** | 🍱 **Lunch on the boat** |
+| **13:30 – 13:45** | 🚤 **BOAT → Twin Lagoon** |
+| **13:45 – 15:45** | **`TWIN LAGOON` 16** |
+| **15:45 – 16:15** | 🚤 **BOAT back** ⚠️ **time is a guess** |
 
-Mahumalalang was at 15:00, outside the window recorded in passes 177 onward. It is
-also tidal. Teluk Cinta is the bay on the other side of Kimaboe hill from the
-resort, so it is the natural last stop.
+Zac's idea to pair them. They are about 15 minutes apart. Mahumalalang comes first for
+the light. It is also tidal, and nobody describes how you get into Twin Lagoon.
 
 ---
 
@@ -197,22 +195,22 @@ can be swapped for weather.
 
 ---
 
-# ⭐⭐ DAY 4 — `TOBELO` 17.5 · THE TIDE SETS THIS DAY
+# ⭐⭐ DAY 4 — `TOBELO` 17.5 · THE TIDE SETS THIS DAY · 07:30 → 15:00
 
 | | |
 |---|---|
 | **07:30 – 08:15** | 🚤 **BOAT → Tobelo** |
 | **08:15 – 11:00** | **`LAGUNA TOBELO` 17.5** |
-| **11:00 – 11:30** | 🚤 **BOAT → Twin Lagoon** |
-| **11:30 – 13:30** | **`TWIN LAGOON` 16** |
-| **13:30 – 14:00** | 🍱 **Lunch on the boat** |
-| **14:00 – 14:45** | 🚤 **BOAT back** |
+| **11:00 – 11:45** | 🚤 **BOAT back to the resort** |
+| **11:45 – 13:00** | 🍱 **Lunch** |
+| **13:00 – 13:15** | 🚤 **BOAT → Teluk Cinta**, the next bay |
+| **13:15 – 14:45** | **`TELUK CINTA` 15** |
+| **14:45 – 15:00** | 🚤 **BOAT back** |
 
-🔴 **These times are placeholders. Tobelo is entered by wading through a cave at
-full low tide, and the source says the timing may only be right about one week a
-month (spring tides, around new and full moon).** Work out the low-water time for the
-real dates, put Tobelo on it, and move Twin Lagoon around it. Days 3, 4 and 5 can be
-swapped to suit.
+🔴 **These times are placeholders. Tobelo is entered by wading through a cave at full
+low tide, about one usable week a month (spring tides, around new and full moon).** Put
+Tobelo on the low-water time for the real dates. Teluk Cinta is next to the resort, so it
+fits before or after. Days 3, 4 and 5 can be swapped to suit.
 
 ---
 

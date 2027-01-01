@@ -29427,3 +29427,12 @@ Zac asked whether each stop has enough time, especially for swimming. Three tour
 Tours also leave Sombori by 14:00-16:00. The plan leaves at 16:40.
 
 187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.
+
+
+---
+
+## PASS 429 — MAHUMALALANG AND TWIN LAGOON ON ONE DAY
+
+Zac: *"can we do mahumalalang and twin lagoon one day."* Yes: the file already had them about 15 minutes apart. Both go on Day 2. Teluk Cinta, next to the resort, moves to the Tobelo day, which leaves only one fixed thing on the day the tide controls.
+
+187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.
