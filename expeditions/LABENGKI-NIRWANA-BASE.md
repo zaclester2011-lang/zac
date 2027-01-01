@@ -129,16 +129,18 @@ to be the Tanasa departure, your morning starts at 07:45.**
 
 ---
 
-# ⭐ DAY 1 — LUWUK → KENDARI
+# ⭐ DAY 1 — LUWUK → KENDARI · 13:00 → 18:15
 
 | | |
 |---|---|
-| ⭐⭐ **All morning + early afternoon** | **FREE IN LUWUK — the 15:05 buys you a whole last Luwuk day** |
-| **13:30** | **Hotel → `LUW`** |
-| ⭐ **15:05 – 16:15** | ✈ **`ID6235` LUWUK → MAKASSAR** |
-| ⚠️ **16:15 – 17:15** | ⚠️ **ONE-HOUR CONNECTION at `UPG`.** ⭐ **`ID` is Batik and `JT` is Lion — same Lion Air Group, so one ticket. Tight for a big airport but three times the Palu margin** |
-| **17:15 – 18:15** | ✈ **`JT996` MAKASSAR → `KDI` KENDARI** |
-| ⭐ **18:15** | 🏨 **KENDARI** |
+| **13:00 – 13:20** | 🚗 **DRIVE — hotel → `LUW`** *(morning free)* |
+| **13:20 – 15:05** | ⏳ **Airport** — counter closes 14:35 |
+| **15:05 – 16:15** | ✈ **`ID6235` Luwuk → Makassar** |
+| **16:15 – 17:15** | ⏳ **Connection** ⚠️ **one hour: book both flights on one ticket** |
+| **17:15 – 18:15** | ✈ **`JT996` Makassar → Kendari** |
+
+Sleep in Kendari, in a hotel Nirwana will collect from. Same day as Day 6 in
+`LUWUK-SIX-DAYS.md`.
 
 ---
 
