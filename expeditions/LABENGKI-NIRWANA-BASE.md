@@ -136,16 +136,22 @@ to be the Tanasa departure, your morning starts at 07:45.**
 
 | | |
 |---|---|
-| **08:30 – 09:10** | 🚗 **Pickup → `Pelabuhan Tanasa`** *(40 min)* |
-| ⭐ **09:10 – 10:15** | 🚤 **PRIVATE SPEEDBOAT → LABENGKI NIRWANA** |
-| **10:15 – 11:30** | 🏨 **Settle, lunch** |
-| **11:30 – 11:45** | 🚤 **→ Labengki Kecil** |
-| ⭐ **11:45 – 13:00** | **`GOA KOLAM RENANG` 15 — the Swimming Pool Cave** |
-| **13:00 – 13:15** | 🚤 **→ `Teluk Cinta`** |
-| ⭐ **13:15 – 14:45** | **`TELUK CINTA` 15.** ***"Air di teluk lebih tenang karena terlindungi, jadi enak buat berenang santai"*** |
-| **14:45 – 15:00** | 🚤 **→ `Mahumalalang`** *(13 min from the village)* |
-| ⭐⭐ **15:00 – 17:00** | ⭐ **`LAGUNA MAHUMALALANG` 17 — TWO HOURS.** **Blue Lagoon, Green Lagoon, Danau Biru Wolo — five names, one lagoon** |
-| **17:00 – 17:15** | 🚤 **Back** |
+| **08:30 – 09:10** | 🚗 **DRIVE — pickup → `Pelabuhan Tanasa`** |
+| **09:10 – 10:15** | 🚤 **BOAT → Labengki Nirwana** |
+| **10:15 – 10:45** | 🏨 **Drop bags only** |
+| **10:45 – 11:00** | 🚤 **BOAT → Mahumalalang** |
+| **11:00 – 13:00** | **`LAGUNA MAHUMALALANG` 17** — inside its 10:00–13:00 colour window |
+| **13:00 – 13:15** | 🚤 **BOAT back** |
+| **13:15 – 14:00** | 🍱 **Lunch, check in** |
+| **14:00 – 14:15** | 🚤 **BOAT → Labengki Kecil** |
+| **14:15 – 15:30** | **`GOA KOLAM RENANG` 15** |
+| **15:30 – 15:45** | 🚤 **BOAT → Teluk Cinta** |
+| **15:45 – 17:15** | **`TELUK CINTA` 15** |
+| **17:15 – 17:30** | 🚤 **BOAT back** |
+
+Mahumalalang was at 15:00, outside the window recorded in passes 177 onward. It is
+also tidal. Teluk Cinta is the bay on the other side of Kimaboe hill from the
+resort, so it is the natural last stop.
 
 ---
 
@@ -174,32 +180,41 @@ outlet asking *"Destinasi Wisata Sombori Sepi Wisatawan: Apa yang Terjadi?"***
 
 ---
 
-# ⭐⭐ DAY 4 — NORTH LABENGKI · `TOBELO` 17.5
+# ⭐⭐ DAY 4 — `TOBELO` 17.5 · THE TIDE SETS THIS DAY
 
 | | |
 |---|---|
-| **07:30 – 08:15** | 🚤 **→ `Laguna Tobelo`** |
-| ⭐⭐⭐ **08:15 – 11:00** | ⭐ **`LAGUNA TOBELO` 17.5 — the joint-best thing on this side** |
-| **11:00 – 11:30** | 🚤 **→ `Twin Lagoon`** |
-| ⭐⭐ **11:30 – 13:30** | ⭐ **`TWIN LAGOON` 16 — two hours** |
+| **07:30 – 08:15** | 🚤 **BOAT → Tobelo** |
+| **08:15 – 11:00** | **`LAGUNA TOBELO` 17.5** |
+| **11:00 – 11:30** | 🚤 **BOAT → Twin Lagoon** |
+| **11:30 – 13:30** | **`TWIN LAGOON` 16** |
 | **13:30 – 14:00** | 🍱 **Lunch on the boat** |
-| ⭐ **14:00 – 16:00** | ⛰ **`PUNCAK KIMABOE` — the "Raja Ampat" viewpoint.** ⚠️ **Sources disagree: five minutes on stone steps, OR sharp karst with fixed ropes. Ask before you commit** |
-| | 🔴 **NOT a scored place — it is a view. What it looks down on is Tobelo, Mahumalalang and Twin Lagoon, which you will already have swum** |
-| **16:00 – 16:45** | 🚤 **Back** |
+| **14:00 – 14:45** | 🚤 **BOAT back** |
+
+🔴 **These times are placeholders. Tobelo is entered by wading through a cave at
+full low tide, and the source says the timing may only be right about one week a
+month (spring tides, around new and full moon).** Work out the low-water time for the
+real dates, put Tobelo on it, and move Twin Lagoon around it. Days 3, 4 and 5 can be
+swapped to suit.
 
 ---
 
-# ⭐⭐ DAY 5 — `MAUWANG` 17.5 AND `PASIR PANJANG` · 07:30 → 15:40
+# ⭐⭐ DAY 5 — `MAUWANG` 17.5, `PASIR PANJANG`, THEN THE VIEW · 07:30 → 17:00
 
 | | |
 |---|---|
-| 🚤 **07:30 – 08:30** | **BOAT → `Mauwang 7 Wonders`** *(1 h)* |
-| ⭐⭐⭐ **08:30 – 12:00** | ⭐ **`MAUWANG 7 WONDERS` 17.5 — THREE AND A HALF HOURS. Karst islets off Labengki** |
-| 🚤 **12:00 – 12:30** | **BOAT → `Pantai Pasir Panjang`** *(30 min)* |
-| ⭐⭐ **12:30 – 15:00** | ⭐ **`PANTAI PASIR PANJANG` 16.5 — TWO AND A HALF HOURS** *(D7.5 · C9 — the joint-highest colour on this side)* |
+| **07:30 – 08:30** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **1 h is a guess; see below** |
+| **08:30 – 12:00** | **`MAUWANG 7 WONDERS` 17.5** — the karst islets, by raft |
+| **12:00 – 12:30** | 🚤 **BOAT → Pasir Panjang** |
+| **12:30 – 15:00** | **`PANTAI PASIR PANJANG` 16.5** |
+| **15:00 – 15:40** | 🚤 **BOAT back** |
+| **15:40 – 16:00** | 🏨 **At the resort** |
+| **16:00 – 17:00** | 🥾 **TREK — `PUNCAK KIMABOE`**, the "Raja Ampat" view ⚠️ **stone steps or ropes, sources disagree** |
 
-
-| 🚤 **15:00 – 15:40** | **BOAT back** *(40 min)* |
+Kimaboe is the hill beside the resort and it looks out over Mauwang (pass 182), so it
+belongs here and not on the Tobelo day. That also suggests Mauwang is much nearer
+than an hour. ⚠️ Every source naming Mauwang is a tour operator and none says people
+swim there: its 17.5 is still unevidenced on Colour.
 
 ---
 
@@ -235,8 +250,8 @@ second one.**
 | 🔴 **A 4D3N package AT Nirwana with private speedboat** | 🔴 **FROM Rp 20,000,000** *(Pacebo)* |
 | **An open trip 3D2N from Kendari airport** | **Rp 1.3 – 1.5 m PER PERSON** *(Sept 2026)* |
 
-🔴 **The private/resort version runs roughly 4–5× the open trip. Five nights for
-three of you plausibly lands Rp 25–30 m — around £1,200–1,450.** ⭐ **CLAUDE.md:
+🔴 **The private/resort version runs roughly 4–5× the open trip. The plan is FOUR resort nights
+(Days 2–5), not five, so the old Rp 25–30 m guess is high. Get a real quote.** ⭐ **CLAUDE.md:
 cost never enters a score, but it removes regions. The four Mafia waters came off
 Zanzibar for £1,500–2,000.** ⭐⭐ **This sits just under that line, so it is a
 decision, not a blocker — but it is the biggest single cost in the whole trip and

@@ -29344,3 +29344,21 @@ constraint for a fifteen-year-old with no car.
 Tiberio to Bambole, and a KAYAK route from Bambole to the Grotta di Tiberio.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+
+---
+
+## PASS 423 — THE NIRWANA PLAN HAD IGNORED THE LABENGKI CLOCKS
+
+Zac: *"back to indonesia we r at the last stage."* Re-reading the file before showing
+the days found three faults in the pass-378 plan:
+
+- **`Mahumalalang` was at 15:00.** Its recorded colour window is 10:00–13:00. Moved to 11:00 on Day 2.
+- **`Tobelo` was at a fixed 08:15 with no tide mentioned.** It is entered through a cave at full low tide, roughly one usable week a month. Times marked as placeholders until the dates are known.
+- **`Puncak Kimaboe` was on the Tobelo day.** It is the hill beside the resort and overlooks Mauwang (pass 182). Moved to Day 5.
+
+The cost note also said five resort nights; the plan has four. Mauwang's hour by boat is a guess and probably long.
+
+> **474. Before building days for a region, grep the region for clocks.** Tide, light and season windows were all in the file, and the gap checks cannot see them.
+
+No score changed. 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.
