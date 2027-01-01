@@ -70,6 +70,13 @@ drive rather than the place.**
 
 # LUWUK — SIX DAYS, HIS ORDER
 
+> ⚠️ **SUNSET CORRECTION.** The notes below say sunset is about 18:00. Calculated for
+> Luwuk it is **17:38–17:52** depending on the month (17:41 on 30 September). So
+> `PULO DUA` at 17:45 finishes at or just after sunset, not 15 minutes before it, and
+> `MOKOKAWA` at 17:30 has about 10–20 minutes of light, not 30. Starting either day
+> 30 minutes earlier puts the margin back.
+
+
 | | | |
 |---|---|---|
 | ⭐⭐⭐ **1** | ⭐⭐ **THE TRAVERSE** — `Laumarang` → `Akar Darah` → `801` **ON FOOT** | ⭐ **10:00 → 17:00** |

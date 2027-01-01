@@ -29390,3 +29390,16 @@ Zac: *"remove swimming pool cave."* Removed from the index and the Labengki plan
 Day 2 is now Mahumalalang then Teluk Cinta, back at the resort by 16:00. The freed time was not refilled.
 
 187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.
+
+
+---
+
+## PASS 426 — ONE SLOWER SOMBORI DAY, 07:45 → 17:15, AND A SUNSET CORRECTION
+
+Zac asked whether Sombori needs two days. Recommended one: three swims do not fill two days, and a second adds two hours of open crossing. He wants to be back at 17:15. `Kayangan` 3 h, `Gua Allo` 1 h 30, `Air Kiri` 2 h. `Goa Berlian` leaves the plan; its row stays in the index, flagged on the water gate.
+
+🔴 **Sunset was wrong in the Luwuk file.** It was written as "about 18:00" and never calculated. It is 17:38–17:52 at Luwuk and about 17:43 at Labengki on 30 September. That removes the light margin claimed for `Pulo Dua` (17:45 finish) and cuts Mokokawa's (17:30) to 10–20 minutes. Noted at the top of the Luwuk file.
+
+> **476. Calculate sunset; do not round it.** Near the equator it barely moves with the season, but it does move with longitude inside the time zone, and eastern Sulawesi is early.
+
+187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.

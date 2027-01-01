@@ -1,4 +1,4 @@
-# ⭐⭐ LABENGKI NIRWANA AS THE BASE — SIX DAYS, TEN PLACES
+# ⭐⭐ LABENGKI NIRWANA AS THE BASE — SIX DAYS, NINE PLACES
 
 **Supersedes the Morowali-in plan. `SOMBORI-LABENGKI-SIX-DAYS.md` is kept as the
 fallback — it holds the Molore and Bungku research.**
@@ -11,10 +11,9 @@ Boat rides are not included. Swim and total times are our plan, not measurements
 |---|---|---|---|---|
 | Mahumalalang 17 | Labengki | 2–20 min climb over sharp rock | ~1 h 20 | 2 h |
 | Teluk Cinta 15 | Labengki, next bay to the resort | none | 1 h 30 | 1 h 30 |
-| Pulau Kayangan 18 | Sombori | none to swim; 5–10 min to the viewpoint | ~1 h 40 | 2 h 15 |
-| Gua Allo 17 | Sombori | step in from the boat at low tide | up to 2 h | 2 h |
-| Air Kiri 16.5 | Sombori | none | 1 h | 1 h |
-| Goa Berlian 15.5 ⚠️ | Sombori | steep rocky climb, time unknown | no water described | 1 h |
+| Pulau Kayangan 18 | Sombori | none to swim; 5–10 min to the viewpoint | ~2 h 20 | 3 h |
+| Gua Allo 17 | Sombori | step in from the boat at low tide | up to 1 h 30 | 1 h 30 |
+| Air Kiri 16.5 | Sombori | none | 2 h | 2 h |
 | Laguna Tobelo 17.5 ⚠️ | Labengki | wade through a cave at low tide | ~2 h | 2 h 45 |
 | Twin Lagoon 16 | Labengki | unknown | up to 2 h | 2 h |
 | Mauwang 17.5 ⚠️ | off Labengki | none, by raft | not confirmed | 3 h 30 |
@@ -33,12 +32,11 @@ figures.**
 | `Teluk Cinta` | 15 | **1 h 30** | 40 min | **2 h 10** | 27 min | 2 | 20 min ⚠️ *may be the same water as the lagoons* |
 | `Laguna Tobelo` | ⭐ **17.5** | **2 h 45** | 1 h 30 | **4 h 15** | 33 min | 4 | 45 min north |
 | ⭐ `Mauwang 7 Wonders` | ⭐ **17.5** | **3 h 30** | 2 h | **5 h 30** | 34 min | 5 | 1 h — karst islets off Labengki |
-| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 15** | 2 h | **4 h 15** | 53 min | 3 | 🔴 THE 1-HOUR SOMBORI CROSSING |
+| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **3 h** | 2 h | **5 h** | 40 min | 3 | THE 1-HOUR SOMBORI CROSSING |
 | `Pantai Pasir Panjang` | 16.5 | **2 h 30** | 3 h | **5 h 30** | 1 h 12 | 5 | ⚠️ 1 h 30 — reached via Mauwang |
 | `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 4 | ⚠️ 1 h 15 — reached via Tobelo |
-| `Gua Allo` | ⭐ **17** | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 3 | 1 h + 15 min hop |
-| `Air Kiri` | 16.5 | **1 h** | 3 h | **4 h** | 3 h | 3 | 1 h + 30 min of hops |
-| `Goa Berlian` | 15.5 | **1 h** | 3 h | **4 h** | 3 h | 3 | 1 h + 30 min of hops |
+| `Air Kiri` | 16.5 | **2 h** | 3 h | **5 h** | 1 h 30 | 3 | 1 h + 30 min of hops |
+| `Gua Allo` | **17** | **1 h 30** | 2 h 30 | **4 h** | 1 h 40 | 3 | 1 h + 15 min hop |
 
 ## ⭐⭐⭐ THIS BLOCK BEHAVES NOTHING LIKE LUWUK, AND THE REASON IS CLUSTERING
 
@@ -53,19 +51,19 @@ you fifteen minutes of hopping.**
 | day | 🚤 **BOAT** | 💧 **IN THE WATER** | ratio |
 |---|---|---|---|
 | **2 · the near waters** | ⭐ **1 h** | **3 h 30** | ⭐⭐⭐ **1 : 3.5** |
-| ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | ⭐⭐ **6 H 15** | ⭐⭐ **1 : 2.3** |
+| ⭐⭐ **3 · SOMBORI, three places** | **2 h 30** | **6 h 30** | **1 : 2.6** |
 | **4 · Tobelo + Twin Lagoon** | **2 h** | **4 h 45** | ⭐⭐ **1 : 2.4** |
 | ⭐⭐ **5 · Mauwang + Pasir Panjang** | **2 h 10** | ⭐⭐ **6 H** | ⭐⭐ **1 : 2.8** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **7 H 55** | ⭐⭐⭐ **20 H 30** | ⭐⭐⭐ **1 : 2.6** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **7 H 40** | **20 H 45** | **1 : 2.7** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | ⭐ **20 H 30** | ⭐ **7 h 55 by boat** | ⭐⭐⭐ **1 : 2.6** |
+| ⭐⭐⭐ **Labengki + Sombori** | **20 H 45** | **7 h 40 by boat** | **1 : 2.7** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
-**This block gives you the same time in the water as the Luwuk arm with four hours less transit, and five of its ten places are 17+.**
+**This block gives you the same time in the water as the Luwuk arm with four hours less transit, and five of its nine places are 17+.**
 
 ## ⚠️ THE CAVEAT, AND IT IS BIGGER THAN LUWUK'S
 
@@ -84,16 +82,16 @@ also still carries its duplicate flag: nothing proves it is a different water fr
 
 # 🔴 WHY THIS IS THE RIGHT BASE AND THE OLD PLAN HAD IT BACKWARDS
 
-**Read off the live CSV: ⭐⭐ SIX of the ten places are LABENGKI. Four are
+**Read off the live CSV: ⭐⭐ SIX of the nine places are LABENGKI. Three are
 Sombori.** 🔴 *(`Pasir Merah` removed — worst travel ratio in the block, and its
 colour is contested inside the file itself.)*
 
-| LABENGKI — 6 | | SOMBORI — 4 | |
+| LABENGKI — 6 | | SOMBORI — 3 | |
 |---|---|---|---|
 | ⭐ **`Laguna Tobelo`** | **17.5** ⚠️ | ⭐⭐ **`Pulau Kayangan`** | **18** ⚠️ |
 | ⭐ **`Mauwang 7 Wonders`** | **17.5** ⚠️ | ⭐ **`Gua Allo`** | **17** |
 | ⭐ **`Laguna Mahumalalang`** | **17** | **`Air Kiri`** | **16.5** ⚠️ |
-| **`Pantai Pasir Panjang`** | **16.5** | **`Goa Berlian`** | **15.5** |
+| **`Pantai Pasir Panjang`** | **16.5** | | |
 | **`Twin Lagoon`** | **16** | | |
 | **`Teluk Cinta`** | **15** ⚠️ | | |
 
@@ -163,28 +161,26 @@ resort, so it is the natural last stop.
 
 ---
 
-# ⭐⭐⭐ DAY 3 — SOMBORI, ALL FOUR, DAWN START
+# ⭐⭐⭐ DAY 3 — SOMBORI, SLOWLY · 07:45 → 17:15
 
 | | |
 |---|---|
-| ⭐ **06:00 – 07:00** | 🚤 **LABENGKI → SOMBORI.** ⭐ **The calmest hour — *"semakin sore ombak lebih kerap muncul"*** |
-| ⭐⭐⭐ **07:00 – 09:15** | ⭐ **`PULAU KAYANGAN` 18 — THE HIGHEST SCORE IN THE FILE, at eight in the morning** |
-| | ***"Perairan dangkal yang aman untuk berenang"* · ⭐ the summit is 5–10 min above the water — the hill and the water are the same place** |
-| **09:15 – 09:30** | 🚤 **→ `Gua Allo`** |
-| ⭐⭐ **09:30 – 11:30** | ⭐ **`GUA ALLO` 17 — TWO HOURS. Float in the cave** |
-| **11:30 – 11:45** | 🚤 **→ `Air Kiri`** |
-| ⭐ **11:45 – 12:45** | **`AIR KIRI` 16.5 — the freshwater spring on the LEFT of the beach** |
-| **12:45 – 13:15** | 🍱 **Lunch on the boat** |
-| **13:15 – 13:30** | 🚤 **→ `Goa Berlian`** |
-| ⭐ **13:30 – 14:30** | **`GOA BERLIAN` 15.5** |
-| **14:30 – 15:30** | 🚤 **Back to Labengki** |
-| ⭐ **15:30** | 🏨 **Home, hours before dark** |
+| **07:45 – 08:45** | 🚤 **BOAT → Sombori** |
+| **08:45 – 11:45** | **`PULAU KAYANGAN` 18** — swim, 5–10 min up to the view, swim again |
+| **11:45 – 12:15** | 🍱 **Lunch** |
+| **12:15 – 12:30** | 🚤 **BOAT → Gua Allo** |
+| **12:30 – 14:00** | **`GUA ALLO` 17** — bring a waterproof head torch |
+| **14:00 – 14:15** | 🚤 **BOAT → Air Kiri** |
+| **14:15 – 16:15** | **`AIR KIRI` 16.5** — shallow, clear, snorkelling |
+| **16:15 – 17:15** | 🚤 **BOAT back** |
 
-⭐⭐ **All four Sombori places in one day. The 18 gets the dawn slot and the
-crossing is bracketed by the two calmest parts of the day.**
+Zac's 17:15 finish. `Goa Berlian` is out of the plan: no source describes any water in it.
 
-⭐ **Sombori's crowd: 7,234 visitors in 2021, about twenty a day — and a regional
-outlet asking *"Destinasi Wisata Sombori Sepi Wisatawan: Apa yang Terjadi?"***
+⚠️ **The return is now in the afternoon, when the sea is rougher** (*"semakin sore
+ombak lebih kerap muncul"*), and sunset is about 17:45, so there are 30 minutes of
+light in hand. Ask the boatman that morning; if it looks rough, leave Air Kiri early.
+Gua Allo needs low water to step in, so its slot moves with the tide. Days 3, 4 and 5
+can be swapped for weather.
 
 ---
 
@@ -243,10 +239,10 @@ second one.**
 
 | | |
 |---|---|
-| ⭐⭐ **Ten places** | **6 Labengki + 4 Sombori** *(`Pasir Merah` and the Swimming Pool Cave removed)* |
+| ⭐⭐ **Nine places** | **6 Labengki + 3 Sombori** *(`Pasir Merah`, the Swimming Pool Cave and `Goa Berlian` out)* |
 | ⭐⭐ **Five at 17+** | **`Kayangan` 18 · `Tobelo` 17.5 · `Mauwang` 17.5 · `Gua Allo` 17 · `Mahumalalang` 17** |
 | ⭐ **Boat time** | **Two 1-hour crossings only — everything else is 15–45 min hops** |
-| ⭐⭐ **The 18** | **Reached at seven in the morning** |
+| ⭐⭐ **The 18** | **Three hours there, from 08:45** |
 
 ---
 
