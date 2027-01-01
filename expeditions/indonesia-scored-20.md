@@ -29173,3 +29173,66 @@ is unaffected: Italian state museums are free on the FIRST Sunday, not the last.
 > day bought by compressing two sights that happen to sit 25 minutes apart.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 420 — ⭐⭐⭐ `CASCATE DEL MULINO` COSTS THE FAMILY NOTHING, BECAUSE IT HAS NO OPENING HOUR
+
+Zac: *"best was bambole i think rome is rubbish isnt it… i want to do cascate de
+mulino just because of how its one of those things you have to see in the world. so
+on a non hidden holiday i think ill do that."*
+
+### ⭐ ON ROME — ANSWERED, NOT AGREED WITH
+
+⭐⭐ **His scale does not measure cities. It scores water you can get into and
+arrivals you earn, and Rome has neither, so it comes out BLANK rather than bad.**
+🔴 **That is a gap in the instrument, not a verdict on the place — and saying "yes
+Rome is rubbish" to be agreeable would have been the wrong answer.**
+
+> **466. A blank on the scale is not a low score.** ⭐ **The /20 has no column a city
+> can register on — the same hole that leaves gorges, caves and peaks unrankable
+> *(known hole 1)*. When he asks whether somewhere is bad, check whether the
+> instrument can see it at all.**
+
+### ⭐⭐⭐ AND THE PRACTICAL FINDING IS REAL
+
+**`Cascate del Mulino`, Manciano, Grosseto — ⚠️ TUSCANY, not Lazio, ~180 km and
+about 2 h 15 from Rome, FURTHER than Gaeta.**
+
+| | |
+|---|---|
+| ⭐⭐⭐ **FREE · NO TICKET OFFICE · OPEN 24 H A DAY, ALL YEAR** | **Confirmed by several guides** |
+| ⭐⭐ **~37 °C at the pools** | *(spring 37.5)* |
+| 🔴 **The problem** | ***"Spesso affollate e prive di comodità"*** |
+
+⭐⭐⭐ **The crowd is solvable and the fix is built in: a place with no gate and no
+opening hour is only crowded when you arrive with everyone else.** **05:00 from Rome
+· there 07:15 · two hours in 37 °C water on near-empty terraces · back 11:30.**
+
+> **467. No opening hour turns a full-day trip into a half-day one.** ⭐⭐⭐ **This is
+> the whole answer to his problem. `Bambole` needs daylight and costs the family a
+> compressed Monday; `Cascate del Mulino` is open at five in the morning and costs
+> them NOTHING.** 🔴 **Four passes looked for a day he could take. The answer was a
+> place with no door.**
+
+### ⭐⭐ AND APRIL IS THE ARGUMENT FOR DOING IT NOW
+
+🔴 **Lazio's sea in late April is 16 °C. Saturnia is 37 °C.** ⭐⭐⭐ **In April it is the
+only warm water in central Italy — 37 °C in cold morning air with steam off the
+travertine. In August it is 37 °C in 30 °C air and far less remarkable.**
+
+> **468. A thermal place is worth MORE in the month that makes every other water
+> worse.** ⭐ **Pass 415 treated 16 °C as the trip's weakness; it is precisely what
+> makes this one special.**
+
+⭐ **Not scored, on his own framing — *"a non hidden holiday"* — and it would score
+~8–10 if it were: a free car park beside it, on every list in Italy, a mill in the
+frame.** **Rule 79: a choice from him is a decision about where to go, not a claim
+about scores.** ⭐ **It goes in the itinerary as a fact, like `Grotta del Turco` and
+the cave walk at Niamembe.**
+
+⚠️ **To check: who drives at 05:00, and the parking — sources split between a free
+unguarded car park and €2.50/h from 08:00, and at 07:15 he beats the charge either
+way.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**

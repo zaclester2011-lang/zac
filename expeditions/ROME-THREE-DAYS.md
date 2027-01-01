@@ -1,3 +1,71 @@
+# ⭐⭐⭐ `CASCATE DEL MULINO` — AND IT FITS WITHOUT COSTING THE FAMILY A THING
+
+**You said it yourself: *"on a non hidden holiday."* ⭐ So this is not scored at you,
+and it would score badly if it were — a free car park beside it, on every list in
+Italy, and a mill building in the frame. None of that is the point.**
+
+## ⭐⭐⭐ THE ARGUMENT FOR DOING IT ON *THIS* TRIP
+
+| | |
+|---|---|
+| 🔴 **Lazio's sea in late April** | **16 °C** |
+| ⭐⭐⭐ **Saturnia** | ⭐⭐ **37 °C AT THE POOLS** *(the spring is 37.5)* |
+
+⭐⭐⭐ **In April it is the only warm water in central Italy.** **Every cove on your
+Lazio list is a plunge; this is the one you can sit in for two hours — in cold
+morning air, with steam coming off travertine terraces.** ⭐ **That argues for doing
+it NOW rather than saving it for a warm-weather trip, when it is 37 °C in 30 °C air
+and far less remarkable.**
+
+## ⭐⭐⭐ AND THE CROWD IS COMPLETELY SOLVABLE — THIS IS THE KEY FACT
+
+| | |
+|---|---|
+| 🔴 **The problem** | ***"Spesso affollate e prive di comodità"*** |
+| ⭐⭐⭐ **The solution, and it is built in** | **FREE · NO TICKET OFFICE · OPEN 24 HOURS A DAY, ALL YEAR** |
+
+⭐⭐ **Nobody queues at seven in the morning. A place with no gate and no opening hour
+is only crowded if you arrive when everyone else does.** ⭐ **One source already notes
+winter is quieter — the same logic applies to dawn.**
+
+## ⭐⭐⭐ WHICH MAKES IT A HALF DAY, NOT A FULL ONE — AND THAT CHANGES EVERYTHING
+
+| | |
+|---|---|
+| **05:00** | 🚗 **Leave Rome** |
+| ⭐ **~07:15** | **Saturnia** *(~180 km, about 2 h 15 — check your navigator)* |
+| ⭐⭐⭐ **07:15 – 09:15** | ⭐ **TWO HOURS IN 37 °C WATER, near-empty terraces, cold April air** |
+| **09:15 – 11:30** | 🚗 **Back to Rome** |
+| ⭐⭐ **11:30** | **You rejoin the family with the whole day still in front of them** |
+
+⭐⭐⭐ **THAT IS THE DIFFERENCE. `Bambole` needs daylight hours and a full day, so it
+costs the family their Monday. `Cascate del Mulino` is open at 05:00, so it costs
+them NOTHING.** 🔴 **You do not have to compress the Vatican. You do not have to ask
+anyone for anything.**
+
+## ⭐ SO THE HONEST CHOICE
+
+| | ⭐⭐ **`Bambole` 17** | ⭐⭐ **`Cascate del Mulino`** |
+|---|---|---|
+| **On your scale** | ⭐⭐ **17 — the real thing** | 🔴 **Would score ~8–10. Not the point** |
+| **Water in April** | 🔴 **16 °C plunge** | ⭐⭐⭐ **37 °C, sit in it** |
+| **Crowd** | ⭐ **Already quiet** | 🔴 **Busy — ⭐⭐ but free and 24/7, so fix it at dawn** |
+| **Drive each way** | **1 h 45** | **~2 h 15** |
+| 🔴 **What it costs the family** | 🔴 **A compressed Monday** | ⭐⭐⭐ **NOTHING** |
+
+⭐⭐ **Both are good answers and they are different questions. `Bambole` is the one
+that belongs in your catalogue. `Cascate del Mulino` is the one that fits this
+holiday.**
+
+⚠️ **Two things to check: who is driving at 05:00, and the parking — sources disagree
+between a free unguarded car park and €2.50/hour from 08:00 to 20:00.** ⭐ **At
+07:15 you are there before the charge starts either way.**
+
+⚠️ **And it is TUSCANY, not Lazio — Manciano, province of Grosseto. Further than
+Gaeta, not closer.**
+
+---
+
 # ⭐⭐ SUN 25 · MON 26 · TUE 27 — HOW YOU GET YOUR HIDDEN DAY
 
 **Your dates land exactly in the Chol HaMoed window, so the Synagogue works.**
