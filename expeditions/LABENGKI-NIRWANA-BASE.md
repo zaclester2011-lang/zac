@@ -1,4 +1,4 @@
-# ⭐⭐ LABENGKI NIRWANA AS THE BASE — SIX DAYS, ALL ELEVEN PLACES
+# ⭐⭐ LABENGKI NIRWANA AS THE BASE — SIX DAYS, TEN PLACES
 
 **Supersedes the Morowali-in plan. `SOMBORI-LABENGKI-SIX-DAYS.md` is kept as the
 fallback — it holds the Molore and Bungku research.**
@@ -10,7 +10,6 @@ Boat rides are not included. Swim and total times are our plan, not measurements
 | Place | Location | Walk from the boat, each way | Swim | Total |
 |---|---|---|---|---|
 | Mahumalalang 17 | Labengki | 2–20 min climb over sharp rock | ~1 h 20 | 2 h |
-| Goa Kolam Renang 15 | Labengki Kecil | ~5 min | 1 h | 1 h 15 |
 | Teluk Cinta 15 | Labengki, next bay to the resort | none | 1 h 30 | 1 h 30 |
 | Pulau Kayangan 18 | Sombori | none to swim; 5–10 min to the viewpoint | ~1 h 40 | 2 h 15 |
 | Gua Allo 17 | Sombori | step in from the boat at low tide | up to 2 h | 2 h |
@@ -31,7 +30,6 @@ figures.**
 | water | /20 | in the water | boat *(return)* | **DOOR TO DOOR** | per hour in | day | the approach |
 |---|---|---|---|---|---|---|---|
 | `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 2 | ⭐ 13 min from the village |
-| `Goa Kolam Renang` | 15 | **1 h 15** | 30 min | **1 h 45** | 24 min | 2 | Labengki Kecil — 15 min |
 | `Teluk Cinta` | 15 | **1 h 30** | 40 min | **2 h 10** | 27 min | 2 | 20 min ⚠️ *may be the same water as the lagoons* |
 | `Laguna Tobelo` | ⭐ **17.5** | **2 h 45** | 1 h 30 | **4 h 15** | 33 min | 4 | 45 min north |
 | ⭐ `Mauwang 7 Wonders` | ⭐ **17.5** | **3 h 30** | 2 h | **5 h 30** | 34 min | 5 | 1 h — karst islets off Labengki |
@@ -54,25 +52,20 @@ you fifteen minutes of hopping.**
 
 | day | 🚤 **BOAT** | 💧 **IN THE WATER** | ratio |
 |---|---|---|---|
-| **2 · the near waters** | ⭐ **1 h** | **4 h 45** | ⭐⭐⭐ **1 : 4.8** |
+| **2 · the near waters** | ⭐ **1 h** | **3 h 30** | ⭐⭐⭐ **1 : 3.5** |
 | ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | ⭐⭐ **6 H 15** | ⭐⭐ **1 : 2.3** |
 | **4 · Tobelo + Twin Lagoon** | **2 h** | **4 h 45** | ⭐⭐ **1 : 2.4** |
 | ⭐⭐ **5 · Mauwang + Pasir Panjang** | **2 h 10** | ⭐⭐ **6 H** | ⭐⭐ **1 : 2.8** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **7 H 55** | ⭐⭐⭐ **21 H 45** | ⭐⭐⭐ **1 : 2.75** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **7 H 55** | ⭐⭐⭐ **20 H 30** | ⭐⭐⭐ **1 : 2.6** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | ⭐ **21 H 45** | ⭐ **7 h 55 by boat** | ⭐⭐⭐ **1 : 2.75** |
+| ⭐⭐⭐ **Labengki + Sombori** | ⭐ **20 H 30** | ⭐ **7 h 55 by boat** | ⭐⭐⭐ **1 : 2.6** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
-⭐⭐⭐ **The Labengki phase gives you MORE time in the water than the whole Luwuk arm
-and does it with FOUR HOURS LESS transit — and five of its ELEVEN are 17+, against
-one 16 as Luwuk's best.** ⭐ **Removing `Pasir Merah` made the ratio BETTER, which is
-what cutting the worst row is supposed to do.** 🔴 **That is not an argument against Luwuk, which you
-chose for the waterfalls and the terrain. It is the reason this block is worth the
-Rp 20 m+ it costs.**
+**This block gives you the same time in the water as the Luwuk arm with four hours less transit, and five of its ten places are 17+.**
 
 ## ⚠️ THE CAVEAT, AND IT IS BIGGER THAN LUWUK'S
 
@@ -91,18 +84,17 @@ also still carries its duplicate flag: nothing proves it is a different water fr
 
 # 🔴 WHY THIS IS THE RIGHT BASE AND THE OLD PLAN HAD IT BACKWARDS
 
-**Read off the live CSV: ⭐⭐ SEVEN of the eleven places are LABENGKI. Four are
+**Read off the live CSV: ⭐⭐ SIX of the ten places are LABENGKI. Four are
 Sombori.** 🔴 *(`Pasir Merah` removed — worst travel ratio in the block, and its
 colour is contested inside the file itself.)*
 
-| LABENGKI — 7 | | SOMBORI — 4 | |
+| LABENGKI — 6 | | SOMBORI — 4 | |
 |---|---|---|---|
 | ⭐ **`Laguna Tobelo`** | **17.5** ⚠️ | ⭐⭐ **`Pulau Kayangan`** | **18** ⚠️ |
 | ⭐ **`Mauwang 7 Wonders`** | **17.5** ⚠️ | ⭐ **`Gua Allo`** | **17** |
 | ⭐ **`Laguna Mahumalalang`** | **17** | **`Air Kiri`** | **16.5** ⚠️ |
 | **`Pantai Pasir Panjang`** | **16.5** | **`Goa Berlian`** | **15.5** |
 | **`Twin Lagoon`** | **16** | | |
-| **`Goa Kolam Renang`** | **15** | | |
 | **`Teluk Cinta`** | **15** ⚠️ | | |
 
 ⭐⭐ **Three of the five at 17+ are Labengki** *(Tobelo, Mauwang, Mahumalalang)*.
@@ -161,11 +153,9 @@ to be the Tanasa departure, your morning starts at 07:45.**
 | **11:00 – 13:00** | **`LAGUNA MAHUMALALANG` 17** — inside its 10:00–13:00 colour window |
 | **13:00 – 13:15** | 🚤 **BOAT back** |
 | **13:15 – 14:00** | 🍱 **Lunch, check in** |
-| **14:00 – 14:15** | 🚤 **BOAT → Labengki Kecil** |
-| **14:15 – 15:30** | **`GOA KOLAM RENANG` 15** |
-| **15:30 – 15:45** | 🚤 **BOAT → Teluk Cinta** |
-| **15:45 – 17:15** | **`TELUK CINTA` 15** |
-| **17:15 – 17:30** | 🚤 **BOAT back** |
+| **14:00 – 14:15** | 🚤 **BOAT → Teluk Cinta** |
+| **14:15 – 15:45** | **`TELUK CINTA` 15** |
+| **15:45 – 16:00** | 🚤 **BOAT back** |
 
 Mahumalalang was at 15:00, outside the window recorded in passes 177 onward. It is
 also tidal. Teluk Cinta is the bay on the other side of Kimaboe hill from the
@@ -253,7 +243,7 @@ second one.**
 
 | | |
 |---|---|
-| ⭐⭐ **Eleven places** | **7 Labengki + 4 Sombori** 🔴 *`Pasir Merah` removed — worst ratio in the block and a contested colour* |
+| ⭐⭐ **Ten places** | **6 Labengki + 4 Sombori** *(`Pasir Merah` and the Swimming Pool Cave removed)* |
 | ⭐⭐ **Five at 17+** | **`Kayangan` 18 · `Tobelo` 17.5 · `Mauwang` 17.5 · `Gua Allo` 17 · `Mahumalalang` 17** |
 | ⭐ **Boat time** | **Two 1-hour crossings only — everything else is 15–45 min hops** |
 | ⭐⭐ **The 18** | **Reached at seven in the morning** |

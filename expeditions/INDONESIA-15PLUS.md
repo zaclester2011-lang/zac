@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**180 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2027-01-01.
+**179 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2027-01-01.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -20,8 +20,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **16.5** | 42 |
 | **16** | 34 |
 | **15.5** | 38 |
-| **15** | 32 |
-| **TOTAL** | **180** |
+| **15** | 31 |
+| **TOTAL** | **179** |
 
 ---
 
@@ -191,7 +191,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 32
+## 15 — 31
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
@@ -206,7 +206,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Air Terjun Tamasapi  —  *Mamuju*
 - Air Terjun Waeremat  —  *Buru, Maluku*  ⚠️ **flagged — see the pass that scored it**
 - Air Terjun Weekacura  —  *Wewewa Timur, Sumba Barat Daya*
-- Goa Kolam Renang  —  *Swimming Pool Cave, Labengki Kecil*
 - Gua Bidadari  —  *Gu, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Gua Kotaeono  —  *Desa Rahia, Gu, Buton Tengah*  ⚠️ **flagged — see the pass that scored it**
 - Jikumerasa tidal lake  —  *Buru, Maluku*
