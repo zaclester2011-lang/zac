@@ -1,5 +1,9 @@
 # THE TRIP — EVERY DAY AS CURRENTLY BUILT
 
+> **Zac has the first six days on paper** *("they r in my writing")*: Danau Biru Kolaka,
+> then Wawonii (Batu Belah, Tumburano), plus the Lohia day. They are planned; do not list
+> them as missing. Not confirmed: whether his notes also cover Raha → Kadena.
+
 ⭐ **Generated from the live day files, not from memory.** **Muna 5 · transit and
 crossing 1 · Peleng and Banggai Laut 3.**
 
