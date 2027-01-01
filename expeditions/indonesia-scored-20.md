@@ -29236,3 +29236,60 @@ unguarded car park and €2.50/h from 08:00, and at 07:15 he beats the charge ei
 way.**
 
 **Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**
+
+---
+
+## PASS 421 — 🔴 HE IS 15. EVERY LAZIO PLAN NEEDS A WILLING ADULT, AND I HAD NOT PRICED THAT.
+
+Zac: *"im 15 remeber."*
+
+🔴🔴 **Pass 420's dawn plan is wrong in the way that matters most: 05:00 from Rome
+needed someone to drive 4 h 30 starting at half four — and that someone is the person
+who paid for the holiday.** ⭐ **I called it *"costs the family nothing."* It is the
+LARGEST ask on the entire list.**
+
+> **469. Price the plan in what it asks of other people, not only in hours.** 🔴
+> **Four passes optimised his day against the clock and the family's sightseeing, and
+> none asked WHO DRIVES.** ⭐⭐ **A fifteen-year-old's hidden day is exactly as
+> available as the adult willing to take him, and on a trip he did not pay for that
+> is the binding constraint — not daylight, not opening hours, not the sea
+> temperature.**
+
+### 🔴 AND WITHOUT A CAR, SATURNIA IS NOT A DAY TRIP AT ALL
+
+**Train to Orbetello or Albinia then Tiemme buses.** 🔴🔴 **The source's own verdict:
+*"il treno ha senso solo con una notte in zona, perché il rischio di perdere l'ultimo
+autobus utile per rientrare è concreto."*** 🔴 **Connections *"non sono frequenti,
+soprattutto nei festivi"*; Rome2Rio gives 2 h 34 train+taxi at €90–130, or 3 h 42 by
+Tiburtina buses.** ⭐ **Only organised day trips with transport make it work carless.**
+
+### ⭐⭐⭐ THE REFRAME, AND IT IS BETTER THAN THE PLAN IT REPLACES
+
+🔴 **I pitched Saturnia as the day he slips away for. Wrong shape.** ⭐⭐⭐ **It is the
+ONE place on his Lazio list the FAMILY would actively want: free, 37 °C in a 16 °C
+month, famous, photogenic, and no hiking, no unmarked path, no cliff edges.**
+
+> **470. The place to ask for is the one they would enjoy too, not the one that
+> inconveniences them least.** ⭐⭐ **`Bambole` is something they would tolerate for
+> him; `Cascate del Mulino` is something they would all enjoy. Offer it as the day
+> out rather than request it as a favour.**
+
+### ⭐⭐ RANKED BY HOW EASY THEY ARE TO ASK FOR — AND THE ANSWER INVERTED
+
+| | | |
+|---|---|---|
+| ⭐⭐⭐ **`Cascate del Mulino`** | **Full day, 2 h 15 each way** | ⭐⭐⭐ **EASIEST — everyone wants to go** |
+| ⭐⭐ **`Lago di Martignano` ~14** | ⭐ **Half day, 40 MIN each way** | ⭐⭐ **Easy** |
+| 🔴 **`Bambole` 17** | **Full day, 1 h 45** | 🔴 **HARDEST — an unmarked cliff path nobody else wants** |
+
+🔴🔴 **AND `MARTIGNANO`'S WORST FEATURE IS WHAT MAKES IT POSSIBLE.** **I docked it for
+having a `stabilimento` — Build 2.** ⭐⭐⭐ **That lido is precisely why it works: the
+family has somewhere to sit while he walks round to a free beach with no road and no
+buildings in view. Forty minutes from Rome, so an afternoon, not a day.**
+
+> **471. A Build point that lowers the score can be the thing that makes the visit
+> happen.** 🔴 **The scale penalises somewhere selling you a sunbed; a fifteen-year-old
+> needing his family parked somewhere pleasant is served by exactly that.** ⭐ **The
+> score stays 14 — the number is right and the usefulness is separate.**
+
+**Indonesian index untouched: 188 rows · 180 at 15+ · Sulawesi 59 · 30 flagged.**

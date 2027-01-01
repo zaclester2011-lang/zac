@@ -1,3 +1,57 @@
+# 🔴 YOU ARE 15, SO EVERY PLAN HERE NEEDS A WILLING ADULT
+
+🔴🔴 **The 05:00 dawn plan below is WRONG and I am leaving it in so the reasoning is
+visible. It needed someone to drive 4 h 30 starting at half four — and that someone
+is your mum's boyfriend, who paid for the trip.** ⭐ **That is the largest ask on this
+whole list, not the smallest.**
+
+## 🔴 AND WITHOUT A CAR, SATURNIA IS NOT A DAY TRIP
+
+| | |
+|---|---|
+| **Train + bus** | **Regional train to Orbetello or Albinia, then Tiemme buses to Manciano and Saturnia** |
+| 🔴🔴 **The verdict from the source itself** | ***"Il treno ha senso solo con una notte in zona, perché il rischio di perdere l'ultimo autobus utile per rientrare è concreto"*** — **only worth it if you sleep nearby** |
+| 🔴 **Connections** | ***"Non sono frequenti, soprattutto nei festivi"*** |
+| 🔴 **Rome2Rio** | **2 h 34 by train + taxi at €90–130, or 3 h 42 via Tiburtina buses** |
+| ⭐ **The one alternative** | ***"Escursioni organizzate con trasporto da Roma"*** — organised day trips exist |
+
+## ⭐⭐⭐ SO HERE IS THE REFRAME, AND IT IS BETTER THAN MY PLAN
+
+🔴 **I pitched Saturnia as the day you slip away for. Wrong shape.** ⭐⭐⭐ **It is the
+one place on your entire Lazio list that THE FAMILY WOULD ACTUALLY WANT TO GO TO.**
+
+| | |
+|---|---|
+| ⭐ **Free** | **No ticket, no booking** |
+| ⭐⭐ **37 °C in a 16 °C month** | **Genuinely lovely for adults, not an endurance test** |
+| ⭐ **Famous and photogenic** | **A proper Italian thing, the sort of place people are glad they were taken to** |
+| ⭐⭐ **No hiking, no unmarked path, no cliff edges** | **The exact opposite of `Bambole`** |
+
+⭐⭐⭐ **`Bambole` is something they would tolerate for you. `Cascate del Mulino` is
+something you would all enjoy. So do not ask for it as a favour — offer it as the day
+out.** 🔴 **A weekday in late April is also far quieter than a summer weekend, so the
+crowd is manageable even without the dawn trick.**
+
+## ⭐⭐ THE THREE OPTIONS, RANKED BY HOW EASY THEY ARE TO ASK FOR
+
+| | | |
+|---|---|---|
+| ⭐⭐⭐ **1 · `Cascate del Mulino`** | **Full day, ~2 h 15 each way** | ⭐⭐⭐ **EASIEST ASK — everyone wants to go** |
+| ⭐⭐ **2 · `Lago di Martignano` ~14** | ⭐ **Half day, 40 MIN each way** | ⭐⭐ **Easy — and see below** |
+| 🔴 **3 · `Bambole` 17** | **Full day, 1 h 45 each way** | 🔴 **HARDEST — an unmarked cliff path nobody else wants to walk** |
+
+### ⭐⭐⭐ AND `MARTIGNANO`'S WORST FEATURE IS WHAT MAKES IT POSSIBLE
+
+🔴 **I docked it for having a `stabilimento` — Build 2.** ⭐⭐⭐ **That lido is exactly
+why it works: THE FAMILY HAS SOMEWHERE TO SIT while you walk round to a free beach
+with no road and no buildings in view.** ⭐ **Forty minutes from Rome, so it is an
+afternoon, not a day — it costs nobody a sight.**
+
+⭐⭐ **It is a 14, not a 17. But it is the only one of the three you can realistically
+get to, on a trip that is not yours, without asking anyone for very much at all.**
+
+---
+
 # ⭐⭐⭐ `CASCATE DEL MULINO` — AND IT FITS WITHOUT COSTING THE FAMILY A THING
 
 **You said it yourself: *"on a non hidden holiday."* ⭐ So this is not scored at you,
