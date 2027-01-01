@@ -29414,3 +29414,16 @@ Zac: *"i wanted goa berlian arrange the day so it fits and i want to get back at
 `Kayangan` 2 h 30, `Goa Berlian` 1 h, `Gua Allo` 1 h 15, `Air Kiri` 1 h 55. The 17:40 return lands on sunset (17:43 on 30 September); the 07:15 start that fixes it is offered, not applied.
 
 187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.
+
+
+---
+
+## PASS 428 — SOMBORI TIMES CHECKED AGAINST TOUR TIMETABLES · `KAYANGAN` SWIM EVIDENCE IS THIN
+
+Zac asked whether each stop has enough time, especially for swimming. Three tour timetables give each stop about an hour including the hop; the plan gives `Kayangan` 2 h 30, `Goa Berlian` 1 h, `Gua Allo` 1 h 15, `Air Kiri` 1 h 55. Time is not the problem.
+
+**The swimming is.** Every tour page uses Kayangan as a climb to two viewpoints and none mentions swimming. The 18 passes its water gate on one Indonesian page ("perairan dangkal yang aman untuk berenang"). `Air Kiri` is the only Sombori stop described as a swim by several sources. No score moved; Kayangan is already flagged, and this is now part of why.
+
+Tours also leave Sombori by 14:00-16:00. The plan leaves at 16:40.
+
+187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.

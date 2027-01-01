@@ -181,6 +181,15 @@ resort, so it is the natural last stop.
 Zac's choice: `Goa Berlian` stays, and the day ends at 17:40. It goes near midday
 because the walls sparkle when sun comes through the hole in the roof.
 
+**Checked against three tour timetables (Asik Travel 3D2N and 5D4N, Tripacker).** They
+give every Sombori stop about an hour, boat hop included, so this day has more time at
+Kayangan, Gua Allo and Air Kiri and the same at Goa Berlian.
+
+⚠️ **Air Kiri is the only stop the tours describe as a swim.** They treat Kayangan as a
+steep climb over sharp limestone to two viewpoints; swimming there rests on one
+Indonesian page. Gua Allo's pool was too dark to use for a 2019 visitor. So if the water
+at Kayangan is poor, leave by 10:15 and give the hour to Air Kiri.
+
 🔴 **17:40 is sunset** (17:43 on 30 September), so the whole return is the last hour of
 light, at the roughest time of day. Starting at 07:15 gives the same day, back at 17:10.
 Gua Allo needs low water to step in, so its slot moves with the tide. Days 3, 4 and 5
