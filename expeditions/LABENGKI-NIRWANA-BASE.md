@@ -3,6 +3,24 @@
 **Supersedes the Morowali-in plan. `SOMBORI-LABENGKI-SIX-DAYS.md` is kept as the
 fallback — it holds the Molore and Bungku research.**
 
+## PLACE, LOCATION, WALK, SWIM — LABENGKI AND SOMBORI
+
+Boat rides are not included. Swim and total times are our plan, not measurements.
+
+| Place | Location | Walk from the boat, each way | Swim | Total |
+|---|---|---|---|---|
+| Mahumalalang 17 | Labengki | 2–20 min climb over sharp rock | ~1 h 20 | 2 h |
+| Goa Kolam Renang 15 | Labengki Kecil | ~5 min | 1 h | 1 h 15 |
+| Teluk Cinta 15 | Labengki, next bay to the resort | none | 1 h 30 | 1 h 30 |
+| Pulau Kayangan 18 | Sombori | none to swim; 5–10 min to the viewpoint | ~1 h 40 | 2 h 15 |
+| Gua Allo 17 | Sombori | step in from the boat at low tide | up to 2 h | 2 h |
+| Air Kiri 16.5 | Sombori | none | 1 h | 1 h |
+| Goa Berlian 15.5 ⚠️ | Sombori | steep rocky climb, time unknown | no water described | 1 h |
+| Laguna Tobelo 17.5 ⚠️ | Labengki | wade through a cave at low tide | ~2 h | 2 h 45 |
+| Twin Lagoon 16 | Labengki | unknown | up to 2 h | 2 h |
+| Mauwang 17.5 ⚠️ | off Labengki | none, by raft | not confirmed | 3 h 30 |
+| Pantai Pasir Panjang 16.5 | Labengki Besar | none | up to 2 h 30 | 2 h 30 |
+
 ## ⏱ WHAT EACH WATER COSTS — TIME IN IT, AND TIME TO REACH IT
 
 **Round trip BY BOAT from `Labengki Nirwana`, as if that water were the only thing

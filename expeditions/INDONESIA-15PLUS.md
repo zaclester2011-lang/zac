@@ -166,7 +166,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Danau Rana  —  *Buru, Maluku*
 - Danau Tebing Makariki  —  *Seram, Maluku*
 - Friwen Wall  —  *Raja Ampat*
-- Goa Berlian  —  *Sombori, Central Sulawesi*
+- Goa Berlian  —  *Sombori, Central Sulawesi*  ⚠️ **flagged — see the pass that scored it**
 - Laguna Gayau  —  *Teluk Kiluan, Tanggamus, Lampung*
 - Mursala  —  *Tapanuli Tengah, N Sumatra*
 - Pantai Abadi  —  *Boltim, N Sulawesi*

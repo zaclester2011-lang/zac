@@ -123,7 +123,7 @@ score,place,region,group,discovery,colour,flagged,blocked
 15.5,Danau Rana,"Buru, Maluku",Maluku,,,,
 15.5,Danau Tebing Makariki,"Seram, Maluku",Maluku,,,,
 15.5,Friwen Wall,Raja Ampat,Papua,,,,
-15.5,Goa Berlian,"Sombori, Central Sulawesi",Sulawesi,,,,
+15.5,Goa Berlian,"Sombori, Central Sulawesi",Sulawesi,,,FLAG,
 15.5,Laguna Gayau,"Teluk Kiluan, Tanggamus, Lampung",Sumatra,,,,
 15.5,Mursala,"Tapanuli Tengah, N Sumatra",Sumatra,,,,
 15.5,Pantai Abadi,"Boltim, N Sulawesi",Sulawesi,,,,
