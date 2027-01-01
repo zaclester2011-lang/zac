@@ -129,6 +129,13 @@ to be the Tanasa departure, your morning starts at 07:45.**
 
 ---
 
+> **DATES, if the September plan still stands.** `SULAWESI-THE-DAYS.md` lands in Kolaka on
+> Sat 18 Sep 2027. Kolaka (2 days), Wawonii (3) and the Kendari night (1) plus the ten built
+> days from Lohia to Luwuk make 16, which matches Zac's own "first Luwuk day is 17". That
+> puts the days below on **Sat 9 – Thu 14 October**: lagoons Sun 10, Sombori Mon 11,
+> Tobelo Tue 12, Mauwang Wed 13. The moon is full on Fri 15 October, so the spring tides build
+> towards the end of the stay: **swap Days 4 and 5 and do Tobelo on Wed 13.**
+
 # ⭐ DAY 1 — LUWUK → KENDARI · 13:00 → 18:15
 
 | | |
