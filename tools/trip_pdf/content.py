@@ -28,7 +28,7 @@ W = {
  'Moko Permandian': (13.5,'The easy one, with the road and the car park.'),
  'Moko Morete': (16,'The best of the six.'),
  'Moko Panjang': (15.5,'The long one. An 833 m walk from Morete.'),
- 'Moko 5': (None,'Zac found this one on the map.'),
+ 'Moko 5': (None,''),
  'Pantai Morano': (None,'A beach to finish on, 241 m from Moko 5.'),
  'Gua Bidadari': (15,'A small, cold, clear blue pool about 2 m deep at the back of a cave.'),
  'Gua Laumehe': (None,'A lit cave walk with rock art and a salty pool at the end. Probably just to look at, not to swim in.'),
