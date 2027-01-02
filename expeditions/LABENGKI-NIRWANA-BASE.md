@@ -16,7 +16,7 @@ Boat rides are not included. Swim and total times are our plan, not measurements
 | Gua Allo 17 | Sombori | step in from the boat at low tide | up to 1 h 15 | 1 h 15 |
 | Air Kiri 16.5 | Sombori | none | 1 h 55 | 1 h 55 |
 | Laguna Tobelo 17.5 ⚠️ ("Hearth lagoon" on Google Maps) | Labengki, 4.9 km by sea from the resort | 10–30 m cave at low tide | snorkelling confirmed | as long as the tide allows |
-| Twin Lagoon 16 | Labengki | unknown | up to 2 h | 2 h |
+| Twin Lagoon 16 | Labengki | outside: none · inside: 1–2 min climb over sharp rock | ~2 h 35 over both | 2 h 55 |
 | Mauwang 17.5 ⚠️ | off Labengki, near the resort | none | snorkelling confirmed | 2 h 45 |
 | Pantai Pasir Panjang 16.5 | Labengki Besar | none | ~3 h | 3 h 30 with lunch |
 
@@ -199,11 +199,26 @@ dived there, so the water gate is answered. Colour is still unproven.
 | **11:35 – 13:30** | **`LAGUNA MAHUMALALANG` 17** — short climb over sharp rock; colour is best until 13:00 |
 | **13:30 – 14:00** | 🍱 **Lunch on the boat** |
 | **14:00 – 14:15** | 🚤 **BOAT → Twin Lagoon** |
-| **14:15 – 17:10** | **`TWIN LAGOON` 16** — 1–2 min climb over sharp rock |
+| **14:15 – 14:25** | 🥾 **CLIMB OVER THE ROCK WALL** — the boat ties up against it; low, 1–2 min, very sharp |
+| **14:25 – 16:00** | **`TWIN LAGOON` 16, the INSIDE lagoon** — small sandy beach, green enclosed water |
+| **16:00 – 16:10** | 🥾 **CLIMB BACK OVER to the boat** |
+| **16:10 – 17:10** | **`TWIN LAGOON`, the OUTSIDE lagoon** — snorkel straight off the boat over coral |
 | **17:10 – 17:20** | 🚤 **BOAT back** *(2.9 km)* |
 
 🔴 **The cave is the only way out as well as in, and it closes as the tide rises.** Torch each,
 helmets, water shoes, life vests, and an adult. The boatman decides.
+
+**Twin Lagoon, how both halves work.** The outside one is a narrow inlet open to the sea, so
+the boat drives in and you get in off the side. The inside one (about 140 × 60 m, −3.5037,
+122.4469) is closed off by a ridge of black limestone. MyTrip (2017, as *Laguna Toros Kampali,
+Danau Kembar*): not high, 1–2 minutes of climbing over sharp rock. The World Travel Guy's
+drone photograph shows the boat moored on the ridge. Inside first, because hills shade it
+early and the beach shrinks as the tide rises to high water at 16:59.
+
+⚠️ **Possible easier way, from the satellite image only:** at the beach end (−3.5041, 122.4474)
+a thin line, perhaps an old wall, is all that separates the inside lagoon from a shallow bay to
+the south-east. Ask the boatman to land there. No source describes it. No source mentions
+swimming in the inside lagoon either, so ask that too.
 
 **If the cave is unsafe that day:** do the other two lagoons, and try Tobelo again on the
 spare day, Thu 7 October, low tide 11:32 (0.13 m, higher than Tuesday but inside the window).

@@ -29549,3 +29549,17 @@ Zac: *"ok add it and defo include on the day the going through the cave."* `Lagu
 > **481. Put the holidays on the calendar before the boats.** The file filters countries for being Jewish-friendly and never checked its own dates.
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 438 — HOW YOU GET INTO BOTH HALVES OF `TWIN LAGOON`
+
+Zac: *"how to get into both lagoons in twin lagoon."* An earlier pass recorded that no source says. One does: MyTrip (2017) lists it as *Laguna Toros Kampali (Danau Kembar)*, *"paling cuma 1-2 menit memanjat"*, over sharp black-grey rock. The second "lagoon" is the sea inlet beside it.
+
+- **Outside:** open inlet, straight off the boat, coral below. **Inside:** over a low limestone ridge, sandy beach at one end. Drone photograph and satellite image agree, at −3.5037, 122.4469.
+- **Written into Tue 5 October** as four steps, inside first for the light.
+- ⚠️ A thin line by the beach may be an easier way in. Satellite reading only. No source mentions swimming inside, so that goes to the boatman.
+- **16 unchanged.**
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
