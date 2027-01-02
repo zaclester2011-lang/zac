@@ -29493,3 +29493,16 @@ Zac's screenshot put a Google Maps pin, *Hearth lagoon*, on the south coast of L
 The transit day is its own day, so the block is seven days and five resort nights, home on Fri 15 October 2027 if the September dates hold. Swapping Tobelo and Sombori was offered because Tue 12 is three days before the full moon; he kept his order. The lagoon day carries a second chance for Tobelo, 10-15 minutes away.
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 434 — THE LABENGKI BOAT TIMES, MEASURED
+
+Zac: *"r the boat time lengths correct."* Mostly, once measured. Satellite imagery places the resort on the south-east tip of Labengki Besar (about −3.486, 122.4645), with Pulau Mauang 200-300 m in front of it, so the 15 minutes to `Mauwang` becomes 5. `Twin Lagoon` to the resort is 2.9 km, 10 minutes. `Tobelo` is 4.9 km by sea from the resort, not 1.3: pass 432 measured from a Teluk Cinta pin that is in the wrong bay. Its 10-15 minutes stands. Sombori at an hour holds for a speedboat (26 km) and not for a wooden boat. Tanasa to the resort in 65 minutes needs a fast boat.
+
+Unconfirmed: the positions of `Laguna Mahumalalang` and `Pantai Pasir Panjang`.
+
+> **479. Find the hotel on the satellite image before measuring from it.** One misplaced pin moved the whole base to the wrong side of the island.
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.

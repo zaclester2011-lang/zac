@@ -15,7 +15,7 @@ Boat rides are not included. Swim and total times are our plan, not measurements
 | Goa Berlian 15.5 ⚠️ | Sombori | steep rocky climb, time unknown | none described | 1 h |
 | Gua Allo 17 | Sombori | step in from the boat at low tide | up to 1 h 15 | 1 h 15 |
 | Air Kiri 16.5 | Sombori | none | 1 h 55 | 1 h 55 |
-| Laguna Tobelo 17.5 ⚠️ ("Hearth lagoon" on Google Maps) | Labengki, 1.3 km from Teluk Cinta | 10–30 m cave at low tide | snorkelling confirmed | as long as the tide allows |
+| Laguna Tobelo 17.5 ⚠️ ("Hearth lagoon" on Google Maps) | Labengki, 4.9 km by sea from the resort | 10–30 m cave at low tide | snorkelling confirmed | as long as the tide allows |
 | Twin Lagoon 16 | Labengki | unknown | up to 2 h | 2 h |
 | Mauwang 17.5 ⚠️ | off Labengki, near the resort | none | snorkelling confirmed | 2 h 45 |
 | Pantai Pasir Panjang 16.5 | Labengki Besar | none | ~3 h | 3 h 30 with lunch |
@@ -31,7 +31,7 @@ figures.**
 |---|---|---|---|---|---|---|---|
 | `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 5 | ⭐ 13 min from the village |
 | `Teluk Cinta` | 12.5 | **1 h** | none | **1 h** | 0 | 2 | on foot from the resort |
-| `Laguna Tobelo` | ⭐ **17.5** | **up to 1 h 45** | ~30 min | **2 h 15** | 17 min | 4 | ~10–15 min: 1.3 km from Teluk Cinta |
+| `Laguna Tobelo` | ⭐ **17.5** | **up to 1 h 45** | ~30 min | **2 h 15** | 17 min | 4 | ~10–15 min: 4.9 km round the south tip |
 | `Mauwang 7 Wonders` | **17.5** | **2 h 45** | ~30 min | **3 h 15** | 11 min | 3 | short hop; the resort runs it as an afternoon snorkel |
 | ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 6 | THE 1-HOUR SOMBORI CROSSING |
 | `Pantai Pasir Panjang` | 16.5 | **3 h** | ~50 min | **3 h 50** | 17 min | 3 | ~25 min, estimate |
@@ -168,8 +168,8 @@ The transit day, kept easy.
 | | |
 |---|---|
 | **09:00 – 10:00** | 🥾 **CLIMB `PUNCAK KIMABOE`** — see Mauwang from above ⚠️ **stone steps or ropes, sources disagree** |
-| **10:00 – 10:15** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **estimate, but it is close** |
-| **10:15 – 13:00** | **`MAUWANG 7 WONDERS` 17.5** — islets and snorkelling |
+| **10:00 – 10:05** | 🚤 **BOAT → `Mauwang 7 Wonders`** *(the main island is 200–300 m from the resort)* |
+| **10:05 – 13:00** | **`MAUWANG 7 WONDERS` 17.5** — islets and snorkelling |
 | **13:00 – 13:25** | 🚤 **BOAT → Pasir Panjang** ⚠️ **estimate** |
 | **13:25 – 16:55** | **`PANTAI PASIR PANJANG` 16.5** — lunch, then about 3 h in the water |
 | **16:55 – 17:20** | 🚤 **BOAT back** |
@@ -185,7 +185,7 @@ dived there, so the water gate is answered. Colour is still unproven.
 
 | | |
 |---|---|
-| **1 h 15 before low tide** | 🚤 **BOAT → Tobelo** *(~10–15 min, it is 1.3 km from Teluk Cinta)* |
+| **1 h 15 before low tide** | 🚤 **BOAT → Tobelo** *(~10–15 min, 4.9 km round the south tip)* |
 | **1 h before low tide** | 🥾 **Through the cave** — 10–30 m long, as low as 1 m, narrow, dim, some current |
 | **Until about 45 min after low tide** | **`LAGUNA TOBELO` 17.5** — snorkel; turquoise, coral on the bottom |
 | 🔴 **When the boatman says** | 🥾 **OUT through the cave, before the water rises** |
@@ -219,8 +219,8 @@ proven: nobody publishes Tobelo's coordinates.
 | **11:20 – 13:40** | **`LAGUNA MAHUMALALANG` 17** — colour is best until 13:00 |
 | **13:40 – 14:10** | 🍱 **Lunch on the boat** |
 | **14:10 – 14:25** | 🚤 **BOAT → Twin Lagoon** |
-| **14:25 – 17:00** | **`TWIN LAGOON` 16** — 1–2 min climb over sharp rock |
-| **17:00 – 17:20** | 🚤 **BOAT back** ⚠️ **estimate** |
+| **14:25 – 17:10** | **`TWIN LAGOON` 16** — 1–2 min climb over sharp rock |
+| **17:10 – 17:20** | 🚤 **BOAT back** *(2.9 km)* |
 
 Also the second chance for Tobelo if its cave was shut on Day 4.
 
@@ -283,6 +283,29 @@ second one.**
 | ⭐⭐ **The 18** | **Two and a half hours there, from 08:45** |
 
 ---
+
+# BOAT TIMES, MEASURED 2 JANUARY 2027
+
+Distances from satellite imagery and OpenStreetMap. Local hops at 22 km/h, which reproduces
+detik's "20 minutes" from Labengki Kecil to Tobelo; long crossings at 35–43 km/h.
+
+| Trip | Distance | Checked | In the plan |
+|---|---|---|---|
+| Tanasa → resort | ~47 km | 65 min needs 43 km/h; 80 min at 35 km/h | 65 min, **could be 15 min longer** |
+| Resort → Mauwang | 0.2–0.3 km | under 5 min | 5 min |
+| Mauwang → Pasir Panjang | ~9.5 km if it is the long north-east beach | ~25 min | 25 min ⚠️ |
+| Resort → Tobelo | 4.9 km | 10–15 min | 10–15 min |
+| Resort → Mahumalalang | position not confirmed | 10 and 20 min in two sources | 20 min |
+| Mahumalalang → Twin Lagoon | position not confirmed | 15 min, one source | 15 min ⚠️ |
+| Twin Lagoon → resort | 2.9 km | ~10 min | 10 min |
+| Resort → Kayangan, Sombori | ~26 km | 45 min fast, 70 min slow, ~2 h wooden | 1 h |
+| Hops inside Sombori | Kayangan to Sombori island 3.3 km | ~10 min | 15 min |
+
+**Where the resort is:** buildings and an over-water boardwalk show at about −3.486, 122.4645,
+on the south-EAST tip, round a turquoise lagoon that fits every description of Teluk Cinta.
+Pulau Mauang (−3.4894, 122.4638 on OSM) is straight in front. The "Teluk Cinta Labengki" pin in
+Zac's screenshot is a different bay on the south-west side with floating fish pens and no
+resort, so the pin looks misplaced.
 
 # THE RESORT'S OWN DETAILS (labengki.co.id, labengki.com, read 2 January 2027)
 
