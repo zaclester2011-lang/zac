@@ -316,16 +316,25 @@ Otherwise an easy one, all next to the resort:
 
 ---
 
-# ⭐ DAY 7 — LABENGKI → KENDARI → HOME
+# ⭐ DAY 7 — LABENGKI → KENDARI → JAKARTA · 13:00 → 19:00
+
+**Fri 8 October 2027. Zac's times: 13:00 boat, 17:20 flight.**
 
 | | |
 |---|---|
-| **08:00 – 09:05** | 🚤 **LABENGKI NIRWANA → `Pelabuhan Tanasa`** |
-| **09:05 – 09:45** | 🚗 **Tanasa → `KDI`** |
-| ⭐ **09:45** | **KENDARI.** ⭐ **Out via Makassar — and AirAsia also runs twice daily** |
+| **08:00 – 13:00** | **Free morning** — last swim, check out, lunch |
+| **13:00 – 14:20** | 🚤 **PRIVATE SPEEDBOAT → `Pelabuhan Tanasa`** *(65–80 min)* |
+| **14:20 – 15:10** | 🚗 **Tanasa → `KDI`** *(42.5 km, 41 min with no traffic)* |
+| **15:10 – 17:20** | ⏳ **Airport** — about 2 h in hand |
+| **17:20 – 19:00** | ✈ **`IU259` Super Air Jet, Kendari → Jakarta direct** *(19:00 is Jakarta time; flight 2 h 40)* |
 
-⚠️ **Take an AFTERNOON flight. The boat leg is weather-dependent and there is no
-second one.**
+🔴 **It has to be the private speedboat.** The resort's normal boat also leaves at 13:00, but it
+reaches Kendari Beach at 15:30, and the airport is another 30 km: about 16:15 with check-in
+closing around 16:35–16:50. One late boat loses the flight.
+
+⚠️ The afternoon sea is rougher. If Thursday's forecast is bad, leave at 08:00 instead.
+⚠️ `IU259` is from aggregator listings (Wego), not the airline. October 2027 is not on sale yet.
+Bags will almost certainly not be checked through to London, so leave at least four hours in Jakarta.
 
 ---
 

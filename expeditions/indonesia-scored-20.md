@@ -29584,3 +29584,10 @@ Zac: finish 17:50, the extra half hour to Kayangan, the viewpoints in the day, *
 ## PASS 440 — KAYANGAN IN ZAC'S ORDER
 
 Viewpoint 1, long swim, viewpoint 2, short swim. Same three hours, same 07:15 to 17:50. No score or row changed.
+
+
+---
+
+## PASS 441 — LEAVING LABENGKI AT 13:00 FOR THE 17:20 TO JAKARTA
+
+Zac's times. `IU259` Super Air Jet, Kendari 17:20 to Jakarta 19:00, direct (Wego listing, to be confirmed with the airline). The private speedboat to Tanasa reaches the airport about 15:10; the resort's own 13:00 boat would reach it about 16:15, which is too close. No score or row changed.
