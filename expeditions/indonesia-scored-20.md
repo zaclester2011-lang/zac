@@ -29534,3 +29534,18 @@ Zac asked whether `Laguna Tobelo` earns a full day, and for a picture. Five phot
 - **A free photograph was not re-checked.** Commons and Openverse both refused the search as rate-limited. Pass 154 found none on Commons.
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 437 — THREE LAGOONS IN ONE DAY, AND THE TRIP STARTS A WEEK EARLIER
+
+Zac: *"ok add it and defo include on the day the going through the cave."* `Laguna Tobelo`, `Laguna Mahumalalang` and `Twin Lagoon` share Tue 5 October, with the cave written in as its own step both ways. Sombori moves to Wed 6 and Thu 7 becomes its weather spare.
+
+- **`Gua Allo` and `Goa Berlian` swapped** inside the Sombori day: low tide is 10:51 on the 6th and Gua Allo is stepped into at low water.
+- **The whole trip moves to Sat 11 September in Kolaka**, home Fri 8 October. 🔴 Lohia, Batu Belah and Paisu Batango have not been re-checked against the tide on the new dates.
+- **Rosh Hashanah 5788 is Sat 2 and Sun 3 October 2027; Yom Kippur is Mon 11 October.** The old dates put Yom Kippur on the Mauwang day and no pass had noticed.
+
+> **481. Put the holidays on the calendar before the boats.** The file filters countries for being Jewish-friendly and never checked its own dates.
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.

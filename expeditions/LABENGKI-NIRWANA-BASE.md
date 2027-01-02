@@ -29,16 +29,16 @@ figures.**
 
 | water | /20 | in the water | boat *(return)* | **DOOR TO DOOR** | per hour in | day | the approach |
 |---|---|---|---|---|---|---|---|
-| `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 5 | ⭐ 13 min from the village |
+| `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 4 | ⭐ 13 min from the village |
 | `Teluk Cinta` | 12.5 | **1 h** | none | **1 h** | 0 | 2 | on foot from the resort |
 | `Laguna Tobelo` | ⭐ **17.5** | **up to 1 h 45** | ~30 min | **2 h 15** | 17 min | 4 | ~10–15 min: 4.9 km round the south tip |
 | `Mauwang 7 Wonders` | **17.5** | **2 h 45** | ~30 min | **3 h 15** | 11 min | 3 | short hop; the resort runs it as an afternoon snorkel |
-| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 6 | THE 1-HOUR SOMBORI CROSSING |
+| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 5 | THE 1-HOUR SOMBORI CROSSING |
 | `Pantai Pasir Panjang` | 16.5 | **3 h** | ~50 min | **3 h 50** | 17 min | 3 | ~25 min, estimate |
-| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 5 | ⚠️ 1 h 15 — ~15 min from Mahumalalang |
-| `Air Kiri` | 16.5 | **1 h 55** | 3 h | **4 h 55** | 1 h 34 | 6 | 1 h + 30 min of hops |
-| `Gua Allo` | **17** | **1 h 15** | 2 h 30 | **3 h 45** | 2 h | 6 | 1 h + 15 min hop |
-| `Goa Berlian` ⚠️ | 15.5 | **1 h, a cave visit** | 2 h 30 | **3 h 30** | — | 6 | no water described |
+| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 4 | ⚠️ 1 h 15 — ~15 min from Mahumalalang |
+| `Air Kiri` | 16.5 | **1 h 55** | 3 h | **4 h 55** | 1 h 34 | 5 | 1 h + 30 min of hops |
+| `Gua Allo` | **17** | **1 h 15** | 2 h 30 | **3 h 45** | 2 h | 5 | 1 h + 15 min hop |
+| `Goa Berlian` ⚠️ | 15.5 | **1 h, a cave visit** | 2 h 30 | **3 h 30** | — | 5 | no water described |
 
 ## ⭐⭐⭐ THIS BLOCK BEHAVES NOTHING LIKE LUWUK, AND THE REASON IS CLUSTERING
 
@@ -53,17 +53,17 @@ you fifteen minutes of hopping.**
 | day | 🚤 **BOAT** | 💧 **IN THE WATER** | ratio |
 |---|---|---|---|
 | **2 · transit + Teluk Cinta** | *transfer* | **up to 3 h** | — |
-| **5 · Mahumalalang + Twin Lagoon** | **55 min** | **4 h** | **1 : 4.4** |
-| **6 · Sombori, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
-| **4 · Tobelo** | **30 min** | **1 h 45** | **1 : 3.5** |
+| **4 · Tobelo + Mahumalalang + Twin Lagoon** | **1 h 10** | **6 h 10** | **1 : 5.3** |
+| **5 · Sombori, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
+| **6 · spare day** | *none* | *not counted* | — |
 | **3 · Mauwang + Pasir Panjang** | **1 h** | **5 h 45** | **1 : 5.8** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **5 H 10** | **20 H 10** | **1 : 3.9** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **4 H 55** | **20 H 35** | **1 : 4.2** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | **20 H 10** | **5 h 10 by boat** | **1 : 3.9** |
+| ⭐⭐⭐ **Labengki + Sombori** | **20 H 35** | **4 h 55 by boat** | **1 : 4.2** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
 **This block gives you about the same time in the water as the Luwuk arm with six hours less transit, and five of its ten places are 17+.**
@@ -130,12 +130,14 @@ to be the Tanasa departure, your morning starts at 07:45.**
 
 ---
 
-> **DATES, if the September plan still stands** (Kolaka on Sat 18 Sep 2027): Sat 9 Oct fly to
-> Kendari · Sun 10 transit and Teluk Cinta · Mon 11 Mauwang · Tue 12 Tobelo · Wed 13 lagoons ·
-> Thu 14 Sombori · **Fri 15 October home**. Five nights at the resort. Zac's order: Sombori
-> and Tobelo were offered the other way round for the tide (full moon Fri 15), and he kept this.
+> **DATES — the whole trip starts one week earlier** (Kolaka on Sat 11 Sep 2027, leaving London
+> Thu 9 Sep): Sat 2 Oct fly to Kendari · Sun 3 transit and Teluk Cinta · Mon 4 Mauwang · Tue 5
+> the three lagoons · Wed 6 Sombori · Thu 7 spare · **Fri 8 October home**. Five nights at the
+> resort. Moved so that Tobelo's cave is open.
 >
-> 🔴 **These dates miss Tobelo's tide.** See Day 4: moving the whole trip one week earlier or later fixes it.
+> **Jewish holidays:** Rosh Hashanah is Sat 2 and Sun 3 October (from Friday evening), so it
+> falls on the flight to Kendari and the boat to the resort. Yom Kippur is Mon 11 October,
+> after the new dates and in the middle of the old ones.
 
 # ⭐ DAY 1 — LUWUK → KENDARI · 13:00 → 18:15
 
@@ -183,23 +185,28 @@ dived there, so the water gate is answered. Colour is still unproven.
 
 ---
 
-# ⭐⭐ DAY 4 — `TOBELO` 17.5, "HEARTH LAGOON" · 09:00 → 17:20
+# ⭐⭐⭐ DAY 4 — THE THREE LAGOONS, IN THROUGH TOBELO'S CAVE · 09:00 → 17:20
 
-**Written for Tue 5 October 2027, low tide 10:13** — the date this day falls on if the whole
-trip starts one week earlier.
+**Tue 5 October 2027, low tide 10:13.**
 
 | | |
 |---|---|
-| **09:00 – 09:15** | 🚤 **BOAT → Tobelo** |
-| **09:15 – 09:30** | 🥾 **IN through the cave** — 10–30 m, as low as 1 m, narrow, dim, some current |
+| **09:00 – 09:15** | 🚤 **BOAT → Tobelo's cave.** Helmets, torches and water shoes on |
+| **09:15 – 09:30** | 🥾 **IN THROUGH THE CAVE** — wade from the boat; the mouth is about 4 m wide and 2 m high, then the roof drops to about 1 m, so stoop or crawl. 10–30 m long, dark, some current |
 | **09:30 – 10:50** | **`LAGUNA TOBELO` 17.5** — swim and snorkel; turquoise, coral on the bottom |
-| **10:50 – 11:05** | 🥾 **OUT through the cave** 🔴 **fixed time; earlier if the boatman says** |
-| **11:05 – 11:20** | 🚤 **BOAT back** |
-| **11:20 – 13:00** | 🍱 **Shower, lunch** |
-| **13:00 – 17:20** | **Free: canoe or snorkel at the resort and round Mauwang, or rest** |
+| **10:50 – 11:05** | 🥾 **OUT THROUGH THE CAVE** 🔴 **fixed time; earlier if the boatman says** |
+| **11:05 – 11:35** | 🚤 **BOAT → Mahumalalang** ⚠️ **estimate** |
+| **11:35 – 13:30** | **`LAGUNA MAHUMALALANG` 17** — short climb over sharp rock; colour is best until 13:00 |
+| **13:30 – 14:00** | 🍱 **Lunch on the boat** |
+| **14:00 – 14:15** | 🚤 **BOAT → Twin Lagoon** |
+| **14:15 – 17:10** | **`TWIN LAGOON` 16** — 1–2 min climb over sharp rock |
+| **17:10 – 17:20** | 🚤 **BOAT back** *(2.9 km)* |
 
 🔴 **The cave is the only way out as well as in, and it closes as the tide rises.** Torch each,
 helmets, water shoes, life vests, and an adult. The boatman decides.
+
+**If the cave is unsafe that day:** do the other two lagoons, and try Tobelo again on the
+spare day, Thu 7 October, low tide 11:32 (0.13 m, higher than Tuesday but inside the window).
 
 🔴 **IT DOES NOT WORK ON TUE 12 OCTOBER.** Low tides that day are 05:32 (0.74 m) and 17:07
 (0.51 m): one before sunrise, one at dusk, neither low. The whole stay of 10–14 October is the
@@ -232,38 +239,23 @@ so linked and not copied): https://theworldtravelguy.com/labengki-island-sombori
 
 ---
 
-# ⭐⭐ DAY 5 — THE TWO LAGOONS · 11:00 → 17:20
-
-| | |
-|---|---|
-| **11:00 – 11:20** | 🚤 **BOAT → Mahumalalang** *(about 20 min by speedboat)* |
-| **11:20 – 13:40** | **`LAGUNA MAHUMALALANG` 17** — colour is best until 13:00 |
-| **13:40 – 14:10** | 🍱 **Lunch on the boat** |
-| **14:10 – 14:25** | 🚤 **BOAT → Twin Lagoon** |
-| **14:25 – 17:10** | **`TWIN LAGOON` 16** — 1–2 min climb over sharp rock |
-| **17:10 – 17:20** | 🚤 **BOAT back** *(2.9 km)* |
-
-Also the second chance for Tobelo if its cave was shut on Day 4.
-
----
-
-# ⭐⭐⭐ DAY 6 — SOMBORI, ALL FOUR · 07:25 → 17:20
+# ⭐⭐⭐ DAY 5 — SOMBORI, ALL FOUR · 07:25 → 17:20
 
 | | |
 |---|---|
 | **07:25 – 08:25** | 🚤 **BOAT → Sombori** |
 | **08:25 – 10:55** | **`PULAU KAYANGAN` 18** — swim, 5–10 min up to the view, swim again |
-| **10:55 – 11:10** | 🚤 **BOAT → Goa Berlian** |
-| **11:10 – 12:10** | 🥾 **`GOA BERLIAN` 15.5** — steep rocky climb, then the sparkling cave. Proper shoes |
-| **12:10 – 12:40** | 🍱 **Lunch** |
-| **12:40 – 12:55** | 🚤 **BOAT → Gua Allo** |
-| **12:55 – 14:10** | **`GUA ALLO` 17** — bring a waterproof head torch |
+| **10:55 – 11:10** | 🚤 **BOAT → Gua Allo** |
+| **11:10 – 12:25** | **`GUA ALLO` 17** — low tide is 10:51, so step in from the boat; waterproof head torch |
+| **12:25 – 12:40** | 🚤 **BOAT → Goa Berlian** |
+| **12:40 – 13:40** | 🥾 **`GOA BERLIAN` 15.5** — steep rocky climb, then the sparkling cave. Proper shoes |
+| **13:40 – 14:10** | 🍱 **Lunch** |
 | **14:10 – 14:25** | 🚤 **BOAT → Air Kiri** |
 | **14:25 – 16:20** | **`AIR KIRI` 16.5** — shallow, clear, snorkelling |
 | **16:20 – 17:20** | 🚤 **BOAT back** |
 
-Zac's choice: `Goa Berlian` stays, and the day ends at 17:20. It goes near midday
-because the walls sparkle when sun comes through the hole in the roof.
+Zac's choice: `Goa Berlian` stays, and the day ends at 17:20. It stays close
+to midday because the walls sparkle when sun comes through the hole in the roof.
 
 **Checked against three tour timetables (Asik Travel 3D2N and 5D4N, Tripacker).** They
 give every Sombori stop about an hour, boat hop included, so this day has more time at
@@ -276,8 +268,22 @@ at Kayangan is poor, leave by 10:00 and give the hour to Air Kiri.
 
 Back at 17:20, about 20 minutes before sunset (17:41). The return is still in the
 afternoon, when the sea is rougher.
-Gua Allo needs low water to step in, so its slot moves with the tide. It is the last day, so there is no
-spare day behind it: if the forecast turns, swap it with the lagoons on Day 5.
+Gua Allo needs low water to step in, which is why it now comes before Goa Berlian: low tide
+on Wed 6 October is 10:51. The same times work on Thu 7 October (low 11:32), so **Day 6 is the
+weather spare for this day.** Decide with the boatman on Tuesday night.
+
+---
+
+# ⭐ DAY 6 — THE SPARE DAY · 10:00 → 17:20
+
+**Thu 7 October. If the sea was too rough on Wednesday, this is the Sombori day instead.**
+Otherwise an easy one, all next to the resort:
+
+| | |
+|---|---|
+| **10:00 – 12:30** | **Canoe and snorkel round `MAUWANG`** — ask about currents first |
+| **12:30 – 14:00** | 🍱 **Lunch at the resort** |
+| **14:00 – 17:20** | **`TELUK CINTA`** — swim, rest, pack |
 
 ---
 
@@ -301,7 +307,7 @@ second one.**
 | ⭐⭐ **Ten places** | **6 Labengki + 4 Sombori** *(`Pasir Merah` and the Swimming Pool Cave out)* |
 | ⭐⭐ **Five at 17+** | **`Kayangan` 18 · `Tobelo` 17.5 · `Mauwang` 17.5 · `Gua Allo` 17 · `Mahumalalang` 17** |
 | ⭐ **Boat time** | **Two 1-hour crossings only — everything else is 15–45 min hops** |
-| ⭐⭐ **The 18** | **Two and a half hours there, from 08:45** |
+| ⭐⭐ **The 18** | **Two and a half hours there, from 08:25** |
 
 ---
 

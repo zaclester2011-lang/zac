@@ -1,5 +1,9 @@
 # THE TRIP — EVERY DAY AS CURRENTLY BUILT
 
+> 🔴 **THE WHOLE TRIP MOVED ONE WEEK EARLIER, 2 January 2027.** Leave London Thu 9 Sep, Kolaka
+> Sat 11 Sep, home from Kendari Fri 8 Oct 2027. Every weekday is unchanged. **The tide-bound
+> stops have NOT been re-checked on the new dates: Lohia, Batu Belah, Paisu Batango.**
+
 > **Zac has the first six days on paper** *("they r in my writing")*: Danau Biru Kolaka,
 > then Wawonii (Batu Belah, Tumburano), plus the Lohia day. They are planned; do not list
 > them as missing. Not confirmed: whether his notes also cover Raha → Kadena.

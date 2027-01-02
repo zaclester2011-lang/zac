@@ -1,5 +1,7 @@
 # Sulawesi — every day, what it holds, and what the clock says
 
+🔴 **Dates below are superseded: the trip now starts one week earlier, Thu 9 Sep 2027.**
+
 **Thu 16 Sep → Tue 12 Oct 2027 · 27 days.** Built so that **nothing is crammed**
 and **every timed thing is marked.**
 
