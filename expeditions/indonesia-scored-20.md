@@ -29605,3 +29605,17 @@ The cost is rougher sea, worst off Wawonii. Table and figures in `START-DATES.md
 > **482. When the dates are open, give the start dates that work, not a warning about the ones you assumed.**
 
 **No row added, removed or re-scored.**
+
+---
+
+## PASS 443 — HIS PAPER PLAN, READ AT LAST
+
+Zac sent a video of every handwritten page. All 29 days are there and readable. Written up in `ZAC-PAPER-PLAN.md`.
+
+It corrected two things of mine. **Day 1 is the London flight, so Tobelo is Day 26, not Day 25**: the working Saturdays
+are the same, but he leaves on that Saturday rather than two days before. And **`Danau Napabale` was missing from the
+42-water list**: he swims both its lagoons on Day 8.
+
+> **483. His paper is the plan. Ask to see it before building anything on top of it.**
+
+**No row added, removed or re-scored.**

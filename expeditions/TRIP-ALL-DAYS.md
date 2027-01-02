@@ -1,5 +1,7 @@
 # THE TRIP — EVERY DAY AS CURRENTLY BUILT
 
+> 🔴 **THE VERSION OF RECORD IS `ZAC-PAPER-PLAN.md`**, read from his handwritten pages.
+>
 > 🔴 **NO DATE IS FIXED. Zac plans by day number, Day 1 to Day 29. See `START-DATES.md`.** The dates
 > below are one example that works.
 >
@@ -22,14 +24,14 @@ a road transfer nobody has costed.** **See the note at the foot.**
 
 ---
 
-# EVERY WATER BODY IN THE TRIP — 42
+# EVERY WATER BODY IN THE TRIP — 43
 
-Scores read from `data/indonesia-15plus.csv`, 2 January 2027. 30 scored, 22 at 15+, 8 at 17+, 12 never scored.
+Scores read from `data/indonesia-15plus.csv`, 2 January 2027. 30 scored, 22 at 15+, 8 at 17+, 13 with no row in the live list.
 
 | Area | Places |
 |---|---|
 | **Kolaka and Wawonii** (3) | Danau Biru Kolaka **15.5** · Batu Belah *(unscored)* · Tumburano **17** |
-| **Muna** (9) | Lohia jellyfish lake **14.5** · Randano Ghaghe **16.5** · Moko 1 *(unscored)* · Moko 2 *(unscored)* · Moko Permandian **13.5** · Moko Morete **16** · Moko Panjang **15.5** · Moko 5 *(unscored)* · Pantai Morano *(unscored)* |
+| **Muna** (10) | Danau Napabale *(12.5 in the Muna notes, no row)* · Lohia jellyfish lake **14.5** · Randano Ghaghe **16.5** · Moko 1 *(unscored)* · Moko 2 *(unscored)* · Moko Permandian **13.5** · Moko Morete **16** · Moko Panjang **15.5** · Moko 5 *(unscored)* · Pantai Morano *(unscored)* |
 | **Buton Tengah caves** (4) | Gua Bidadari **15** · Gua Laumehe *(unscored)* · Gua Maobu **16** · Gua Inoli **16.5** |
 | **Peleng and Banggai Laut** (7) | Paisu Pok **13** · Paisu Batango **14** · Teluk Kawalu **14** · Pantai Mandel *(unscored)* · Tanjung Gundul **17** · Pasir Panjang, Banggai Laut *(unscored)* · Pantai Oyama **17** |
 | **Luwuk** (9) | Laumarang **15** · Akar Darah *(unscored)* · 801 *(unscored)* · Kamumu **13.5** · Uwe Molino *(unscored)* · Pulo Dua **15.5** · Piala **12.5** · Mokokawa **16** · Uwe Sangkolong *(unscored)* |
