@@ -24,7 +24,7 @@ def seamap(W_,H_,lon0,lon1,lat1,body,halo=1.0,uid='m'):
 def label(x,y,t,side,size=15,col='#fff',dx=12):
     a,ox,oy={'r':('start',dx,size*.34),'l':('end',-dx,size*.34),'t':('middle',0,-dx),'b':('middle',0,dx+size*.72)}[side]
     return f'<text x="{x+ox:.1f}" y="{y+oy:.1f}" text-anchor="{a}" class="ml" style="font-size:{size}px">{e(t)}</text>'
-def legmap(L,W_=500,H_=280):
+def legmap(L,W_=500,H_=236):
     a,b,c,d=L['box']; need=W_/H_; w,h=b-a,d-c
     if w/h<need: m=(a+b)/2; w=h*need; a,b=m-w/2,m+w/2
     else: m=(c+d)/2; h=w/need; d=m+h/2
@@ -101,13 +101,6 @@ CO=[('London to Jakarta and back','£500 – £800'),('Flights inside Indonesia'
 P5=page('Hotels and cost','26 nights in 11 places. Tick each one when it is booked.',table(['Night of day','Hotel','Nights','Booked'],[(a,f'<b>{e(b)}</b>',c,BOX) for a,b,c in HT],'bk',[20,55,13,12])+
  '<h3 class="sub">What it costs each, with four people</h3><div class="cost"><b>£2,600 to £3,500</b><p>Not everything will be the cheapest or the most expensive at once, so this is the likely range. With three people it is about £2,900 to £3,800 each.</p></div>'+
  table(['What','Each'],[(e(a),f'<b>{b}</b>') for a,b in CO],'',[72,28])+'<p class="ft">These are estimates, not quotes. The two that could change most are the resort, where prices online do not agree, and the London flight, which was priced for September and October. August is school holidays and could cost more.</p>')
-Y=lambda t:f'<b class="y">{t}</b>'
-SD=[('Sat 31 July','Sat 28 August','10:25 – 13:30','Second',Y('12:00 works')),('Sat 14 August','Sat 11 September','11:00 – 13:35','Second','10:45'),('Sat 28 August','Sat 25 September','08:45 – 12:45','First','10:30')]
-P6=page('Pick the start date','Tobelo is only open around low tide, so leave on one of these three Saturdays in 2027. The Saturdays in between do not work, and later ones run into October.',
- table(['Leave London','Get home','Tobelo cave open, Day 26','Day 26 timetable','Finish Paisu Batango by, Day 15'],[(f'<b>{a}</b>',b,c,d,f) for a,b,c,d,f in SD],'sd',[20,21,21,16,22])+
- '<div class="pick"><h3>31 July is the best one</h3><p>It is the only start that fits inside the summer holidays, and the only one where the tide suits Paisu Batango at the planned time. The downside is a rougher sea than in September. Batu Belah on Day 6 works on all three dates.</p></div>'+
- '<h3 class="sub">What the sea and rain are like</h3>'+table(['','August','September'],[('Days with waves over 1 m, open sea off Wawonii','83%','42%'),('Usual biggest wave of the day, Labengki and Sombori','0.8 m','0.6 m'),('Rain in the month, Labengki and Sombori','131 mm','102 mm'),('Rain in the month, Luwuk','137 mm','112 mm')],'nums',[60,20,20])+
- '<p class="ft">The tides are our own estimate. They matched the published Kendari tide table to within about 10 minutes, but nobody has published how low the sea must be for the Tobelo cave or Paisu Batango, so ask the boatman and look at a local tide table the week before. Sea and rain are averages from past years, not a forecast.</p>')
 CR=[('Danau Napabale','Day 8','A crocodile about 3 m long was moved from the beach there, and people have reported others'),('Lohia jellyfish lake and Randano Ghaghe','Days 8, 9','Salty lakes on the same island, joined to the sea'),('The Mokos','Day 11','Part salt water, same island'),('Gua Maobu and Gua Inoli','Day 12','Same area as Danau Fotu, which has crocodiles. Never swim at Fotu'),('Pantai Oyama','Day 16','Mangroves round it. We found no answer either way'),('Pulo Dua','Day 20','Same coast as a fatal attack at Masama in November 2026')]
 PH=[('Apakah ada buaya di sini?','Are there crocodiles here?'),('Apakah aman berenang di sini?','Is it safe to swim here?'),('Jam berapa air pasang?','What time is high tide?'),('Jam berapa air surut?','What time is low tide?'),('Kapalnya berangkat jam berapa?','What time does the boat leave?'),('Berapa harganya?','How much is it?'),('Tolong!','Help!'),('Terima kasih','Thank you')]
 P7=page('Stay safe','<b>One rule for every lake, cave and beach:</b> ask somebody local about crocodiles that morning, before anyone gets in. If they say it is not safe, or look unsure, do not swim.',
@@ -117,10 +110,10 @@ P7=page('Stay safe','<b>One rule for every lake, cave and beach:</b> ask somebod
 tick=lambda L:'<ul class="tk">'+''.join(f'<li>{BOX}<span>{e(x)}</span></li>' for x in L)+'</ul>'
 P8=page('Pack and book','','<div class="two"><div><h3 class="sub">Pack for the water</h3>'+tick(['Mask and snorkel each','Water shoes each','Waterproof head torch each, and spare batteries','Rash guards, so you need less sun cream','Dry bag for phones and passports','A float, for Piala','Quick-dry towels','Thin gloves for the sharp rock'])+
  '<h3 class="sub">Pack for the walks</h3>'+tick(['Closed hiking shoes','3 litres of water each on Moko and hike days','Insect repellent','First aid kit and seasickness tablets','Offline maps on two phones, and a power bank','Cash. The islands may have no cash machine'])+
- '</div><div><h3 class="sub">Book in this order</h3>'+tick(['Choose the start date','Ask Labengki Nirwana for a written price, with the speedboats and the Day 26 tide','London to Jakarta and back','The flights inside Indonesia','Hotels','A driver for each part: Kolaka, Wawonii, Muna, Peleng and Luwuk','The private boat on Day 16','Local guides for Randano Ghaghe, Laumarang and Gua Inoli','Travel insurance that covers boats, caves and jumping'])+
+ '</div><div><h3 class="sub">Book in this order</h3>'+tick(['Choose the start date: 31 July, 14 August or 28 August, so the Tobelo tide works','Ask Labengki Nirwana for a written price, with the speedboats and the Day 26 tide','London to Jakarta and back','The flights inside Indonesia','Hotels','A driver for each part: Kolaka, Wawonii, Muna, Peleng and Luwuk','The private boat on Day 16','Local guides for Randano Ghaghe, Laumarang and Gua Inoli','Travel insurance that covers boats, caves and jumping'])+
  '<h3 class="sub">Papers and health</h3>'+tick(['Passports with at least 6 months left','Indonesia visa. It is for 30 days and the trip uses about 28, so a missed flight home matters','Travel clinic, 6 to 8 weeks before'])+
  '<h3 class="sub">Who to message</h3><div class="wh"><p><b>Labengki Nirwana</b><br>WhatsApp 0811 4410 733 or 0823 4410 733<br>Labengkinirwana@gmail.com</p><p><b>Banggai Laut boats and guides</b><br>Pokdarwis Lokotoy, 0822 9003 5032<br>Say "Batu Lobang, Desa Pasir Putih" for Tanjung Gundul</p></div></div></div>')
 CSS=FONTS+open(f'{H}/style.css').read()
-doc=f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Sulawesi, 4 week destination</title><style>{CSS}</style><body>{cover()}{P2}{P3}<div id="legs">{legs}</div>{P4}{P5}{P6}{P7}{P8}</body></html>'
+doc=f'<!doctype html><html lang="en"><meta charset="utf-8"><title>Sulawesi, 4 week destination</title><style>{CSS}</style><body>{cover()}{P2}{P3}<div id="legs">{legs}</div>{P4}{P5}{P7}{P8}</body></html>'
 tmp=os.environ.get('TRIP_TMP','/tmp')+'/trip.html'; open(tmp,'w').write(doc)
 subprocess.run(['node',f'{H}/print.js',tmp,os.path.abspath(OUT)],check=True)

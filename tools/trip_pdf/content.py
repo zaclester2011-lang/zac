@@ -81,19 +81,19 @@ DAYS = [
   ('Morning','drive','Homestay to Batu Belah'),('Around midday','swim','Batu Belah'),('Before sunset','drive','Back to the homestay')],
   w=['Batu Belah'], good=['It is best with a high tide and the sun overhead. If you leave on 31 July, low tide is about 09:00 and high tide about 14:55, so swim from about 12:30 to 14:30.']),
  dict(n=[7], leg='muna', t='Wawonii to Muna', sleep='DJ Hotel, Raha', rows=[
-  ('06:00','drive','Homestay to Langara port'),('07:00 – 12:00','boat','KMP Bahteramas, Langara to Kendari. It will probably be in by about 10:30'),
-  ('12:00 – 13:00','drive','Across Kendari to the other port, Pelabuhan Nusantara'),('13:00 – 15:30','boat','Kendari to Raha'),('15:30','walk','10 minutes to DJ Hotel')],
+  ('06:00','drive','Homestay to Langara port'),('07:00 – 12:00','boat','KMP Bahteramas to Kendari. Probably in by about 10:30'),
+  ('12:00 – 13:00','drive','To the other port, Pelabuhan Nusantara'),('13:00 – 15:30','boat','Kendari to Raha'),('15:30','walk','10 minutes to DJ Hotel')],
   w=[], check=['The Friday ferry leaves at 07:00. The next one is 16:00, which is too late for the boat to Raha.','The two boats use different ports in Kendari.']),
  dict(n=[8], leg='muna', t='Napabale and the jellyfish lake', sleep='DJ Hotel, Raha', rows=[
-  ('07:30 – 08:15','drive','To Danau Napabale, stopping to buy lunch'),('08:15 – 08:35','walk','Down to the lake. Get the paddle boards and load the motorboat'),
-  ('08:40 – 09:15','swim','Swim and paddle in the inner lagoon'),('09:20 – 10:30','swim','Go under the rock tunnel and swim in the outer lagoon'),
-  ('10:45 – 11:30','boat','To the jellyfish lake landing spot, and eat lunch'),('11:40 – 12:30','walk','Hike to the jellyfish lake'),('12:30 – 13:45','swim','Lohia jellyfish lake'),
-  ('14:00 – 14:50','walk','Hike back to the boat'),('15:00 – 15:25','boat','Back to Napabale'),('15:30 – 15:40','do','Pay the boat company and walk to the car'),('15:50 – 16:20','drive','To DJ Hotel')],
+  ('07:30 – 08:15','drive','To Danau Napabale, buying lunch'),('08:15 – 08:35','walk','Down to the lake, get the boards and boat'),
+  ('08:40 – 09:15','swim','Swim and paddle, inner lagoon'),('09:20 – 10:30','swim','Rock tunnel, then the outer lagoon'),
+  ('10:45 – 11:30','boat','To the jellyfish lake, with lunch'),('11:40 – 12:30','walk','Hike to the jellyfish lake'),('12:30 – 13:45','swim','Lohia jellyfish lake'),
+  ('14:00 – 14:50','walk','Hike back to the boat'),('15:00 – 15:25','boat','Back to Napabale'),('15:30 – 15:40','do','Pay, then walk to the car'),('15:50 – 16:20','drive','To DJ Hotel')],
   w=['Danau Napabale','Lohia jellyfish lake'],
   check=['Ask the boatman before you set off: if the tunnel is shut at 15:00, where will the boat drop you? On every start date, low tide suits the way out in the morning, but by 15:00 the tide is nearly full.',
          'Crocodiles have been reported near Napabale, and one about 3 m long was moved from the beach there. Ask the locals that morning, before anyone gets in.']),
  dict(n=[9], leg='muna', t='Randano Ghaghe', sleep='DJ Hotel, Raha', rows=[
-  ('08:40 – 10:00','drive','To the start of the hike, stopping to buy lunch'),('10:15 – 12:00','walk','Rainforest hike'),('12:15 – 13:45','swim','Randano Ghaghe'),
+  ('08:40 – 10:00','drive','To the start of the hike, buying lunch'),('10:15 – 12:00','walk','Rainforest hike'),('12:15 – 13:45','swim','Randano Ghaghe'),
   ('13:45 – 14:15','eat','Lunch, and dry off'),('14:20 – 16:00','walk','Hike back'),('16:15 – 17:15','drive','To DJ Hotel')],
   w=['Randano Ghaghe'], check=['The lake is salty and joined to the sea, so ask about crocodiles first. Take a local guide, because there is no proper path.']),
  dict(n=[10], leg='muna', t='The bridge, the zipline and the painted caves', sleep='DJ Hotel, Raha', rows=[
@@ -126,7 +126,7 @@ DAYS = [
  dict(n=[15], leg='peleng', t='Batango and Kawalu', sleep='Salakan, place not picked yet', rows=[
   ('10:30 – 10:45','walk','To Mata Air Paisu Batango'),('10:50 – 12:00','swim','Paisu Batango'),('12:05 – 12:15','drive','To Kawalu Bay, and get set up'),('12:15 – 14:15','swim','Teluk Kawalu reef'),
   ('14:30 – 17:00','drive','To Salakan'),('17:00 – 17:30','eat','Dinner')],
-  w=['Paisu Batango','Teluk Kawalu'], good=['Batango needs high tide. If you leave on 31 July, the tide stays high all morning, so 10:50 works. Later start dates need an earlier swim. See the start date page.']),
+  w=['Paisu Batango','Teluk Kawalu'], good=['Batango needs high tide. If you leave on 31 July, the tide stays high all morning, so 10:50 works. If you leave on 14 or 28 August, finish by about 10:30.']),
  dict(n=[16], leg='peleng', t='The private boat day', sleep='Salakan, place not picked yet', rows=[
   ('09:00 – 09:45','boat','Salakan port to Pantai Mandel'),('09:45 – 10:45','swim','Pantai Mandel'),('10:45 – 11:30','boat','To Tanjung Gundul'),('11:30 – 12:30','swim','Tanjung Gundul'),
   ('12:30 – 12:50','boat','To Pasir Panjang'),('12:50 – 13:50','swim','Pasir Panjang'),('13:50 – 14:10','boat','To Oyama'),('14:10 – 16:10','swim','Pantai Oyama, with a packed lunch'),
@@ -187,7 +187,5 @@ DAYS = [
  dict(n=[28,29], leg='labengki', t='Home', sleep='On the plane', rows=[
   ('Morning','rest','Last swim, pack, lunch'),('13:00 – 14:20','boat','Private speedboat to Tanasa'),('14:20 – 15:10','drive','To Kendari airport'),('15:10 – 17:20','wait','Bags, security and gate'),('17:20 – 19:15','fly','Kendari to Jakarta'),
   ('19:15 – 21:40','wait','2 h 25 to change planes'),('21:40 – 05:50','fly','Jakarta to Istanbul. You land the next day'),('05:50 – 08:05','wait','2 h 15 to change planes'),('08:05 – 09:10','fly','Istanbul to London Gatwick')],
-  w=[], check=['These are winter flight times. In summer 2026 the same flights left Jakarta at 21:00 and Istanbul at 07:55, landing at Gatwick at 09:55. Search again with the real date before booking.',
-         'A 21:00 flight leaves only 1 h 45 in Jakarta to collect bags, change terminals and check in again. That is too tight, and a flight around midnight is safer.',
-         'It has to be the private speedboat. The normal boat gets to Kendari at about 15:30, which is too late to be safe.']),
+  w=[], check=['It has to be the private speedboat. The normal boat gets to Kendari at about 15:30, which is too late to be safe.']),
 ]
