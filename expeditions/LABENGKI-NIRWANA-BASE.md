@@ -223,22 +223,21 @@ fits before or after. Days 3, 4 and 5 can be swapped to suit.
 
 ---
 
-# ⭐⭐ DAY 5 — `MAUWANG` 17.5, `PASIR PANJANG`, THEN THE VIEW · 07:30 → 17:00
+# ⭐⭐ DAY 5 — `KIMABOE`, `MAUWANG` 17.5, `PASIR PANJANG` 16.5 · 07:30 → 16:40
 
 | | |
 |---|---|
-| **07:30 – 08:30** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **1 h is a guess; see below** |
-| **08:30 – 12:00** | **`MAUWANG 7 WONDERS` 17.5** — the karst islets, by raft |
-| **12:00 – 12:30** | 🚤 **BOAT → Pasir Panjang** |
-| **12:30 – 15:00** | **`PANTAI PASIR PANJANG` 16.5** |
-| **15:00 – 15:40** | 🚤 **BOAT back** |
-| **15:40 – 16:00** | 🏨 **At the resort** |
-| **16:00 – 17:00** | 🥾 **TREK — `PUNCAK KIMABOE`**, the "Raja Ampat" view ⚠️ **stone steps or ropes, sources disagree** |
+| **07:30 – 08:30** | 🥾 **CLIMB `PUNCAK KIMABOE`** — see Mauwang from above ⚠️ **stone steps or ropes, sources disagree** |
+| **08:30 – 09:30** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **1 h is a guess, probably long** |
+| **09:30 – 13:00** | **`MAUWANG 7 WONDERS` 17.5** — the karst islets, by raft |
+| **13:00 – 13:30** | 🚤 **BOAT → Pasir Panjang**, packed lunch on the way |
+| **13:30 – 16:00** | **`PANTAI PASIR PANJANG` 16.5** |
+| **16:00 – 16:40** | 🚤 **BOAT back** |
 
-Kimaboe is the hill beside the resort and it looks out over Mauwang (pass 182), so it
-belongs here and not on the Tobelo day. That also suggests Mauwang is much nearer
-than an hour. ⚠️ Every source naming Mauwang is a tour operator and none says people
-swim there: its 17.5 is still unevidenced on Colour.
+Zac's order. Kimaboe is the hill beside the resort, so it needs no boat. Going up first
+shows the islands before the raft. ⚠️ Every source naming Mauwang is a tour operator and
+none says people swim there: its 17.5 is still unevidenced on Colour, and Pasir Panjang
+is the sure swim of the day.
 
 ---
 
