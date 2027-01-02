@@ -1,5 +1,8 @@
 # THE TRIP — EVERY DAY AS CURRENTLY BUILT
 
+> 🔴 **NO DATE IS FIXED. Zac plans by day number, Day 1 to Day 29. See `START-DATES.md`.** The dates
+> below are one example that works.
+>
 > 🔴 **THE WHOLE TRIP MOVED ONE WEEK EARLIER, 2 January 2027.** Leave London Thu 9 Sep, Kolaka
 > Sat 11 Sep, home from Kendari Fri 8 Oct 2027. Every weekday is unchanged. **The tide-bound
 > stops have NOT been re-checked on the new dates: Lohia, Batu Belah, Paisu Batango.**

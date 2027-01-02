@@ -29591,3 +29591,17 @@ Viewpoint 1, long swim, viewpoint 2, short swim. Same three hours, same 07:15 to
 ## PASS 441 — LEAVING LABENGKI AT 13:00 FOR THE 17:20 TO JAKARTA
 
 Zac's times. `IU259` Super Air Jet, Kendari 17:20 to Jakarta 19:00, direct (Wego listing, to be confirmed with the airline). The private speedboat to Tanasa reaches the airport about 15:10; the resort's own 13:00 boat would reach it about 16:15, which is too close. No score or row changed.
+
+---
+
+## PASS 442 — THE TRIP HAS NO DATES, SO THE TIDE CAN CHOOSE THEM
+
+Zac: *"i havent done dates cus its not a definite plan so i just did day 1 day 2... day 29."*
+
+His "I did the flights" meant planned, not booked. Testing every Saturday start from April to October 2027 against
+Tobelo's low tide on Day 25 gives every second Saturday from 31 July. That first one runs inside the summer holidays.
+The cost is rougher sea, worst off Wawonii. Table and figures in `START-DATES.md`.
+
+> **482. When the dates are open, give the start dates that work, not a warning about the ones you assumed.**
+
+**No row added, removed or re-scored.**
