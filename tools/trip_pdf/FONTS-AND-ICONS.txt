@@ -1,0 +1,3 @@
+Fonts: Bricolage Grotesque and Figtree, SIL Open Font License 1.1, from the @fontsource packages.
+Icons: Lucide, ISC License, Copyright (c) 2026 Lucide Icons and Contributors.
+Map outline: Natural Earth (public domain), from the world-atlas package.

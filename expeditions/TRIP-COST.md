@@ -19,8 +19,11 @@
 | **TOTAL for four** | **£8,931** | **£12,060** | **£15,723** | |
 | **Each** | £2,233 | **£3,015** | £3,931 | |
 
+**Updated for the paper plan: 4 nights at Nirwana and 22 elsewhere.** That makes the resort about £475–1,070 each and the other hotels
+£215–410 each. His bracket of £2,600–£3,500 each still stands. August air fares have not been checked.
+
 Three people: about **£9,947**, or £3,316 each.
 
 - **The resort is the biggest unknown.** Listings are undated and disagree: Rp 10.4 m each for 4D3N (Wisatakita), from Rp 20 m each with a private speedboat for two guests (Pacebo). Get a written quote.
-- **The visa is 30 days and the trip uses 29 or 30.** A missed flight home could mean an overstay.
+- **The visa is 30 days and the paper plan uses about 28** (lands on Day 2, leaves on the night of Day 28). A missed flight home still matters.
 - Not included: vaccinations, passports, spending money.

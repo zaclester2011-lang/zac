@@ -52,6 +52,11 @@ Read from his video of the handwritten pages, 2 January 2027. **Where another fi
    turns round. Benoa–Bitung is the Pelni ship `KM Tilongkabila`; its published stops include Raha and Kendari, not
    Wawonii. Zac says it is correct after re-checking; the timetables say otherwise. The Raha boat uses a different port.
 4. **Cover list: complete at 43.** He added `Gua Laumehe` and `Danau Napabale`.
-5. Small slip on Day 5: "Homestay Pantai Konkep" should read Kampa.
+5. Day 5 homestay name: he has corrected it to Kampa.
+6. Flight home: he says it is sorted. The new times were not given, so the PDF leaves a blank to fill in.
+
+**The printed version is `SULAWESI-4-WEEK-PLAN.pdf`**, made by `python3 tools/trip_pdf/build.py` from `tools/trip_pdf/content.py`.
+Change a time there and run it again. Day 15 and 16 hotel reads `Wisma Sidapore Jalur Dua`; a Wisma Sidapore Teluk Bayur also exists
+in Salakan, so check which one is booked.
 
 Resolved: the Raha → Kadena transfer is on Day 11, 15:40–16:45.
