@@ -29563,3 +29563,17 @@ Zac: *"how to get into both lagoons in twin lagoon."* An earlier pass recorded t
 - **16 unchanged.**
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 439 — THE SOMBORI DAY, WITH BOTH KAYANGAN VIEWPOINTS
+
+Zac: finish 17:50, the extra half hour to Kayangan, the viewpoints in the day, *"the one day that is most important to me."* Now 07:15 to 17:50 with three hours at `Pulau Kayangan`; the boat is in at 17:40, before a 17:43 sunset.
+
+- **Both viewpoints are real and close:** five to ten minutes up to the first, the second about 100 m further on the edge of a lagoon (The World Travel Guy, Backpacker Jakarta, MyTrip, Asik Travel).
+- **Kayangan's swim and colour now rest on Kayangan itself.** Drone photographs show a ring of turquoise lagoons and beaches, and two parties snorkelled there. That answers pass 158's "Colour 9 is still inherited". 18 unchanged.
+- ⚠️ **New doubt, so the flag stays:** a row of blue-roofed buildings with boardwalks on an islet of the same group (about -3.2754, 122.3969), already there in 2020 photographs. The 18's Discovery was given for "no accommodation, shop or fee on the islands". Not in the viewpoint photographs. Not rescored on one image.
+- **`Gua Allo` does not need low tide.** Pass 437 swapped it with `Goa Berlian` on that belief; swapped back, which also puts Goa Berlian at solar noon.
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.

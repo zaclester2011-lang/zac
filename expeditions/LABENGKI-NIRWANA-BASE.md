@@ -11,9 +11,9 @@ Boat rides are not included. Swim and total times are our plan, not measurements
 |---|---|---|---|---|
 | Mahumalalang 17 | Labengki | 2–20 min climb over sharp rock | ~1 h 20 | 2 h |
 | Teluk Cinta 12.5 | Labengki, next bay to the resort | on foot from the resort, no boat | up to 1 h | 1 h |
-| Pulau Kayangan 18 | Sombori | none to swim; 5–10 min to the viewpoint | ~1 h 50 | 2 h 30 |
+| Pulau Kayangan 18 | Sombori | wade ashore; 5–10 min up to viewpoint 1, viewpoint 2 is 100 m further | ~1 h 55 | 3 h |
 | Goa Berlian 15.5 ⚠️ | Sombori | steep rocky climb, time unknown | none described | 1 h |
-| Gua Allo 17 | Sombori | step in from the boat at low tide | up to 1 h 15 | 1 h 15 |
+| Gua Allo 17 | Sombori | walk in at low tide, swim in at high | up to 1 h 15 | 1 h 15 |
 | Air Kiri 16.5 | Sombori | none | 1 h 55 | 1 h 55 |
 | Laguna Tobelo 17.5 ⚠️ ("Hearth lagoon" on Google Maps) | Labengki, 4.9 km by sea from the resort | 10–30 m cave at low tide | snorkelling confirmed | as long as the tide allows |
 | Twin Lagoon 16 | Labengki | outside: none · inside: 1–2 min climb over sharp rock | ~2 h 35 over both | 2 h 55 |
@@ -33,7 +33,7 @@ figures.**
 | `Teluk Cinta` | 12.5 | **1 h** | none | **1 h** | 0 | 2 | on foot from the resort |
 | `Laguna Tobelo` | ⭐ **17.5** | **up to 1 h 45** | ~30 min | **2 h 15** | 17 min | 4 | ~10–15 min: 4.9 km round the south tip |
 | `Mauwang 7 Wonders` | **17.5** | **2 h 45** | ~30 min | **3 h 15** | 11 min | 3 | short hop; the resort runs it as an afternoon snorkel |
-| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 5 | THE 1-HOUR SOMBORI CROSSING |
+| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **3 h** *(with both viewpoints)* | 2 h | **5 h** | 40 min | 5 | THE 1-HOUR SOMBORI CROSSING |
 | `Pantai Pasir Panjang` | 16.5 | **3 h** | ~50 min | **3 h 50** | 17 min | 3 | ~25 min, estimate |
 | `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 4 | ⚠️ 1 h 15 — ~15 min from Mahumalalang |
 | `Air Kiri` | 16.5 | **1 h 55** | 3 h | **4 h 55** | 1 h 34 | 5 | 1 h + 30 min of hops |
@@ -54,16 +54,16 @@ you fifteen minutes of hopping.**
 |---|---|---|---|
 | **2 · transit + Teluk Cinta** | *transfer* | **up to 3 h** | — |
 | **4 · Tobelo + Mahumalalang + Twin Lagoon** | **1 h 10** | **6 h 10** | **1 : 5.3** |
-| **5 · Sombori, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
+| **5 · Sombori, all four** | **2 h 45** | **6 h 10** *(plus 1 h in Goa Berlian)* | **1 : 2.2** |
 | **6 · spare day** | *none* | *not counted* | — |
 | **3 · Mauwang + Pasir Panjang** | **1 h** | **5 h 45** | **1 : 5.8** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **4 H 55** | **20 H 35** | **1 : 4.2** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **4 H 55** | **21 H 05** | **1 : 4.3** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | **20 H 35** | **4 h 55 by boat** | **1 : 4.2** |
+| ⭐⭐⭐ **Labengki + Sombori** | **21 H 05** | **4 h 55 by boat** | **1 : 4.3** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
 **This block gives you about the same time in the water as the Luwuk arm with six hours less transit, and five of its ten places are 17+.**
@@ -254,38 +254,51 @@ so linked and not copied): https://theworldtravelguy.com/labengki-island-sombori
 
 ---
 
-# ⭐⭐⭐ DAY 5 — SOMBORI, ALL FOUR · 07:25 → 17:20
+# ⭐⭐⭐ DAY 5 — SOMBORI, ALL FOUR · 07:15 → 17:50
+
+**Wed 6 October 2027. Zac: *"this is the one day that is most important to me."***
 
 | | |
 |---|---|
-| **07:25 – 08:25** | 🚤 **BOAT → Sombori** |
-| **08:25 – 10:55** | **`PULAU KAYANGAN` 18** — swim, 5–10 min up to the view, swim again |
-| **10:55 – 11:10** | 🚤 **BOAT → Gua Allo** |
-| **11:10 – 12:25** | **`GUA ALLO` 17** — low tide is 10:51, so step in from the boat; waterproof head torch |
-| **12:25 – 12:40** | 🚤 **BOAT → Goa Berlian** |
-| **12:40 – 13:40** | 🥾 **`GOA BERLIAN` 15.5** — steep rocky climb, then the sparkling cave. Proper shoes |
-| **13:40 – 14:10** | 🍱 **Lunch** |
-| **14:10 – 14:25** | 🚤 **BOAT → Air Kiri** |
-| **14:25 – 16:20** | **`AIR KIRI` 16.5** — shallow, clear, snorkelling |
-| **16:20 – 17:20** | 🚤 **BOAT back** |
+| **07:15 – 08:15** | 🚤 **SPEEDBOAT → Pulau Kayangan** |
+| **08:15 – 09:45** | **`PULAU KAYANGAN` 18** — swim the lagoons and beaches |
+| **09:45 – 10:15** | 🥾 **VIEWPOINT 1, the "Raja Ampat view"** — 5–10 min up, steep and sharp, hands needed in places |
+| **10:15 – 10:50** | 🥾 **VIEWPOINT 2** — about 100 m further, right on the edge of a lagoon; then back down |
+| **10:50 – 11:15** | **Swim again to cool off.** Snack |
+| **11:15 – 11:30** | 🚤 **BOAT → Goa Berlian** |
+| **11:30 – 12:30** | 🥾 **`GOA BERLIAN` 15.5** — sun through the hole in the roof; solar noon is about 11:38 |
+| **12:30 – 13:00** | 🍱 **Lunch** |
+| **13:00 – 13:15** | 🚤 **BOAT → Gua Allo** |
+| **13:15 – 14:30** | **`GUA ALLO` 17** — wade or swim in, then the passage to the inner pool; waterproof head torch |
+| **14:30 – 14:45** | 🚤 **BOAT → Air Kiri** |
+| **14:45 – 16:40** | **`AIR KIRI` 16.5** — soft white sand, shallow lagoon, snorkelling |
+| **16:40 – 17:40** | 🚤 **SPEEDBOAT back** — in just before sunset (17:43) |
+| **17:40 – 17:50** | **Off the boat, done** |
 
-Zac's choice: `Goa Berlian` stays, and the day ends at 17:20. It stays close
-to midday because the walls sparkle when sun comes through the hole in the roof.
+**Three hours at Kayangan**, half an hour more than before. Starting ten minutes earlier is
+what lets the day end at 17:50 with the boat already in before sunset.
 
-**Checked against three tour timetables (Asik Travel 3D2N and 5D4N, Tripacker).** They
-give every Sombori stop about an hour, boat hop included, so this day has more time at
-Kayangan, Gua Allo and Air Kiri and the same at Goa Berlian.
+**The viewpoints.** The World Travel Guy (photographs 2020, comments to May 2026): a five-minute
+climb to the first, the second 100 m away on the edge of a lagoon. Backpacker Jakarta 5–10
+minutes, MyTrip (2017) 10. Asik Travel allows about an hour for both and back. Sharp karst,
+narrow at the top, sea straight below, no rail, no shade: closed shoes, gloves, water, one at a
+time at the edge. After 09:45 because the colour strengthens toward midday.
 
-⚠️ **Air Kiri is the only stop the tours describe as a swim.** They treat Kayangan as a
-steep climb over sharp limestone to two viewpoints; swimming there rests on one
-Indonesian page. Gua Allo's pool was too dark to use for a 2019 visitor. So if the water
-at Kayangan is poor, leave by 10:00 and give the hour to Air Kiri.
+**Swimming at Kayangan is settled.** Their photographs show a ring of shallow turquoise lagoons
+and sand beaches, and they snorkelled there; so did Backpacker Jakarta, who found much of the
+coral dead. There may be no jetty at the landing (Asik), so expect to wade ashore.
 
-Back at 17:20, about 20 minutes before sunset (17:41). The return is still in the
-afternoon, when the sea is rougher.
-Gua Allo needs low water to step in, which is why it now comes before Goa Berlian: low tide
-on Wed 6 October is 10:51. The same times work on Thu 7 October (low 11:32), so **Day 6 is the
-weather spare for this day.** Decide with the boatman on Tuesday night.
+**Gua Allo does not need low water**, which an earlier version of this page said: *"you can swim
+into the cave (or canoe in) if the tide is high, or walk in when it's low."* So Goa Berlian goes
+back to midday. **Goa Berlian has prehistoric handprints on its walls: do not touch them.**
+
+**Buildings:** the satellite image shows a row of blue roofs and boardwalks on one islet at the
+south end of the Kayangan group, about 500 m from the viewpoints. They are not in the viewpoint
+photographs.
+
+**Protecting the day:** book the SPEEDBOAT for Wed 6 with Thu 7 held as the spare. A wooden boat
+takes about two hours each way and breaks the plan. Decide with the boatman on Tuesday night.
+The same times work on Thursday.
 
 ---
 
@@ -322,7 +335,7 @@ second one.**
 | ⭐⭐ **Ten places** | **6 Labengki + 4 Sombori** *(`Pasir Merah` and the Swimming Pool Cave out)* |
 | ⭐⭐ **Five at 17+** | **`Kayangan` 18 · `Tobelo` 17.5 · `Mauwang` 17.5 · `Gua Allo` 17 · `Mahumalalang` 17** |
 | ⭐ **Boat time** | **Two 1-hour crossings only — everything else is 15–45 min hops** |
-| ⭐⭐ **The 18** | **Two and a half hours there, from 08:25** |
+| ⭐⭐ **The 18** | **Three hours there, from 08:15, both viewpoints included** |
 
 ---
 
