@@ -29521,3 +29521,16 @@ Zac: *"shape tobelo properly."* Pass 177 said the Labengki block "hangs on one t
 > **480. A moon phase is not a tide time.** The lag between them is local and here it is most of a week.
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 436 — TOBELO SEEN: THE PIN IS CONFIRMED AND 17.5 HOLDS
+
+Zac asked whether `Laguna Tobelo` earns a full day, and for a picture. Five photographs by The World Travel Guy (2020, copyright, linked and not copied) were compared with the satellite image: same heart, same outcrop in the notch, same pale tip. Pass 432's "near certain" becomes confirmed.
+
+- **17.5 holds.** Emerald to turquoise over coral shelves, forest and karst on every side, nothing built in any frame, and a cave as the door.
+- **It fills about 2 h 20, not a day.** Recommended to Zac, not yet applied: one day for all three lagoons, Tobelo first at low tide, then Mahumalalang, then Twin Lagoon.
+- **A free photograph was not re-checked.** Commons and Openverse both refused the search as rate-limited. Pass 154 found none on Commons.
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.

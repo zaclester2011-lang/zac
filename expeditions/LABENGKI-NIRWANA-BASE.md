@@ -225,8 +225,10 @@ Full list in `data/tides-labengki-2027.csv`. Nirwana's word beats all of it.
 **Where it is:** Zac's Google Maps pin "Hearth lagoon". Satellite imagery shows a
 heart-shaped lagoon about 180 m across at **−3.5039, 122.4316**, in unbroken forest, its tip
 about 40 m from the sea with no visible channel. The World Travel Guy describes Tobelo as
-"a perfect heart" from a drone, reached by a small cave from the sea. Near certain, not
-proven: nobody publishes Tobelo's coordinates.
+"a perfect heart" from a drone, reached by a small cave from the sea. **Confirmed 2 January
+2027** by comparing their drone photographs with the satellite image: same heart, same rock
+outcrop in the top notch, same pale tip, same reef strip beside it. Photographs (copyright,
+so linked and not copied): https://theworldtravelguy.com/labengki-island-sombori-beach-hut-paradise-in-sulawesi-indonesia/
 
 ---
 
