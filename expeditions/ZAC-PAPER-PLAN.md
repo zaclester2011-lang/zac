@@ -6,10 +6,10 @@ Read from his video of the handwritten pages, 2 January 2027. **Where another fi
 |---|---|---|
 | **1–2** | Flight, London → Jakarta, night in Jakarta | Saturday and Sunday. 17:00 → 15:35 next day |
 | **3** | Danau Biru (Monday) | 04:35–08:00 Jakarta → Makassar · 1 h 45 wait · 09:45–10:45 → Sangia Nibandera · 11:00–14:00 drive · 14:00–15:30 swim · 17:30 Sutan Raja hotel |
-| **4** | Wawonii transit (Tuesday) | No times on paper. **Needed: leave 05:30, Kendari ferry port about 10:00, `KMP Bahteramas` 11:30, Langara about 14:30–15:00, homestay about 15:30** |
+| **4** | Wawonii transit (Tuesday) | On paper now. **Leave 05:30, Kendari ferry port about 10:00, `KMP Bahteramas` 11:30, Langara about 14:30–15:00, homestay about 15:30** |
 | **5** | Tumburano (Wednesday) | Homestay → falls → homestay before sunset |
 | **6** | Batu Belah (Thursday) | Homestay → Batu Belah → homestay before sunset |
-| **7** | Wawonii → Muna (Friday) | 🔴 **Ferry is 07:00 on a Friday, not 08:00. Leave the homestay about 05:45.** Kendari about 10:00–10:30 · 13:00–15:30 boat to Raha · DJ Hotel |
+| **7** | Wawonii → Muna (Friday) | 🔴 **Ferry is 07:00 on a Friday, not 08:00. On paper now: leave the homestay 06:00.** Kendari about 10:00–10:30 · 13:00–15:30 boat to Raha · DJ Hotel |
 | **8** | Napabale and jellyfish lake | 07:30 drive · 08:40–09:15 inner lagoon · 09:20–10:30 tunnel and outer lagoon · 11:40–12:30 hike · 12:30–13:45 swim Lohia · 15:00–15:25 boat · hotel 16:20 |
 | **9** | Randano Ghaghe | 08:40 drive · 10:15–12:00 hike · 12:15–13:45 swim · 14:20–16:00 hike back · hotel 17:15 |
 | **10** | Masalili bridge, Liang Metanduno, Liang Kabori | 11:00 drive · bridge 11:45 · flying fox 12:15–13:30 · caves 14:35–16:40 · hotel 17:15 |
