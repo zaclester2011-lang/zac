@@ -19,6 +19,24 @@ a road transfer nobody has costed.** **See the note at the foot.**
 
 ---
 
+# EVERY WATER BODY IN THE TRIP — 42
+
+Scores read from `data/indonesia-15plus.csv`, 2 January 2027. 30 scored, 22 at 15+, 8 at 17+, 12 never scored.
+
+| Area | Places |
+|---|---|
+| **Kolaka and Wawonii** (3) | Danau Biru Kolaka **15.5** · Batu Belah *(unscored)* · Tumburano **17** |
+| **Muna** (9) | Lohia jellyfish lake **14.5** · Randano Ghaghe **16.5** · Moko 1 *(unscored)* · Moko 2 *(unscored)* · Moko Permandian **13.5** · Moko Morete **16** · Moko Panjang **15.5** · Moko 5 *(unscored)* · Pantai Morano *(unscored)* |
+| **Buton Tengah caves** (4) | Gua Bidadari **15** · Gua Laumehe *(unscored)* · Gua Maobu **16** · Gua Inoli **16.5** |
+| **Peleng and Banggai Laut** (7) | Paisu Pok **13** · Paisu Batango **14** · Teluk Kawalu **14** · Pantai Mandel *(unscored)* · Tanjung Gundul **17** · Pasir Panjang, Banggai Laut *(unscored)* · Pantai Oyama **17** |
+| **Luwuk** (9) | Laumarang **15** · Akar Darah *(unscored)* · 801 *(unscored)* · Kamumu **13.5** · Uwe Molino *(unscored)* · Pulo Dua **15.5** · Piala **12.5** · Mokokawa **16** · Uwe Sangkolong *(unscored)* |
+| **Labengki** (6) | Teluk Cinta **12.5** · Mauwang **17.5** · Pasir Panjang, Labengki **16.5** · Tobelo **17.5** · Mahumalalang **17** · Twin Lagoon **16** |
+| **Sombori** (4) | Kayangan **18** · Goa Berlian **15.5** · Gua Allo **17** · Air Kiri **16.5** |
+
+`Goa Berlian` is a cave with no swim described. `Gua Laumehe`: sources disagree on whether it holds water. Kolaka, Wawonii and Lohia are on Zac's paper.
+
+---
+
 # ⭐ DAY 1 — LOHIA
 
 🔴 **Not written here. Zac built this day himself and has it on paper.**
@@ -203,6 +221,10 @@ arrival — worth it only if you want a first look at the lake that evening.**
 ---
 
 # ⭐⭐ DAY 9 — BANGGAI LAUT BY CHARTERED BOAT
+
+> 🔴 **SUPERSEDED. Use `PELENG-BANGGAI-SCHEDULES.md`, Day 3.** Zac's version starts and ends at
+> Salakan: `Pantai Mandel`, `Tanjung Gundul` 17, `Pasir Panjang`, `Oyama` 17. **`Odai` is out**
+> on his instruction, and Day 8 ends in Salakan, not Tobing.
 
 | | |
 |---|---|
