@@ -29436,3 +29436,18 @@ Tours also leave Sombori by 14:00-16:00. The plan leaves at 16:40.
 Zac: *"can we do mahumalalang and twin lagoon one day."* Yes: the file already had them about 15 minutes apart. Both go on Day 2. Teluk Cinta, next to the resort, moves to the Tobelo day, which leaves only one fixed thing on the day the tide controls.
 
 187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.
+
+
+---
+
+## PASS 430 — THE RESORT'S OWN ITINERARY: MAUWANG IS CLOSE, AND TELUK CINTA IS PART OF THE RESORT
+
+Zac: *"is the boat an hour."* No. It was a guess. Nirwana's published packages list snorkelling around Mauwang as free time at the resort and give it an hour between other stops. A 2013 trip report (jelajahsultra) snorkelled and dived there, which answers the water gate; Colour stays unproven, 17.5 and the flag unchanged.
+
+- **`Teluk Cinta 15`** is on the resort's own walk, with a boardwalk and a lounge nearby. Its Discovery 7.5 was set without that and looks high. Not moved; put to Zac.
+- **`Gua Allo`, `Goa Berlian`, `Air Kiri` and `Puncak Kayangan`** are all in the resort's Sombori day, 08:00-15:00.
+- **Price:** 2023 figures of Rp 10.3-17.0 m for 4D3N do not say per person or per group.
+
+> **477. Read the hotel's own timetable before estimating around it.** Nine boat times were invented while the resort had a schedule online.
+
+187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.

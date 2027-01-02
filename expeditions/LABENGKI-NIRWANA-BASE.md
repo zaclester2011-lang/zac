@@ -10,15 +10,15 @@ Boat rides are not included. Swim and total times are our plan, not measurements
 | Place | Location | Walk from the boat, each way | Swim | Total |
 |---|---|---|---|---|
 | Mahumalalang 17 | Labengki | 2–20 min climb over sharp rock | ~1 h 20 | 2 h |
-| Teluk Cinta 15 | Labengki, next bay to the resort | none | 1 h 30 | 1 h 30 |
+| Teluk Cinta 15 | Labengki, next bay to the resort | on foot from the resort, no boat | 1 h 30 | 1 h 30 |
 | Pulau Kayangan 18 | Sombori | none to swim; 5–10 min to the viewpoint | ~1 h 50 | 2 h 30 |
 | Goa Berlian 15.5 ⚠️ | Sombori | steep rocky climb, time unknown | none described | 1 h |
 | Gua Allo 17 | Sombori | step in from the boat at low tide | up to 1 h 15 | 1 h 15 |
 | Air Kiri 16.5 | Sombori | none | 1 h 55 | 1 h 55 |
 | Laguna Tobelo 17.5 ⚠️ | Labengki | wade through a cave at low tide | ~2 h | 2 h 45 |
 | Twin Lagoon 16 | Labengki | unknown | up to 2 h | 2 h |
-| Mauwang 17.5 ⚠️ | off Labengki | none, by raft | not confirmed | 3 h 30 |
-| Pantai Pasir Panjang 16.5 | Labengki Besar | none | up to 2 h 30 | 2 h 30 |
+| Mauwang 17.5 ⚠️ | off Labengki, near the resort | none | snorkelling confirmed | 2 h 45 |
+| Pantai Pasir Panjang 16.5 | Labengki Besar | none | ~3 h | 3 h 30 with lunch |
 
 ## ⏱ WHAT EACH WATER COSTS — TIME IN IT, AND TIME TO REACH IT
 
@@ -30,11 +30,11 @@ figures.**
 | water | /20 | in the water | boat *(return)* | **DOOR TO DOOR** | per hour in | day | the approach |
 |---|---|---|---|---|---|---|---|
 | `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 2 | ⭐ 13 min from the village |
-| `Teluk Cinta` | 15 | **1 h 30** | 40 min | **2 h 10** | 27 min | 4 | 20 min ⚠️ *may be the same water as the lagoons* |
+| `Teluk Cinta` | 15 | **1 h 30** | none | **1 h 30** | 0 | 4 | on foot from the resort |
 | `Laguna Tobelo` | ⭐ **17.5** | **2 h 45** | 1 h 30 | **4 h 15** | 33 min | 4 | 45 min north |
-| ⭐ `Mauwang 7 Wonders` | ⭐ **17.5** | **3 h 30** | 2 h | **5 h 30** | 34 min | 5 | 1 h — karst islets off Labengki |
+| `Mauwang 7 Wonders` | **17.5** | **2 h 45** | ~30 min | **3 h 15** | 11 min | 5 | short hop; the resort runs it as an afternoon snorkel |
 | ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 3 | THE 1-HOUR SOMBORI CROSSING |
-| `Pantai Pasir Panjang` | 16.5 | **2 h 30** | 3 h | **5 h 30** | 1 h 12 | 5 | ⚠️ 1 h 30 — reached via Mauwang |
+| `Pantai Pasir Panjang` | 16.5 | **3 h** | ~50 min | **3 h 50** | 17 min | 5 | ~25 min, estimate |
 | `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 2 | ⚠️ 1 h 15 — ~15 min from Mahumalalang |
 | `Air Kiri` | 16.5 | **1 h 55** | 3 h | **4 h 55** | 1 h 34 | 3 | 1 h + 30 min of hops |
 | `Gua Allo` | **17** | **1 h 15** | 2 h 30 | **3 h 45** | 2 h | 3 | 1 h + 15 min hop |
@@ -54,18 +54,18 @@ you fifteen minutes of hopping.**
 |---|---|---|---|
 | **2 · Mahumalalang + Twin Lagoon** | **1 h** | **4 h** | **1 : 4** |
 | ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
-| **4 · Tobelo + Teluk Cinta** | **2 h** | **4 h 15** | **1 : 2.1** |
-| ⭐⭐ **5 · Mauwang + Pasir Panjang** | **2 h 10** | ⭐⭐ **6 H** | ⭐⭐ **1 : 2.8** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **7 H 55** | **19 H 55** | **1 : 2.5** |
+| **4 · Tobelo + Teluk Cinta** | **1 h 30** | **4 h 15** | **1 : 2.8** |
+| **5 · Mauwang + Pasir Panjang** | **1 h** | **5 h 45** | **1 : 5.8** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **6 H 15** | **19 H 40** | **1 : 3.1** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | **19 H 55** | **7 h 55 by boat** | **1 : 2.5** |
+| ⭐⭐⭐ **Labengki + Sombori** | **19 H 40** | **6 h 15 by boat** | **1 : 3.1** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
-**This block gives you about the same time in the water as the Luwuk arm with four hours less transit, and five of its ten places are 17+.**
+**This block gives you about the same time in the water as the Luwuk arm with six hours less transit, and five of its ten places are 17+.**
 
 ## ⚠️ THE CAVEAT, AND IT IS BIGGER THAN LUWUK'S
 
@@ -212,32 +212,36 @@ can be swapped for weather.
 | **08:15 – 11:00** | **`LAGUNA TOBELO` 17.5** |
 | **11:00 – 11:45** | 🚤 **BOAT back to the resort** |
 | **11:45 – 13:00** | 🍱 **Lunch** |
-| **13:00 – 13:15** | 🚤 **BOAT → Teluk Cinta**, the next bay |
+| **13:00 – 13:15** | 🥾 **WALK → Teluk Cinta**, no boat needed |
 | **13:15 – 14:45** | **`TELUK CINTA` 15** |
-| **14:45 – 15:00** | 🚤 **BOAT back** |
+| **14:45 – 15:00** | 🥾 **WALK back** |
 
 🔴 **These times are placeholders. Tobelo is entered by wading through a cave at full
 low tide, about one usable week a month (spring tides, around new and full moon).** Put
-Tobelo on the low-water time for the real dates. Teluk Cinta is next to the resort, so it
-fits before or after. Days 3, 4 and 5 can be swapped to suit.
+Tobelo on the low-water time for the real dates. Days 3, 4 and 5 can be swapped to suit.
+Tobelo is not in any of the resort's packages, so ask for it by name.
+
+⚠️ **Teluk Cinta is part of the resort.** It is on the resort's own walk, with a wooden
+boardwalk round it and a "Flying Fox Sky Lounge" nearby. That sits badly with "nothing
+built in the frame" and with its Discovery of 7.5.
 
 ---
 
-# ⭐⭐ DAY 5 — `KIMABOE`, `MAUWANG` 17.5, `PASIR PANJANG` 16.5 · 07:30 → 16:40
+# ⭐⭐ DAY 5 — `KIMABOE`, `MAUWANG` 17.5, `PASIR PANJANG` 16.5 · 09:00 → 17:15
 
 | | |
 |---|---|
-| **07:30 – 08:30** | 🥾 **CLIMB `PUNCAK KIMABOE`** — see Mauwang from above ⚠️ **stone steps or ropes, sources disagree** |
-| **08:30 – 09:30** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **1 h is a guess, probably long** |
-| **09:30 – 13:00** | **`MAUWANG 7 WONDERS` 17.5** — the karst islets, by raft |
-| **13:00 – 13:30** | 🚤 **BOAT → Pasir Panjang**, packed lunch on the way |
-| **13:30 – 16:00** | **`PANTAI PASIR PANJANG` 16.5** |
-| **16:00 – 16:40** | 🚤 **BOAT back** |
+| **09:00 – 10:00** | 🥾 **CLIMB `PUNCAK KIMABOE`** — see Mauwang from above ⚠️ **stone steps or ropes, sources disagree** |
+| **10:00 – 10:15** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **estimate, but it is close** |
+| **10:15 – 13:00** | **`MAUWANG 7 WONDERS` 17.5** — islets and snorkelling |
+| **13:00 – 13:25** | 🚤 **BOAT → Pasir Panjang** ⚠️ **estimate** |
+| **13:25 – 16:50** | **`PANTAI PASIR PANJANG` 16.5** — lunch, then about 3 h in the water |
+| **16:50 – 17:15** | 🚤 **BOAT back** |
 
-Zac's order. Kimaboe is the hill beside the resort, so it needs no boat. Going up first
-shows the islands before the raft. ⚠️ Every source naming Mauwang is a tour operator and
-none says people swim there: its 17.5 is still unevidenced on Colour, and Pasir Panjang
-is the sure swim of the day.
+Zac's order and his 17:15 finish. The old one-hour boat was a guess and is wrong: the
+resort's own 3D2N lists "snorkeling around Mauwang" as free time at the resort, and its
+4D3N gives Mauwang an hour between other stops. A 2013 trip report also snorkelled and
+dived there, so the water gate is answered. Colour is still unproven.
 
 ---
 
@@ -264,6 +268,14 @@ second one.**
 | ⭐⭐ **The 18** | **Two and a half hours there, from 08:45** |
 
 ---
+
+# THE RESORT'S OWN DETAILS (labengki.co.id, labengki.com, read 2 January 2027)
+
+- **Contact:** Labengkinirwana@gmail.com · WhatsApp 0811 4410 733 or 0823 4410 733.
+- **Standard boat:** 07:00 – 09:30 from **Tambat Labuh dock, Kendari Beach**; back 13:00 – 15:30. Neither matches the 08:30 pickup via Tanasa in Day 2. Confirm which is being offered.
+- **Sombori:** the 4D3N package goes 08:00 – 15:00 to Goa Allo, Goa Berlian, Air Kiri and Puncak Kayangan, so the boats do reach all four.
+- **Price, third party, "as of 2023":** 4D3N from Rp 10,277,245 to Rp 16,970,305. 🔴 **The page does not say whether that is per person.** If it is, this block costs several times the estimate below.
+- **Blue Lagoon (Mahumalalang):** about 20 min by speedboat, then a ladder over jagged limestone.
 
 # 🔴 THE COST — SAY IT OUT LOUD
 
