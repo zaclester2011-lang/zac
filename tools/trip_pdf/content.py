@@ -1,7 +1,7 @@
 # Everything printed in the trip PDF. Times are Zac's own, from his handwritten pages.
 # Row: (time, kind, text). Kinds: fly drive boat walk swim do eat rest sleep wait
 LEGS = [
- dict(id='kolaka', title='Getting there and Kolaka', days='Days 1 to 3', text='Fly from London, sleep one night in Jakarta, then go straight to the first blue lake.',
+ dict(id='kolaka', title='Getting there and Kolaka', days='Days 1 to 3', text='Fly from London Heathrow, sleep one night in Jakarta, then go straight to the first blue lake.',
       box=(120.6,122.2,-4.55,-3.45), pts=[('Danau Biru',-3.664,121.200,'r'),('Kolaka',-4.05,121.60,'r'),('Airport',-4.337,121.524,'l')], path=[('road',[2,1,0])]),
  dict(id='wawonii', title='Wawonii island', days='Days 4 to 6', text='A quiet island off Kendari with one of the best waterfalls of the trip.',
       box=(122.25,123.45,-4.55,-3.6), pts=[('Kendari',-3.975,122.58,'l'),('Langara',-4.026,122.99,'b')], path=[('boat',[0,1])]),
@@ -63,8 +63,8 @@ W = {
 }
 
 DAYS = [
- dict(n=[1,2], leg='kolaka', t='London to Jakarta', sleep='Night 1 on the plane, night 2 in Jakarta', rows=[
-  ('17:00','fly','London to Jakarta. You land at 15:35 the next day'),('Evening','sleep','One night in Jakarta. Stay at the airport and go to bed early')],
+ dict(n=[1,2], leg='kolaka', t='London Heathrow to Soekarno-Hatta', sleep='Night 1 on the plane, night 2 in Jakarta', rows=[
+  ('17:00','fly','London Heathrow to Soekarno-Hatta. You land at 15:35 the next day'),('Evening','sleep','One night in Jakarta. Stay at the airport and go to bed early')],
   w=[], good=['Your next flight is at 04:35, so you need to be back at the airport by about 02:30.']),
  dict(n=[3], leg='kolaka', t='Danau Biru', sleep='Sutan Raja Hotel, Kolaka', rows=[
   ('04:35 – 08:00','fly','Jakarta to Makassar'),('08:00 – 09:45','wait','1 h 45 to change planes'),('09:45 – 10:45','fly','Makassar to Sangia Nibandera airport, Kolaka'),

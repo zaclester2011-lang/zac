@@ -4,7 +4,7 @@ Read from his video of the handwritten pages, 2 January 2027. **Where another fi
 
 | Day | What | Times |
 |---|---|---|
-| **1–2** | Flight, London → Jakarta, night in Jakarta | Saturday and Sunday. 17:00 → 15:35 next day |
+| **1–2** | Flight, London Heathrow → Soekarno-Hatta (Jakarta), night in Jakarta | Saturday and Sunday. 17:00 → 15:35 next day |
 | **3** | Danau Biru (Monday) | 04:35–08:00 Jakarta → Makassar · 1 h 45 wait · 09:45–10:45 → Sangia Nibandera · 11:00–14:00 drive · 14:00–15:30 swim · 17:30 Sutan Raja hotel |
 | **4** | Wawonii transit (Tuesday) | On paper now. **Leave 05:30, Kendari ferry port about 10:00, `KMP Bahteramas` 11:30, Langara about 14:30–15:00, homestay about 15:30** |
 | **5** | Tumburano (Wednesday) | Homestay → falls → homestay before sunset |

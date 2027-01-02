@@ -4,7 +4,7 @@
 
 | | Low | Likely | High | Basis |
 |---|---|---|---|---|
-| London to Jakarta return | £2,000 | **£2,800** | £3,200 | Kayak, Jetcost and Skyscanner averages of about £680–730 for September and October |
+| London Heathrow to Soekarno-Hatta, and back to Gatwick | £2,000 | **£2,800** | £3,200 | Kayak, Jetcost and Skyscanner averages of about £680–730 for September and October |
 | Flights inside Indonesia | £1,360 | **£1,500** | £1,700 | four journeys; Baubau to Makassar from Rp 956,000 is the only fare on file, the rest are estimates |
 | Labengki Nirwana, 5 nights, with speedboats | £2,000 | **£3,000** | £4,500 | rooms Rp 1.1–2.5 m a night; private speedboat Rp 7–10 m each way; cross-check: Rp 10.4 m each for 4D3N in the four-person villa |
 | Other hotels, 23 nights, two rooms | £920 | **£1,265** | £1,725 | estimate |
