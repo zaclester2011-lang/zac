@@ -261,10 +261,10 @@ so linked and not copied): https://theworldtravelguy.com/labengki-island-sombori
 | | |
 |---|---|
 | **07:15 – 08:15** | 🚤 **SPEEDBOAT → Pulau Kayangan** |
-| **08:15 – 09:45** | **`PULAU KAYANGAN` 18** — swim the lagoons and beaches |
-| **09:45 – 10:15** | 🥾 **VIEWPOINT 1, the "Raja Ampat view"** — 5–10 min up, steep and sharp, hands needed in places |
-| **10:15 – 10:50** | 🥾 **VIEWPOINT 2** — about 100 m further, right on the edge of a lagoon; then back down |
-| **10:50 – 11:15** | **Swim again to cool off.** Snack |
+| **08:15 – 08:45** | 🥾 **`PULAU KAYANGAN` 18: VIEWPOINT 1, the "Raja Ampat view"** — 5–10 min up, steep and sharp, hands needed in places |
+| **08:45 – 10:15** | **LONG SWIM** — the lagoons and beaches |
+| **10:15 – 10:50** | 🥾 **VIEWPOINT 2** — about 100 m from the first, right on the edge of a lagoon |
+| **10:50 – 11:15** | **SHORT SWIM** to cool off. Snack |
 | **11:15 – 11:30** | 🚤 **BOAT → Goa Berlian** |
 | **11:30 – 12:30** | 🥾 **`GOA BERLIAN` 15.5** — sun through the hole in the roof; solar noon is about 11:38 |
 | **12:30 – 13:00** | 🍱 **Lunch** |
@@ -282,7 +282,8 @@ what lets the day end at 17:50 with the boat already in before sunset.
 climb to the first, the second 100 m away on the edge of a lagoon. Backpacker Jakarta 5–10
 minutes, MyTrip (2017) 10. Asik Travel allows about an hour for both and back. Sharp karst,
 narrow at the top, sea straight below, no rail, no shade: closed shoes, gloves, water, one at a
-time at the edge. After 09:45 because the colour strengthens toward midday.
+time at the edge. Zac's order: viewpoint 1, long swim, viewpoint 2, short swim. The first climb
+is cool but the water looks darker that early; viewpoint 2 gets the stronger colour.
 
 **Swimming at Kayangan is settled.** Their photographs show a ring of shallow turquoise lagoons
 and sand beaches, and they snorkelled there; so did Backpacker Jakarta, who found much of the

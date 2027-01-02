@@ -29577,3 +29577,10 @@ Zac: finish 17:50, the extra half hour to Kayangan, the viewpoints in the day, *
 - **`Gua Allo` does not need low tide.** Pass 437 swapped it with `Goa Berlian` on that belief; swapped back, which also puts Goa Berlian at solar noon.
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 440 — KAYANGAN IN ZAC'S ORDER
+
+Viewpoint 1, long swim, viewpoint 2, short swim. Same three hours, same 07:15 to 17:50. No score or row changed.
