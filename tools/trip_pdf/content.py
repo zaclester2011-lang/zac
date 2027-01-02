@@ -123,11 +123,11 @@ DAYS = [
  dict(n=[14], leg='peleng', t='Paisu Pok, the slow day', sleep='Paisu Pok Lodge', rows=[
   ('Morning','rest','Sleep in. No alarm'),('Lunch','eat','Bonua Kaanan Azzam'),('4 hours','swim','Paisu Pok. Rent a wooden boat')],
   w=['Paisu Pok'], good=['The water looks clearest when the sun is high, so be there around midday.']),
- dict(n=[15], leg='peleng', t='Batango and Kawalu', sleep='Wisma Sidapore Jalur Dua, Salakan', rows=[
+ dict(n=[15], leg='peleng', t='Batango and Kawalu', sleep='Salakan, place not picked yet', rows=[
   ('10:30 – 10:45','walk','To Mata Air Paisu Batango'),('10:50 – 12:00','swim','Paisu Batango'),('12:05 – 12:15','drive','To Kawalu Bay, and get set up'),('12:15 – 14:15','swim','Teluk Kawalu reef'),
   ('14:30 – 17:00','drive','To Salakan'),('17:00 – 17:30','eat','Dinner')],
   w=['Paisu Batango','Teluk Kawalu'], good=['Batango needs high tide. If you leave on 31 July, the tide stays high all morning, so 10:50 works. Later start dates need an earlier swim. See the start date page.']),
- dict(n=[16], leg='peleng', t='The private boat day', sleep='Wisma Sidapore Jalur Dua, Salakan', rows=[
+ dict(n=[16], leg='peleng', t='The private boat day', sleep='Salakan, place not picked yet', rows=[
   ('09:00 – 09:45','boat','Salakan port to Pantai Mandel'),('09:45 – 10:45','swim','Pantai Mandel'),('10:45 – 11:30','boat','To Tanjung Gundul'),('11:30 – 12:30','swim','Tanjung Gundul'),
   ('12:30 – 12:50','boat','To Pasir Panjang'),('12:50 – 13:50','swim','Pasir Panjang'),('13:50 – 14:10','boat','To Oyama'),('14:10 – 16:10','swim','Pantai Oyama, with a packed lunch'),
   ('16:10 – 17:15','boat','Back to Salakan port'),('17:15 – 18:45','eat','Dinner in town')],
@@ -186,6 +186,8 @@ DAYS = [
   check=['There is no spare day for this. If you swap it with Day 25, you get a second chance when the sea is rough.','The viewpoints are sharp rock with a drop and no rail. Wear closed shoes and go one at a time near the edge.','Ask for the speedboat. A wooden boat takes about twice as long.']),
  dict(n=[28,29], leg='labengki', t='Home', sleep='On the plane', rows=[
   ('Morning','rest','Last swim, pack, lunch'),('13:00 – 14:20','boat','Private speedboat to Tanasa'),('14:20 – 15:10','drive','To Kendari airport'),('15:10 – 17:20','wait','Bags, security and gate'),('17:20 – 19:15','fly','Kendari to Jakarta'),
-  ('___ : ___','fly','Jakarta to London. Write your new flight in here')],
-  w=[], check=['Leave at least 4 hours in Jakarta. You have to collect your bags, change terminals and check in again.','The 21:40 Istanbul flight on the paper plan is the winter time. Two sites show it leaving at about 20:45 or 21:00 in summer, which is too tight. Flights around midnight are safer.','It has to be the private speedboat. The normal boat gets to Kendari at about 15:30, which is too late to be safe.']),
+  ('19:15 – 21:40','wait','2 h 25 to change planes'),('21:40 – 05:50','fly','Jakarta to Istanbul. You land the next day'),('05:50 – 08:05','wait','2 h 15 to change planes'),('08:05 – 09:10','fly','Istanbul to London Gatwick')],
+  w=[], check=['These are winter flight times. In summer 2026 the same flights left Jakarta at 21:00 and Istanbul at 07:55, landing at Gatwick at 09:55. Search again with the real date before booking.',
+         'A 21:00 flight leaves only 1 h 45 in Jakarta to collect bags, change terminals and check in again. That is too tight, and a flight around midnight is safer.',
+         'It has to be the private speedboat. The normal boat gets to Kendari at about 15:30, which is too late to be safe.']),
 ]

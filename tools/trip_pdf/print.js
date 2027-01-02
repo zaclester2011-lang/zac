@@ -10,6 +10,6 @@ const info=await p.evaluate(()=>{const host=document.getElementById('legs'), log
  const pages=[...document.querySelectorAll('.page')];
  pages.forEach((q,i)=>{if(i){const f=document.createElement('footer');f.innerHTML='<span>Sulawesi, 4 week destination</span><span>'+(i+1)+'</span>';q.append(f)}
   const lim=q.getBoundingClientRect().bottom-(i?46:0); let low=0; q.querySelectorAll('article,table,p,ul,div.note,div.wa,h3').forEach(x=>{low=Math.max(low,x.getBoundingClientRect().bottom)}); let wide=0; q.querySelectorAll('td,p,h2,h3,li,b,span').forEach(x=>{if(x.closest('svg'))return; if(x.scrollWidth>x.clientWidth+2&&getComputedStyle(x).display!=='inline')wide++; if(x.getBoundingClientRect().right>q.getBoundingClientRect().right-30)wide++});
-  if((q.classList.contains('pk')||i==pages.length-1)&&lim-low>150){const n=document.createElement('div');n.className='notes';n.innerHTML='<h4>Notes</h4>'+'<i></i>'.repeat(Math.floor((lim-low-66)/30));(q.querySelector('.pb')||q).append(n)}
+  if(i&&lim-low>150){const n=document.createElement('div');n.className='notes';n.innerHTML='<h4>Notes</h4>'+'<i></i>'.repeat(Math.floor((lim-low-84)/30));(q.querySelector('.pb')||q).append(n)}
   log.push((i+1)+' free '+Math.round(lim-low)+(wide?' WIDE '+wide:'')+' '+[...q.querySelectorAll('.dn')].map(x=>x.textContent).join(','))}); return log});
 console.log(info.join('\n')); await p.pdf({path:out,width:'210mm',height:'297mm',printBackground:true,margin:{top:0,bottom:0,left:0,right:0},tagged:true,outline:true}); await b.close()})();

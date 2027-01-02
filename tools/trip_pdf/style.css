@@ -53,3 +53,4 @@ aside{display:flex;flex-direction:column;gap:9px}.wa{display:flex;gap:10px;align
 .notes{margin-top:2px}.notes h4{font-weight:800;font-size:14px;color:var(--mid)}.notes i{display:block;height:30px;border-bottom:1px solid var(--line)}
 .tight .pb{padding-top:26px;gap:20px}.tight .tt td{padding-top:3.9px;padding-bottom:3.9px}.tight .tt .ti{padding-top:5.5px}.tight aside{gap:7px}.tight .day header{padding-bottom:6px;margin-bottom:6px}.tight .sl{margin-top:7px}.tight .note{padding:8px 12px 9px}
 .gt.bk td{padding-top:5.7px;padding-bottom:5.7px}p,li,td{text-wrap:pretty}
+.std .notes{margin-top:22px}

@@ -1,5 +1,7 @@
 # WHICH START DATES WORK — no date is fixed
 
+**Zac ruled out October on 2 January 2027**, which leaves the 31 July, 14 August and 28 August starts. The later rows are kept as a record.
+
 **Corrected from Zac's paper: Day 1 is the Saturday he leaves London**, not the Kolaka day. Day 3 (Monday) is Kolaka and
 **Day 26 (Wednesday) is the Tobelo day**. Dates written elsewhere in these files are examples, not decisions.
 

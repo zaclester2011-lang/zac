@@ -53,10 +53,14 @@ Read from his video of the handwritten pages, 2 January 2027. **Where another fi
    Wawonii. Zac says it is correct after re-checking; the timetables say otherwise. The Raha boat uses a different port.
 4. **Cover list: complete at 43.** He added `Gua Laumehe` and `Danau Napabale`.
 5. Day 5 homestay name: he has corrected it to Kampa.
-6. Flight home: he says it is sorted. The new times were not given, so the PDF leaves a blank to fill in.
+6. Flight home, 2 January 2027: he sent the page again and wants these flights kept: Jakarta 21:40 → Istanbul 05:50, 08:05 → Gatwick 09:10.
+   The PDF prints them with a warning, because **they are winter times**. Schedule listings have TK1981 at 08:05–09:10 only from
+   12 January to 26 March 2026, and 07:55–09:55 from 29 March to October 2026; TK57 left Jakarta at 21:00 on 4 August 2026. No 2027 summer
+   timetable was found. At 21:00 there is 1 h 45 in Jakarta, with bags to collect and a terminal change.
+7. Salakan, nights of Days 15 and 16: he took the hotel out on 2 January 2027. Two nights there still need a place to sleep.
+8. He ruled out October, so the PDF lists the 31 July, 14 August and 28 August starts only.
 
 **The printed version is `SULAWESI-4-WEEK-PLAN.pdf`**, made by `python3 tools/trip_pdf/build.py` from `tools/trip_pdf/content.py`.
-Change a time there and run it again. Day 15 and 16 hotel reads `Wisma Sidapore Jalur Dua`; a Wisma Sidapore Teluk Bayur also exists
-in Salakan, so check which one is booked.
+Change a time there and run it again.
 
 Resolved: the Raha → Kadena transfer is on Day 11, 15:40–16:45.
