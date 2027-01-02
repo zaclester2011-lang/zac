@@ -29619,3 +29619,17 @@ are the same, but he leaves on that Saturday rather than two days before. And **
 > **483. His paper is the plan. Ask to see it before building anything on top of it.**
 
 **No row added, removed or re-scored.**
+
+---
+
+## PASS 444 — THE FRIDAY FERRY LEAVES AT 07:00, AND WE HAD TOLD HIM 08:00
+
+Zac added times to his first page and both missing waters, so the cover is complete at 43. Checking his Day 4 ferry
+turned up the published `KMP Bahteramas` timetables: Kendari → Langara on a Tuesday is **11:30 only**, and Langara →
+Kendari on a Friday is **07:00**, not the 08:00 in our transport notes. At 08:00 he would have missed the Raha boat.
+
+Two schedule sites also put his Istanbul flight earlier in summer: 21:00 in August 2026, 20:45 for summer 2027.
+
+> **484. A ferry time needs a published timetable for that weekday. A pattern copied from a page with no date is a guess.**
+
+**No row added, removed or re-scored.**

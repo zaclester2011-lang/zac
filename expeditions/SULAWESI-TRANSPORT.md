@@ -188,7 +188,7 @@ when it docks.
 |---|---|
 | **Kendari ⇄ Langara** | **`KMP Bahteramas`, ~4 h, Rp 31,000** *(adult; Rp 56,000 by the 2022 Pergub tariff)* · 1–3 sailings a day |
 | **from Kendari** | ~**08:00 · 11:30 · 15:30**, varying by fortnight |
-| **from Langara** | ⭐ **Mon/Wed/Fri/Sat 08:00 + 15:00** · 🔴 **Sun/Tue/Thu 11:00 only** |
+| **from Langara** | 🔴 **SUPERSEDED, see `ZAC-PAPER-PLAN.md`. Published 2026: Fri 07:00 + 16:00 · Tue 08:00 + 15:00 · Sun/Thu 11:30 · Wed/Sat 12:30** |
 | **Ports** | `Pelabuhan Ferry Kendari` *(Jl. Pembangunan, Kendari Barat)* ⇄ `Pelabuhan Langara` *(Desa Langara Laut, Wawonii Barat)* |
 
 🔴 **The day of the week decides whether Langara → Raha is one day or two.**

@@ -4,12 +4,12 @@ Read from his video of the handwritten pages, 2 January 2027. **Where another fi
 
 | Day | What | Times |
 |---|---|---|
-| **1–2** | Flight, London → Jakarta, night in Jakarta | Ideally Saturday and Sunday |
-| **3** | Danau Biru (Monday) | Jakarta → Makassar → Sangia Nibandera (Kolaka) → swim Danau Biru → Sutan Raja hotel. No times |
-| **4** | Wawonii transit (Tuesday) | Sutan Raja → ferry → Homestay Pantai Kampa. Ferry noted as "Benoa/Denpasar–Bitung". No times |
-| **5** | Tumburano (Wednesday) | Homestay → falls. No times |
-| **6** | Batu Belah (Thursday) | Homestay → Batu Belah. No times |
-| **7** | Wawonii → Muna (Friday) | 07:00 to Langara · 08:00–12:00 ferry to Kendari · 13:00–15:30 boat to Raha · DJ Hotel |
+| **1–2** | Flight, London → Jakarta, night in Jakarta | Saturday and Sunday. 17:00 → 15:35 next day |
+| **3** | Danau Biru (Monday) | 04:35–08:00 Jakarta → Makassar · 1 h 45 wait · 09:45–10:45 → Sangia Nibandera · 11:00–14:00 drive · 14:00–15:30 swim · 17:30 Sutan Raja hotel |
+| **4** | Wawonii transit (Tuesday) | No times on paper. **Needed: leave 05:30, Kendari ferry port about 10:00, `KMP Bahteramas` 11:30, Langara about 14:30–15:00, homestay about 15:30** |
+| **5** | Tumburano (Wednesday) | Homestay → falls → homestay before sunset |
+| **6** | Batu Belah (Thursday) | Homestay → Batu Belah → homestay before sunset |
+| **7** | Wawonii → Muna (Friday) | 🔴 **Ferry is 07:00 on a Friday, not 08:00. Leave the homestay about 05:45.** Kendari about 10:00–10:30 · 13:00–15:30 boat to Raha · DJ Hotel |
 | **8** | Napabale and jellyfish lake | 07:30 drive · 08:40–09:15 inner lagoon · 09:20–10:30 tunnel and outer lagoon · 11:40–12:30 hike · 12:30–13:45 swim Lohia · 15:00–15:25 boat · hotel 16:20 |
 | **9** | Randano Ghaghe | 08:40 drive · 10:15–12:00 hike · 12:15–13:45 swim · 14:20–16:00 hike back · hotel 17:15 |
 | **10** | Masalili bridge, Liang Metanduno, Liang Kabori | 11:00 drive · bridge 11:45 · flying fox 12:15–13:30 · caves 14:35–16:40 · hotel 17:15 |
@@ -40,8 +40,18 @@ Read from his video of the handwritten pages, 2 January 2027. **Where another fi
    29 October 2027**. Options: Emirates EK359 about 00:15 or Qatar QR955 about 00:20 the same night; or Pelita IP811,
    Kendari 10:25 → Jakarta 12:10, daily, which costs the free morning. All are current listings, not 2027 ones.
 2. **Sombori has no spare day.** Swapping Days 25 and 27 gives it Day 27 as a backup; Tobelo's tide day stays put.
-3. **Day 4's ferry.** Benoa–Bitung is a long-distance route from Bali. Wawonii needs Kendari → Langara, `KMP Bahteramas`.
-4. **Cover list** has 41 waters. `Gua Laumehe` and `Danau Napabale` are in the days but not on it: 43.
-5. Days 3 to 6 have no times.
+3. **The Wawonii ferry, from published 2026 timetables** (kendariinfo.com, April and June):
+
+   | | Kendari → Langara | Langara → Kendari |
+   |---|---|---|
+   | **Tuesday, Day 4** | **11:30 only** | 08:00, 15:00 |
+   | **Friday, Day 7** | 12:30 | **07:00**, 16:00 |
+
+   Same on all five Tuesdays and all four Fridays listed. Zac wrote 08:00 for Friday from our older notes; that would
+   miss it, and the 16:00 is too late for the 13:00 Raha boat. The crossing is about 3 hours, since the same ship
+   turns round. Benoa–Bitung is the Pelni ship `KM Tilongkabila`; its published stops include Raha and Kendari, not
+   Wawonii. Zac says it is correct after re-checking; the timetables say otherwise. The Raha boat uses a different port.
+4. **Cover list: complete at 43.** He added `Gua Laumehe` and `Danau Napabale`.
+5. Small slip on Day 5: "Homestay Pantai Konkep" should read Kampa.
 
 Resolved: the Raha → Kadena transfer is on Day 11, 15:40–16:45.
