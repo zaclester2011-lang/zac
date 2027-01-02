@@ -150,20 +150,20 @@ Sleep in Kendari, in a hotel Nirwana will collect from. Same day as Day 6 in
 
 ---
 
-# ⭐⭐ DAY 2 — KENDARI → LABENGKI NIRWANA, TELUK CINTA · 08:30 → 17:00
+# ⭐⭐ DAY 2 — KENDARI → LABENGKI NIRWANA, TELUK CINTA · 08:30 → 17:20
 
 | | |
 |---|---|
 | **08:30 – 09:10** | 🚗 **DRIVE — pickup → `Pelabuhan Tanasa`** |
 | **09:10 – 10:15** | 🚤 **BOAT → Labengki Nirwana** |
-| **10:15 – 14:00** | 🏨 **Check in, lunch, rest. Agree the week's boats and the tide times** |
-| **14:00 – 17:00** | 🥾 **`TELUK CINTA` 12.5** — walk round from the resort, swim, no boat |
+| **10:15 – 14:20** | 🏨 **Check in, lunch, rest. Agree the week's boats and the tide times** |
+| **14:20 – 17:20** | 🥾 **`TELUK CINTA` 12.5** — walk round from the resort, swim, no boat |
 
 The transit day, kept easy.
 
 ---
 
-# ⭐⭐ DAY 3 — `KIMABOE`, `MAUWANG` 17.5, `PASIR PANJANG` 16.5 · 09:00 → 17:15
+# ⭐⭐ DAY 3 — `KIMABOE`, `MAUWANG` 17.5, `PASIR PANJANG` 16.5 · 09:00 → 17:20
 
 | | |
 |---|---|
@@ -171,10 +171,10 @@ The transit day, kept easy.
 | **10:00 – 10:15** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **estimate, but it is close** |
 | **10:15 – 13:00** | **`MAUWANG 7 WONDERS` 17.5** — islets and snorkelling |
 | **13:00 – 13:25** | 🚤 **BOAT → Pasir Panjang** ⚠️ **estimate** |
-| **13:25 – 16:50** | **`PANTAI PASIR PANJANG` 16.5** — lunch, then about 3 h in the water |
-| **16:50 – 17:15** | 🚤 **BOAT back** |
+| **13:25 – 16:55** | **`PANTAI PASIR PANJANG` 16.5** — lunch, then about 3 h in the water |
+| **16:55 – 17:20** | 🚤 **BOAT back** |
 
-Zac's order and his 17:15 finish. The old one-hour boat was a guess and is wrong: the
+Zac's order and his 17:20 finish. The old one-hour boat was a guess and is wrong: the
 resort's own 3D2N lists "snorkeling around Mauwang" as free time at the resort, and its
 4D3N gives Mauwang an hour between other stops. A 2013 trip report also snorkelled and
 dived there, so the water gate is answered. Colour is still unproven.
@@ -189,7 +189,8 @@ dived there, so the water gate is answered. Colour is still unproven.
 | **1 h before low tide** | 🥾 **Through the cave** — 10–30 m long, as low as 1 m, narrow, dim, some current |
 | **Until about 45 min after low tide** | **`LAGUNA TOBELO` 17.5** — snorkel; turquoise, coral on the bottom |
 | 🔴 **When the boatman says** | 🥾 **OUT through the cave, before the water rises** |
-| **After** | 🚤 **BOAT back, rest of the day free** |
+| **After** | 🚤 **BOAT back, lunch** |
+| **Until 17:20** | **Snorkel or canoe at the resort, or rest** |
 
 🔴 **The cave is the only way out as well as in, and it closes as the tide rises.** Agree the
 leaving time with the boatman before going in, and have him call it. The 45 minutes is a
@@ -210,37 +211,37 @@ proven: nobody publishes Tobelo's coordinates.
 
 ---
 
-# ⭐⭐ DAY 5 — THE TWO LAGOONS · 10:40 → 16:05
+# ⭐⭐ DAY 5 — THE TWO LAGOONS · 11:00 → 17:20
 
 | | |
 |---|---|
-| **10:40 – 11:00** | 🚤 **BOAT → Mahumalalang** *(about 20 min by speedboat)* |
-| **11:00 – 13:00** | **`LAGUNA MAHUMALALANG` 17** — inside its 10:00–13:00 colour window |
-| **13:00 – 13:30** | 🍱 **Lunch on the boat** |
-| **13:30 – 13:45** | 🚤 **BOAT → Twin Lagoon** |
-| **13:45 – 15:45** | **`TWIN LAGOON` 16** — 1–2 min climb over sharp rock |
-| **15:45 – 16:05** | 🚤 **BOAT back** ⚠️ **estimate** |
+| **11:00 – 11:20** | 🚤 **BOAT → Mahumalalang** *(about 20 min by speedboat)* |
+| **11:20 – 13:40** | **`LAGUNA MAHUMALALANG` 17** — colour is best until 13:00 |
+| **13:40 – 14:10** | 🍱 **Lunch on the boat** |
+| **14:10 – 14:25** | 🚤 **BOAT → Twin Lagoon** |
+| **14:25 – 17:00** | **`TWIN LAGOON` 16** — 1–2 min climb over sharp rock |
+| **17:00 – 17:20** | 🚤 **BOAT back** ⚠️ **estimate** |
 
 Also the second chance for Tobelo if its cave was shut on Day 4.
 
 ---
 
-# ⭐⭐⭐ DAY 6 — SOMBORI, ALL FOUR · 07:45 → 17:40
+# ⭐⭐⭐ DAY 6 — SOMBORI, ALL FOUR · 07:25 → 17:20
 
 | | |
 |---|---|
-| **07:45 – 08:45** | 🚤 **BOAT → Sombori** |
-| **08:45 – 11:15** | **`PULAU KAYANGAN` 18** — swim, 5–10 min up to the view, swim again |
-| **11:15 – 11:30** | 🚤 **BOAT → Goa Berlian** |
-| **11:30 – 12:30** | 🥾 **`GOA BERLIAN` 15.5** — steep rocky climb, then the sparkling cave. Proper shoes |
-| **12:30 – 13:00** | 🍱 **Lunch** |
-| **13:00 – 13:15** | 🚤 **BOAT → Gua Allo** |
-| **13:15 – 14:30** | **`GUA ALLO` 17** — bring a waterproof head torch |
-| **14:30 – 14:45** | 🚤 **BOAT → Air Kiri** |
-| **14:45 – 16:40** | **`AIR KIRI` 16.5** — shallow, clear, snorkelling |
-| **16:40 – 17:40** | 🚤 **BOAT back** |
+| **07:25 – 08:25** | 🚤 **BOAT → Sombori** |
+| **08:25 – 10:55** | **`PULAU KAYANGAN` 18** — swim, 5–10 min up to the view, swim again |
+| **10:55 – 11:10** | 🚤 **BOAT → Goa Berlian** |
+| **11:10 – 12:10** | 🥾 **`GOA BERLIAN` 15.5** — steep rocky climb, then the sparkling cave. Proper shoes |
+| **12:10 – 12:40** | 🍱 **Lunch** |
+| **12:40 – 12:55** | 🚤 **BOAT → Gua Allo** |
+| **12:55 – 14:10** | **`GUA ALLO` 17** — bring a waterproof head torch |
+| **14:10 – 14:25** | 🚤 **BOAT → Air Kiri** |
+| **14:25 – 16:20** | **`AIR KIRI` 16.5** — shallow, clear, snorkelling |
+| **16:20 – 17:20** | 🚤 **BOAT back** |
 
-Zac's choice: `Goa Berlian` stays, and the day ends at 17:40. It goes near midday
+Zac's choice: `Goa Berlian` stays, and the day ends at 17:20. It goes near midday
 because the walls sparkle when sun comes through the hole in the roof.
 
 **Checked against three tour timetables (Asik Travel 3D2N and 5D4N, Tripacker).** They
@@ -250,10 +251,10 @@ Kayangan, Gua Allo and Air Kiri and the same at Goa Berlian.
 ⚠️ **Air Kiri is the only stop the tours describe as a swim.** They treat Kayangan as a
 steep climb over sharp limestone to two viewpoints; swimming there rests on one
 Indonesian page. Gua Allo's pool was too dark to use for a 2019 visitor. So if the water
-at Kayangan is poor, leave by 10:15 and give the hour to Air Kiri.
+at Kayangan is poor, leave by 10:00 and give the hour to Air Kiri.
 
-🔴 **17:40 is sunset** (17:43 on 30 September), so the whole return is the last hour of
-light, at the roughest time of day. Starting at 07:15 gives the same day, back at 17:10.
+Back at 17:20, about 20 minutes before sunset (17:41). The return is still in the
+afternoon, when the sea is rougher.
 Gua Allo needs low water to step in, so its slot moves with the tide. It is the last day, so there is no
 spare day behind it: if the forecast turns, swap it with the lagoons on Day 5.
 
