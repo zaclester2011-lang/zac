@@ -29506,3 +29506,18 @@ Unconfirmed: the positions of `Laguna Mahumalalang` and `Pantai Pasir Panjang`.
 > **479. Find the hotel on the satellite image before measuring from it.** One misplaced pin moved the whole base to the wrong side of the island.
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 435 — THE TIDE TABLE NOBODY HAD LOOKED UP: TOBELO IS SHUT ON 10-14 OCTOBER 2027
+
+Zac: *"shape tobelo properly."* Pass 177 said the Labengki block "hangs on one thing nobody has yet looked up: the tide table for the dates." It is now computed: an Open-Meteo sea-level series fitted to 25 constituents, checked against the published Kendari table (58 of 58 lows, 90% within 8 minutes).
+
+- **Tue 12 October fails:** lows at 05:32 and 17:07, neither of them low. So does every day from the 8th to the 14th.
+- **The full-moon rule was wrong**, in this pass's own predecessors and in the September plan. The lowest daylight lows come 3-6 days after new and full moon. Thu 30 September, the date the whole trip was once built on, is the first usable day and not the best; 2-5 October is.
+- **Starting one week earlier (Sat 11 Sep) puts Tobelo on Tue 5 October, low 10:13.** One week later puts it on Tue 19 October, 09:05. Either keeps the weekdays, so weekday-bound ferries and flights still fit. Every other tide-bound stop (Lohia, Batu Belah, Paisu Batango, Gua Allo) needs re-checking after a move.
+
+> **480. A moon phase is not a tide time.** The lag between them is local and here it is most of a week.
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.

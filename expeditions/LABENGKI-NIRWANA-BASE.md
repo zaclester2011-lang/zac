@@ -134,6 +134,8 @@ to be the Tanasa departure, your morning starts at 07:45.**
 > Kendari · Sun 10 transit and Teluk Cinta · Mon 11 Mauwang · Tue 12 Tobelo · Wed 13 lagoons ·
 > Thu 14 Sombori · **Fri 15 October home**. Five nights at the resort. Zac's order: Sombori
 > and Tobelo were offered the other way round for the tide (full moon Fri 15), and he kept this.
+>
+> 🔴 **These dates miss Tobelo's tide.** See Day 4: moving the whole trip one week earlier or later fixes it.
 
 # ⭐ DAY 1 — LUWUK → KENDARI · 13:00 → 18:15
 
@@ -181,27 +183,44 @@ dived there, so the water gate is answered. Colour is still unproven.
 
 ---
 
-# ⭐⭐ DAY 4 — `TOBELO` 17.5, "HEARTH LAGOON" · THE TIDE SETS THIS DAY
+# ⭐⭐ DAY 4 — `TOBELO` 17.5, "HEARTH LAGOON" · 09:00 → 17:20
+
+**Written for Tue 5 October 2027, low tide 10:13** — the date this day falls on if the whole
+trip starts one week earlier.
 
 | | |
 |---|---|
-| **1 h 15 before low tide** | 🚤 **BOAT → Tobelo** *(~10–15 min, 4.9 km round the south tip)* |
-| **1 h before low tide** | 🥾 **Through the cave** — 10–30 m long, as low as 1 m, narrow, dim, some current |
-| **Until about 45 min after low tide** | **`LAGUNA TOBELO` 17.5** — snorkel; turquoise, coral on the bottom |
-| 🔴 **When the boatman says** | 🥾 **OUT through the cave, before the water rises** |
-| **After** | 🚤 **BOAT back, lunch** |
-| **Until 17:20** | **Snorkel or canoe at the resort, or rest** |
+| **09:00 – 09:15** | 🚤 **BOAT → Tobelo** |
+| **09:15 – 09:30** | 🥾 **IN through the cave** — 10–30 m, as low as 1 m, narrow, dim, some current |
+| **09:30 – 10:50** | **`LAGUNA TOBELO` 17.5** — swim and snorkel; turquoise, coral on the bottom |
+| **10:50 – 11:05** | 🥾 **OUT through the cave** 🔴 **fixed time; earlier if the boatman says** |
+| **11:05 – 11:20** | 🚤 **BOAT back** |
+| **11:20 – 13:00** | 🍱 **Shower, lunch** |
+| **13:00 – 17:20** | **Free: canoe or snorkel at the resort and round Mauwang, or rest** |
 
-🔴 **The cave is the only way out as well as in, and it closes as the tide rises.** Agree the
-leaving time with the boatman before going in, and have him call it. The 45 minutes is a
-placeholder for his judgement. The old plan had 2 h 45 inside, which is too long to assume.
-Helmet or bike helmet, water shoes, torch, life vests. Roughly one usable week a month,
-around new and full moon.
+🔴 **The cave is the only way out as well as in, and it closes as the tide rises.** Torch each,
+helmets, water shoes, life vests, and an adult. The boatman decides.
 
-**Zac's order puts this on Tue 12 October, three days before the full moon**, when the tide
-may not drop far enough. Second chances, without changing the order: Tobelo is 10–15
-minutes away, so try again around low tide on Wed 13 (lagoon day). Get the low-water
-heights for the 12th and 13th from Nirwana beforehand.
+🔴 **IT DOES NOT WORK ON TUE 12 OCTOBER.** Low tides that day are 05:32 (0.74 m) and 17:07
+(0.51 m): one before sunrise, one at dusk, neither low. The whole stay of 10–14 October is the
+wrong week. "Near the full moon" was the wrong rule: here the lowest daytime tides come
+three to six days AFTER the new and full moon.
+
+| Window in autumn 2027 | Best day |
+|---|---|
+| 30 Sep – 7 Oct | Sun 3 Oct, 08:59, −0.25 m |
+| 15 – 23 Oct | Tue 19 Oct, 09:05, −0.24 m |
+| 30 Oct – 5 Nov | Mon 1 Nov, 08:35, −0.24 m |
+
+Starting the trip on **Sat 11 Sep** puts this day on Tue 5 Oct (10:13, −0.15 m); starting
+**Sat 25 Sep** puts it on Tue 19 Oct. Both keep every weekday the same. The earlier one also
+brings Pulo Dua inside its March–September season.
+
+**Method:** 14 months of hourly sea level for 3.5°S 122.5°E (Open-Meteo marine model) fitted to
+25 tidal constituents. Checked against the published Kendari table for January 2027: all 58
+low tides matched, median 2 minutes out, 90% within 8 minutes. Heights are on Kendari's datum.
+How low the cave needs is not published; "one week in four" corresponds to about 0.24 m.
+Full list in `data/tides-labengki-2027.csv`. Nirwana's word beats all of it.
 
 **Where it is:** Zac's Google Maps pin "Hearth lagoon". Satellite imagery shows a
 heart-shaped lagoon about 180 m across at **−3.5039, 122.4316**, in unbroken forest, its tip
