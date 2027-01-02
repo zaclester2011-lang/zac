@@ -1,6 +1,6 @@
 # Indonesia — every place scored 15+
 
-**179 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2027-01-02.
+**178 places.** Generated from `expeditions/indonesia-scored-20.md` by `tools/save_15plus.py` on 2027-01-02.
 
 > This file is **generated**. To change it, edit THE MASTER INDEX
 > in the catalogue and re-run the script. Editing this file directly
@@ -20,8 +20,8 @@ not wanted: the score stands, the trip does not. Pass 97.
 | **16.5** | 42 |
 | **16** | 34 |
 | **15.5** | 38 |
-| **15** | 31 |
-| **TOTAL** | **179** |
+| **15** | 30 |
+| **TOTAL** | **178** |
 
 ---
 
@@ -191,7 +191,7 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Tanjung Gorango  —  *Morotai*
 - Teluk Sarawandori  —  *Yapen*
 
-## 15 — 31
+## 15 — 30
 
 - Air Terjun Cunca Rami  —  *Manggarai Barat*
 - Air Terjun Haratai  —  *Loksado, S Kalimantan*
@@ -222,10 +222,9 @@ not wanted: the score stands, the trip does not. Pass 97.
 - Pulau Bitila  —  *Boalemo, Gorontalo*
 - Pulau Indo  —  *Tiworo, Muna Barat*
 - Pulau Temawan  —  *Anambas, Kep. Riau*
-- Teluk Cinta  —  *Labengki, Konawe Utara*  ⚠️ **flagged — see the pass that scored it**
 - Valu Beach  —  *Lautém, Timor-Leste*
 
-## Below the bar, carried on Zac's instruction — 8
+## Below the bar, carried on Zac's instruction — 9
 
 - **14.5** — Danau Ubur-Ubur Lohia  —  *Lohia, Muna*  *(below 15; a planning decision, not a re-score)*
 - **14** — Teluk Kawalu  —  *Luk Panenteng, Bulagi Utara, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*
@@ -234,5 +233,6 @@ not wanted: the score stands, the trip does not. Pass 97.
 - **13.5** — Air Terjun Kamumu  —  *Luwuk Utara, Banggai*  *(below 15; a planning decision, not a re-score)*
 - **13.5** — Air Terjun Moramo  —  *Desa Sumber Sari, Moramo, Konawe Selatan*  *(below 15; a planning decision, not a re-score)*
 - **13** — Danau Paisu Pok  —  *Luk Panenteng, Banggai Kepulauan*  *(below 15; a planning decision, not a re-score)*
+- **12.5** — Teluk Cinta  —  *Labengki, Konawe Utara*  *(below 15; a planning decision, not a re-score)*
 - **12.5** — Air Terjun Piala  —  *Luwuk, Banggai*  *(below 15; a planning decision, not a re-score)*
 

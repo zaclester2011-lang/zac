@@ -7372,13 +7372,20 @@ scores corrected by hand — all six stated below the table.
 
 **Air Terjun Inih** *(Barito Utara, C Kalimantan)* · **Air Terjun Jeruk Manis** *(Sikur, Lombok Timur)* · **Air Terjun Lapopu** *(Sumba Barat, NTT)* · **Air Terjun Oehala** *(Timor Tengah Selatan, NTT)* · **Air Terjun Siluman** *(Sei Bingai, Langkat, N Sumatra)* ⚠️ · **Air Terjun Waeroa** *(Bajawa Utara, Ngada)* · **Air Terjun Wafsarak** *(Biak)* · **Akrema** *(Biqueli, Atauro, Timor-Leste)* · **Atecru** *(west coast, Atauro, Timor-Leste)* · **Danau Biru Kolaka** *(Walasiho, Kolaka Utara)* · **Danau Moko 2** *(Tongkuno, Muna)* ⚠️ · **Danau Rana** *(Buru, Maluku)* · **Danau Tebing Makariki** *(Seram, Maluku)* · **Friwen Wall** *(Raja Ampat)* · **Goa Berlian** *(Sombori, Central Sulawesi)* ⚠️ · **Laguna Gayau** *(Teluk Kiluan, Tanggamus, Lampung)* · **Mursala** *(Tapanuli Tengah, N Sumatra)* · **Pantai Abadi** *(Boltim, N Sulawesi)* · **Pantai Labobo** *(Buton Tengah)* ⚠️ · **Pantai Lakadao** *(Buton Selatan)* · **Pantai Lambu / Pink Lambu** *(Bima)* · **Pantai Tolanamon** *(Inaoe, Rote Ndao)* · **Pantai Tolundadu** *(Bolsel, N Sulawesi)* · **Pantai Tonweru** *(Pulau Moa)* · **Pantai Watu Bella** *(Lamboya, Sumba Barat)* · **Pasir Timbul Nain** *(Minahasa Utara, N Sulawesi)* · **Pulau Busak** *(Buol, Central Sulawesi)* · **Pulau Karampuang** *(Mamuju)* · **Pulau Lihaga** *(Likupang, Minahasa Utara)* · **Pulau Meko** *(Witihama, Adonara)* ⚠️ · **Pulau Osi** *(Seram Bagian Barat, Maluku)* · **Pulau Pangabatang** *(Teluk Maumere, Sikka)* · **Pulau Peucang** *(Ujung Kulon, Banten)* · **Pulau Tabailenge** *(Morotai)* · **Pulo Dua** *(Balantak, Banggai)* ⚠️ · **Taman Laut Olele** *(Bone Bolango, Gorontalo)* · **Tanjung Gorango** *(Morotai)* · **Teluk Sarawandori** *(Yapen)*
 
-### 15 — 31
+### 15 — 30
 
-**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Hanga-Hanga, Luwuk Selatan, Banggai)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Gua Bidadari** *(Gu, Buton Tengah)* ⚠️ · **Gua Kotaeono** *(Desa Rahia, Gu, Buton Tengah)* ⚠️ · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Teluk Cinta** *(Labengki, Konawe Utara)* ⚠️ · **Valu Beach** *(Lautém, Timor-Leste)*
+**Air Terjun Cunca Rami** *(Manggarai Barat)* · **Air Terjun Haratai** *(Loksado, S Kalimantan)* · **Air Terjun Hoko** *(Kei Besar, Maluku Tenggara)* · **Air Terjun Kedebodu** *(Ende)* · **Air Terjun Laumarang** *(Hanga-Hanga, Luwuk Selatan, Banggai)* ⚠️ · **Air Terjun Limbong** *(Samosir, N Sumatra)* · **Air Terjun Lodovavo** *(Lembata)* · **Air Terjun Mataru** *(Alor)* · **Air Terjun Namu** *(Konawe Selatan)* · **Air Terjun Panca Saneo** *(Desa Saneo, Dompu)* · **Air Terjun Tamasapi** *(Mamuju)* · **Air Terjun Waeremat** *(Buru, Maluku)* ⚠️ · **Air Terjun Weekacura** *(Wewewa Timur, Sumba Barat Daya)* · **Gua Bidadari** *(Gu, Buton Tengah)* ⚠️ · **Gua Kotaeono** *(Desa Rahia, Gu, Buton Tengah)* ⚠️ · **Jikumerasa tidal lake** *(Buru, Maluku)* · **Leuwi Tonjong** *(Tasikmalaya, West Java)* · **Mulut Seribu** *(Rote Ndao)* · **Pantai Bean** *(Buyasuri, Lembata)* · **Pantai Moale** *(Hilinamazihono, O'ou, Nias Selatan)* · **Pantai Rae Mea** *(Savu)* · **Pantai Sowa** *(Nabire, Papua)* · **Pantai Syota** *(Pulau Moa)* · **Pantai Ternate** *(Alor)* · **Pantai Watotena** *(Adonara)* · **Pasir Timbul Rangko** *(Labuan Bajo)* · **Pulau Bitila** *(Boalemo, Gorontalo)* · **Pulau Indo** *(Tiworo, Muna Barat)* · **Pulau Temawan** *(Anambas, Kep. Riau)* · **Valu Beach** *(Lautém, Timor-Leste)*
 
-### **TOTAL: 179**
+### **TOTAL: 178**
 
-### Below the bar, carried on Zac's instruction — 8
+### Below the bar, carried on Zac's instruction — 9
+
+**Teluk Cinta** *(Labengki, Konawe Utara)* — **12.5** 🔴 *DOWN from 15*
+
+> **Re-scored in pass 431. Discovery 7.5 → 5, Colour 7.5 unchanged.** It is the bay beside
+> Labengki Nirwana, on the resort's own walk, with a wooden boardwalk round it
+> (Travelmarbles, 2018) and a "Flying Fox Sky Lounge". The heart shape shows only from
+> Kimaboe hill or a drone. Carried because Zac has put it on a transit day.
 
 **Danau Moko** *(Moko 1, Tongkuno, Muna)* — **13.5** ⚠️ 🔴 *DOWN from 15*
 
@@ -7503,7 +7510,6 @@ mistake pass 120 made with Mokokawa.
 | Pulau Kayangan | 9 | 9 | 18 | 157, 158 |
 | Air Kiri | 8.5 | 8 | 16.5 | 156 |
 | Pantai Pasir Panjang | 7.5 | 9 | 16.5 | 173 |
-| Teluk Cinta | 7.5 | 7.5 | 15 | 155 |
 | Batu Dinding | 9 | 7.5 | 16.5 | 117 |
 | Riam Bedawan | 9 | 7.5 | 16.5 | 116 |
 | Suwehan | 8 | 8.5 | 16.5 | 78, 127 |
@@ -29451,3 +29457,14 @@ Zac: *"is the boat an hour."* No. It was a guess. Nirwana's published packages l
 > **477. Read the hotel's own timetable before estimating around it.** Nine boat times were invented while the resort had a schedule online.
 
 187 rows · 179 at 15+ · Sulawesi 58 · 31 flagged.
+
+
+---
+
+## PASS 431 — `TELUK CINTA` 15 → 12.5: THE HEART LAGOON IS THE RESORT'S NEXT-DOOR BAY
+
+Zac: *"i added teluk cinta to transit day. please rate quickly hearth lagoon."* No source uses "Heart Lagoon" for anywhere in Labengki except this bay, so they are one place. Discovery 5: you walk there from a hotel along a boardwalk. Colour 7.5 stands on thin evidence. Worth an hour because it costs no boat and no day.
+
+Taken off the Tobelo day, which now ends before lunch. Put on Day 2 after the lagoons, on the reading that "transit day" is the crossing from Kendari.
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.

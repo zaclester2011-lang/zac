@@ -10,7 +10,7 @@ Boat rides are not included. Swim and total times are our plan, not measurements
 | Place | Location | Walk from the boat, each way | Swim | Total |
 |---|---|---|---|---|
 | Mahumalalang 17 | Labengki | 2–20 min climb over sharp rock | ~1 h 20 | 2 h |
-| Teluk Cinta 15 | Labengki, next bay to the resort | on foot from the resort, no boat | 1 h 30 | 1 h 30 |
+| Teluk Cinta 12.5 | Labengki, next bay to the resort | on foot from the resort, no boat | up to 1 h | 1 h |
 | Pulau Kayangan 18 | Sombori | none to swim; 5–10 min to the viewpoint | ~1 h 50 | 2 h 30 |
 | Goa Berlian 15.5 ⚠️ | Sombori | steep rocky climb, time unknown | none described | 1 h |
 | Gua Allo 17 | Sombori | step in from the boat at low tide | up to 1 h 15 | 1 h 15 |
@@ -30,7 +30,7 @@ figures.**
 | water | /20 | in the water | boat *(return)* | **DOOR TO DOOR** | per hour in | day | the approach |
 |---|---|---|---|---|---|---|---|
 | `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 2 | ⭐ 13 min from the village |
-| `Teluk Cinta` | 15 | **1 h 30** | none | **1 h 30** | 0 | 4 | on foot from the resort |
+| `Teluk Cinta` | 12.5 | **1 h** | none | **1 h** | 0 | 2 | on foot from the resort |
 | `Laguna Tobelo` | ⭐ **17.5** | **2 h 45** | 1 h 30 | **4 h 15** | 33 min | 4 | 45 min north |
 | `Mauwang 7 Wonders` | **17.5** | **2 h 45** | ~30 min | **3 h 15** | 11 min | 5 | short hop; the resort runs it as an afternoon snorkel |
 | ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 3 | THE 1-HOUR SOMBORI CROSSING |
@@ -52,17 +52,17 @@ you fifteen minutes of hopping.**
 
 | day | 🚤 **BOAT** | 💧 **IN THE WATER** | ratio |
 |---|---|---|---|
-| **2 · Mahumalalang + Twin Lagoon** | **1 h** | **4 h** | **1 : 4** |
+| **2 · Mahumalalang, Twin Lagoon, Teluk Cinta** | **1 h** | **5 h** | **1 : 5** |
 | ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
-| **4 · Tobelo + Teluk Cinta** | **1 h 30** | **4 h 15** | **1 : 2.8** |
+| **4 · Tobelo** | **1 h 30** | **2 h 45** | **1 : 1.8** |
 | **5 · Mauwang + Pasir Panjang** | **1 h** | **5 h 45** | **1 : 5.8** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **6 H 15** | **19 H 40** | **1 : 3.1** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **6 H 15** | **19 H 10** | **1 : 3.1** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | **19 H 40** | **6 h 15 by boat** | **1 : 3.1** |
+| ⭐⭐⭐ **Labengki + Sombori** | **19 H 10** | **6 h 15 by boat** | **1 : 3.1** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
 **This block gives you about the same time in the water as the Luwuk arm with six hours less transit, and five of its ten places are 17+.**
@@ -95,7 +95,7 @@ colour is contested inside the file itself.)*
 | ⭐ **`Laguna Mahumalalang`** | **17** | **`Air Kiri`** | **16.5** ⚠️ |
 | **`Pantai Pasir Panjang`** | **16.5** | **`Goa Berlian`** | **15.5** ⚠️ |
 | **`Twin Lagoon`** | **16** | | |
-| **`Teluk Cinta`** | **15** ⚠️ | | |
+| **`Teluk Cinta`** | **12.5** | | |
 
 ⭐⭐ **Three of the five at 17+ are Labengki** *(Tobelo, Mauwang, Mahumalalang)*.
 🔴 **And `Mauwang 7 Wonders` 17.5 is *"karst islets off LABENGKI, Lasolo"* — the
@@ -151,7 +151,7 @@ Sleep in Kendari, in a hotel Nirwana will collect from. Same day as Day 6 in
 
 ---
 
-# ⭐⭐ DAY 2 — KENDARI → LABENGKI NIRWANA, THEN THE TWO LAGOONS · 08:30 → 16:15
+# ⭐⭐ DAY 2 — KENDARI → LABENGKI NIRWANA, THEN THE TWO LAGOONS · 08:30 → 17:15
 
 | | |
 |---|---|
@@ -164,6 +164,7 @@ Sleep in Kendari, in a hotel Nirwana will collect from. Same day as Day 6 in
 | **13:30 – 13:45** | 🚤 **BOAT → Twin Lagoon** |
 | **13:45 – 15:45** | **`TWIN LAGOON` 16** |
 | **15:45 – 16:15** | 🚤 **BOAT back** ⚠️ **time is a guess** |
+| **16:15 – 17:15** | 🥾 **`TELUK CINTA` 12.5** — walk round from the resort, optional |
 
 Zac's idea to pair them. They are about 15 minutes apart. Mahumalalang comes first for
 the light. It is also tidal, and nobody describes how you get into Twin Lagoon.
@@ -204,26 +205,21 @@ can be swapped for weather.
 
 ---
 
-# ⭐⭐ DAY 4 — `TOBELO` 17.5 · THE TIDE SETS THIS DAY · 07:30 → 15:00
+# ⭐⭐ DAY 4 — `TOBELO` 17.5 · THE TIDE SETS THIS DAY · 07:30 → 11:45
 
 | | |
 |---|---|
 | **07:30 – 08:15** | 🚤 **BOAT → Tobelo** |
 | **08:15 – 11:00** | **`LAGUNA TOBELO` 17.5** |
 | **11:00 – 11:45** | 🚤 **BOAT back to the resort** |
-| **11:45 – 13:00** | 🍱 **Lunch** |
-| **13:00 – 13:15** | 🥾 **WALK → Teluk Cinta**, no boat needed |
-| **13:15 – 14:45** | **`TELUK CINTA` 15** |
-| **14:45 – 15:00** | 🥾 **WALK back** |
+| **11:45 onwards** | 🍱 **Lunch, free afternoon** |
 
 🔴 **These times are placeholders. Tobelo is entered by wading through a cave at full
 low tide, about one usable week a month (spring tides, around new and full moon).** Put
 Tobelo on the low-water time for the real dates. Days 3, 4 and 5 can be swapped to suit.
 Tobelo is not in any of the resort's packages, so ask for it by name.
 
-⚠️ **Teluk Cinta is part of the resort.** It is on the resort's own walk, with a wooden
-boardwalk round it and a "Flying Fox Sky Lounge" nearby. That sits badly with "nothing
-built in the frame" and with its Discovery of 7.5.
+Teluk Cinta moved to Day 2, so this day has nothing fixed but the tide.
 
 ---
 
