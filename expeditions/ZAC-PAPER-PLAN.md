@@ -12,7 +12,7 @@ Read from his video of the handwritten pages, 2 January 2027. **Where another fi
 | **7** | Wawonii → Muna (Friday) | 🔴 **Ferry is 07:00 on a Friday, not 08:00. On paper now: leave the homestay 06:00.** Kendari about 10:00–10:30 · 13:00–15:30 boat to Raha · DJ Hotel |
 | **8** | Napabale and jellyfish lake | 07:30 drive · 08:40–09:15 inner lagoon · 09:20–10:30 tunnel and outer lagoon · 11:40–12:30 hike · 12:30–13:45 swim Lohia · 15:00–15:25 boat · hotel 16:20 |
 | **9** | Randano Ghaghe | 08:40 drive · 10:15–12:00 hike · 12:15–13:45 swim · 14:20–16:00 hike back · hotel 17:15 |
-| **10** | Masalili bridge, Liang Metanduno, Liang Kabori | 11:00 drive · bridge 11:45 · flying fox 12:15–13:30 · caves 14:35–16:40 · hotel 17:15 |
+| **10** | Masalili bridge, Liang Metanduno, Liang Kabori | 11:00 drive · bridge 11:45 · flying fox 12:15–13:30 (80 m and 100 m, both twice) · caves 14:35–16:40 · hotel 17:15 |
 | **11** | Six Mokos and the beach | 08:00 drive · Moko 1 10:15 · Moko 2 by 11:20 · Permandian 12:20 · Morete 13:00 · Panjang 13:50 · Moko 5 14:30 · beach 15:10–15:30 · 15:40–16:45 drive to Kadena Glamping |
 | **12** | South Muna caves | 07:00 · Bidadari 07:45–08:10 · Laumehe 09:20–10:30 · Maobu 11:20–12:10 · Inoli 14:10–15:35 · 18:00–19:05 ferry to Baubau · Zenith Premiere Hotel |
 | **13** | Baubau → Luwuk → Peleng | 08:40–09:50 to Makassar · 13:05–14:20 to Luwuk · 16:00–20:00 ferry to Salakan · 20:15–22:45 drive · Paisu Pok Lodge |

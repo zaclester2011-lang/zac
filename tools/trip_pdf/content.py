@@ -98,7 +98,7 @@ DAYS = [
   w=['Randano Ghaghe'], check=['The lake is salty and joined to the sea, so ask about crocodiles first. Take a local guide, because there is no proper path.']),
  dict(n=[10], leg='muna', t='The bridge, the zipline and the painted caves', sleep='DJ Hotel, Raha', rows=[
   ('11:00 – 11:30','drive','To Puncak Kars Masalili, and get lunch'),('11:30 – 11:45','do','Pay and go in'),('11:45 – 12:15','do','Cross the bridge and stand on both summits'),
-  ('12:15 – 13:30','do','Flying fox zipline. Both runs, twice'),('13:30 – 13:45','drive','To the caves'),('13:45 – 14:30','eat','Lunch'),
+  ('12:15 – 13:30','do','Flying fox zipline: 80\u00a0m and 100\u00a0m, both lengths twice'),('13:30 – 13:45','drive','To the caves'),('13:45 – 14:30','eat','Lunch'),
   ('14:35 – 14:45','do','Meet the caretaker'),('14:45 – 15:35','do','Liang Metanduno'),('15:45 – 15:55','walk','To Liang Kabori'),('16:00 – 16:40','do','Liang Kabori'),('16:45 – 17:15','drive','To DJ Hotel')],
   w=[], good=['This is your dry day. The cave paintings are very old, so look but do not touch.']),
  dict(n=[11], leg='muna', t='The six Mokos', sleep='Kadena Glamping Dive Resort', rows=[
@@ -186,6 +186,6 @@ DAYS = [
   check=['There is no spare day for this. If you swap it with Day 25, you get a second chance when the sea is rough.','The viewpoints are sharp rock with a drop and no rail. Wear closed shoes and go one at a time near the edge.','Ask for the speedboat. A wooden boat takes about twice as long.']),
  dict(n=[28,29], leg='labengki', t='Home', sleep='On the plane', rows=[
   ('Morning','rest','Last swim, pack, lunch'),('13:00 – 14:20','boat','Private speedboat to Tanasa'),('14:20 – 15:10','drive','To Kendari airport'),('15:10 – 17:20','wait','Bags, security and gate'),('17:20 – 19:15','fly','Kendari to Jakarta'),
-  ('19:15 – 21:40','wait','2 h 25 to change planes'),('21:40 – 05:50','fly','Jakarta to Istanbul. You land the next day'),('05:50 – 07:55','wait','2 h 05 to change planes'),('07:55 – 09:55','fly','Istanbul to London Gatwick')],
+  ('19:15 – 21:40','wait','2 h 25 to change planes'),('21:40 – 05:50+1','fly','Jakarta to Istanbul. You land the next day'),('05:50 – 07:55','wait','2 h 05 to change planes'),('07:55 – 09:55','fly','Istanbul to London Gatwick')],
   w=[], check=['It has to be the private speedboat. The normal boat gets to Kendari at about 15:30, which is too late to be safe.']),
 ]
