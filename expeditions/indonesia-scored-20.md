@@ -29484,3 +29484,12 @@ Zac's screenshot put a Google Maps pin, *Hearth lagoon*, on the south coast of L
 > **478. When he names a place twice, believe the spelling.** He typed "hearth" because that is what the map says. Correcting it to "heart" cost a turn.
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 433 — ZAC'S ORDER FOR LABENGKI: TELUK CINTA, MAUWANG, TOBELO, LAGOONS, SOMBORI, HOME
+
+The transit day is its own day, so the block is seven days and five resort nights, home on Fri 15 October 2027 if the September dates hold. Swapping Tobelo and Sombori was offered because Tue 12 is three days before the full moon; he kept his order. The lagoon day carries a second chance for Tobelo, 10-15 minutes away.
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.

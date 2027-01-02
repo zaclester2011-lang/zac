@@ -1,4 +1,4 @@
-# ⭐⭐ LABENGKI NIRWANA AS THE BASE — SIX DAYS, TEN PLACES
+# ⭐⭐ LABENGKI NIRWANA AS THE BASE — SEVEN DAYS, TEN PLACES
 
 **Supersedes the Morowali-in plan. `SOMBORI-LABENGKI-SIX-DAYS.md` is kept as the
 fallback — it holds the Molore and Bungku research.**
@@ -29,16 +29,16 @@ figures.**
 
 | water | /20 | in the water | boat *(return)* | **DOOR TO DOOR** | per hour in | day | the approach |
 |---|---|---|---|---|---|---|---|
-| `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 2 | ⭐ 13 min from the village |
+| `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 5 | ⭐ 13 min from the village |
 | `Teluk Cinta` | 12.5 | **1 h** | none | **1 h** | 0 | 2 | on foot from the resort |
 | `Laguna Tobelo` | ⭐ **17.5** | **up to 1 h 45** | ~30 min | **2 h 15** | 17 min | 4 | ~10–15 min: 1.3 km from Teluk Cinta |
-| `Mauwang 7 Wonders` | **17.5** | **2 h 45** | ~30 min | **3 h 15** | 11 min | 5 | short hop; the resort runs it as an afternoon snorkel |
-| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 3 | THE 1-HOUR SOMBORI CROSSING |
-| `Pantai Pasir Panjang` | 16.5 | **3 h** | ~50 min | **3 h 50** | 17 min | 5 | ~25 min, estimate |
-| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 2 | ⚠️ 1 h 15 — ~15 min from Mahumalalang |
-| `Air Kiri` | 16.5 | **1 h 55** | 3 h | **4 h 55** | 1 h 34 | 3 | 1 h + 30 min of hops |
-| `Gua Allo` | **17** | **1 h 15** | 2 h 30 | **3 h 45** | 2 h | 3 | 1 h + 15 min hop |
-| `Goa Berlian` ⚠️ | 15.5 | **1 h, a cave visit** | 2 h 30 | **3 h 30** | — | 3 | no water described |
+| `Mauwang 7 Wonders` | **17.5** | **2 h 45** | ~30 min | **3 h 15** | 11 min | 3 | short hop; the resort runs it as an afternoon snorkel |
+| ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 6 | THE 1-HOUR SOMBORI CROSSING |
+| `Pantai Pasir Panjang` | 16.5 | **3 h** | ~50 min | **3 h 50** | 17 min | 3 | ~25 min, estimate |
+| `Twin Lagoon` | 16 | **2 h** | 2 h 30 | **4 h 30** | 1 h 15 | 5 | ⚠️ 1 h 15 — ~15 min from Mahumalalang |
+| `Air Kiri` | 16.5 | **1 h 55** | 3 h | **4 h 55** | 1 h 34 | 6 | 1 h + 30 min of hops |
+| `Gua Allo` | **17** | **1 h 15** | 2 h 30 | **3 h 45** | 2 h | 6 | 1 h + 15 min hop |
+| `Goa Berlian` ⚠️ | 15.5 | **1 h, a cave visit** | 2 h 30 | **3 h 30** | — | 6 | no water described |
 
 ## ⭐⭐⭐ THIS BLOCK BEHAVES NOTHING LIKE LUWUK, AND THE REASON IS CLUSTERING
 
@@ -52,17 +52,18 @@ you fifteen minutes of hopping.**
 
 | day | 🚤 **BOAT** | 💧 **IN THE WATER** | ratio |
 |---|---|---|---|
-| **2 · Mahumalalang, Twin Lagoon, Teluk Cinta** | **1 h** | **5 h** | **1 : 5** |
-| ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
+| **2 · transit + Teluk Cinta** | *transfer* | **up to 3 h** | — |
+| **5 · Mahumalalang + Twin Lagoon** | **55 min** | **4 h** | **1 : 4.4** |
+| **6 · Sombori, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
 | **4 · Tobelo** | **30 min** | **1 h 45** | **1 : 3.5** |
-| **5 · Mauwang + Pasir Panjang** | **1 h** | **5 h 45** | **1 : 5.8** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **5 H 15** | **18 H 10** | **1 : 3.5** |
+| **3 · Mauwang + Pasir Panjang** | **1 h** | **5 h 45** | **1 : 5.8** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **5 H 10** | **20 H 10** | **1 : 3.9** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | **18 H 10** | **5 h 15 by boat** | **1 : 3.5** |
+| ⭐⭐⭐ **Labengki + Sombori** | **20 H 10** | **5 h 10 by boat** | **1 : 3.9** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
 **This block gives you about the same time in the water as the Luwuk arm with six hours less transit, and five of its ten places are 17+.**
@@ -129,12 +130,10 @@ to be the Tanasa departure, your morning starts at 07:45.**
 
 ---
 
-> **DATES, if the September plan still stands.** `SULAWESI-THE-DAYS.md` lands in Kolaka on
-> Sat 18 Sep 2027. Kolaka (2 days), Wawonii (3) and the Kendari night (1) plus the ten built
-> days from Lohia to Luwuk make 16, which matches Zac's own "first Luwuk day is 17". That
-> puts the days below on **Sat 9 – Thu 14 October**: lagoons Sun 10, Sombori Mon 11,
-> Tobelo Tue 12, Mauwang Wed 13. The moon is full on Fri 15 October, so the spring tides build
-> towards the end of the stay: **swap Days 4 and 5 and do Tobelo on Wed 13.**
+> **DATES, if the September plan still stands** (Kolaka on Sat 18 Sep 2027): Sat 9 Oct fly to
+> Kendari · Sun 10 transit and Teluk Cinta · Mon 11 Mauwang · Tue 12 Tobelo · Wed 13 lagoons ·
+> Thu 14 Sombori · **Fri 15 October home**. Five nights at the resort. Zac's order: Sombori
+> and Tobelo were offered the other way round for the tide (full moon Fri 15), and he kept this.
 
 # ⭐ DAY 1 — LUWUK → KENDARI · 13:00 → 18:15
 
@@ -151,27 +150,82 @@ Sleep in Kendari, in a hotel Nirwana will collect from. Same day as Day 6 in
 
 ---
 
-# ⭐⭐ DAY 2 — KENDARI → LABENGKI NIRWANA, THEN THE TWO LAGOONS · 08:30 → 17:15
+# ⭐⭐ DAY 2 — KENDARI → LABENGKI NIRWANA, TELUK CINTA · 08:30 → 17:00
 
 | | |
 |---|---|
 | **08:30 – 09:10** | 🚗 **DRIVE — pickup → `Pelabuhan Tanasa`** |
 | **09:10 – 10:15** | 🚤 **BOAT → Labengki Nirwana** |
-| **10:15 – 10:45** | 🏨 **Drop bags only; pick up a packed lunch** |
-| **10:45 – 11:00** | 🚤 **BOAT → Mahumalalang** |
-| **11:00 – 13:00** | **`LAGUNA MAHUMALALANG` 17** — inside its 10:00–13:00 colour window |
-| **13:00 – 13:30** | 🍱 **Lunch on the boat** |
-| **13:30 – 13:45** | 🚤 **BOAT → Twin Lagoon** |
-| **13:45 – 15:45** | **`TWIN LAGOON` 16** |
-| **15:45 – 16:15** | 🚤 **BOAT back** ⚠️ **time is a guess** |
-| **16:15 – 17:15** | 🥾 **`TELUK CINTA` 12.5** — walk round from the resort, optional |
+| **10:15 – 14:00** | 🏨 **Check in, lunch, rest. Agree the week's boats and the tide times** |
+| **14:00 – 17:00** | 🥾 **`TELUK CINTA` 12.5** — walk round from the resort, swim, no boat |
 
-Zac's idea to pair them. They are about 15 minutes apart. Mahumalalang comes first for
-the light. It is also tidal, and nobody describes how you get into Twin Lagoon.
+The transit day, kept easy.
 
 ---
 
-# ⭐⭐⭐ DAY 3 — SOMBORI, ALL FOUR · 07:45 → 17:40
+# ⭐⭐ DAY 3 — `KIMABOE`, `MAUWANG` 17.5, `PASIR PANJANG` 16.5 · 09:00 → 17:15
+
+| | |
+|---|---|
+| **09:00 – 10:00** | 🥾 **CLIMB `PUNCAK KIMABOE`** — see Mauwang from above ⚠️ **stone steps or ropes, sources disagree** |
+| **10:00 – 10:15** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **estimate, but it is close** |
+| **10:15 – 13:00** | **`MAUWANG 7 WONDERS` 17.5** — islets and snorkelling |
+| **13:00 – 13:25** | 🚤 **BOAT → Pasir Panjang** ⚠️ **estimate** |
+| **13:25 – 16:50** | **`PANTAI PASIR PANJANG` 16.5** — lunch, then about 3 h in the water |
+| **16:50 – 17:15** | 🚤 **BOAT back** |
+
+Zac's order and his 17:15 finish. The old one-hour boat was a guess and is wrong: the
+resort's own 3D2N lists "snorkeling around Mauwang" as free time at the resort, and its
+4D3N gives Mauwang an hour between other stops. A 2013 trip report also snorkelled and
+dived there, so the water gate is answered. Colour is still unproven.
+
+---
+
+# ⭐⭐ DAY 4 — `TOBELO` 17.5, "HEARTH LAGOON" · THE TIDE SETS THIS DAY
+
+| | |
+|---|---|
+| **1 h 15 before low tide** | 🚤 **BOAT → Tobelo** *(~10–15 min, it is 1.3 km from Teluk Cinta)* |
+| **1 h before low tide** | 🥾 **Through the cave** — 10–30 m long, as low as 1 m, narrow, dim, some current |
+| **Until about 45 min after low tide** | **`LAGUNA TOBELO` 17.5** — snorkel; turquoise, coral on the bottom |
+| 🔴 **When the boatman says** | 🥾 **OUT through the cave, before the water rises** |
+| **After** | 🚤 **BOAT back, rest of the day free** |
+
+🔴 **The cave is the only way out as well as in, and it closes as the tide rises.** Agree the
+leaving time with the boatman before going in, and have him call it. The 45 minutes is a
+placeholder for his judgement. The old plan had 2 h 45 inside, which is too long to assume.
+Helmet or bike helmet, water shoes, torch, life vests. Roughly one usable week a month,
+around new and full moon.
+
+**Zac's order puts this on Tue 12 October, three days before the full moon**, when the tide
+may not drop far enough. Second chances, without changing the order: Tobelo is 10–15
+minutes away, so try again around low tide on Wed 13 (lagoon day). Get the low-water
+heights for the 12th and 13th from Nirwana beforehand.
+
+**Where it is:** Zac's Google Maps pin "Hearth lagoon". Satellite imagery shows a
+heart-shaped lagoon about 180 m across at **−3.5039, 122.4316**, in unbroken forest, its tip
+about 40 m from the sea with no visible channel. The World Travel Guy describes Tobelo as
+"a perfect heart" from a drone, reached by a small cave from the sea. Near certain, not
+proven: nobody publishes Tobelo's coordinates.
+
+---
+
+# ⭐⭐ DAY 5 — THE TWO LAGOONS · 10:40 → 16:05
+
+| | |
+|---|---|
+| **10:40 – 11:00** | 🚤 **BOAT → Mahumalalang** *(about 20 min by speedboat)* |
+| **11:00 – 13:00** | **`LAGUNA MAHUMALALANG` 17** — inside its 10:00–13:00 colour window |
+| **13:00 – 13:30** | 🍱 **Lunch on the boat** |
+| **13:30 – 13:45** | 🚤 **BOAT → Twin Lagoon** |
+| **13:45 – 15:45** | **`TWIN LAGOON` 16** — 1–2 min climb over sharp rock |
+| **15:45 – 16:05** | 🚤 **BOAT back** ⚠️ **estimate** |
+
+Also the second chance for Tobelo if its cave was shut on Day 4.
+
+---
+
+# ⭐⭐⭐ DAY 6 — SOMBORI, ALL FOUR · 07:45 → 17:40
 
 | | |
 |---|---|
@@ -200,54 +254,12 @@ at Kayangan is poor, leave by 10:15 and give the hour to Air Kiri.
 
 🔴 **17:40 is sunset** (17:43 on 30 September), so the whole return is the last hour of
 light, at the roughest time of day. Starting at 07:15 gives the same day, back at 17:10.
-Gua Allo needs low water to step in, so its slot moves with the tide. Days 3, 4 and 5
-can be swapped for weather.
+Gua Allo needs low water to step in, so its slot moves with the tide. It is the last day, so there is no
+spare day behind it: if the forecast turns, swap it with the lagoons on Day 5.
 
 ---
 
-# ⭐⭐ DAY 4 — `TOBELO` 17.5, "HEARTH LAGOON" · THE TIDE SETS THIS DAY
-
-| | |
-|---|---|
-| **1 h 15 before low tide** | 🚤 **BOAT → Tobelo** *(~10–15 min, it is 1.3 km from Teluk Cinta)* |
-| **1 h before low tide** | 🥾 **Through the cave** — 10–30 m long, as low as 1 m, narrow, dim, some current |
-| **Until about 45 min after low tide** | **`LAGUNA TOBELO` 17.5** — snorkel; turquoise, coral on the bottom |
-| 🔴 **When the boatman says** | 🥾 **OUT through the cave, before the water rises** |
-| **After** | 🚤 **BOAT back, rest of the day free** |
-
-🔴 **The cave is the only way out as well as in, and it closes as the tide rises.** Agree the
-leaving time with the boatman before going in, and have him call it. The 45 minutes is a
-placeholder for his judgement. The old plan had 2 h 45 inside, which is too long to assume.
-Helmet or bike helmet, water shoes, torch, life vests. Roughly one usable week a month,
-around new and full moon.
-
-**Where it is:** Zac's Google Maps pin "Hearth lagoon". Satellite imagery shows a
-heart-shaped lagoon about 180 m across at **−3.5039, 122.4316**, in unbroken forest, its tip
-about 40 m from the sea with no visible channel. The World Travel Guy describes Tobelo as
-"a perfect heart" from a drone, reached by a small cave from the sea. Near certain, not
-proven: nobody publishes Tobelo's coordinates.
-
----
-
-# ⭐⭐ DAY 5 — `KIMABOE`, `MAUWANG` 17.5, `PASIR PANJANG` 16.5 · 09:00 → 17:15
-
-| | |
-|---|---|
-| **09:00 – 10:00** | 🥾 **CLIMB `PUNCAK KIMABOE`** — see Mauwang from above ⚠️ **stone steps or ropes, sources disagree** |
-| **10:00 – 10:15** | 🚤 **BOAT → `Mauwang 7 Wonders`** ⚠️ **estimate, but it is close** |
-| **10:15 – 13:00** | **`MAUWANG 7 WONDERS` 17.5** — islets and snorkelling |
-| **13:00 – 13:25** | 🚤 **BOAT → Pasir Panjang** ⚠️ **estimate** |
-| **13:25 – 16:50** | **`PANTAI PASIR PANJANG` 16.5** — lunch, then about 3 h in the water |
-| **16:50 – 17:15** | 🚤 **BOAT back** |
-
-Zac's order and his 17:15 finish. The old one-hour boat was a guess and is wrong: the
-resort's own 3D2N lists "snorkeling around Mauwang" as free time at the resort, and its
-4D3N gives Mauwang an hour between other stops. A 2013 trip report also snorkelled and
-dived there, so the water gate is answered. Colour is still unproven.
-
----
-
-# ⭐ DAY 6 — LABENGKI → KENDARI → HOME
+# ⭐ DAY 7 — LABENGKI → KENDARI → HOME
 
 | | |
 |---|---|
@@ -287,8 +299,8 @@ second one.**
 | 🔴 **A 4D3N package AT Nirwana with private speedboat** | 🔴 **FROM Rp 20,000,000** *(Pacebo)* |
 | **An open trip 3D2N from Kendari airport** | **Rp 1.3 – 1.5 m PER PERSON** *(Sept 2026)* |
 
-🔴 **The private/resort version runs roughly 4–5× the open trip. The plan is FOUR resort nights
-(Days 2–5), not five, so the old Rp 25–30 m guess is high. Get a real quote.** ⭐ **CLAUDE.md:
+🔴 **The private/resort version runs roughly 4–5× the open trip. The plan is five resort nights
+(Days 2–6). Get a real quote.** ⭐ **CLAUDE.md:
 cost never enters a score, but it removes regions. The four Mafia waters came off
 Zanzibar for £1,500–2,000.** ⭐⭐ **This sits just under that line, so it is a
 decision, not a blocker — but it is the biggest single cost in the whole trip and
