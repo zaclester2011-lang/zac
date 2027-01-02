@@ -15,7 +15,7 @@ Boat rides are not included. Swim and total times are our plan, not measurements
 | Goa Berlian 15.5 ⚠️ | Sombori | steep rocky climb, time unknown | none described | 1 h |
 | Gua Allo 17 | Sombori | step in from the boat at low tide | up to 1 h 15 | 1 h 15 |
 | Air Kiri 16.5 | Sombori | none | 1 h 55 | 1 h 55 |
-| Laguna Tobelo 17.5 ⚠️ | Labengki | wade through a cave at low tide | ~2 h | 2 h 45 |
+| Laguna Tobelo 17.5 ⚠️ ("Hearth lagoon" on Google Maps) | Labengki, 1.3 km from Teluk Cinta | 10–30 m cave at low tide | snorkelling confirmed | as long as the tide allows |
 | Twin Lagoon 16 | Labengki | unknown | up to 2 h | 2 h |
 | Mauwang 17.5 ⚠️ | off Labengki, near the resort | none | snorkelling confirmed | 2 h 45 |
 | Pantai Pasir Panjang 16.5 | Labengki Besar | none | ~3 h | 3 h 30 with lunch |
@@ -31,7 +31,7 @@ figures.**
 |---|---|---|---|---|---|---|---|
 | `Laguna Mahumalalang` | ⭐ **17** | **2 h** | 30 min | **2 h 30** | 15 min | 2 | ⭐ 13 min from the village |
 | `Teluk Cinta` | 12.5 | **1 h** | none | **1 h** | 0 | 2 | on foot from the resort |
-| `Laguna Tobelo` | ⭐ **17.5** | **2 h 45** | 1 h 30 | **4 h 15** | 33 min | 4 | 45 min north |
+| `Laguna Tobelo` | ⭐ **17.5** | **up to 1 h 45** | ~30 min | **2 h 15** | 17 min | 4 | ~10–15 min: 1.3 km from Teluk Cinta |
 | `Mauwang 7 Wonders` | **17.5** | **2 h 45** | ~30 min | **3 h 15** | 11 min | 5 | short hop; the resort runs it as an afternoon snorkel |
 | ⭐⭐ `Pulau Kayangan` | ⭐⭐ **18** | **2 h 30** | 2 h | **4 h 30** | 48 min | 3 | THE 1-HOUR SOMBORI CROSSING |
 | `Pantai Pasir Panjang` | 16.5 | **3 h** | ~50 min | **3 h 50** | 17 min | 5 | ~25 min, estimate |
@@ -54,15 +54,15 @@ you fifteen minutes of hopping.**
 |---|---|---|---|
 | **2 · Mahumalalang, Twin Lagoon, Teluk Cinta** | **1 h** | **5 h** | **1 : 5** |
 | ⭐⭐ **3 · SOMBORI, all four** | **2 h 45** | **5 h 40** *(plus 1 h in Goa Berlian)* | **1 : 2.1** |
-| **4 · Tobelo** | **1 h 30** | **2 h 45** | **1 : 1.8** |
+| **4 · Tobelo** | **30 min** | **1 h 45** | **1 : 3.5** |
 | **5 · Mauwang + Pasir Panjang** | **1 h** | **5 h 45** | **1 : 5.8** |
-| ⭐⭐⭐ **THE WHOLE BLOCK** | **6 H 15** | **19 H 10** | **1 : 3.1** |
+| ⭐⭐⭐ **THE WHOLE BLOCK** | **5 H 15** | **18 H 10** | **1 : 3.5** |
 
 ## ⭐⭐⭐ AND THE COMPARISON WITH LUWUK IS THE HEADLINE
 
 | | 💧 **water** | 🚤🚗 **transit** | ratio |
 |---|---|---|---|
-| ⭐⭐⭐ **Labengki + Sombori** | **19 H 10** | **6 h 15 by boat** | **1 : 3.1** |
+| ⭐⭐⭐ **Labengki + Sombori** | **18 H 10** | **5 h 15 by boat** | **1 : 3.5** |
 | **Luwuk, five activity days** | **20 h 30** | 🔴 **12 h 10 by road** | **1 : 1.7** |
 
 **This block gives you about the same time in the water as the Luwuk arm with six hours less transit, and five of its ten places are 17+.**
@@ -205,21 +205,27 @@ can be swapped for weather.
 
 ---
 
-# ⭐⭐ DAY 4 — `TOBELO` 17.5 · THE TIDE SETS THIS DAY · 07:30 → 11:45
+# ⭐⭐ DAY 4 — `TOBELO` 17.5, "HEARTH LAGOON" · THE TIDE SETS THIS DAY
 
 | | |
 |---|---|
-| **07:30 – 08:15** | 🚤 **BOAT → Tobelo** |
-| **08:15 – 11:00** | **`LAGUNA TOBELO` 17.5** |
-| **11:00 – 11:45** | 🚤 **BOAT back to the resort** |
-| **11:45 onwards** | 🍱 **Lunch, free afternoon** |
+| **1 h 15 before low tide** | 🚤 **BOAT → Tobelo** *(~10–15 min, it is 1.3 km from Teluk Cinta)* |
+| **1 h before low tide** | 🥾 **Through the cave** — 10–30 m long, as low as 1 m, narrow, dim, some current |
+| **Until about 45 min after low tide** | **`LAGUNA TOBELO` 17.5** — snorkel; turquoise, coral on the bottom |
+| 🔴 **When the boatman says** | 🥾 **OUT through the cave, before the water rises** |
+| **After** | 🚤 **BOAT back, rest of the day free** |
 
-🔴 **These times are placeholders. Tobelo is entered by wading through a cave at full
-low tide, about one usable week a month (spring tides, around new and full moon).** Put
-Tobelo on the low-water time for the real dates. Days 3, 4 and 5 can be swapped to suit.
-Tobelo is not in any of the resort's packages, so ask for it by name.
+🔴 **The cave is the only way out as well as in, and it closes as the tide rises.** Agree the
+leaving time with the boatman before going in, and have him call it. The 45 minutes is a
+placeholder for his judgement. The old plan had 2 h 45 inside, which is too long to assume.
+Helmet or bike helmet, water shoes, torch, life vests. Roughly one usable week a month,
+around new and full moon.
 
-Teluk Cinta moved to Day 2, so this day has nothing fixed but the tide.
+**Where it is:** Zac's Google Maps pin "Hearth lagoon". Satellite imagery shows a
+heart-shaped lagoon about 180 m across at **−3.5039, 122.4316**, in unbroken forest, its tip
+about 40 m from the sea with no visible channel. The World Travel Guy describes Tobelo as
+"a perfect heart" from a drone, reached by a small cave from the sea. Near certain, not
+proven: nobody publishes Tobelo's coordinates.
 
 ---
 

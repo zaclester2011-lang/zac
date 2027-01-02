@@ -29468,3 +29468,19 @@ Zac: *"i added teluk cinta to transit day. please rate quickly hearth lagoon."* 
 Taken off the Tobelo day, which now ends before lunch. Put on Day 2 after the lagoons, on the reading that "transit day" is the crossing from Kendari.
 
 187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
+
+
+---
+
+## PASS 432 — "HEARTH LAGOON" IS `LAGUNA TOBELO`, AND ZAC'S PIN LOCATES IT
+
+Zac's screenshot put a Google Maps pin, *Hearth lagoon*, on the south coast of Labengki Besar. Pass 431 read it as Teluk Cinta; it is 1.3 km away from it. Esri imagery there shows a heart-shaped lagoon about 180 m across at −3.5039, 122.4316, in unbroken forest, its tip about 40 m from the sea. The World Travel Guy calls Tobelo "a perfect heart" from a drone, entered by a small cave from the sea. Rule 71: the name was new, the water was not.
+
+- **17.5 stands and is better evidenced.** detikTravel (2019) and Kendariinfo (2024) both say turquoise (*toska*), and detik allows snorkelling inside.
+- **The cave:** 30 m and down to 1 m high (detik) or 10-15 m (Kendariinfo), visible only at low tide, slight current. 🔴 It is the only exit, so time inside is set by the tide. The plan's 2 h 45 was unsafe to assume and is gone.
+- **The boat is about 10-15 minutes**, not 45.
+- Twin Lagoon is about 2.7 km from Teluk Cinta in a straight line.
+
+> **478. When he names a place twice, believe the spelling.** He typed "hearth" because that is what the map says. Correcting it to "heart" cost a turn.
+
+187 rows · 178 at 15+ · 9 below the bar · Sulawesi 58 · 30 flagged.
